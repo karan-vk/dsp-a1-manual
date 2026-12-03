@@ -1,0 +1,112 @@
+/* /parts/modern: summary strip, beginner explanation, table extras. */
+.strip {
+  list-style: none;
+  margin: 0 0 var(--sp-5);
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: var(--sp-2);
+}
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 124px;
+  min-height: var(--hit);
+  padding: var(--sp-2) var(--sp-3);
+  background: var(--surface);
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.stat:hover {
+  border-color: var(--accent);
+}
+.statOn {
+  background: var(--accent-surface);
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.statN {
+  font-family: var(--font-mono);
+  font-size: var(--fs-section);
+  font-weight: 500;
+  line-height: 1.1;
+}
+.statL {
+  font-size: var(--fs-small);
+  color: var(--text-2);
+}
+.statNote {
+  align-self: center;
+  flex: 1 1 220px;
+  color: var(--text-3);
+  font-size: var(--fs-small);
+}
+@media (max-width: 560px) {
+  .stat {
+    min-width: 0;
+    flex: 1 1 calc(50% - var(--sp-2));
+  }
+}
+.how {
+  margin: 0 0 var(--sp-5);
+  padding: var(--sp-1) var(--sp-4) var(--sp-4);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+.howSummary {
+  display: flex;
+  align-items: center;
+  min-height: var(--hit);
+  font-weight: 600;
+  cursor: pointer;
+}
+.explain {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-3);
+  margin: var(--sp-2) 0 var(--sp-3);
+}
+.report {
+  margin: 0;
+  color: var(--text-2);
+  font-size: var(--fs-small);
+}
+@media (max-width: 760px) {
+  .explain {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.ex {
+  padding: var(--sp-4);
+  background: var(--surface-2);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-lg);
+}
+.ex h3 {
+  margin: 0 0 var(--sp-2);
+  font-size: var(--fs-ui);
+  font-weight: 600;
+}
+.ex p {
+  margin: 0;
+  color: var(--text-2);
+  font-size: var(--fs-small);
+  line-height: var(--lh-body);
+  max-width: var(--measure);
+}
+.count {
+  margin: 0;
+  color: var(--text-3);
+  font-size: var(--fs-small);
+}
+.used {
+  color: var(--text-3);
+}

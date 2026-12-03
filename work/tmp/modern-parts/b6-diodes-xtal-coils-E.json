@@ -1,0 +1,226 @@
+{
+  "group": "E-inductors",
+  "accessed": "2026-12-03",
+  "items": [
+    {
+      "specId": "s0108",
+      "type": "COIL",
+      "desc": "0.95µH",
+      "partNos": ["VC664100"],
+      "plain": "0.95 microhenry inductor (coil), MAIN board L301-L303; type, shielding, current and size of the original are not stated in the parts list",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Bourns",
+          "mpn": "8250-1R0K-RC",
+          "series": "8250",
+          "specs": "1.0 µH ±10%, shielded ferrite-core axial RF choke, 2.08 A rated and saturation current, 54 mΩ max DCR, SRF 156 MHz min, -55 to +105 °C (per Bourns 8250 series datasheet)",
+          "why": "Nearest standard value to 0.95 µH (no standard 0.95 µH part exists); shielded axial with current rating well above typical filter needs",
+          "fitNotes": "Axial, leaded; body size not confirmed for this exact MPN (other 8250 sizes are about 4.2 mm dia x 11.4 mm long); check the original coil's footprint and lead spacing. 1.0 µH vs 0.95 µH is a 5% difference, confirm the circuit tolerates it.",
+          "links": [],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No distributor product page for 8250-1R0K-RC could be found or opened in this run (searches returned only the datasheet and aggregators); links left empty rather than guessing URLs. Original coil type (shielded or not, radial or axial) and current rating are not known from the parts list; the 0.95 µH value is not a standard value, so the 1.0 µH choice needs circuit confirmation. Board drawings not consulted."
+    },
+    {
+      "specId": "s0109",
+      "type": "COIL",
+      "desc": "1.5µH",
+      "partNos": ["VU751000"],
+      "plain": "1.5 microhenry inductor (coil), MAIN board L304-L307; type, shielding, current and size of the original are not stated in the parts list",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Bourns",
+          "mpn": "4604-RC",
+          "series": "4604",
+          "specs": "1.5 µH ±10%, unshielded wirewound axial, 1.8 A rated current, 93 mΩ max DCR, 6.86 mm dia x 19.05 mm long; DigiKey CAD price 3.09 at qty 1, 8,781 in stock",
+          "why": "Same value, higher current than many 1.5 µH axials, leaded axial like many through-hole chokes",
+          "fitNotes": "Unshielded: check stray-field coupling if the original is shielded. Body 6.86 mm dia x 19.05 mm long; verify against the board footprint and lead spacing.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/bourns-inc/4604-RC/3193271",
+              "linkVerified": true,
+              "price": "3.09",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "8,781 in stock"
+            }
+          ],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "Bourns",
+          "mpn": "8250-1R5K-RC",
+          "series": "8250",
+          "specs": "1.5 µH ±10%, shielded ferrite-core axial, 1.56 A rated and saturation current, 96 mΩ DCR, D4.2 x L11.4 mm",
+          "why": "Same value, shielded, leaded axial of similar size to many original coils",
+          "fitNotes": "Shielding was given in one source and not stated on the LCSC page: confirm in the Bourns datasheet. Verify lead spacing against the board.",
+          "links": [
+            {
+              "distributor": "LCSC",
+              "url": "https://lcsc.com/product-detail/Color-Ring-Inductors-Through-Hole-Inductors_BOURNS-8250-1R5K-RC_C1334855.html",
+              "linkVerified": true
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Original coil type and current rating are not known from the parts list; the choice of 1.5 µH value is from the parts list. Current needs circuit confirmation for the power path. LCSC page showed no stock or price. Board drawings not consulted."
+    },
+    {
+      "specId": "s0223",
+      "type": "COIL",
+      "desc": "68µH",
+      "partNos": ["GE901970"],
+      "plain": "68 microhenry inductor (coil), DSP board L1-L6 (6 positions); type, current and size of the original are not stated in the parts list",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Sumida",
+          "mpn": "CDRH125NP-680MC",
+          "series": "CDRH125NP",
+          "specs": "68 µH ±20%, shielded SMD (nonstandard case), 12.0 x 12.0 x 6.0 mm, 1.5 A rated current, 120 mΩ max DCR, -40 to +100 °C; DigiKey UK shows 9,883 in stock and GBP 0.87 at qty 1",
+          "why": "Same value, shielded, 1.5 A rated; suitable for a DC or audio-band filter at the stated current",
+          "fitNotes": "This is an SMD part; the original is not known to be SMD. If the DSP board coils are leaded, an SMD part does not fit as-is. Original size unknown; check the board footprint. Manufacturer standard lead time 26 weeks.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.co.uk/en/products/detail/sumida-america-inc/CDRH125NP-680MC/700548",
+              "linkVerified": true,
+              "price": "0.87",
+              "currency": "GBP",
+              "qty": 1,
+              "stock": "9,883 in stock"
+            }
+          ],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "Signal Transformer",
+          "mpn": "SCRH104R-680",
+          "series": "SCRH104R",
+          "specs": "68 µH ±30%, shielded SMD, 10.50 x 10.30 x 4.00 mm, 1.42 A rated, 1.5 A saturation, 265 mΩ max DCR; DigiKey US shows 1,239 in stock and USD 0.97 at qty 1",
+          "why": "Same value, shielded, smaller footprint than option 1 at a somewhat lower current rating",
+          "fitNotes": "SMD, same mounting caveat as option 1. Tolerance is looser (±30%). Original size unknown.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/product-detail/en/signal-transformer/SCRH104R-680/595-1415-1-ND/2771452",
+              "linkVerified": true,
+              "price": "0.97",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "1,239 in stock"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Current needs circuit confirmation: the 1.42-1.5 A ratings are suitable only if the DC or audio-band current through each coil is below this. Original coil type unknown. Board drawings not consulted."
+    },
+    {
+      "specId": "s0225",
+      "type": "COIL",
+      "desc": "220µH",
+      "partNos": ["VB056900"],
+      "plain": "220 microhenry inductor (coil), DSP board L401/L402; type, current and size of the original are not stated in the parts list",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Coilcraft",
+          "mpn": "RFS1317-224KL",
+          "series": "RFS1317",
+          "specs": "220 µH ±10%, shielded ferrite radial leaded, 0.239 Ω max DCR; datasheet lists Irms and Isat ratings varying by temperature-rise threshold (search snippets gave 1.5 A to 2.05 A)",
+          "why": "Same value, shielded, radial leaded; a candidate if the original is a leaded radial shielded coil",
+          "fitNotes": "Dimensions not confirmed in this run; check against the board footprint. Current rating must be read from the Coilcraft datasheet.",
+          "links": [],
+          "confidence": "low"
+        },
+        {
+          "rank": 2,
+          "maker": "Fastron",
+          "mpn": "11PHC-221K-50",
+          "series": "11PHC",
+          "specs": "220 µH ±10%, shielded radial, 10.5 x 15 mm, 1 A max DC current, 370 mΩ DCR, 1.68 A saturation (search snippet only)",
+          "why": "Same value, shielded, radial leaded",
+          "fitNotes": "Dimensions per snippet; verify footprint. 1 A rating needs circuit confirmation.",
+          "links": [],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No distributor product page for either option could be opened in this run (Mouser page timed out, DigiKey search returned no match for RFS1317-224KL, Fastron page not found); links left empty rather than guessing URLs. Original type and current rating are unknown; the DSP L401/L402 coils may be a different family. Board drawings not consulted. Needs a fetch retry before ordering."
+    },
+    {
+      "specId": "s0290",
+      "type": "COIL",
+      "desc": "15µH",
+      "partNos": ["VM703900"],
+      "plain": "15 microhenry inductor (coil), VIDEO board L1; type, current and size of the original are not stated in the parts list",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Bourns",
+          "mpn": "9250A-153-RC",
+          "series": "9250A",
+          "specs": "15 µH ±10%, shielded molded axial, 315 mA rated, 250 mA saturation, 800 mΩ max DCR, 4.11 mm dia x 10.41 mm long; DigiKey UK shows 1,671 in stock and GBP 2.56 at qty 1",
+          "why": "Same value, shielded, leaded axial; current well above typical video-board coil needs",
+          "fitNotes": "Axial, 4.11 x 10.41 mm body; verify lead spacing against the board. Manufacturer standard lead time 16 weeks.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.co.uk/en/products/detail/bourns-inc/9250A-153-RC/969826",
+              "linkVerified": true,
+              "price": "2.56",
+              "currency": "GBP",
+              "qty": 1,
+              "stock": "1,671 in stock"
+            }
+          ],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "API Delevan",
+          "mpn": "1641R-153K",
+          "series": "1641R",
+          "specs": "15 µH ±10%, shielded axial, 325 mA rated, 250 mA saturation, 800 mΩ max DCR, 0.162 in dia x 0.410 in long (about 4.1 x 10.4 mm); DigiKey US shows 1 in stock and USD 7.02 at qty 1",
+          "why": "Same value, shielded axial, same body size as option 1",
+          "fitNotes": "Same dimensions as option 1; stock is very low.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/api-delevan-inc/1641R-153K/1115263",
+              "linkVerified": true,
+              "price": "7.02",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "1 in stock"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Original type and size unknown from the parts list; axial shielded parts are assumed to match because the search was limited to axial shielded results. Board drawings not consulted."
+    }
+  ]
+}

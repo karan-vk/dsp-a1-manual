@@ -1,0 +1,53 @@
+# OCR of PDF page 20 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  135 | 2137:DSP-A1
+  244 | 2412:DSP-A1
+  430 | 266:6. DISPLAY CHK
+  487 | 264:This is a program to check lighting of the FL   267:This is a program to check lighting of the FL display section. It is started and stopped by oper   680:k lighting of the FL display section. It is started and stopped by operating the sub-menu.   800:g of the FL display section. It is started and stopped by oper   1480:ad stopped by operating the sub-menu.
+  533 | 263:When the program is started, the FL display   267:When the program is started, the FL display operates as shown below.   680:rted, the FL display operates as shown below.   800:FL display operates as shown below.
+  577 | 265:The input signal is automatically identified   267:The input signal is automatically identified in the priority order of AC-3 -> PCM -> Analc   680:matically identified in the priority order of AC-3 > PCM > Analog. The signals are   800:ly identified in the priority order of AC-3 > PCM > Analo   1480:3 > PCM > Analog. The signals are
+  624 | 266:processed in the same way as EFFECT OFF   267:processed in the same way as EFFECT OFF of No.4. The L/R signal is output through DSP B   680:ay as EFFECT OFF of No.4. The L/R signal is output through DSP BYPASS when in the   800:FFECT OFF of No.4. The L/R signal is output through DSP B   1480:tput through DSP BYPASS when in the
+  668 | 266:analog mode and through CDSP when in the   267:analog mode and through CDSP when in the digital mode. As for internal/external synchroniza   680:1 CDSP when in the digital mode. As for internal/external synchronization selection of the   800:when in the digital mode. As for internal/external synchroniza   1480:xternal synchronization selection of the
+  716 | 262:image signals, forced external synchronization is selected by the microprocessor control.   263:image signals, forced external synchronizati   680:ernal synchronization is selected by the microprocessor control.   800:/nchronization is selected by the microprocessor control.   1480:cessor control.
+  834 | 1779:All segments turn ON for 4 seconds
+  868 | 1776:(Dimmer 100%)
+  898 | 1776:N   1776:Note) The upper level consists of 15
+  934 | 389:Initial display   1114:All segments OFF   1525:After 2 seconds   1776:digits and all segments light up.   1778:di
+  994 | 345:6. DISFLAY CHK   401:FTEDI DU FUL
+ 1034 | 410:EFFECT OFF
+ 1132 | 2014:• After 2 seconds
+ 1156 | 296:Lighting in a lattice   800:Sub-menu ope   800:Sub-menu operation
+ 1196 | 290:88808   481:OВO®
+ 1245 | 1531:After 2 seconds
+ 1313 | 321:J00฿   1015:3000000   1766:oaф0adою   1936:aDnanDas
+ 1353 | 287:Example of   460:Normal   1772:0000000000000000
+ 1386 | 316:short
+ 1404 | 1761:AII   1761:All segments turn ON for 2 seconds.
+ 1424 | 1007:Segments ON in a lattice for 2 seconds   1480:onds
+ 1438 | 1758:(Dimmer 50%)   1758:(Di
+ 1679 | 560:Segment conditions of the   565:Segment conditions of the FL driver (IC901, IC902) and the FL tube are che   680:nt conditions of the FL driver (IC901, IC902) and the FL tube are checked by turning ON and OFF   800:litions of the FL driver (IC901, IC902) and the FL tube are che   1480:the FL tube are checked by turning ON and OFF
+ 1725 | 565:all segments. Next, the operation of the FL driver is checked by using the   566:all segments. Next, the op   680:ments. Next, the operation of the FL driver is checked by using the dimmer control. Then a short   680:ments. Next, the operation of the FL driver is checked by using the dimmer control. Ihen a short   800:Next, the operation of the FL driver is checked by using the   1480:ecked by using the dimmer control. Then a short
+ 1771 | 565:between segments next to each other is checked by turning ON and OFF   567:between segments next to   680:en segments next to each other is checked by turning ON and OFF all segments alternately (in a   800:ents next to each other is checked by turning ON and OFF.   1480:ring ON and OFF all segments alternately (in a
+ 1817 | 557:lattice). (In the above example, the center segment in the second row from   558:lattice). (In the above exar   680:• (In the above example, the center segment in the second row from the top is shorted.)   800:above example, the center segment in the second row from   1480:e second row from the top is shorted.)
+ 1978 | 262:7. MANUAL TEST
+ 2032 | 260:The test noise is output by the noise generat   262:The test noise is output by the noise generator with a built-in DSP through the channels speci   680:y the noise generator with a built-in DSP through the channels specified by the sub-menu.   800:oise generator with a built-in DSP through the channels speci   1480:the channels specified by the sub-menu.
+ 2216 | 1203:ALL
+ 2241 | 392:7. MANDAL TEST   471:MANUAL TEST   680:TEST
+ 2268 | 1203:Noise is output through all channels.   1480:rough all channels.
+ 2292 | 578:ALL
+ 2308 | 1203:MAIN L
+ 2360 | 1203:Noise is output through the MAIN L   1203:Noise is output through the MAIN L channel.   1480:rough the MAIN L channel.
+ 2404 | 1201:CENTER   1204:УСК EЛ
+ 2451 | 1201:Noise is output through the CENTEF   1201:Noise is output through the CENTER channel.   1480:rough the CENTER channel.
+ 2495 | 1203:MAIN R.
+ 2544 | 1201:Noise is output through the MAIN R   1480:rough the MAIN R channel.
+ 2584 | 1203:REAR R
+ 2635 | 1201:Noise is output through the REAR R   1203:Noise is output through the REAR R channel.   1480:rough the REAR R channel.
+ 2677 | 1201:REAR L
+ 2727 | 1198:Noise is output through the REAR L   1203:Noise is output through the REAR L channel.   1480:rough the REAR L channel.
+ 2770 | 1198:FRONT L
+ 2819 | 1198:Noise is output through the FRONTI   1201:Noise is output through the FRONT L channel.   1480:rough the FRONT L channel.
+ 2860 | 1201:FRONT R
+ 2911 | 1201:Noise is output through the FRONT I   1201:Noise is output through the FRONT R channel.   1480:rough the FRONT R channel.
+ 2955 | 1201:LFE
+ 3004 | 1201:Noise is output through the LFE (sub-woofer) channel.   1201:Noise is output through the LFE (sub   1480:rough the LFE (sub-woofer) channel.
+ 3286 | 2318:18

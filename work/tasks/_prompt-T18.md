@@ -1,0 +1,10 @@
+You are one of ~25 parallel agents turning the scanned Yamaha DSP-A1 service manual (an image-only PDF) into structured data for a definitive interactive web service manual. Project root: /Users/karan-vijayakumar/Downloads/dsp-a1.
+
+Task id: T18 — electrical parts list, part C. First read /Users/karan-vijayakumar/Downloads/dsp-a1/work/EXTRACTION_GUIDE.md in full (tools, coordinates, provenance, accuracy rules). Then read the shared schema /Users/karan-vijayakumar/Downloads/dsp-a1/work/tasks/PARTS_SCHEMA.md.
+
+Your pages: pdfPage 72–77 (manual pages 84–89). 72–74 = P.C.B. DSP (continuing from the previous page — your first rows belong to board DSP; includes the IC list, crystals, the FL display V901, switches); 75 = P.C.B. DSP & VIDEO (the VIDEO section starts at the shaded assembly rows — several market variants: capture each with its market code); 76–77 = P.C.B. VIDEO (includes regulators, relays, power transformers per market, fuses per market, the posistor/thermistor, crystals).
+Output: /Users/karan-vijayakumar/Downloads/dsp-a1/data/manual/parts-c.json following PARTS_SCHEMA.md, and data/notes/T18.md.
+
+Every row on every page, proofread against the image. This list is what people will order parts from, so a wrong digit in a part number or value is the worst possible error: after your first full pass, do a second independent proofreading pass over every page comparing the JSON row-by-row to image crops, and record in your notes how many corrections each pass made. Market-specific rows (transformers, fuses, voltage selector, power cords) must carry their market codes exactly. Report rows-per-page-column counts in `stats`.
+
+Other agents are writing other files under data/ at the same time: write only your own output files, and prefix scratch files in work/tmp/ with T18-. Final message: a short summary (files written, row counts per page and per board, corrections made, open doubts). Do not paste the data back.

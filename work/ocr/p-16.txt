@@ -1,0 +1,69 @@
+# OCR of PDF page 16 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  140 | 2145:DSP-A1
+  252 | 2420:DSP-A1
+  428 | 275:CDSP DIRECT
+  482 | 272:The main L/R signal is input directly to CDS   272:The main L/R signal is input directly to CDSP by DIR2 and then output through all channels. /   680:put directly to CDSP by DIR2 and then output through all channels. AC3PLav, DTS DEC   800:ctly to CDSP by DIR2 and then output through all channels. /   1480:ough all channels. AC3PLav, DTS DEC
+  524 | 272:and SRAM are bypassed.
+  578 | 1375:CAUTION:   1405:AUTIOI   1407:AUTION.   1480:ION:
+  623 | 408:2.   410:2   468:DSP RAM THE.   676:THR„   1377:As ACSPLav ano DTS   1475:C3PLav and DTS DEC are bypassed, no   1575:av and DTS
+  668 | 486:CDSP DIRECT   680:RECT   1374:decoding is executed at a   1480:ing is executed at all. For this reason, when the   1577:exe   1711:drat a   1841:For this reason, when the
+  705 | 1376:AС   1377:AC-3 signal or the DTS   1480:signal or the DTS signal is inputted, it will be   1847:nal is inputted, it will be
+  748 | 1374:outpur   1375:output as a signal before   1376:output as   1484:as a signal before decoding (noise-like sound)   1567:siona   1847:oding (noise-like sound).
+  864 | 756:ANALOG   800:LOG
+  879 | 1107:AVD   1771:LR   2252:LR
+  900 | 1086:AK5391   2040:D/A   2255:>0
+  918 | 2017:AK4324
+  934 | 1376:АСЗРLav
+  962 | 1381:YSS249   1433:49   2171:C/LFE=U/R
+  984 | 753:OPT(COAX)   756:OPT(COAX) .   800:(COAX)   800:(COAX) .   1354:(АC-З operation)   1394:3 operatiol   1408:operatc   2040:D/A   2258:30
+ 1014 | 751:o   1101:DIR2   1754:CDS   1755:CDSP   2017:AK4324
+ 1046 | 1083:YM3436   1745:YSS   1745:YSS214
+ 1059 | 2171:FUFR=L/R
+ 1078 | 2038:D/A   2255:>0
+ 1100 | 756:RF   853:DEM   1371:DTS DEC   1387:TS DEG   2014:AK4324
+ 1131 | 834:PM4007   1361:DSP156009   1381:SP156009   1408:156009
+ 1150 | 2166:RURREUR
+ 1168 | 2038:D/A   2230:->0
+ 1189 | 2009:AK4324
+ 1254 | 1759:1M bit®
+ 1274 | 387:CD ANALOG IN   659:1kHz, - 30dBV   800:dBV   1755:SRAN
+ 1304 | 385:VOLUME   662:MAX   680:IAX
+ 1339 | 387:PRE OUT   662:MAIN L   856:- 13.4dBV
+ 1372 | 662:MAIN R   680:AIN R   855:- 13.5dBV
+ 1406 | 659:CENTER   853:- 13.7dBV
+ 1440 | 659:REAR L/R   680:EAR U/R   855:- 13.8dBV
+ 1473 | 659:FRONT L/R   800:3 — 13.8dBV   858:- 13.8dBV
+ 1604 | 1195:The shaded square means that the element included in it does not operate.   1196:The shaded square means that the eleme   1204:no onabou duaaiy   1480:means that the element included in it does not operate.   1829:arbiada lan cann u t nanniau
+ 1728 | 269:E. VOL FULL
+ 1776 | 267:Set the electronic volume to +10dB for CENTER, to +15dB for REAR, +15dB for FRONT and   269:Set the electronic volume to +10dB for CEN   680:eto +10dB for CENTER, to +15dB for REAR, +15dB for FRONT and OdB for SWFR. The   800:dB for CENTER, to +15dB for REAR, +15dB for FRONT and   1480:dB for FRONT and OdB for SWFR. The
+ 1824 | 266:signal path is the same as AC3 -> CDSP > S   267:signal path is the same as AC3 -> CDSP -> SRAM. However, as the signal is output in the digit   680:s AC3-> CDSP -> SRAM. However, as the signal is output in the digital full bit, the volume   800:> CDSP -> SRAM. However, as the signal is output in the digit   1480:is output in the digital full bit, the volume
+ 1870 | 263:finally becomes +16dB for CENTER, +21dB   264:finally becomes +16dB for CENTER, +21dB for REAR, +21dB for FRONT and +10dB for SW   680:r CENTER, +21dB for REAR, +21dB for FRONT and +10dB for SWFR.   800:TER, +21dB for REAR, +21dB for FRONT and +10dB for SW   1480:and +10dB for SWFR.
+ 2032 | 400:2. DSP RAM THE.   483:DSP RAM THE.   680:THR„   704:THE„
+ 2084 | 479:E. VOL FULL   680:FULL
+ 2178 | 748:ANALOG   800:LOG
+ 2192 | 1101:AVD
+ 2220 | 1080:AK5391
+ 2237 | 1368:AC3PLav
+ 2263 | 1374:YSS249
+ 2289 | 748:OPT (COAX)   800:(COAX)   1357:(AC-3 priority   1672:UR   2033:D/A   2245:UR
+ 2308 | 1373:operation)   2247:>0
+ 2328 | 1096:DIR2   2011:AK4324
+ 2368 | 1078:YM3436   2163:CILFE-UR   2164:C/LFE-UR
+ 2392 | 2033:D/A   2247:>0
+ 2417 | 751:RF   848:DEM   1363:DTS DEC   1750:CDS   1750:CDSP   2006:AK4324
+ 2452 | 829:PM4007   1355:DSPI56009   1737:YSS2   1740:YSS214   2166:FUFR-VR
+ 2470 | 2033:D/A   2163:FUFREUR
+ 2488 | 2247:>0
+ 2506 | 2006:AK4324
+ 2553 | 2158:RURR=UR
+ 2572 | 2033:D/A   2247:>0
+ 2594 | 2009:AK4324   2011:АКЛ29Д
+ 2650 | 379:CD ANALOG IN   379:CD ANALOG IN : 1kHz,-30dBV   651:1kHz, - 30dBV   680:‹Hz,— З0dВV   800:jBV
+ 2686 | 379:VOLUME   616:: MAX   646:MAX   680:AX   1747:1M bit   1748:1M I   1752:1M b
+ 2717 | 379:PRE OUT   615:: MAIN L   651:MAIN L   680:AIN L   848:- 13.5dBV   1747:SRAM   1748:SRA
+ 2751 | 654:MAIN R   680:AIN R   848:- 13.6dBV
+ 2785 | 654:CENTER   680:ENTER   850:2.4dBV
+ 2818 | 654:REAR UR   680:EAR U/R   850:7.2dBV
+ 2851 | 647:FRONT L/R 7:2dBV   654:FRONT L/R   680:RONT L/R   800:7:2dBV   850:7.2dBV
+ 2929 | 1687:All elements are working.   1693:All elen
+ 3294 | 2320:14

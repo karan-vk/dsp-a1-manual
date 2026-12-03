@@ -1,0 +1,72 @@
+# OCR of PDF page 15 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  148 | 230:DSP-A1
+  262 | 68:DSP-A1
+  447 | 228:2. DSP RAM THR.
+  500 | 227:There are 4 sub-menu items.   680:S.
+  546 | 230:Using this menu, it is possible to diagnose a trouble in YSS249(IC5), DSPI56009(IC301), \   230:Using this menu, it is possible to diagnose a   680:sible to diagnose a trouble in YSS249(IC5), DSPI56009(IC301), YSS214(IC2) and   801:diagnose a trouble in YSS249(IC5), DSPI56009(IC301), Y   1480:PI56009(IC301), YSS214(IC2) and
+  592 | 228:SRAM(IC3, 4, 37) by switching the sub-menu and checking each output signal. The input dat   230:SRAM(IC3, 4, 37) by switching the sub-menu   680:hing the sub-menu and checking each output signal. The input data is automatically   800:e sub-menu and checking each output signal. The input dat   1480:gnal. The input data is automatically
+  636 | 225:identified and switched in the priority order of AC3 -> DTS -> PCM AUDIO -> Analog (A/D) acco   227:identified and switched in the priority order of A   680:e priority order of ACЗ -> DTS -> PCM AUDIO -> Analog (A/D) according to the signal   800:ty order of AСЗ > DTS -> PCМ AUDIO -> Analog (A/D) accoi   1480:Analog (A/D) according to the signal
+  680 | 227:detection.
+  772 | 230:АСЗ -> CDSP -> SRAM
+  820 | 225:The main L/R signal is input through AC3PLav to CDSP and after passing SRAM, it is output thro   227:The main L/R signal is input through AC3PLav   680:t through AC3PLav to CDSP and after passing SRAM, it is output through all channels.   800:h AC3PLav to CDSP and after passing SRAM, it is output thro   1480:YAM, it is output through all channels.   1480:RAM, it is output through all channels.
+  866 | 225:The C/LFE and LS/RS signals are not output even at AC3/DTS.   226:The C/LFE and LS/RS signals are not output e   680:als are not output even at AC3/DTS..   800:not output even at AC3/DTS.
+  950 | 444:DSP RAM THR.   680:THRA
+  996 | 442:AС3+CDSP+SRAM   445:TTAFC DC2N   680:+SRAM
+ 1088 | 581:ANALOG
+ 1103 | 944:A/D
+ 1129 | 921:AK5391
+ 1147 | 1211:AC3PLav
+ 1171 | 1216:YSS249
+ 1197 | 581:OPT(COAX)   680:АХ)   1198:(AC-3 priority   1515:UR   1517:UH   1863:D/A   2080:UR
+ 1214 | 1216:operation)   1814:>   2085:>0
+ 1230 | 1847:AK4324
+ 1242 | 937:DIR2
+ 1274 | 918:YM3436   2001:C/LFE-UR
+ 1291 | 1868:D/A
+ 1313 | 581:RF   1847:AK4324   2085:>0
+ 1328 | 685:DEM   1206:DTS DEC   1590:CDSP   1593:ODSP
+ 1356 | 670:PM4007   1201:DSPI56009   1580:YSS214
+ 1369 | 2001:FUFR-UR
+ 1389 | 1868:D/A   2085:>0
+ 1412 | 1847:AK4324
+ 1461 | 1996:RURREUR
+ 1484 | 366:CD ANALOG IN   366:CD ANALOG IN : 1kHz, - 30dBV   641:1KHZ, - 30dBV   800:BV   1865:D/A
+ 1514 | 366:VOLUME   593:• MAX   606:* *   641:MAX   1847:AK4324   1849:NhT24
+ 1552 | 366:PRE OUT   641:MAIN L   680:IN L   835:- 13.4dBV
+ 1589 | 641:MAIN R   680:IN R   837:- 13.5dBV   1591:1M bit
+ 1602 | 1598:Solar at Fat
+ 1622 | 641:CENTER   680:NTER   835:- 13.7QBV   1591:SRAM
+ 1654 | 641:REAR UR   680:AR UR   834:- 13.8dBV
+ 1687 | 641:FRONT L/R   680:ONT L/R   834:- 13.8dBV
+ 1760 | 1540:All elements are working.   1541:All elements are v
+ 1894 | 225:АC3PLav -> CDSP
+ 1942 | 222:The main L/R signal is input through AC3PLav   225:The main L/R signal is input through AC3PLav to CDSP and then output through all channels. SF   680:through AC3PLav to CDSP and then output through all channels. SRAM is bypassed.   800:h AC3PLav to CDSP and then output through all channels. SF   1480:ugh all channels. SRAM is bypassed.
+ 1989 | 225:The C/LFE and LS/RS signals are not output even at AC3/DTS.   225:The C/LFE and LS/RS signals are not output e   680:als are not output even at AC3/DTS.   800:not output even at AC3/DTS.
+ 2118 | 353:2. DSP RAM THR,   439:DSP RAM THR.   680:HR„
+ 2161 | 442:АСSPLav+CDSP   680::DSP   2461:PEAAEY
+ 2310 | 711:ANALOG   1067:AVD   1729:WR   1732:UR   1996:D/A   2205:UR
+ 2324 | 709:o
+ 2342 | 1044:AK5391   1970:AK4324
+ 2356 | 1331:AC3PLav
+ 2380 | 1337:YSS249
+ 2396 | 2124:C/LFE-VR
+ 2412 | 712:OPT(COAX)   800:AХ)   1321:(AC-3 priority   1993:D/A   1995:DIA   2208:=0
+ 2436 | 709:o   1337:operation)   1970:AK4324
+ 2451 | 1060:DIR2   1714:CDSP
+ 2482 | 1041:YM3436   1703:YSS214   2127:FUFREUR
+ 2501 | 1993:D/A
+ 2533 | 712:RF   808:DEM   1329:DTS DEC   1970:AK4324
+ 2565 | 793:PM4007   1319:DSPI56009
+ 2579 | 2122:RURR-UR
+ 2599 | 1993:D/A   2211:>0
+ 2621 | 1970:AK4324
+ 2687 | 1714:1M bit
+ 2714 | 382:CD ANALOG IN : 1kHz, - 30dBV   384:CD ANALOG IN   384:CD ANALOG IN :   641:1kHz, - 30dBV   680:‹Hz, - 30dBV   800:dBV   1709:SPAM   1710:SRAM
+ 2745 | 384:VOLUME   621:: MAX   642:MAХ   659:MAX   680:IAX
+ 2779 | 384:PRE OUTI   621:: MAIN L   657:MAIN L   680:AIN L   855:- 13.5dBV
+ 2813 | 659:MAIN R   680:JAIN R   855:- 13.5dBV
+ 2846 | 659:CENTER   680:ENTER   855:- 13.7dBV
+ 2879 | 659:REAR U/R   680:EAR UR   855:- 13.8dBV
+ 2912 | 657:FRONT L/R   680:RONT U/R   800:— 13.8dBV   853:- 13.8dBV
+ 3040 | 1148:The shaded square means that the element i   1151:The shaded square means that the element included in it does not operate.   1480:ans that the element included in it does not operate.
+ 3302 | 141:13

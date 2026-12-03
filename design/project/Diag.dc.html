@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DSP-A1 Service Manual — DIAG mode simulator</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Doto:wght@700;900&display=swap">
+<style>
+body{margin:0;background:#0D0F11}
+a{color:inherit;text-decoration:none}a:hover{color:#FFB224}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #0D0F11; color: #ECEAE4; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 14px; line-height: 1.5">
+
+<nav aria-label="Sections" style="flex: 1 1 232px; max-width: 100%; box-sizing: border-box; padding: 24px 16px; border-right: 1px solid #262B31; display: flex; flex-direction: column; gap: 24px">
+<a href="Main.dc.html" style="display: flex; flex-direction: column; gap: 2px; padding: 0 8px">
+<span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em">DSP-A1</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #A9AFB6">Service manual · rebuilt</span>
+</a>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Diagnose</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Bench</a>
+<a href="Troubleshoot.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Troubleshooter</a>
+<a href="Troubleshoot.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Protection messages</a>
+<a href="Diag.dc.html" style="padding: 8px; border-radius: 6px; background: #1A1E22; color: #FFB224; font-weight: 500">DIAG mode</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Understand</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">How it works</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Signal flow</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Glossary</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Reference</span>
+<a href="Schematic.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Schematics</a>
+<a href="Schematic.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Circuit boards</a>
+<a href="Parts.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">IC pinouts</a>
+<a href="Parts.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Parts</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Specifications</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Remote control</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Procedures</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Safety first</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Disassembly</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Adjustments</a>
+<a href="Refurbish.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Refurbish</a>
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+<div style="display: flex; flex-direction: column; gap: 24px; padding: 32px 32px 56px; max-width: 1180px; width: 100%; box-sizing: border-box">
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #A9AFB6"><a href="Main.dc.html">Bench</a> / DIAG mode</span>
+<h1 style="margin: 0; font-size: 28px; line-height: 1.2; font-weight: 600; letter-spacing: -0.01em">DIAG mode simulator</h1>
+<p style="margin: 0; max-width: 70ch; font-size: 16px; color: #C9CDD2">The amplifier has a built-in self-test that reroutes the sound through its chips one group at a time. Practise it here first. On the real amp: hold <strong>SET MENU +</strong> and <strong>NEXT</strong>, then press <strong>POWER</strong>.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+<div style="flex: 3 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+
+<section aria-label="Front panel" style="display: flex; flex-direction: column; gap: 16px; padding: 20px; background: #14171A; border: 1px solid #262B31; border-radius: 12px">
+<div role="img" aria-label="Fluorescent display" style="padding: 20px 24px; background: #060707; border: 1px solid #343A42; border-radius: 6px; font-family: 'Doto', 'IBM Plex Mono', monospace; font-weight: 900; font-size: 34px; line-height: 1.3; letter-spacing: 0.06em; color: #FFB224; white-space: pre; overflow-x: auto"><div>{{ fl1 }}</div><div>{{ fl2 }}</div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Menu — PROGRAM keys</span>
+<div style="display: flex; gap: 6px">
+<button aria-label="Previous menu" style="width: 64px; min-height: 48px; background: #1A1E22; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4; font-family: 'IBM Plex Mono', monospace">−</button>
+<button aria-label="Next menu" style="width: 64px; min-height: 48px; background: #1A1E22; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4; font-family: 'IBM Plex Mono', monospace">+</button>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Sub-menu — SET MENU keys</span>
+<div style="display: flex; gap: 6px">
+<button onClick="{{ prevSub }}" aria-label="Previous sub-menu" style="width: 64px; min-height: 48px; background: #1A1E22; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4; font-family: 'IBM Plex Mono', monospace">−</button>
+<button onClick="{{ nextSub }}" aria-label="Next sub-menu" style="width: 64px; min-height: 48px; background: #1A1E22; border: 1px solid #FFB224; border-radius: 8px; color: #FFB224; font-family: 'IBM Plex Mono', monospace">+</button>
+</div>
+</div>
+<a href="Parts.dc.html" style="align-self: flex-end; font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 2px 8px; border: 1px solid #A9AFB6; border-radius: 999px">manual p.10–14</a>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 600">Where the sound goes in this test</h2>
+<span style="font-size: 13px; color: #A9AFB6">{{ pathNote }}</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 6px; padding: 16px; background: #14171A; border: 1px solid #262B31; border-radius: 12px">
+<div style="flex: 1 1 96px; display: flex; flex-direction: column; gap: 2px; padding: 10px; border: 1px solid #5CCFE6; background: #10262B; border-radius: 8px"><strong style="font-weight: 600">Input</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #C9CDD2">analog · digital</span></div>
+<span aria-hidden="true" style="align-self: center; color: #5CCFE6">→</span>
+<div style="flex: 1 1 96px; display: flex; flex-direction: column; gap: 2px; padding: 10px; border: 1px solid #5CCFE6; background: #10262B; border-radius: 8px"><strong style="font-weight: 600">A/D</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #C9CDD2">AK5340</span></div>
+<span aria-hidden="true" style="align-self: center; color: #5CCFE6">→</span>
+<div style="flex: 1 1 96px; display: flex; flex-direction: column; gap: 2px; padding: 10px; border-radius: 8px; border: 1px {{ ac3Line }}; background: {{ ac3Bg }}; color: {{ ac3Fg }}"><strong style="font-weight: 600">AC3PLav</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px">YSS249</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px">{{ ac3Tag }}</span></div>
+<span aria-hidden="true" style="align-self: center; color: #5CCFE6">→</span>
+<div style="flex: 1 1 96px; display: flex; flex-direction: column; gap: 2px; padding: 10px; border-radius: 8px; border: 1px {{ dtsLine }}; background: {{ dtsBg }}; color: {{ dtsFg }}"><strong style="font-weight: 600">DTS DEC</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px">DSP56009</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px">{{ dtsTag }}</span></div>
+<span aria-hidden="true" style="align-self: center; color: #5CCFE6">→</span>
+<div style="flex: 1 1 96px; display: flex; flex-direction: column; gap: 2px; padding: 10px; border: 1px solid #5CCFE6; background: #10262B; border-radius: 8px"><strong style="font-weight: 600">CDSP</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #C9CDD2">YSS214</span></div>
+<span aria-hidden="true" style="align-self: center; color: #5CCFE6">⇄</span>
+<div style="flex: 1 1 96px; display: flex; flex-direction: column; gap: 2px; padding: 10px; border-radius: 8px; border: 1px {{ ramLine }}; background: {{ ramBg }}; color: {{ ramFg }}"><strong style="font-weight: 600">SRAM</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px">1M-bit</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px">{{ ramTag }}</span></div>
+<span aria-hidden="true" style="align-self: center; color: #5CCFE6">→</span>
+<div style="flex: 1 1 96px; display: flex; flex-direction: column; gap: 2px; padding: 10px; border: 1px solid #5CCFE6; background: #10262B; border-radius: 8px"><strong style="font-weight: 600">D/A</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #C9CDD2">AK4324</span></div>
+<span aria-hidden="true" style="align-self: center; color: #5CCFE6">→</span>
+<div style="flex: 1 1 96px; display: flex; flex-direction: column; gap: 2px; padding: 10px; border: 1px solid #343A42; border-radius: 8px"><strong style="font-weight: 600">Outputs</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #C9CDD2">L/R · C/LFE · FL/FR · RL/RR</span></div>
+</div>
+</section>
+
+<sc-if value="{{ showCaution }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border: 1px solid #5A3A12; background: #1D1508; border-radius: 8px">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="#FFB224" stroke-width="1.6" style="flex: none; margin-top: 2px"><path d="M11 2.5 20.5 19h-19L11 2.5Z"></path><path d="M11 9v5M11 16.2v.3"></path></svg>
+<p style="margin: 0; color: #F1E3C8">Both decoders are skipped here, so nothing is decoded. Do not play a Dolby Digital or DTS source in this test: the raw data comes out of the speakers as noise.</p>
+</div>
+</sc-if>
+
+<section style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 600">What this test proves</h2>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px dashed #5CCFE6; border-radius: 999px; color: #5CCFE6">derived</span>
+</div>
+<p style="margin: 0; font-size: 16px; color: #C9CDD2">{{ proves }}</p>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 600">What you should measure</h2>
+<span style="font-size: 13px; color: #A9AFB6">Input [TEST SIGNAL] · volume [SETTING]</span>
+<div style="overflow-x: auto; border: 1px solid #262B31; border-radius: 8px">
+<table style="width: 100%; border-collapse: collapse; font-family: 'IBM Plex Mono', monospace; font-size: 13px">
+<thead><tr><th scope="col" style="text-align: left; padding: 8px 12px; border-bottom: 1px solid #262B31; color: #A9AFB6; font-weight: 500">Pre out</th><th scope="col" style="text-align: right; padding: 8px 12px; border-bottom: 1px solid #262B31; color: #A9AFB6; font-weight: 500">Expected</th></tr></thead>
+<tbody>
+<tr><td style="padding: 8px 12px; border-bottom: 1px solid #262B31">MAIN L/R</td><td style="padding: 8px 12px; border-bottom: 1px solid #262B31; text-align: right">[LEVEL] dBV</td></tr>
+<tr><td style="padding: 8px 12px; border-bottom: 1px solid #262B31">CENTER</td><td style="padding: 8px 12px; border-bottom: 1px solid #262B31; text-align: right">[LEVEL] dBV</td></tr>
+<tr><td style="padding: 8px 12px; border-bottom: 1px solid #262B31">REAR L/R</td><td style="padding: 8px 12px; border-bottom: 1px solid #262B31; text-align: right">[LEVEL] dBV</td></tr>
+<tr><td style="padding: 8px 12px">FRONT L/R</td><td style="padding: 8px 12px; text-align: right">[LEVEL] dBV</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</div>
+
+<aside aria-label="DIAG menus" style="flex: 2 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 4px; padding: 12px; background: #14171A; border: 1px solid #262B31; border-radius: 12px; font-family: 'IBM Plex Mono', monospace">
+<button style="min-height: 44px; padding: 0 12px; text-align: left; background: transparent; border: 0; border-radius: 6px; color: #C9CDD2">1. ANALOG THR.</button>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 8px; background: #1A1E22; border: 1px solid #FFB224; border-radius: 8px">
+<span style="padding: 4px 4px 6px; color: #FFB224; font-weight: 500">2. DSP RAM THR.</span>
+<sc-for list="{{ subs }}" as="sub" hint-placeholder-count="4">
+<button onClick="{{ sub.pick }}" style="min-height: 44px; padding: 0 12px; text-align: left; border-radius: 6px; border: 1px solid {{ sub.line }}; background: {{ sub.bg }}; color: {{ sub.fg }}">{{ sub.label }}</button>
+</sc-for>
+</div>
+<button style="min-height: 44px; padding: 0 12px; text-align: left; background: transparent; border: 0; border-radius: 6px; color: #C9CDD2">3. AC3/DTS THR.</button>
+<button style="min-height: 44px; padding: 0 12px; text-align: left; background: transparent; border: 0; border-radius: 6px; color: #C9CDD2">4. PRO LOGIC</button>
+<button style="min-height: 44px; padding: 0 12px; text-align: left; background: transparent; border: 0; border-radius: 6px; color: #C9CDD2">5. SPEAKERS SET</button>
+<button style="min-height: 44px; padding: 0 12px; text-align: left; background: transparent; border: 0; border-radius: 6px; color: #C9CDD2">6. DISPLAY CHK</button>
+<button style="min-height: 44px; padding: 0 12px; text-align: left; background: transparent; border: 0; border-radius: 6px; color: #C9CDD2">7. MANUAL TEST</button>
+<button style="min-height: 44px; padding: 0 12px; text-align: left; background: transparent; border: 0; border-radius: 6px; color: #C9CDD2">8. PRESET</button>
+<button style="min-height: 44px; padding: 0 12px; text-align: left; background: transparent; border: 0; border-radius: 6px; color: #C9CDD2">9. AD DATA CHK</button>
+<button style="min-height: 44px; padding: 0 12px; text-align: left; background: transparent; border: 0; border-radius: 6px; color: #C9CDD2">10. STATUS</button>
+<button style="min-height: 44px; padding: 0 12px; text-align: left; background: transparent; border: 0; border-radius: 6px; color: #C9CDD2">11. VER/EXT</button>
+</aside>
+
+</div>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+renderVals() {
+var self = this;
+var data = [
+{ label: 'AC3→CDSP→SRAM', fl: '  AC3→CDSP→SRAM', off: [], note: 'All elements are working.', proves: 'Sound runs through every chip in the digital chain. If it is clean here, the whole chain works and the fault is somewhere else.' },
+{ label: 'AC3PLav→CDSP', fl: '  AC3PLav→CDSP', off: ['ram'], note: 'The SRAM is bypassed.', proves: 'The memory chip is skipped. If sound returns in this test but not in the first one, suspect the SRAM or its connections.' },
+{ label: 'CDSP DIRECT', fl: '  CDSP DIRECT', off: ['ac3', 'dts', 'ram'], note: 'AC3PLav, DTS DEC and SRAM are bypassed.', proves: 'Sound goes straight into the sound-field processor and out through every channel. If it returns here, the fault is in one of the three skipped chips. If it is still missing, look at the CDSP, the D/A converters or what follows them.' },
+{ label: 'E. VOL FULL', fl: '  E. VOL FULL', off: [], note: 'Same path as the first test, with the electronic volume at full.', proves: 'Same route as the first test, with the electronic volume set to its full value, so the volume stage can be checked against the expected levels.' }
+];
+var i = (this.state && this.state.sub !== undefined) ? this.state.sub : 2;
+var cur = data[i];
+var blk = function (k) {
+var off = cur.off.indexOf(k) !== -1;
+return { line: off ? 'dashed #5A6570' : 'solid #5CCFE6', bg: off ? 'transparent' : '#10262B', fg: off ? '#8A929B' : '#ECEAE4', tag: off ? 'bypassed' : 'active' };
+};
+var a = blk('ac3'), d = blk('dts'), r = blk('ram');
+return {
+fl1: '2. DSP RAM THR.', fl2: cur.fl, pathNote: cur.note, proves: cur.proves, showCaution: i === 2,
+prevSub: function () { self.setState({ sub: (i + 3) % 4 }); },
+nextSub: function () { self.setState({ sub: (i + 1) % 4 }); },
+subs: data.map(function (x, n) { return { label: x.label, pick: function () { self.setState({ sub: n }); }, line: n === i ? '#FFB224' : 'transparent', bg: n === i ? '#2A1F08' : 'transparent', fg: n === i ? '#FFB224' : '#ECEAE4' }; }),
+ac3Line: a.line, ac3Bg: a.bg, ac3Fg: a.fg, ac3Tag: a.tag,
+dtsLine: d.line, dtsBg: d.bg, dtsFg: d.fg, dtsTag: d.tag,
+ramLine: r.line, ramBg: r.bg, ramFg: r.fg, ramTag: r.tag
+};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# OCR of PDF page 37 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  122 | 214:DSP-A1
+  240 | 50:DSP-A1
+  422 | 209:IC6 : PM4007A
+  470 | 215:AC-3 RF Demodulator
+  574 | 244:No.   374:Name   540:I/O   547:I/0   1274:Function
+  626 | 251:81   356:AVDD   650:+5V power supply for a   651:+5V power supply for analog comparator   800:r supply for analog comparator
+  674 | 254:82   356:CPIN   647:Analog comparator inpu   651:Analog comparator input, positive side (Non-reverse side: QPSK input)   1480:: QPSK input)
+  725 | 254:83   356:CMIN   647:Analog comparator inpu   654:Analog comparator input, negative side (reverse side)   800:mparator input, negative side (reverse side)
+  774 | 254:84   356:AGND   652:Ground terminal for ana   654:Ground terminal for analog comparator (OV)   800:rminal for analog comparator (OV)
+  826 | 254:85   353:TM4   646:IC test terminal, normal   649:IC test terminal, normally connected to GND (or unconnected)   800:minal, normally connected to GND (or unconnected)   1480:cted)
+  874 | 254:86   353:VDD   654:+5V power supply   800:r supply
+  924 | 254:87   356:DIN   647:IC test terminal, normal   649:IC test terminal, normally connected to GND (or unconnected)   800:minal, normally connected to GND (or unconnected)   1480:ected)
+  974 | 254:88   355:DOUT   646:Analog comparator resi   651:Analog comparator result output   800:mparator result output
+ 1024 | 254:89   356:DOUTB   646:Analog comparator resi   651:Analog comparator result reverse output   800:mparator result reverse output
+ 1074 | 251:90   356:C9M   646:9.216MHz output, outpu   651:9.216MHz output, output divided into 2 at VIN (No.55 pin)   800:output, output divided into 2 at VIN (No.55 pin)
+ 1123 | 251:91   353:GND   651:Ground terminal (OV)   800:rminal (OV)
+ 1172 | 251:92   353:WINGT   651:Output for IC test   805:IC test
+ 1222 | 251:93   353:SYSTO   651:Output for 1C test   798:IC test
+ 1273 | 251:94   356:SYST1   651:Output for IC test   680:utput for IC test   806:IC test
+ 1324 | 251:95   355:ADSTO   651:Output for IC test   799:IC test
+ 1374 | 251:96   353:ADST1   651:Output for IC test   800:IC test
+ 1426 | 251:97   353:TM5   645:IC test terminal, normal   649:IC test terminal, normally. connected to GND (or unconnected)   800:minal, normally connected to GND (or unconnected)   1480:cted)
+ 1475 | 251:98   356:BUNRI   647:IC test terminal, normal   649:IC test terminal, normally connected to GND (or unconnected)   800:minal, normally connected to GND (or unconnected)   1480:cted)
+ 1525 | 251:99   356:AGND   651:Ground terminal (OV) for 46.08MHz oscillator   652:Ground terminal (OV) fo   800:rminal (OV) for 46.08MHz oscillator
+ 1574 | 246:100   356:AVDD   647:+5V power supply for 4   651:+5V power supply for 46.08MHz oscillator   680:5V power supply for 46.08MHz oscillator   800:r supply for 46.08MHz oscillator
+ 3278 | 131:35

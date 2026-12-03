@@ -1,0 +1,643 @@
+{
+  "_doc": "Modern replacement options for the 38 film and mica capacitor specs in batch b2 (polyester/PET, polypropylene, polystyrene-type C.POLY, silver mica) from the Yamaha DSP-A1 parts list. Each option gives an in-production MPN with a direct distributor link. linkVerified true = the product page was opened and the MPN and key specs were read from it; where the page extract was a model summary of a truncated page, the price and stock fields are marked in verificationNote. linkVerified false = link seen in search results but not opened (reason given). Prices are as shown on the page, single piece, accessed 2026-12-03, and drift; check before ordering. No spec in this batch is safety-critical (safety: false). Film substitutes that change dielectric (polyester to polypropylene) are marked as such and are a judgement call, not a like-for-like match. Specs with options [] could not be resolved in this search pass and need further search; they are not confirmed as lacking an equivalent.",
+  "_task": "modern-parts b2-film",
+  "batch": "b2-film",
+  "accessed": "2026-12-03",
+  "items": [
+    {
+      "specId": "s0022", "type": "C.MICA", "desc": "22pF 500V", "partNos": ["FU351220"],
+      "plain": "22 pF silver-mica capacitor, 500 V (radial)",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "Cornell Dubilier (Knowles)", "mpn": "CD15ED220JO3F", "series": "CD15",
+          "specs": "22 pF ±5%, 500 V DC, silver mica, radial, through-hole, 5.90 mm (0.232 in) lead spacing, 125 °C max",
+          "why": "same value and voltage; mica dielectric is the same class as the original",
+          "fitNotes": "lead spacing 5.9 mm: check against the board holes; body size not checked",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.ca/en/products/detail/cornell-dubilier-knowles/CD15ED220JO3F/1917729", "linkVerified": true, "price": "4.48", "currency": "CAD", "qty": 1, "stock": "In-Stock: 17,205", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"},
+            {"distributor": "DigiKey", "url": "https://www.digikey.com/en/products/detail/cornell-dubilier-knowles/CD15ED220JO3F/1917729", "linkVerified": true, "price": "3.02", "currency": "USD", "qty": 1, "stock": "In-Stock: 17,205", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary; CAD and USD pages disagree, re-check"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0025", "type": "C.MYLAR", "desc": "100pF 50V", "partNos": ["UA652100"],
+      "plain": "100 pF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "FKP2D001001D00JSSD", "series": "FKP 2",
+          "specs": "100 pF ±5%, 100 V DC / 63 V AC, polypropylene, radial, 5.00 mm lead spacing, 7.2 × 4.5 mm body",
+          "why": "same value, higher voltage (100 V vs 50 V); polypropylene is a film class but not polyester, so the dielectric changes",
+          "fitNotes": "5 mm pitch; confirm the original body fits the mounting area",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.co.uk/en/products/detail/wima/FKP2D001001D00JSSD/19251414", "linkVerified": true, "price": "0.46", "currency": "GBP", "qty": 1, "stock": "In-Stock: 6,303", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No current 100 pF polyester 50 V film was found; the PP substitute is a dielectric change. Non-critical position."
+    },
+    {
+      "specId": "s0027", "type": "C.MICA", "desc": "10pF 500V", "partNos": ["FU451100"],
+      "plain": "10 pF silver-mica capacitor, 500 V (radial)",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "Cornell Dubilier (Knowles)", "mpn": "CD15CD100JO3F", "series": "CD15",
+          "specs": "10 pF ±5%, 500 V, silver mica, radial, through-hole, 5.90 mm (0.232 in) lead spacing, 125 °C max",
+          "why": "same value and voltage, same mica class",
+          "fitNotes": "5.9 mm lead spacing; check board holes",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.co.uk/en/products/detail/cornell-dubilier-knowles/CD15CD100JO3F/1917719", "linkVerified": true, "price": "2.59", "currency": "GBP", "qty": 1, "stock": "In-Stock: 144", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0028", "type": "C.MYLAR", "desc": "0.039µF 50V", "partNos": ["UA654390"],
+      "plain": "39 nF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "notes": "Not resolved. No 39 nF polyester film at 50 V+ was found on DigiKey in this pass (WIMA MKS 2 steps are 33 nF and 47 nF). Do not substitute 47 nF without a decision: that changes the value by about 20%. Needs a further search (Mouser, Farnell, RS, or the TDK/EPCOS B32529 range)."
+    },
+    {
+      "specId": "s0029", "type": "C.MYLAR", "desc": "0.033µF 50V", "partNos": ["UA654330"],
+      "plain": "33 nF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "MKS2C023301A00KSSD", "series": "MKS 2",
+          "specs": "33 nF ±10%, 63 V DC / 40 V AC, PET (polyester), metallized, radial, 5.00 mm lead spacing",
+          "why": "same value and dielectric, 63 V DC meets the 50 V original",
+          "fitNotes": "5 mm lead spacing per distributor listings",
+          "links": [
+            {"distributor": "Farnell", "url": "https://cpcireland.farnell.com/wima/mks2c023301a00kssd/capacitor-33nf-63v/dp/CA05620", "linkVerified": false, "reason": "seen in search results, not opened; not listed on DigiKey in this pass", "accessed": "2026-12-03"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Farnell link is unverified; a DigiKey listing for this value was not found."
+    },
+    {
+      "specId": "s0030", "type": "C.MYLAR", "desc": "5600pF 50V", "partNos": ["UA653560"],
+      "plain": "5.6 nF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "TDK (EPCOS)", "mpn": "B32529C0562J289", "series": "B32529C",
+          "specs": "5.6 nF ±5%, 63 V DC / 40 V AC, PET polyester, stacked, radial, 5.00 mm lead spacing",
+          "why": "same value, same PET dielectric, 63 V meets the 50 V original",
+          "fitNotes": "stacked rather than wound; 5 mm pitch",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.com.mx/en/products/detail/tdk/B32529C0562J289/3490465", "linkVerified": true, "price": "0.33", "currency": "USD", "qty": 1, "stock": "In-Stock: 3,119", "accessed": "2026-12-03", "verificationNote": "page opened; price is a cut-tape price from summary"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0031", "type": "C.MYLAR.ML", "desc": "ECQ-V1H104JL3", "partNos": ["VR168300"],
+      "plain": "100 nF (0.1 µF) 50 V polyester film capacitor, stacked (Panasonic ECQ-V1H series)",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "MKS2C031001A00JSSD", "series": "MKS 2",
+          "specs": "100 nF ±5%, 63 V DC / 40 V AC, PET polyester, metallized, radial, 5.00 mm lead spacing",
+          "why": "same value and PET dielectric, 63 V meets the 50 V original; the original ECQ-V1H is a stacked-film part, so this is wound rather than stacked",
+          "fitNotes": "5 mm pitch matches the ECQ-V1H104JL lead spacing; confirm body height",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.it/en/products/detail/wima/MKS2C031001A00JSSD/19251535", "linkVerified": true, "price": "0.57", "currency": "EUR", "qty": 1, "stock": "In-Stock: 10,305", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "The Panasonic ECQ-V1H104JL (the closest same-family part, DigiKey link) is obsolete; the page lists TDK B32529C0104J000 as a substitute (not opened). The ECQ-V1H104JL3 variant is end-of-life on Octopart."
+    },
+    {
+      "specId": "s0062", "type": "C.POLY", "desc": "0.1µF 100V", "partNos": ["Vi862200"],
+      "plain": "100 nF (0.1 µF) 100 V film capacitor, polystyrene class (C.POLY), main amplifier path",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "MKS2D031001A00JC00", "series": "MKS 2",
+          "specs": "100 nF ±5%, 100 V DC / 63 V AC, PET polyester, metallized, radial, 5.00 mm lead spacing",
+          "why": "same value and voltage; the only current film part in this range found. Polyester is not polystyrene, so the dielectric changes",
+          "fitNotes": "5 mm pitch; check the board footprint",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.co.uk/en/products/detail/wima/MKS2D031001A00JC00/19141593", "linkVerified": true, "price": "0.53", "currency": "GBP", "qty": 1, "stock": "13,503 in stock", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No current polystyrene film capacitor was found in the DigiKey/Mouser search (the results were polyester, PP and acrylic, and polystyrene lines are largely discontinued; not verified against a source). The option here is a dielectric change, so treat it as a fallback. Confirm the original's behaviour in its audio position before using a different dielectric."
+    },
+    {
+      "specId": "s0070", "type": "C.PP", "desc": "100pF 100V", "partNos": ["UT452100"],
+      "plain": "100 pF polypropylene film capacitor, 100 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "FKP2D001001D00JSSD", "series": "FKP 2",
+          "specs": "100 pF ±5%, 100 V DC / 63 V AC, polypropylene, radial, 5.00 mm lead spacing, 7.2 × 4.5 mm body",
+          "why": "same value, voltage and polypropylene dielectric",
+          "fitNotes": "5 mm lead spacing; confirm fit",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.co.uk/en/products/detail/wima/FKP2D001001D00JSSD/19251414", "linkVerified": true, "price": "0.46", "currency": "GBP", "qty": 1, "stock": "In-Stock: 6,303", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0071", "type": "C.PP", "desc": "470pF 100V", "partNos": ["UT452470"],
+      "plain": "470 pF polypropylene film capacitor, 100 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "KEMET", "mpn": "PFR5471J100J11L4BULK", "series": "PFR",
+          "specs": "470 pF ±5%, 100 V DC / 63 V AC, polypropylene, radial, 5.00 mm lead spacing",
+          "why": "same value, voltage and polypropylene dielectric",
+          "fitNotes": "5 mm lead spacing; BULK packaging",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.co.uk/en/products/detail/kemet/PFR5471J100J11L4BULK/3465894", "linkVerified": true, "price": "1.29", "currency": "GBP", "qty": 1, "stock": "In-Stock: 121", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "high"
+        },
+        {
+          "rank": 2, "maker": "WIMA", "mpn": "FKP2D004701D00JSSD", "series": "FKP 2",
+          "specs": "470 pF ±5%, 100 V DC / 63 V AC, polypropylene, radial, 5.00 mm lead spacing",
+          "why": "same value, voltage and dielectric",
+          "fitNotes": "5 mm lead spacing",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.co.uk/en/products/detail/wima/FKP2D004701D00JSSD/19251630", "linkVerified": true, "price": "0.43", "currency": "GBP", "qty": 1, "stock": "0 in stock; 6,000 expected 15-Mar-2027", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0074", "type": "C.MICA", "desc": "15pF 500V", "partNos": ["FU451150"],
+      "plain": "15 pF silver-mica capacitor, 500 V (radial)",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "Cornell Dubilier (Knowles)", "mpn": "CD15CD150JO3F", "series": "CD15",
+          "specs": "15 pF ±5%, 500 V DC, silver mica, radial, through-hole, 5.90 mm (0.232 in) lead spacing, 125 °C max",
+          "why": "same value and voltage, same mica class",
+          "fitNotes": "5.9 mm lead spacing; check board",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.ca/en/products/detail/cornell-dubilier-knowles/CD15CD150JO3F/1917723", "linkVerified": true, "price": "4.46", "currency": "CAD", "qty": 1, "stock": "In-Stock: 6,597; factory stock 3,300", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0076", "type": "C.MICA", "desc": "100pF 500V", "partNos": ["FU452100"],
+      "plain": "100 pF silver-mica capacitor, 500 V (radial)",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "Cornell Dubilier (Knowles)", "mpn": "CD15FD101JO3", "series": "CD15",
+          "specs": "100 pF ±5%, 500 V DC, silver mica, radial, through-hole, 5.90 mm (0.232 in) lead spacing, 125 °C max",
+          "why": "same value and voltage, same mica class",
+          "fitNotes": "5.9 mm lead spacing",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.com/en/products/detail/cornell-dubilier-knowles/CD15FD101JO3/337830", "linkVerified": true, "price": "3.41", "currency": "USD", "qty": 1, "stock": "872 in stock; factory 1,100", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0077", "type": "C.MYLAR", "desc": "0.047µF 100V", "partNos": ["VR325300"],
+      "plain": "47 nF polyester film capacitor, 100 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "MKS2D024701A00JSSD", "series": "MKS 2",
+          "specs": "47 nF ±5%, 100 V DC / 63 V AC, PET polyester, metallized, radial, 5.00 mm lead spacing",
+          "why": "same value, voltage and PET dielectric",
+          "fitNotes": "5 mm lead spacing",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.ca/en/products/detail/wima/MKS2D024701A00JSSD/9370570", "linkVerified": true, "price": "1.02", "currency": "CAD", "qty": 1, "stock": "In-Stock: 3,106", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0079", "type": "C.PP", "desc": "0.01µF 100V", "partNos": ["UT454100"],
+      "plain": "10 nF polypropylene film capacitor, 100 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "FKP2D021001I00JSSD", "series": "FKP 2",
+          "specs": "10 nF ±5%, 100 V DC / 63 V AC, polypropylene, radial; lead spacing differs between listings (2.5 mm on RS, 5 mm on Bürklin)",
+          "why": "same value, voltage and polypropylene dielectric",
+          "fitNotes": "lead spacing conflicts between distributor listings: measure the original before ordering",
+          "links": [
+            {"distributor": "RS Components", "url": "https://uk.rs-online.com/web/p/film-capacitors/1710779", "linkVerified": false, "reason": "HTTP 403 when fetched; seen in search results only. RS lists it as WIMA FKP02/0.01/100/5%", "accessed": "2026-12-03"},
+            {"distributor": "Bürklin", "url": "https://www.buerklin.com/en/p/wima/film-capacitors/fkp2d021001i00jssd/42D754", "linkVerified": false, "reason": "seen in search results, not opened", "accessed": "2026-12-03"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No DigiKey listing for this value was found in this pass. Both links are unverified."
+    },
+    {
+      "specId": "s0083", "type": "C.MYLAR", "desc": "0.047µF 50V", "partNos": ["UA654470"],
+      "plain": "47 nF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "MKS2C024701A00KSSD", "series": "MKS 2",
+          "specs": "47 nF ±10%, 63 V DC / 40 V AC, PET polyester, metallized, radial, 5.00 mm lead spacing",
+          "why": "same value and PET dielectric; 63 V DC meets the 50 V original",
+          "fitNotes": "5 mm lead spacing",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.nl/en/products/detail/wima/MKS2C024701A00KSSD/9370557", "linkVerified": true, "price": "0.51", "currency": "EUR", "qty": 1, "stock": "In-Stock: 9,985", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0084", "type": "C.MYLAR.ML", "desc": "0.01µF 50V", "partNos": ["VE324800"],
+      "plain": "10 nF polyester film capacitor, 50 V, stacked (ML type)",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "MKS2C021001A00KSSD", "series": "MKS 2",
+          "specs": "10 nF ±10%, 63 V DC / 40 V AC, PET polyester, metallized, radial, 5.00 mm lead spacing (per search listings)",
+          "why": "same value and PET dielectric; 63 V DC meets the 50 V original. The original is stacked, this is wound",
+          "fitNotes": "confirm lead spacing against the board",
+          "links": [
+            {"distributor": "RS Components", "url": "https://uk.rs-online.com/web/p/film-capacitors/1082312", "linkVerified": false, "reason": "seen in search results, not opened; no DigiKey listing found in this pass", "accessed": "2026-12-03"}
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Only an unverified RS link was found; a DigiKey listing for 10 nF MKS 2 was not found."
+    },
+    {
+      "specId": "s0085", "type": "C.MYLAR.ML", "desc": "0.15µF 50V", "partNos": ["VE326200"],
+      "plain": "150 nF polyester film capacitor, 50 V, stacked (ML type)",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "MKS2C031501A00KSSD", "series": "MKS 2",
+          "specs": "150 nF ±10%, 63 V DC / 40 V AC, PET polyester, metallized, radial, 5.00 mm lead spacing",
+          "why": "same value and PET dielectric; 63 V DC meets the 50 V original. Wound rather than stacked",
+          "fitNotes": "5 mm lead spacing",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.co.uk/en/products/detail/wima/MKS2C031501A00KSSD/9370558", "linkVerified": true, "price": "0.44", "currency": "GBP", "qty": 1, "stock": "In-Stock: 5,447", "accessed": "2026-12-03", "verificationNote": "page opened; price excl. VAT from summary of truncated page"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0087", "type": "C.MYLAR", "desc": "0.022µF 50V", "partNos": ["UA654220"],
+      "plain": "22 nF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "MKS2C022201A00KSSD", "series": "MKS 2",
+          "specs": "22 nF ±10%, 63 V DC / 40 V AC, PET polyester, metallized, radial, 5.00 mm lead spacing (per distributor listings)",
+          "why": "same value and PET dielectric; 63 V DC meets the 50 V original",
+          "fitNotes": "5 mm lead spacing per listings; confirm",
+          "links": [
+            {"distributor": "Bürklin", "url": "https://www.buerklin.com/en/p/wima/film-capacitors/mks2c022201a00kssd/42D304", "linkVerified": false, "reason": "seen in search results, not opened; no DigiKey listing found in this pass", "accessed": "2026-12-03"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No DigiKey listing for 22 nF MKS 2 was found (the DigiKey 0.22 µF part is ten times the value)."
+    },
+    {
+      "specId": "s0088", "type": "C.MYLAR", "desc": "0.022µF 50V(UC)", "partNos": ["UA654220"],
+      "plain": "22 nF polyester film capacitor, 50 V (UC marking in the manual)",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "MKS2C022201A00KSSD", "series": "MKS 2",
+          "specs": "22 nF ±10%, 63 V DC / 40 V AC, PET polyester, metallized, radial, 5.00 mm lead spacing (per distributor listings)",
+          "why": "same value and PET dielectric; the '(UC)' note in the manual is treated as a marking, not a different spec",
+          "fitNotes": "as for s0087",
+          "links": [
+            {"distributor": "Bürklin", "url": "https://www.buerklin.com/en/p/wima/film-capacitors/mks2c022201a00kssd/42D304", "linkVerified": false, "reason": "seen in search results, not opened; no DigiKey listing found in this pass", "accessed": "2026-12-03"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Same part as s0087. The '(UC)' suffix has not been interpreted from the manual; check it if a different spec is intended."
+    },
+    {
+      "specId": "s0090", "type": "C.PP", "desc": "220pF 100V(ABG)", "partNos": ["UT452220", "VD339900"],
+      "plain": "220 pF polypropylene film capacitor, 100 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "FKP2D002201D00KSSD", "series": "FKP 2",
+          "specs": "220 pF, 100 V DC, polypropylene, radial, 5 mm lead spacing per series; tolerance and pitch not shown on the page extract",
+          "why": "same value, voltage and polypropylene dielectric",
+          "fitNotes": "check lead spacing and tolerance on the DigiKey page before ordering",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.de/en/products/detail/wima/FKP2D002201D00KSSD/19138487", "linkVerified": true, "price": "0.48", "currency": "EUR", "qty": 1, "stock": "In-Stock: 7,163", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary; pitch not extracted"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0091", "type": "C.MYLAR", "desc": "470pF 50V(ABG)", "partNos": ["UA652470"],
+      "plain": "470 pF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "KEMET", "mpn": "PFR5471J100J11L4BULK", "series": "PFR",
+          "specs": "470 pF ±5%, 100 V DC / 63 V AC, polypropylene, radial, 5.00 mm lead spacing",
+          "why": "same value, higher voltage; polypropylene replaces polyester (dielectric change, not a like-for-like match)",
+          "fitNotes": "5 mm lead spacing",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.co.uk/en/products/detail/kemet/PFR5471J100J11L4BULK/3465894", "linkVerified": true, "price": "1.29", "currency": "GBP", "qty": 1, "stock": "In-Stock: 121", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false, "notes": "No polyester 470 pF 50 V part was found; the PP alternative is a fallback."
+    },
+    {
+      "specId": "s0092", "type": "C.PP", "desc": "1000pF 100V(UCRT)", "partNos": ["UT453100"],
+      "plain": "1 nF polypropylene film capacitor, 100 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "FKP2D011001D00KSSD", "series": "FKP 2",
+          "specs": "1 nF ±10%, 100 V DC / 63 V AC, polypropylene, radial, 5.00 mm lead spacing",
+          "why": "same value, voltage and polypropylene dielectric",
+          "fitNotes": "5 mm lead spacing; the original tolerance is not known (±10% here)",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.ca/en/products/detail/wima/FKP2D011001D00KSSD/9370188", "linkVerified": true, "price": "0.82", "currency": "CAD", "qty": 1, "stock": "In-Stock: 10,445", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0093", "type": "C.PP", "desc": "1200pF 100V(ABG)", "partNos": ["UT453120"],
+      "plain": "1.2 nF polypropylene film capacitor, 100 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "KEMET", "mpn": "PHE426DJ4120JR05", "series": "PHE426",
+          "specs": "1.2 nF ±5%, 100 V DC / 63 V AC, metallized polypropylene, radial, 5.00 mm lead spacing",
+          "why": "same value, voltage and polypropylene dielectric",
+          "fitNotes": "5 mm lead spacing",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.fr/en/products/detail/kemet/PHE426DJ4120JR05/13176349", "linkVerified": true, "price": "0.57", "currency": "EUR", "qty": 1, "stock": "In-Stock: 2,461", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0167", "type": "C.MYLAR.ML", "desc": "ECQ-V1H474JL3", "partNos": ["VR169200"],
+      "plain": "470 nF (0.47 µF) polyester film capacitor, 50 V, stacked (Panasonic ECQ-V1H series)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "notes": "Not resolved. The Panasonic ECQ-V1H474JL3 is obsolete (DigiKey: no longer manufactured). A 470 nF 63 V WIMA MKS 2 (RS 1082744 in search results) exists but was not opened and no DigiKey listing was found. Needs a further search."
+    },
+    {
+      "specId": "s0168", "type": "C.MYLAR", "desc": "4700pF 50V", "partNos": ["UA653470"],
+      "plain": "4.7 nF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "FKS2C014701A00JSSD", "series": "FKS 2",
+          "specs": "4.7 nF, 63 V DC (AC not shown), PET-type series FKS 2; dielectric and tolerance not shown on the page extract",
+          "why": "same value, 63 V DC meets the 50 V original",
+          "fitNotes": "lead spacing not shown; confirm the footprint",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.co.uk/en/products/detail/wima/FKS2C014701A00JSSD/19123873", "linkVerified": true, "price": "0.49", "currency": "GBP", "qty": 1, "stock": "In-Stock: 9,690", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary; dielectric not extracted"}
+          ],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2, "maker": "WIMA", "mpn": "FKS2D014701A00KSSD", "series": "FKS 2",
+          "specs": "4.7 nF ±10%, 100 V DC / 63 V AC, PET polyester, radial, 5.00 mm lead spacing",
+          "why": "same value and PET dielectric, higher voltage",
+          "fitNotes": "5 mm lead spacing",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.de/en/products/detail/wima/FKS2D014701A00KSSD/9370298", "linkVerified": true, "price": "0.54", "currency": "EUR", "qty": 1, "stock": "0 in stock (5,000 expected 26-Apr-2027)", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0174", "type": "C.MYLAR", "desc": "2200pF 50V", "partNos": ["UA653220"],
+      "plain": "2.2 nF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "notes": "Not resolved in this pass. Not searched on DigiKey (a 2.2 nF WIMA FKP 2 100 V listing appeared only at RS and Future Electronics). Needs a further search."
+    },
+    {
+      "specId": "s0175", "type": "C.MYLAR", "desc": "150pF 50V", "partNos": ["UA652150"],
+      "plain": "150 pF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "notes": "Not resolved in this pass. A polypropylene 150 pF 100 V part could be a fallback (dielectric change); not searched yet."
+    },
+    {
+      "specId": "s0176", "type": "C.MYLAR", "desc": "1200pF 50V", "partNos": ["UA653120"],
+      "plain": "1.2 nF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "KEMET", "mpn": "PHE426DJ4120JR05", "series": "PHE426",
+          "specs": "1.2 nF ±5%, 100 V DC / 63 V AC, metallized polypropylene, radial, 5.00 mm lead spacing",
+          "why": "same value, higher voltage; polypropylene replaces polyester (dielectric change)",
+          "fitNotes": "5 mm lead spacing",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.fr/en/products/detail/kemet/PHE426DJ4120JR05/13176349", "linkVerified": true, "price": "0.57", "currency": "EUR", "qty": 1, "stock": "In-Stock: 2,461", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false, "notes": "No polyester 1.2 nF 50 V part was found; the PP alternative is a fallback."
+    },
+    {
+      "specId": "s0177", "type": "C.MYLAR", "desc": "270pF 50V", "partNos": ["UA652270"],
+      "plain": "270 pF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "notes": "Not resolved in this pass; not searched yet. A polypropylene 270 pF 100 V fallback may exist."
+    },
+    {
+      "specId": "s0178", "type": "C.MYLAR", "desc": "680pF 50V", "partNos": ["UA652680"],
+      "plain": "680 pF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "notes": "Not resolved in this pass; not searched yet. A polypropylene 680 pF 100 V fallback may exist."
+    },
+    {
+      "specId": "s0179", "type": "C.MYLAR", "desc": "220pF 50V", "partNos": ["UA652220"],
+      "plain": "220 pF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "FKP2D002201D00KSSD", "series": "FKP 2",
+          "specs": "220 pF, 100 V DC / 63 V AC, polypropylene, radial; tolerance and pitch not shown on the page extract",
+          "why": "same value, higher voltage; polypropylene replaces polyester (dielectric change)",
+          "fitNotes": "check pitch and tolerance before ordering",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.de/en/products/detail/wima/FKP2D002201D00KSSD/19138487", "linkVerified": true, "price": "0.48", "currency": "EUR", "qty": 1, "stock": "In-Stock: 7,163", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary; pitch not extracted"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false, "notes": "No polyester 220 pF 50 V part was found; the PP alternative is a fallback."
+    },
+    {
+      "specId": "s0183", "type": "C.MICA", "desc": "33pF 500V", "partNos": ["FU451330"],
+      "plain": "33 pF silver-mica capacitor, 500 V (radial)",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "Cornell Dubilier (Knowles)", "mpn": "CD15ED330JO3F", "series": "CD15",
+          "specs": "33 pF ±5%, 500 V, silver mica, radial, through-hole, 5.90 mm (0.232 in) lead spacing, 125 °C max",
+          "why": "same value and voltage, same mica class",
+          "fitNotes": "5.9 mm lead spacing; check board",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.ca/en/products/detail/cornell-dubilier-knowles/CD15ED330JO3F/1917737", "linkVerified": true, "price": "5.06", "currency": "CAD", "qty": 1, "stock": "In-Stock: 909; factory 1,300", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false, "notes": null
+    },
+    {
+      "specId": "s0190", "type": "C.MYLAR", "desc": "0.011µF 50V", "partNos": ["UA654110"],
+      "plain": "11 nF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "notes": "Not resolved in this pass; not searched yet."
+    },
+    {
+      "specId": "s0193", "type": "C.MYLAR", "desc": "1000pF 50V", "partNos": ["UA653100"],
+      "plain": "1 nF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "FKP2D011001D00KSSD", "series": "FKP 2",
+          "specs": "1 nF ±10%, 100 V DC / 63 V AC, polypropylene, radial, 5.00 mm lead spacing",
+          "why": "same value, higher voltage; polypropylene replaces polyester (dielectric change)",
+          "fitNotes": "5 mm lead spacing",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.ca/en/products/detail/wima/FKP2D011001D00KSSD/9370188", "linkVerified": true, "price": "0.82", "currency": "CAD", "qty": 1, "stock": "In-Stock: 10,445", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false, "notes": "No polyester 1 nF 50 V part was found; the PP alternative is a fallback."
+    },
+    {
+      "specId": "s0260", "type": "C.MYLAR", "desc": "0.01µF 100V", "partNos": ["VR324600"],
+      "plain": "10 nF polyester film capacitor, 100 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "MKS2D021001A00KSSD", "series": "MKS 2",
+          "specs": "10 nF ±10%, 100 V DC / 63 V AC per the RS listing title, PET polyester, metallized, radial",
+          "why": "same value, voltage and PET dielectric",
+          "fitNotes": "confirm pitch (5 mm expected for MKS 2 D-code) on the datasheet",
+          "links": [
+            {"distributor": "RS Components", "url": "https://uk.rs-online.com/web/p/film-capacitors/1082643", "linkVerified": false, "reason": "seen in search results, not opened; no DigiKey listing found in this pass", "accessed": "2026-12-03"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Only an unverified RS link was found; a DigiKey listing was not found in this pass."
+    },
+    {
+      "specId": "s0262", "type": "C.PP", "desc": "0.027µF 100V", "partNos": ["UT454270"],
+      "plain": "27 nF polypropylene film capacitor, 100 V",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "notes": "Not resolved in this pass. A 27 nF FKP 2 100 V listing was not found (a 2.7 nF FKP 2 part exists at DigiKey, TAW Electronics marketplace, and is a tenth of the value)."
+    },
+    {
+      "specId": "s0266", "type": "C.MYLAR", "desc": "470pF 50V", "partNos": ["UA652470"],
+      "plain": "470 pF polyester film capacitor, 50 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "KEMET", "mpn": "PFR5471J100J11L4BULK", "series": "PFR",
+          "specs": "470 pF ±5%, 100 V DC / 63 V AC, polypropylene, radial, 5.00 mm lead spacing",
+          "why": "same value, higher voltage; polypropylene replaces polyester (dielectric change)",
+          "fitNotes": "5 mm lead spacing",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.co.uk/en/products/detail/kemet/PFR5471J100J11L4BULK/3465894", "linkVerified": true, "price": "1.29", "currency": "GBP", "qty": 1, "stock": "In-Stock: 121", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false, "notes": "Same part as s0091. No polyester 470 pF 50 V part was found; the PP alternative is a fallback."
+    },
+    {
+      "specId": "s0267", "type": "C.MYLAR", "desc": "100pF 100V", "partNos": ["VR325000"],
+      "plain": "100 pF polyester film capacitor, 100 V",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "WIMA", "mpn": "FKP2D001001D00JSSD", "series": "FKP 2",
+          "specs": "100 pF ±5%, 100 V DC / 63 V AC, polypropylene, radial, 5.00 mm lead spacing",
+          "why": "same value and voltage; polypropylene replaces polyester (dielectric change)",
+          "fitNotes": "5 mm lead spacing",
+          "links": [
+            {"distributor": "DigiKey", "url": "https://www.digikey.co.uk/en/products/detail/wima/FKP2D001001D00JSSD/19251414", "linkVerified": true, "price": "0.46", "currency": "GBP", "qty": 1, "stock": "In-Stock: 6,303", "accessed": "2026-12-03", "verificationNote": "page opened; price from summary of truncated page"}
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false, "notes": "No polyester 100 pF 100 V part was found; the PP alternative is a fallback."
+    }
+  ]
+}

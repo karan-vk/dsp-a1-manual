@@ -1,0 +1,26 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-md);
+  min-width: 0;
+}
+.head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); }
+.head > :first-child { overflow-wrap: anywhere; }
+.hint { color: var(--text-3); font-size: var(--fs-small); }
+.note { margin: 0; font-size: var(--fs-small); color: var(--text-2); overflow-wrap: anywhere; }
+.box { overflow-x: auto; border: var(--hairline) solid var(--line); border-radius: var(--radius-md); }
+.table { width: 100%; border-collapse: collapse; font-size: var(--fs-small); }
+.table th, .table td { text-align: left; padding: 6px var(--sp-3); border-bottom: var(--hairline) solid var(--row-line); }
+.table thead th { color: var(--text-4); font-size: var(--fs-label); font-weight: 500; text-transform: uppercase; letter-spacing: var(--tracking-label); }
+.table tbody tr:last-child > * { border-bottom: 0; }
+.table tbody th { font-weight: 500; color: var(--text); }
+.diff > * { background: var(--danger-surface); }
+.flag { color: var(--danger-text); font-size: var(--fs-label); font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-label); }
+.facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 3px var(--sp-3); margin: 0; font-size: var(--fs-small); }
+.facts dt { color: var(--text-3); }
+.facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.cap { display: flex; flex-direction: column; gap: 2px; padding: var(--sp-2) var(--sp-3); border: var(--hairline) dashed var(--line-strong); border-radius: var(--radius-md); font-size: var(--fs-small); }
+.capRows { margin: 0; padding-left: 1.1em; font-size: var(--fs-small); }

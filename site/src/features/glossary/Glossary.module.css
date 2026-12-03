@@ -1,0 +1,126 @@
+.toolbar {
+  position: sticky;
+  top: var(--topbar-h);
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  margin: 0 calc(var(--sp-2) * -1);
+  padding: var(--sp-3) var(--sp-2);
+  background: var(--bg);
+  border-bottom: var(--hairline) solid var(--line);
+}
+@media (max-width: 899px) { .toolbar { top: 60px; } }
+@media (max-width: 700px) { .toolbar { position: static; } }
+
+.searchRow { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3); }
+.search {
+  flex: 1 1 320px;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  min-height: var(--hit);
+  padding: 0 var(--sp-3);
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text-3);
+}
+.search:focus-within { border-color: var(--accent); }
+.search svg { flex: none; width: 18px; height: 18px; }
+.search input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  min-height: calc(var(--hit) - 2px);
+  border: 0;
+  outline: none;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-body);
+}
+.search input::placeholder { color: var(--text-4); }
+.search input::-webkit-search-cancel-button { display: none; }
+.clear { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 0; border-radius: var(--radius-sm); background: none; color: var(--text-3); cursor: pointer; }
+.clear:hover { color: var(--text); background: var(--surface-2); }
+.clear svg { width: 16px; height: 16px; }
+.count { font-family: var(--font-mono); font-size: var(--fs-small); color: var(--text-3); }
+
+.cats { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.chip {
+  min-height: 36px; padding: 0 var(--sp-3);
+  border: var(--hairline) solid var(--control-line); border-radius: var(--radius-pill);
+  background: var(--surface); color: var(--text-2); font: inherit; font-size: var(--fs-small); cursor: pointer;
+}
+@media (pointer: coarse) { .chip { min-height: var(--hit); } }
+.chip:hover { color: var(--text); border-color: var(--line-strong); }
+.chipOn { border-color: var(--accent); color: var(--accent); background: var(--accent-surface); font-weight: 600; }
+.chipN { font-family: var(--font-mono); font-size: var(--fs-label); color: var(--text-3); margin-left: 4px; }
+.chipOn .chipN { color: var(--accent); }
+
+.az { display: flex; flex-wrap: nowrap; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+.az::-webkit-scrollbar { display: none; }
+.letter {
+  flex: 1 0 28px;
+  min-width: 28px;
+  height: 32px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 0; border-radius: var(--radius-sm); background: none;
+  font-family: var(--font-mono); font-size: var(--fs-small); color: var(--text-2); cursor: pointer;
+}
+button.letter:hover { background: var(--surface-2); color: var(--accent); }
+@media (pointer: coarse) { .letter { height: var(--hit); } }
+.letterOff { color: var(--text-4); opacity: 0.55; cursor: default; }
+
+.group { margin-top: var(--sp-6); }
+/* Long list: skip layout and paint of off-screen cards. Find-in-page and #anchors still reach them. */
+.card { content-visibility: auto; contain-intrinsic-size: auto 200px; }
+.letterHead {
+  display: flex; align-items: baseline; gap: var(--sp-3);
+  margin-bottom: var(--sp-3); padding-bottom: var(--sp-2);
+  border-bottom: var(--hairline) solid var(--line);
+  font-family: var(--font-mono); font-size: var(--fs-title); font-weight: 500; color: var(--accent);
+  scroll-margin-top: calc(var(--topbar-h) + 150px);
+}
+.letterN { font-size: var(--fs-small); color: var(--text-4); }
+
+.list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3); margin-top: var(--sp-4); }
+.group .list { margin-top: 0; }
+@media (max-width: 900px) { .list { grid-template-columns: minmax(0, 1fr); } }
+
+.card {
+  display: flex; flex-direction: column; gap: var(--sp-2);
+  min-width: 0;
+  padding: var(--sp-4);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  scroll-margin-top: calc(var(--topbar-h) + 190px);
+}
+.current { border-color: var(--accent); outline: 1px solid var(--accent); outline-offset: -1px; }
+.cardHead { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-3); }
+.term { font-family: var(--font-mono); font-size: var(--fs-body); font-weight: 600; color: var(--text); overflow-wrap: anywhere; }
+.perma { margin-left: auto; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border: 0; border-radius: var(--radius-sm); background: none; color: var(--text-4); cursor: pointer; }
+.perma:hover { color: var(--text); background: var(--surface-2); }
+.perma svg { width: 16px; height: 16px; }
+@media (pointer: coarse) { .perma { width: var(--hit); height: var(--hit); } }
+.mark { background: var(--accent-surface); color: var(--accent); border-radius: 2px; }
+.printed { display: flex; flex-direction: column; gap: 2px; }
+.printedText { font-family: var(--font-mono); font-size: var(--fs-ui); color: var(--text); overflow-wrap: anywhere; }
+.aka { font-size: var(--fs-small); color: var(--text-3); }
+.cardFoot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-2) var(--sp-4); margin-top: var(--sp-1); }
+.related { list-style: none; display: flex; flex-wrap: wrap; gap: var(--sp-1) var(--sp-2); }
+.rel { display: inline-flex; align-items: center; min-height: 32px; padding: 0 var(--sp-2); border: var(--hairline) solid var(--line); border-radius: var(--radius-pill); color: var(--signal); font-size: var(--fs-small); }
+.rel:hover { border-color: var(--signal); }
+@media (pointer: coarse) { .rel { min-height: var(--hit); } }
+.srcRow { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-3); }
+.showPage { min-height: 32px; border: 0; background: none; color: var(--signal); font: inherit; font-size: var(--fs-small); cursor: pointer; }
+.showPage:hover { text-decoration: underline; }
+@media (pointer: coarse) { .showPage { min-height: var(--hit); } }
+@media print { .card { break-inside: avoid; border-color: #999; } .toolbar { display: none; } }
+
+/* ---- generated by scripts/dev/pane-css.py: split-view pane twins of the max-width rules above ---- */
+@container pane (max-width: 667px) { .toolbar { top: 60px; } }
+@container pane (max-width: 468px) { .toolbar { position: static; } }
+@container pane (max-width: 668px) { .list { grid-template-columns: minmax(0, 1fr); } }

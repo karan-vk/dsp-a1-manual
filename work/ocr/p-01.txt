@@ -1,0 +1,4 @@
+# OCR of PDF page 1 (2500x2034 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  284 | 710:Hii cnGNe   745:Hifi ENGINE   755:Л ChОС   797:TiT ENGINE   1500:nc
+ 1790 | 735:For more Hi-   735:For more Hi-Fi manuals and set-up information   862:Ara Hi   1345:et iteta   1499:intormation   1503:ntaretia
+ 1850 | 914:plea   916:please visit www.hifiengine.com   1510:Шоэ

@@ -1,0 +1,676 @@
+[
+ {
+  "specId": "s0036",
+  "type": "IC",
+  "desc": "CPU",
+  "partNos": [
+   "XU032C00",
+   "XU391B00"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "FUNCTION:IC1",
+   "DSP:IC1"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0037",
+  "type": "IC",
+  "desc": "AN78N05",
+  "partNos": [
+   "XA507A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "FUNCTION:IC2"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0038",
+  "type": "IC",
+  "desc": "LC78211",
+  "partNos": [
+   "XP894A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "FUNCTION:IC3"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0039",
+  "type": "IC",
+  "desc": "LC78213",
+  "partNos": [
+   "XP896A00"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "FUNCTION:IC4",
+   "FUNCTION:IC5"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0040",
+  "type": "IC",
+  "desc": "LC7535",
+  "partNos": [
+   "XE536001"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "FUNCTION:IC6",
+   "FUNCTION:IC7",
+   "FUNCTION:IC8",
+   "FUNCTION:IC9"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0041",
+  "type": "IC",
+  "desc": "µPC4570G2",
+  "partNos": [
+   "XF291A00"
+  ],
+  "count": 21,
+  "safety": false,
+  "refs": [
+   "FUNCTION:IC11",
+   "FUNCTION:IC12",
+   "FUNCTION:IC13",
+   "FUNCTION:IC18",
+   "FUNCTION:IC19",
+   "FUNCTION:IC20",
+   "FUNCTION:IC21",
+   "FUNCTION:IC22",
+   "FUNCTION:IC23",
+   "FUNCTION:IC24",
+   "FUNCTION:IC25",
+   "FUNCTION:IC27"
+  ],
+  "refsTotal": 21
+ },
+ {
+  "specId": "s0042",
+  "type": "IC",
+  "desc": "NJM2068MD",
+  "partNos": [
+   "XJ553A00"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "FUNCTION:IC14",
+   "FUNCTION:IC15",
+   "FUNCTION:IC16",
+   "FUNCTION:IC17"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0043",
+  "type": "IC",
+  "desc": "µPC4574G2",
+  "partNos": [
+   "XE518A00"
+  ],
+  "count": 6,
+  "safety": false,
+  "refs": [
+   "FUNCTION:IC26",
+   "FUNCTION:IC28",
+   "FUNCTION:IC29",
+   "FUNCTION:IC30",
+   "FUNCTION:IC31",
+   "DSP:IC16"
+  ],
+  "refsTotal": 6
+ },
+ {
+  "specId": "s0199",
+  "type": "IC",
+  "desc": "YSS214-F CDSP",
+  "partNos": [
+   "XM099A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC2"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0200",
+  "type": "IC",
+  "desc": "M5M51008BFP-55 SRA",
+  "partNos": [
+   "XT954A00"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "DSP:IC3",
+   "DSP:IC4",
+   "DSP:IC37"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0201",
+  "type": "IC",
+  "desc": "YSS249-F",
+  "partNos": [
+   "XT959A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC5"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0202",
+  "type": "IC",
+  "desc": "PM4007A",
+  "partNos": [
+   "XT958A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC6"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0203",
+  "type": "IC",
+  "desc": "UM61256FS-15Q SRAM",
+  "partNos": [
+   "XS282A00"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "DSP:IC7",
+   "DSP:IC303"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0204",
+  "type": "IC",
+  "desc": "YM3436DK",
+  "partNos": [
+   "XG948E00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC8"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0205",
+  "type": "IC",
+  "desc": "AK5391-VS-E2",
+  "partNos": [
+   "XT956A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC9"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0206",
+  "type": "IC",
+  "desc": "AK4324-VF-E2",
+  "partNos": [
+   "XT955A00"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "DSP:IC10",
+   "DSP:IC11",
+   "DSP:IC12",
+   "DSP:IC13"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0207",
+  "type": "IC",
+  "desc": "TC4052BF MPX",
+  "partNos": [
+   "XG903A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC14"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0208",
+  "type": "IC",
+  "desc": "MC14577CP",
+  "partNos": [
+   "Xi110D00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC17"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0209",
+  "type": "IC",
+  "desc": "NJM2904M OP AMP",
+  "partNos": [
+   "XR038A00"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "DSP:IC19",
+   "DSP:IC27"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0210",
+  "type": "IC",
+  "desc": "TC74HCU04AF-TP1",
+  "partNos": [
+   "XD660A00"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "DSP:IC20",
+   "DSP:IC21",
+   "DSP:IC28",
+   "DSP:IC304"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0211",
+  "type": "IC",
+  "desc": "TC74HC00AF NAND",
+  "partNos": [
+   "XD655A00"
+  ],
+  "count": 5,
+  "safety": false,
+  "refs": [
+   "DSP:IC22",
+   "DSP:IC23",
+   "DSP:IC24",
+   "DSP:IC31",
+   "DSP:IC36"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0212",
+  "type": "IC",
+  "desc": "TC74HC151AF",
+  "partNos": [
+   "XR041A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC25"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0213",
+  "type": "IC",
+  "desc": "TC74HC153AF",
+  "partNos": [
+   "XR042A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC26"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0214",
+  "type": "IC",
+  "desc": "TC74HC02AF-TP1 NOR",
+  "partNos": [
+   "XD600A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC29"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0215",
+  "type": "IC",
+  "desc": "TC74HC157AF-TP1",
+  "partNos": [
+   "XH603A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC30"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0216",
+  "type": "IC",
+  "desc": "DSPI56009FJ81",
+  "partNos": [
+   "XT957A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC301"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0217",
+  "type": "IC",
+  "desc": "EPROM CPU",
+  "partNos": [
+   "XU494B00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC302"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0218",
+  "type": "IC",
+  "desc": "NJM2068LD",
+  "partNos": [
+   "XM356A00"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "DSP:IC401",
+   "DSP:IC402",
+   "TONE CONTROL:IC801",
+   "TONE CONTROL:IC803"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0219",
+  "type": "IC",
+  "desc": "TC9273N-004",
+  "partNos": [
+   "XP580A00"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "DSP:IC403",
+   "DSP:IC405"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0220",
+  "type": "IC",
+  "desc": "TC9162AN",
+  "partNos": [
+   "XR027A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:IC404"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0221",
+  "type": "IC",
+  "desc": "LC75710NE FLD",
+  "partNos": [
+   "XR188A00"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "DSP:IC901",
+   "DSP:IC902"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0278",
+  "type": "IC",
+  "desc": "MC14576CP",
+  "partNos": [
+   "Xi109D00"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "VIDEO:IC1",
+   "VIDEO:IC2",
+   "VIDEO:IC3",
+   "VIDEO:IC401"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0279",
+  "type": "IC",
+  "desc": "µPD4051BC",
+  "partNos": [
+   "iG105800"
+  ],
+  "count": 6,
+  "safety": false,
+  "refs": [
+   "VIDEO:IC4",
+   "VIDEO:IC5",
+   "VIDEO:IC6",
+   "VIDEO:IC7",
+   "VIDEO:IC402",
+   "VIDEO:IC403"
+  ],
+  "refsTotal": 6
+ },
+ {
+  "specId": "s0280",
+  "type": "IC",
+  "desc": "LC7824",
+  "partNos": [
+   "XK313A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:IC8"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0281",
+  "type": "IC",
+  "desc": "µPD4053BC",
+  "partNos": [
+   "iG105900"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "VIDEO:IC9",
+   "VIDEO:IC10",
+   "VIDEO:IC11",
+   "VIDEO:IC404"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0282",
+  "type": "IC",
+  "desc": "M35013-076SP",
+  "partNos": [
+   "XU035A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:IC12"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0283",
+  "type": "IC",
+  "desc": "TC74HCU04AP",
+  "partNos": [
+   "iG142200"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "VIDEO:IC13",
+   "VIDEO:IC14"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0284",
+  "type": "IC",
+  "desc": "NJM78M15FA",
+  "partNos": [
+   "XJ603A00"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:IC201"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0285",
+  "type": "IC",
+  "desc": "NJM79M15FA",
+  "partNos": [
+   "XG505A00"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:IC202"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0286",
+  "type": "IC",
+  "desc": "PQ05RF1 5V1A",
+  "partNos": [
+   "Xi124A00"
+  ],
+  "count": 3,
+  "safety": true,
+  "refs": [
+   "VIDEO:IC203",
+   "VIDEO:IC205",
+   "VIDEO:IC206"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0287",
+  "type": "IC",
+  "desc": "NJM79M05FA",
+  "partNos": [
+   "XE436A00"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:IC204"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0328",
+  "type": "IC",
+  "desc": "LB1641",
+  "partNos": [
+   "XF494A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:IC302"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0329",
+  "type": "IC",
+  "desc": "µPC4570HA",
+  "partNos": [
+   "XB247301"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:IC802"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0330",
+  "type": "IC",
+  "desc": "NJM4556AL",
+  "partNos": [
+   "XP844A00"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:IC804"
+  ],
+  "refsTotal": 1
+ }
+]

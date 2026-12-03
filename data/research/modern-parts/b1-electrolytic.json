@@ -1,0 +1,1522 @@
+{
+ "_doc": "Modern replacement research for batch b1: 40 electrolytic and film capacitor specs of the Yamaha DSP-A1 parts list. Each option gives a current in-production part (or a note that none was found) with a distributor product link. linkVerified: true only where the product page was opened and the MPN was in the page text (DigiKey/UK/MX/CA pages, two web-fetch passes). Specs and prices on verified pages come from an extracted summary of the page text, not verbatim copies; confirm before ordering. linkVerified false: page not opened in verification (RS Online returned HTTP 403); the part is identified from a search snippet. Prices are USD unless stated, accessed 2026-12-03, quantity 1. No item in this batch is safety-critical. Film items (C.POL): kept as non-polarised film; the 100 pF / 390 pF / 470 pF values are as printed in the manual and should be checked on the board.",
+ "batch": "b1-electrolytic",
+ "accessed": "2026-12-03",
+ "items": [
+  {
+   "specId": "s0012",
+   "type": "C.EL",
+   "desc": "1000µF 6.3V",
+   "partNos": [
+    "Vi841400"
+   ],
+   "count": 11,
+   "plain": "1000µF 6.3V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Nichicon",
+     "mpn": "UHE0J102MPD",
+     "series": "UHE",
+     "specs": "1000 µF 6.3 V, 105 °C, 6000 h; 8 × 15 mm, 3.5 mm pitch (DigiKey page)",
+     "why": "Same value and voltage; 105 °C low-ESR radial, orderable.",
+     "fitNotes": "Check 8 mm diameter and 3.5 mm pitch against the board. One other distributor lists 10 × 20 mm, so measure the original.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/nichicon/UHE0J102MPD/589208",
+       "linkVerified": true,
+       "price": "0.52",
+       "currency": "USD",
+       "qty": 1,
+       "stock": "4,405",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0014",
+   "type": "C.EL",
+   "desc": "0.47µF 50V",
+   "partNos": [
+    "VJ839000",
+    "Vi844800"
+   ],
+   "count": 2,
+   "plain": "0.47µF 50V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Würth Elektronik",
+     "mpn": "860160672001",
+     "series": "",
+     "specs": "0.47 µF 50 V radial, 4000 h @ 105 °C (DigiKey snippet)",
+     "why": "Same value/voltage; through-hole radial.",
+     "fitNotes": "Dimensions not checked; confirm lead spacing.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/w%C3%BCrth-elektronik/860160672001/5727809",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    },
+    {
+     "rank": 2,
+     "maker": "KYOCERA AVX",
+     "mpn": "REA0511R47M050K",
+     "series": "",
+     "specs": "0.47 µF 50 V, 3000 h @ 105 °C; 5 × 12 mm, 2.0 mm pitch (DigiKey page)",
+     "why": "Same value/voltage; radial through-hole, 2 mm pitch like many small originals.",
+     "fitNotes": "Check 2 mm pitch and 5 mm diameter against the board.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/kyocera-avx/REA0511R47M050K/20096816",
+       "linkVerified": true,
+       "price": "0.24",
+       "currency": "USD",
+       "qty": 1,
+       "stock": "8,068",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0015",
+   "type": "C.EL",
+   "desc": "10µF 63V",
+   "partNos": [
+    "Vi845900"
+   ],
+   "count": 96,
+   "plain": "10µF 63V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Rubycon",
+     "mpn": "63YXJ10M5X11",
+     "series": "YXJ",
+     "specs": "10 µF 63 V, 5000 h @ 105 °C (DigiKey title); 5 mm × 11 mm by part code",
+     "why": "Same value/voltage; long-life 105 °C radial; 96 positions so a good match is worth confirming on one board.",
+     "fitNotes": "Dimensions inferred from part code; measure the original. 96 positions: buy a small test batch first.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.it/en/products/detail/rubycon/63YXJ10M5X11/3562913",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    },
+    {
+     "rank": 2,
+     "maker": "KEMET",
+     "mpn": "ESS106M063AE2EA",
+     "series": "ESS",
+     "specs": "10 µF 63 V, 1000 h @ 105 °C; 6.3 × 8.5 mm, 2.5 mm pitch (DigiKey page)",
+     "why": "Same value/voltage; compact, fits small holes; short 1000 h life.",
+     "fitNotes": "Lower life than option 1; use where space is tight.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/kemet/ESS106M063AE2EA/9448276",
+       "linkVerified": true,
+       "price": "0.34",
+       "currency": "CAD",
+       "qty": 1,
+       "stock": "7,469",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0016",
+   "type": "C.EL",
+   "desc": "1µF 50V",
+   "partNos": [
+    "Vi844900"
+   ],
+   "count": 15,
+   "plain": "1µF 50V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Rubycon",
+     "mpn": "50YXJ1M5X11",
+     "series": "YXJ",
+     "specs": "1 µF 50 V, 5000 h @ 105 °C (DigiKey title); 5 × 11 mm by part code",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Measure the original; confirm 2 mm pitch.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/rubycon/50YXJ1M5X11/3134377",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    },
+    {
+     "rank": 2,
+     "maker": "KEMET",
+     "mpn": "ESH105M050AC3AA",
+     "series": "ESH",
+     "specs": "1 µF 50 V, 2000 h @ 105 °C (DigiKey title)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Confirm pitch and diameter.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/kemet/ESH105M050AC3AA/3082956",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0017",
+   "type": "C.EL",
+   "desc": "47µF 50V",
+   "partNos": [
+    "Vi845600"
+   ],
+   "count": 80,
+   "plain": "47µF 50V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Rubycon",
+     "mpn": "50YXJ47M6-3X11",
+     "series": "YXJ",
+     "specs": "47 µF 50 V, 7000 h @ 105 °C (DigiKey title); 6.3 × 11 mm by part code",
+     "why": "Same value/voltage; long-life 105 °C radial.",
+     "fitNotes": "Measure the original can; 80 positions, so test-fit one first.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/rubycon/50YXJ47M6-3X11/3563118",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    },
+    {
+     "rank": 2,
+     "maker": "Chinsan Elite",
+     "mpn": "EV1H470MP26311ER",
+     "series": "",
+     "specs": "47 µF 50 V, 3000 h @ 105 °C (DigiKey title)",
+     "why": "Same value/voltage; radial 105 °C.",
+     "fitNotes": "Confirm dimensions and pitch.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/chinsan-elite/EV1H470MP26311ER/16497198",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "low"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0018",
+   "type": "C.EL",
+   "desc": "47000µF 5.5V",
+   "partNos": [
+    "VU545000"
+   ],
+   "count": 1,
+   "plain": "47000µF 5.5V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Cornell Dubilier",
+     "mpn": "EDC473Z5R5V",
+     "series": "EDC",
+     "specs": "0.047 F (47 mF) 5.5 V EDLC coin-type, 1000 h @ 70 °C, 11.5 mm dia × 13 mm, 5 mm lead spacing (from refurbishment record; not re-opened here)",
+     "why": "Same capacitance and voltage; the same part the Bughunter repair used for this position. It is a supercapacitor, not an electrolytic.",
+     "fitNotes": "Confirm lead spacing and height against the original. Coin-type EDLCs are sold in several lead styles (C, H, V).",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/cornell-dubilier-knowles/EDC473Z5R5V/10412873",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0019",
+   "type": "C.EL",
+   "desc": "2.2µF 50V",
+   "partNos": [
+    "Vi845000"
+   ],
+   "count": 11,
+   "plain": "2.2µF 50V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Cornell Dubilier",
+     "mpn": "SEK2R2M050ST",
+     "series": "SEK",
+     "specs": "2.2 µF 50 V, 2000 h @ 105 °C (DigiKey title)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Confirm pitch against the board.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/cornell-dubilier-knowles/SEK2R2M050ST/1627166",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    },
+    {
+     "rank": 2,
+     "maker": "Würth Elektronik",
+     "mpn": "860020672006",
+     "series": "",
+     "specs": "2.2 µF 50 V, 2000 h @ 105 °C; 5 × 12.5 mm, 2.0 mm pitch (DigiKey page)",
+     "why": "Same value/voltage; 105 °C radial, 2 mm pitch.",
+     "fitNotes": "Check height under bracket.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/w%C3%BCrth-elektronik/860020672006/5728797",
+       "linkVerified": true,
+       "price": "0.16",
+       "currency": "CAD",
+       "qty": 1,
+       "stock": "8,724",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0020",
+   "type": "C.POL",
+   "desc": "100pF 100V",
+   "partNos": [
+    "UP652100"
+   ],
+   "count": 11,
+   "plain": "100pF 100V non-polarised film capacitor (polyester; bipolar not applicable)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "WIMA",
+     "mpn": "FKP2 100 pF 100 V 5 mm (RS stock 484-1978)",
+     "series": "FKP2",
+     "specs": "100 pF 63 Vac / 100 Vdc, ±5 %, 5 mm pitch (RS snippet)",
+     "why": "Stays a non-polarised film capacitor. FKP2 is polypropylene, not polyester (as the manual says).",
+     "fitNotes": "A 100 pF polyester value is not a standard rating: confirm the printed value on the original before ordering. RS also lists a 2.5 mm pitch 100 pF; pick the 5 mm one.",
+     "links": [
+      {
+       "distributor": "RS",
+       "url": "https://ie.rs-online.com/web/p/film-capacitors/4841978",
+       "linkVerified": false,
+       "linkVerifiedNote": "RS Online returned HTTP 403 to automated fetch; product identified from search-index snippet only"
+      }
+     ],
+     "confidence": "low"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "The manual says polyester (C.POL) but gives 100 pF at 100 V; a polyester value this small is unusual. Confirm the printed value on the original. The film type is kept as film."
+  },
+  {
+   "specId": "s0021",
+   "type": "C.EL",
+   "desc": "100µF 10V",
+   "partNos": [
+    "VF760000",
+    "Vi841800"
+   ],
+   "count": 33,
+   "plain": "100µF 10V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Panasonic",
+     "mpn": "EEU-FM1A101",
+     "series": "EEU-FM",
+     "specs": "100 µF 10 V, 2000 h @ 105 °C; 5 × 12.5 mm, 2.0 mm pitch (DigiKey page)",
+     "why": "Same value/voltage; 105 °C radial through-hole.",
+     "fitNotes": "Stock 0 on the access date (200 expected 23 Apr 2027): plan for the wait.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/panasonic-industry/EEU-FM1A101/762829",
+       "linkVerified": true,
+       "price": "0.56",
+       "currency": "CAD",
+       "qty": 1,
+       "stock": "0 (200 expected 23-Apr-2027)",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0023",
+   "type": "C.POL",
+   "desc": "0.027µF 100V",
+   "partNos": [
+    "UP654270"
+   ],
+   "count": 6,
+   "plain": "0.027µF 100V non-polarised film capacitor (polyester; bipolar not applicable)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "No modern equivalent sourced yet. WIMA MKS2 27 nF 100 V 5 mm was only found on eBay in searches; no distributor page. Needs a follow-up search by WIMA code."
+  },
+  {
+   "specId": "s0024",
+   "type": "C.EL",
+   "desc": "0.1µF 50V",
+   "partNos": [
+    "Vi844500"
+   ],
+   "count": 16,
+   "plain": "0.1µF 50V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Nichicon",
+     "mpn": "UST1H0R1MDD1TP",
+     "series": "UST",
+     "specs": "0.1 µF 50 V, 1000 h @ 105 °C (DigiKey title)",
+     "why": "Only same-spec through-hole option found; most 0.1 µF 50 V radials are obsolete.",
+     "fitNotes": "Listed 'Not For New Designs' but available to order (per search snippet); confirm status before buying.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.de/en/products/detail/nichicon/UST1H0R1MDD1TP/4994506",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "low"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0026",
+   "type": "C.POL",
+   "desc": "0.01µF 100V",
+   "partNos": [
+    "UP654100"
+   ],
+   "count": 6,
+   "plain": "0.01µF 100V non-polarised film capacitor (polyester; bipolar not applicable)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "WIMA",
+     "mpn": "MKS2 10 nF 100 V 5 mm (RS stock 1082643)",
+     "series": "MKS2",
+     "specs": "10 nF, 63 Vac / 100 Vdc, ±10 %, 5 mm pitch (RS title)",
+     "why": "Keeps the polyester film type of the original.",
+     "fitNotes": "5 mm pitch: check the original's pitch. RS listing not opened (403).",
+     "links": [
+      {
+       "distributor": "RS",
+       "url": "https://ie.rs-online.com/web/p/film-capacitors/1082643",
+       "linkVerified": false,
+       "linkVerifiedNote": "RS Online returned HTTP 403 to automated fetch; product identified from search-index snippet only"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0063",
+   "type": "C.EL",
+   "desc": "1000µF 35V",
+   "partNos": [
+    "VK181600"
+   ],
+   "count": 1,
+   "plain": "1000µF 35V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Chemi-Con",
+     "mpn": "ELXZ350ETE102MK25S",
+     "series": "ELXZ",
+     "specs": "1000 µF 35 V, 7000 h @ 105 °C (DigiKey title)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Height and diameter not checked; measure the original.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/chemi-con/ELXZ350ETE102MK25S/4002168",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0064",
+   "type": "C.EL",
+   "desc": "47µF 63V",
+   "partNos": [
+    "UR877470",
+    "Vi846200"
+   ],
+   "count": 2,
+   "plain": "47µF 63V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Panasonic",
+     "mpn": "EEU-FC1J470BJ",
+     "series": "EEU-FC",
+     "specs": "47 µF 63 V, 2000 h @ 105 °C; 8 mm dia, 3.5 mm pitch (DigiKey snippet)",
+     "why": "Same value; same voltage class at 63 V 105 °C radial.",
+     "fitNotes": "Confirm the 3.5 mm pitch and 8 mm diameter against the board.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/panasonic-industry/EEU-FC1J470BJ/2689735",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0065",
+   "type": "C.EL",
+   "desc": "27000µF 71V",
+   "partNos": [
+    "VZ726000"
+   ],
+   "count": 2,
+   "plain": "27000µF 71V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Cornell Dubilier",
+     "mpn": "382LX273M080B082VS",
+     "series": "LX",
+     "specs": "27,000 µF 80 V snap-in, 85 °C, 50 × 82 mm, 5-lead (refurbishment record; not re-opened here)",
+     "why": "Next standard voltage above 71 V; same capacitance.",
+     "fitNotes": "Check the 5-lead pin pattern and the 82 mm height under the cover. 80 V vs 71 V is a standard step.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/cornell-dubilier-knowles/382LX273M080B082VS/2256593",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    },
+    {
+     "rank": 2,
+     "maker": "Cornell Dubilier",
+     "mpn": "383LX273M080B102VS",
+     "series": "LX",
+     "specs": "27,000 µF 80 V snap-in, 105 °C, 50 × 107 mm (refurbishment record)",
+     "why": "105 °C option of the same family.",
+     "fitNotes": "107 mm tall: check head-room under the cover.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/cornell-dubilier-knowles/383LX273M080B102VS/2256640",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0066",
+   "type": "C.EL",
+   "desc": "4700µF 45V",
+   "partNos": [
+    "VG875500"
+   ],
+   "count": 2,
+   "plain": "4700µF 45V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Nichicon",
+     "mpn": "LGU1H472MELZ",
+     "series": "LGU",
+     "specs": "4700 µF 50 V snap-in, 105 °C, 22 × 47 mm, 10 mm spacing (refurbishment record)",
+     "why": "Next standard voltage above 45 V; same capacitance.",
+     "fitNotes": "Zero stock and factory lead time of about 44 weeks on the access date; check the pin spacing and diameter against the original.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/nichicon/LGU1H472MELZ/2540634",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0067",
+   "type": "C.EL",
+   "desc": "4.7µF 50V",
+   "partNos": [
+    "Vi845200"
+   ],
+   "count": 15,
+   "plain": "4.7µF 50V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Rubycon",
+     "mpn": "50YXJ4-7M5X11",
+     "series": "YXJ",
+     "specs": "4.7 µF 50 V, 5000 h @ 105 °C (DigiKey title); 5 × 11 mm by part code",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Measure the original.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/rubycon/50YXJ4-7M5X11/3562902",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0068",
+   "type": "C.EL",
+   "desc": "100µF 50V",
+   "partNos": [
+    "Vi845700"
+   ],
+   "count": 4,
+   "plain": "100µF 50V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Rubycon",
+     "mpn": "50YXJ100M8X11-5",
+     "series": "YXJ",
+     "specs": "100 µF 50 V, 7000 h @ 105 °C (DigiKey title); 8 × 11.5 mm by part code",
+     "why": "Same value/voltage; long-life 105 °C radial.",
+     "fitNotes": "Measure the original can.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/rubycon/50YXJ100M8X11-5/3563357",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0069",
+   "type": "C.EL",
+   "desc": "22µF 63V",
+   "partNos": [
+    "Vi846000"
+   ],
+   "count": 15,
+   "plain": "22µF 63V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Cornell Dubilier",
+     "mpn": "226KXM063M",
+     "series": "KXM",
+     "specs": "22 µF 63 V, 2000 h @ 105 °C; 6.3 × 12.5 mm, 2.5 mm pitch (DigiKey UK page)",
+     "why": "Same value/voltage; 105 °C radial through-hole.",
+     "fitNotes": "Confirm pitch: 2.5 mm listed.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.co.uk/en/products/detail/cornell-dubilier-knowles/226KXM063M/5411633",
+       "linkVerified": true,
+       "price": "0.29",
+       "currency": "GBP (ex VAT)",
+       "qty": 1,
+       "stock": "46,216",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0072",
+   "type": "C.EL",
+   "desc": "10µF 50V",
+   "partNos": [
+    "VH622100"
+   ],
+   "count": 10,
+   "plain": "10µF 50V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Rubycon",
+     "mpn": "50YXJ10M5X11",
+     "series": "YXJ",
+     "specs": "10 µF 50 V, 5000 h @ 105 °C (DigiKey title); 5 × 11 mm by part code",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Measure the original.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://digikey.com/en/products/detail/rubycon/50YXJ10M5X11/3562914",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0073",
+   "type": "C.EL",
+   "desc": "47µF 100V",
+   "partNos": [
+    "VH574800"
+   ],
+   "count": 4,
+   "plain": "47µF 100V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Chemi-Con",
+     "mpn": "EKY-101ETD470MJC5S",
+     "series": "EKY",
+     "specs": "47 µF 100 V, 7000 h @ 105 °C; 10 × 14 mm, 5 mm pitch (DigiKey page)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Check 10 mm diameter and 5 mm pitch; the original value/voltage is 100 V.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/chemi-con/EKY-101ETD470MJC5S/5400334",
+       "linkVerified": true,
+       "price": "0.91",
+       "currency": "CAD",
+       "qty": 1,
+       "stock": "23,909",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "rank": 2,
+     "maker": "Nichicon",
+     "mpn": "UHE2A470MPD1TD",
+     "series": "UHE",
+     "specs": "47 µF 100 V, 105 °C, 7000 h (DigiKey title)",
+     "why": "Same value/voltage; Nichicon long-life alternative.",
+     "fitNotes": "Dimensions not checked.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/nichicon/UHE2A470MPD1TD/4992434",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "low"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0075",
+   "type": "C.EL",
+   "desc": "22µF 50V",
+   "partNos": [
+    "VH622200"
+   ],
+   "count": 5,
+   "plain": "22µF 50V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Cornell Dubilier",
+     "mpn": "226KXM050M",
+     "series": "KXM",
+     "specs": "22 µF 50 V, 2000 h @ 105 °C; 5 × 12.5 mm, 2.0 mm pitch (DigiKey snippet)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Confirm pitch.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/cornell-dubilier-knowles/226KXM050M/5411632",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0078",
+   "type": "C.EL",
+   "desc": "10µF 100V",
+   "partNos": [
+    "Vi846900"
+   ],
+   "count": 6,
+   "plain": "10µF 100V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Rubycon",
+     "mpn": "100YXJ10M5X11",
+     "series": "YXJ",
+     "specs": "10 µF 100 V, 5000 h @ 105 °C; 5 × 13 mm, 2.0 mm pitch (DigiKey page)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Confirm 2 mm pitch and 13 mm height.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/rubycon/100YXJ10M5X11/3562915",
+       "linkVerified": true,
+       "price": "0.55",
+       "currency": "CAD",
+       "qty": 1,
+       "stock": "69,493",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0081",
+   "type": "C.EL",
+   "desc": "3.3µF 50V",
+   "partNos": [
+    "Vi845100"
+   ],
+   "count": 3,
+   "plain": "3.3µF 50V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Würth Elektronik",
+     "mpn": "860020672007",
+     "series": "",
+     "specs": "3.3 µF 50 V, 2000 h @ 105 °C; 5 × 12.5 mm, 2.0 mm pitch (DigiKey page)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Check height under bracket.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com.mx/en/products/detail/w%C3%BCrth-elektronik/860020672007/5727090",
+       "linkVerified": true,
+       "price": "0.11",
+       "currency": "USD",
+       "qty": 1,
+       "stock": "1,196",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "rank": 2,
+     "maker": "KEMET",
+     "mpn": "ESH335M050AC3AA",
+     "series": "ESH",
+     "specs": "3.3 µF 50 V, 2000 h @ 105 °C; 5 × 12.5 mm, 2.0 mm pitch (DigiKey page)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Same footprint as option 1.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com.mx/en/products/detail/kemet/ESH335M050AC3AA/3082989",
+       "linkVerified": true,
+       "price": "0.20",
+       "currency": "USD",
+       "qty": 1,
+       "stock": "23,173",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0082",
+   "type": "C.EL",
+   "desc": "2200µF 6.3V",
+   "partNos": [
+    "VK179200"
+   ],
+   "count": 1,
+   "plain": "2200µF 6.3V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Nichicon",
+     "mpn": "UHE0J222MPD",
+     "series": "UHE",
+     "specs": "2200 µF 6.3 V, 6000 h @ 105 °C; 10 × 25 mm (search snippet)",
+     "why": "Same value/voltage; long-life 105 °C radial.",
+     "fitNotes": "Confirm 10 mm diameter and 25 mm height fit the cover.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.co.uk/en/products/detail/nichicon/UHE0J222MPD/589213",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0170",
+   "type": "C.EL",
+   "desc": "47µF 16V",
+   "partNos": [
+    "UN837470"
+   ],
+   "count": 1,
+   "plain": "47µF 16V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "No through-hole 47 µF 16 V 105 °C radial with 2000 h found in search; only SMD radial-can parts (e.g. Chemi-Con EMZJ160ARA470ME61G, 5 mm SMD). Not drop-in. Needs a follow-up search before concluding."
+  },
+  {
+   "specId": "s0180",
+   "type": "C.EL",
+   "desc": "470µF 6.3V",
+   "partNos": [
+    "Vi841300"
+   ],
+   "count": 2,
+   "plain": "470µF 6.3V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Rubycon",
+     "mpn": "6-3ZLJ470M6-3X11",
+     "series": "ZLJ",
+     "specs": "470 µF 6.3 V, 6000 h @ 105 °C; 6.3 × 11 mm by part code (DigiKey title)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Measure the original.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/rubycon/6-3ZLJ470M6-3X11/3134425",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    },
+    {
+     "rank": 2,
+     "maker": "Panasonic",
+     "mpn": "EEU-FC0J471B",
+     "series": "EEU-FC",
+     "specs": "470 µF 6.3 V, 2000 h @ 105 °C (DigiKey title)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Confirm dimensions.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/panasonic-industry/EEU-FC0J471B/2689519",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0187",
+   "type": "C.POL",
+   "desc": "220pF 100V",
+   "partNos": [
+    "UP652220"
+   ],
+   "count": 10,
+   "plain": "220pF 100V non-polarised film capacitor (polyester; bipolar not applicable)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "WIMA",
+     "mpn": "FKP2 220 pF 100 V 5 mm (RS stock 484-1984)",
+     "series": "FKP2",
+     "specs": "220 pF 63 Vac / 100 Vdc, ±5 %, 5 mm pitch (RS title)",
+     "why": "Same non-polarised film class (polypropylene).",
+     "fitNotes": "RS not opened (403). Confirm the original value.",
+     "links": [
+      {
+       "distributor": "RS",
+       "url": "https://uk.rs-online.com/web/p/film-capacitors/4841984",
+       "linkVerified": false,
+       "linkVerifiedNote": "RS Online returned HTTP 403 to automated fetch; product identified from search-index snippet only"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0188",
+   "type": "C.POL",
+   "desc": "390pF 100V",
+   "partNos": [
+    "UP652390"
+   ],
+   "count": 2,
+   "plain": "390pF 100V non-polarised film capacitor (polyester; bipolar not applicable)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "No FKP2 390 pF 100 V 5 mm listing found; RS listings found were 330 pF and 470 pF. Needs a follow-up search."
+  },
+  {
+   "specId": "s0189",
+   "type": "C.POL",
+   "desc": "470pF 100V",
+   "partNos": [
+    "UP652470"
+   ],
+   "count": 28,
+   "plain": "470pF 100V non-polarised film capacitor (polyester; bipolar not applicable)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "WIMA",
+     "mpn": "FKP2 470 pF 100 V 5 mm (RS stock 484-2016)",
+     "series": "FKP2",
+     "specs": "470 pF 63 Vac / 100 Vdc, ±5 %, 5 mm pitch; 7.2 × 4.5 × 6 mm (RS snippet)",
+     "why": "Same non-polarised film class (polypropylene); 28 positions.",
+     "fitNotes": "RS not opened (403). Confirm the 5 mm pitch.",
+     "links": [
+      {
+       "distributor": "RS",
+       "url": "https://ie.rs-online.com/web/p/film-capacitors/4842016",
+       "linkVerified": false,
+       "linkVerifiedNote": "RS Online returned HTTP 403 to automated fetch; product identified from search-index snippet only"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0191",
+   "type": "C.EL",
+   "desc": "220µF 6.3V",
+   "partNos": [
+    "Vi841100"
+   ],
+   "count": 2,
+   "plain": "220µF 6.3V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Only obsolete through-hole match found (Rubycon 6.3ML220MEFC8X5, 3000 h, 8 mm, 2.5 mm pitch, obsolete per DigiKey). Remaining options are SMD."
+  },
+  {
+   "specId": "s0192",
+   "type": "C.EL",
+   "desc": "100µF 16V",
+   "partNos": [
+    "Vi842600"
+   ],
+   "count": 2,
+   "plain": "100µF 16V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Only Nichicon UPS1C101MED1TD found; status not checked, and its sibling UPS1C100MDD1TA is Obsolete. Likely no in-production through-hole match."
+  },
+  {
+   "specId": "s0194",
+   "type": "C.EL",
+   "desc": "330µF 6.3V",
+   "partNos": [
+    "VJ836300"
+   ],
+   "count": 1,
+   "plain": "330µF 6.3V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "KYOCERA AVX",
+     "mpn": "REF0611331M006K",
+     "series": "",
+     "specs": "330 µF 6.3 V, 3000 h @ 105 °C; 6.3 mm dia × 13 mm (DigiKey title/snippet)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Confirm dimensions.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/kyocera-avx/REF0611331M006K/20096677",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0195",
+   "type": "C.EL",
+   "desc": "10µF 16V",
+   "partNos": [
+    "VJ836900"
+   ],
+   "count": 2,
+   "plain": "10µF 16V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Only through-hole match found is Nichicon UPS1C100MDD1TA, verified Obsolete on DigiKey. Other 10 µF 16 V parts are SMD."
+  },
+  {
+   "specId": "s0259",
+   "type": "C.EL",
+   "desc": "1000µF 25V",
+   "partNos": [
+    "VK181000"
+   ],
+   "count": 1,
+   "plain": "1000µF 25V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Nichicon",
+     "mpn": "UHE1E102MHD6TO",
+     "series": "UHE",
+     "specs": "1000 µF 25 V, 10000 h @ 105 °C; 12.5 mm dia, 22 mm high, 5 mm pitch (DigiKey snippet)",
+     "why": "Same value and voltage; 105 °C long-life radial.",
+     "fitNotes": "Confirm height under bracket.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/nichicon/UHE1E102MHD6TO/5800244",
+       "linkVerified": false,
+       "linkVerifiedNote": "not opened in verification: no page fetch returned for this URL in the two agent passes; spec and link from search-index snippet"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0263",
+   "type": "C.EL",
+   "desc": "4700µF 25V",
+   "partNos": [
+    "VK181300"
+   ],
+   "count": 2,
+   "plain": "4700µF 25V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Nichicon",
+     "mpn": "UHE1E472MHD",
+     "series": "UHE",
+     "specs": "4700 µF 25 V, 10000 h @ 105 °C; 16 × 40 mm, 7.5 mm pitch (DigiKey UK page)",
+     "why": "Same value/voltage; long-life 105 °C snap-in-style radial of the same family as the original.",
+     "fitNotes": "Check 16 mm diameter and 40 mm height; pin pitch 7.5 mm.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.co.uk/en/products/detail/nichicon/UHE1E472MHD/589313",
+       "linkVerified": true,
+       "price": "3.14",
+       "currency": "GBP",
+       "qty": 1,
+       "stock": "8,335",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "rank": 2,
+     "maker": "Nichicon",
+     "mpn": "UPS1E472MHD",
+     "series": "UPS",
+     "specs": "4700 µF 25 V, 3000 h @ 105 °C; 18 × 37.5 mm, 7.5 mm pitch (DigiKey page)",
+     "why": "Same value/voltage; shorter life. Not For New Designs.",
+     "fitNotes": "Only if option 1 is unavailable.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/nichicon/UPS1E472MHD/2599944",
+       "linkVerified": true,
+       "price": "3.86",
+       "currency": "USD",
+       "qty": 1,
+       "stock": "144",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0264",
+   "type": "C.EL",
+   "desc": "6800µF 16V",
+   "partNos": [
+    "VK180800"
+   ],
+   "count": 5,
+   "plain": "6800µF 16V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Nichicon",
+     "mpn": "UVZ1C682MHD",
+     "series": "UVZ",
+     "specs": "6800 µF 16 V, 2000 h @ 105 °C; 16 × 37 mm, 7.5 mm pitch (DigiKey page)",
+     "why": "Same value; 16 V is the same rating as the original.",
+     "fitNotes": "Check 37 mm height under the cover.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/nichicon/UVZ1C682MHD/589032",
+       "linkVerified": true,
+       "price": "4.44",
+       "currency": "CAD",
+       "qty": 1,
+       "stock": "335",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "rank": 2,
+     "maker": "Panasonic",
+     "mpn": "ECA-1CHG682",
+     "series": "ECA",
+     "specs": "6800 µF 16 V, 2000 h @ 105 °C; 16 × 33.5 mm, 7.5 mm pitch (DigiKey page)",
+     "why": "Same value/voltage; slightly shorter.",
+     "fitNotes": "Confirm height.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/panasonic-electronic-components/ECA-1CHG682/245136",
+       "linkVerified": true,
+       "price": "2.72",
+       "currency": "USD",
+       "qty": 1,
+       "stock": "62",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0265",
+   "type": "C.EL",
+   "desc": "1000µF 16V",
+   "partNos": [
+    "VK180400"
+   ],
+   "count": 2,
+   "plain": "1000µF 16V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Nichicon",
+     "mpn": "UHE1C102MPD",
+     "series": "UHE",
+     "specs": "1000 µF 16 V, 7000 h @ 105 °C; 10 × 20 mm, 5 mm pitch (DigiKey UK page; another distributor lists 22 mm high)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Measure height; sources disagree (20 vs 22 mm).",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.co.uk/en/products/detail/nichicon/UHE1C102MPD/589267",
+       "linkVerified": true,
+       "price": "0.72",
+       "currency": "GBP",
+       "qty": 1,
+       "stock": "7,064",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0322",
+   "type": "C.EL",
+   "desc": "33µF 16V",
+   "partNos": [
+    "Vi842400"
+   ],
+   "count": 2,
+   "plain": "33µF 16V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Würth Elektronik",
+     "mpn": "860240372001",
+     "series": "",
+     "specs": "33 µF 16 V, 5000 h @ 105 °C; 5 × 12.5 mm, 2.0 mm pitch (DigiKey page)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Confirm pitch.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/w%C3%BCrth-elektronik/860240372001/5727497",
+       "linkVerified": true,
+       "price": "0.19",
+       "currency": "CAD",
+       "qty": 1,
+       "stock": "2,687",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0325",
+   "type": "C.EL",
+   "desc": "470µF 16V",
+   "partNos": [
+    "Vi842900"
+   ],
+   "count": 4,
+   "plain": "470µF 16V aluminium electrolytic capacitor (polarised, radial can)",
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Rubycon",
+     "mpn": "16ZLJ470MTA8X11-5",
+     "series": "ZLJ",
+     "specs": "470 µF 16 V, 9000 h @ 105 °C; 8 × 13 mm, 5 mm pitch (DigiKey page)",
+     "why": "Same value/voltage; 105 °C radial.",
+     "fitNotes": "Confirm 8 mm diameter and 5 mm pitch.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/rubycon/16ZLJ470MTA8X11-5/3134505",
+       "linkVerified": true,
+       "price": "0.57",
+       "currency": "USD",
+       "qty": 1,
+       "stock": "49,746",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  }
+ ]
+}

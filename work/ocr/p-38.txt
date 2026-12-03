@@ -1,0 +1,68 @@
+# OCR of PDF page 38 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  132 | 2153:DSP-A1
+  244 | 2425:DSP-A1
+  427 | 277:IC8 : YM3436DK (P.C.B. DSP)   680:.B. DSP)   800:P)
+  478 | 280:DIR ( Digital Format Interface Receiver )   679:Interface Receiver )   800:ce Receiver )
+  642 | 804:LR   847:DDIN   889:EXTW   932:CSM   974:FSO   1745:Z   1746:LOCKN
+  677 | 1543:VSSA   1569:VDDA   1626:CTLP   1653:CTLN   1776:LO   1780:P256   1986:KM1   2031:SKSY   2080:RS IN
+  717 | 765:39   805:38   891:36   1535:фоо0000000
+  800 | 350:DAUX   1057:33   1117:FS1
+  841 | 358:HDLT   463:2   1057:32   1115:KMO   1292:EXTW G   1294:EXTW   1294:EXTWt   2179:10 MCA
+  861 | 1999:SYSTEM   2179:9 МCB   2181:9 MCB   2197:IМCB
+  886 | 351:DOUT   463:З   1057:31   1115:KM2   1444:SEL   1599:PLL   2006:CLOCK   2179:B WC •   2197:IWC ￾
+  923 | 374:VFL   463:4   1057:30   1117:TSTN   2004:TIMING   2192:) MCС   2204:MCС
+  948 | 1978:GENERATOR   2200:SYNC
+  969 | 369:OPT   461:5   1054:29   1115:Vssa   2179:5 OPT   2205:OPT
+ 1013 | 351:SYNC   467:6   1054:28   1115:CTLP   1292:D DIN 07   1296:D DIN
+ 1051 | 364:MCС   1054:27   1115:(N.C.)   1308:ERR (40   1310:ERR   1483:EIAJ (AES/EBU)   1857:DATA CLOCK
+ 1077 | 1303:CSM 3   1306:CSM   1483:DIGITAL AUDIO   1849:CONTROLLER
+ 1100 | 379:WC   463:8   1054:26   1115:PCO   1306:EMP 4)   1309:EMP   1499:INTERFACE
+ 1136 | 364:МCВ   463:9   1054:25   1115:CTLN   1311:FS1   1311:FS1 @   1315:FS1(   1507:DECODER
+ 1157 | 1316:FSO 3   1316:FSO 3)   2127:→A VFL   2177:+ VFL
+ 1180 | 364:MCА   447:10   1054:24   1112:VoDa
+ 1220 | 353:SKSY   456:11   1054:23   1060:N   1115:RSIN   1805:S/P   1910:BUFFER   2158:-• D OUT
+ 1252 | 2069:P/S   2165:20 DOM1
+ 1267 | 1452:SERIAL INTERFACE   1480:RIAL INTERFACE
+ 1286 | 2169:21 DOMO
+ 1312 | 928:21   972:22
+ 1380 | 760:TC   801:DIM1   844:DIMO   886:DOM1   926:owoa   970:KM1   1708:-18-19   1716:13-19
+ 1410 | 1941:HOLT   2045:VSS   2080:VDD   2114:TSTN
+ 1427 | 884:•   1714:00
+ 1707 | 285:Pin   403:Pin   1308:Pin   1423:Pin
+ 1734 | 518:I/O   863:Function   866:Functior   1541:I/0   1881:Function
+ 1758 | 281:No.   379:Name   1305:No.   1405:Name
+ 1809 | 301:1   382:DAUX   628:Auxiliary input for audio data   629:Auxiliary input for audio   799:out for audio data   1311:26   1413:PCO   1650:PLL phase comparison output   1651:PLL phas
+ 1858 | 298:2   382:HDLT   628:Asynchronous buffer operation flag   629:Asynchronous buffer ope   800:us buffer operation flag   1313:27   1413:(NC)
+ 1909 | 299:3   379:DOUT   627:Audio data output   680:dio data output   800:output   1313:28   1407:CTLP   1648:VCO cont   1648:VCO control input P
+ 1959 | 296:4   392:VFL   627:Parity flag output   680:ity flag output   800:utput   1311:29   1408:Vssa   1648:VCO secti   1648:VCO section power (GND)
+ 2008 | 296:5   390:OPT   627:Fs x 1 Synchronous outp   628:Fs x 1 Synchronous output signal for DAC   800:chronous output signal for DAC   1311:30   1405:TSTN   1648:Test termi   1648:Test terminal. Open for normal use
+ 2058 | 296:6   379:SYNC   628:Fs x 1 Synchronous output signal for DSP   628:Fs x 1 Synchronous outp   800:hronous output signal for DSP   1311:31   1415:KM2   1648:Clock moc   1648:Clock mode switching input 2
+ 2107 | 296:7   385:MCС   627:Fs x 64Bit clock output   800:lock output   1311:32   1413:KMO   1648:Clock mode switching input 0   1648:Clock moc
+ 2158 | 296:8   395:WC   628:Fs x 1Word clock output   800:clock output   1648:Channel s   1648:Channel status sampling frequency display
+ 2182 | 1311:33   1415:FS1
+ 2207 | 296:9   387:МCB   628:Fs x 128Bit clock output   806:clock output   1645:output 1
+ 2258 | 288:10   385:MCА   625:Fs x 256Bit clock output   800:clock output   1645:Channel status sampling frequency display   1646:Channel s
+ 2283 | 1311:34   1415:FSO
+ 2308 | 285:11   379:SKSY   625:Clock synchronization control input   626:Clock synchronization co   680:ck synchronization control input   800:ronization control input   1645:output 0
+ 2359 | 625:Crystal oscillator connection or external   625:Crystal oscillator conne   680:stal oscillator connection or external   800:illator connection or external   1311:35   1408:CSM   1622:• Channel s   1645:Channel status output method selection   1646:Channel s
+ 2378 | 285:12   408:XI
+ 2411 | 625:clock input   625:crock input   679:k input   1645:External synchronous auxiliary input word   1645:External s   1647:External synchronous auxillary input word
+ 2433 | 1308:36   1400:EXTW
+ 2458 | 285:13   398:xO   625:Crystal oscillator connection   680:stal oscillator connection   800:lator connection   1643:clock
+ 2511 | 285:14   385:P256   622:VCO oscillating clock connection   625:VCO oscillating clock cor   800:ting clock connection   950:ІІRИА2ІІAА   1308:37   1405:DDIN   1645:EIAJ (AES   1645:EIAJ (AES/EBU) data input   1647:CInU AEO   1649:Cnu nLo/LDo, uata pu
+ 2558 | 285:15   377:LOCK   625:PLL lock flag   679:. lock flag   1308:38   1423:LR   1645:PLL word clock output   1646:PLL word
+ 2609 | 285:16   392:Vss   623:Logic section power (GND)   800:n power (GND)   1308:39   1413:Vdd   1643:Logic sect   1643:Logic section power (+5V)
+ 2659 | 285:17   398:TC   625:PLL time constant switch   625:PLL time constant switching output   680:. time constant switching output   800:nstant switching output   1308:40   1406:ERR.   1410:ERR   1645:Data error flag output   1646:Data error
+ 2709 | 283:18   382:DIM1   622:Data input mode selection   680:a input mode selection   799:node selection   1640:Channel s   1643:Channel status emphasis control code out-
+ 2734 | 1308:41   1408:EMP
+ 2760 | 283:19   382:DIMO   625:Data input mode selection   680:a input mode selection   800:node selection   1639:put
+ 2811 | 283:20   374:DOM1   622:Data output mode selection   625:Data output mode selecti   680:a output mode selection   799:mode selection   1639:3-wire typ   1640:3-wire type microcomputer interface data
+ 2834 | 1308:42   1410:CDO
+ 2859 | 283:21   372:DOMO   617:Data output mode selection   625:Data output mode selecti   680:a output mode selection   799:mode selection   1643:output
+ 2910 | 283:22   385:KM1   620:Clock mode switching input 1   622:Clock mode switching inp   800:switching input 1   1640:3-wire typ   1640:3-wire type microcomputer interface clock
+ 2934 | 1308:43   1408:CCK
+ 2959 | 283:23   377:RSTN   620:System reset input   679:tem reset input   799:et input   1638:input
+ 3010 | 283:24   379:Vdda   622:VCO section power (+5V)   680:• section power (+5V)   800:1 power (+5V)   1640:3-wire typ   1640:3-wire type microcomputer interface load
+ 3032 | 1308:44   1410:CLD
+ 3058 | 283:25   377:CTLN   622:VCO control input N   680:• control input N   800:I input N   1635:input
+ 3290 | 2320:36

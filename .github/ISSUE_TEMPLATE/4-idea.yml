@@ -1,0 +1,24 @@
+name: Idea or improvement
+description: A new guide, a clearer explanation, a missing fault, or a feature.
+title: "[Idea] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the repair or task, not only the feature.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+    validations:
+      required: true
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Who is it for?
+      multiple: true
+      options: [Owners with no electronics background, Hobbyists, Technicians]

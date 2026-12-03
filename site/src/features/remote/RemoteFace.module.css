@@ -1,0 +1,63 @@
+.face {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 360 / 1264;
+  margin-inline: auto;
+}
+.art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.body { fill: var(--surface); stroke: var(--line-strong); stroke-width: 1.5; }
+.lid { fill: none; stroke: var(--muted-line); stroke-width: 1.5; stroke-dasharray: 6 5; }
+.lidClosed { fill: var(--surface-3); stroke: var(--control-line); stroke-dasharray: none; stroke-width: 2; }
+.hatch { stroke: var(--line-strong); stroke-width: 1.5; }
+.cap { font: 500 9.5px var(--font-mono); letter-spacing: 0.06em; fill: var(--text-4); text-transform: uppercase; }
+.lamp { fill: none; stroke: var(--text-4); stroke-width: 1.5; }
+.lampOn { fill: var(--signal); stroke: var(--signal); }
+.ring { fill: none; stroke: var(--signal); stroke-width: 1.5; }
+.ringCond { stroke-dasharray: 3 2.5; }
+.lampText { font: 600 10px var(--font-mono); fill: var(--signal); }
+.indicator { fill: none; stroke: var(--text-4); stroke-width: 1.5; }
+
+.key {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-family: var(--font-mono);
+  cursor: pointer;
+  transition: border-color var(--dur-fast), background var(--dur-fast);
+}
+.key:hover { border-color: var(--text-3); }
+.key.sel {
+  border: 2px solid var(--accent);
+  background: var(--accent-surface);
+  color: var(--accent);
+  font-weight: 600;
+}
+.key.covered { border-style: dashed; border-color: var(--muted-line); color: var(--text-4); background: transparent; }
+.key.covered.sel { border-color: var(--accent); color: var(--accent); }
+.key.flagged::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1.5px solid var(--accent);
+  background: var(--bg);
+}
+.lbl {
+  font-size: max(9px, 2.65cqw);
+  line-height: 1.12;
+  font-weight: 500;
+  text-align: center;
+  padding-inline: 2px;
+  overflow-wrap: anywhere;
+}
+.num { font-size: max(12px, 3.6cqw); font-weight: 600; }

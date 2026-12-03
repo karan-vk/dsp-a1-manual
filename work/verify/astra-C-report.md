@@ -1,0 +1,132 @@
+# DSP-A1 verification report · astra-C
+
+**20 critical, 24 major and 3 minor findings across ten files. All 20 critical findings remained open at the final content check.** One major finding was corrected during verification and one minor finding was partially corrected. This leaves 46 findings requiring at least some action. The machine-readable report identifies the affected field, the observed file mtime, scan coordinates or external source, the proposed correction and the recheck status for each finding.
+
+The first publication blockers are the direct MAIN IN test, which bypasses the receiver volume control, and the handoff from external checks to energized internal work. A beginner can reach both through the wizard as well as the journeys. The PCB map separately presents incorrect power-wire targets and unsafe bias instructions. Corrections must reach each of those entry points.
+
+## Critical findings
+
+- **C001 · journeys.json** — Direct MAIN IN test bypasses the volume control and invalidates the next test. First inspect and restore the links. Restrict direct injection to a demonstrably adjustable, attenuated source starting at zero. Power down before changing connections, remove the source and reinstall both links before DIAG or normal playback. Retest before any repair. For CENTER use its own IN contact on the CENTER coupler, not a MAIN L/R input.
+- **C002 · troubleshooting.json** — Wizard invites fixed-level sources directly into a speaker amplifier. Require a verified variable output or external attenuator initially at zero. Put the condition in the question before the action. Provide a skip route and require power down and link restoration after testing.
+- **C003 · journeys.json** — Six journeys classified as unplugged or none include internal energized tests. Gate each internal test behind a qualified live-bench handoff, set the journey and step metadata to the highest applicable hazard, and end the beginner branch at cover-on checks. Explicitly isolate and verify discharge before lifting, soldering, reconnecting or relocating probes.
+- **C004 · journeys.json** — Harness handling is placed before access and stored-charge verification. Put wall disconnection first, then safe cover removal without board contact, then a qualified check of each relevant reservoir to its own return before touching connectors or boards. Stop the beginner path if the reference or pads cannot be positively identified.
+- **C005 · journeys.json** — An audio symptom sends the reader directly to destructive IC removal. Require positive electrical or physical localization at FUNCTION IC5 before removal, verify its rails, controls, route and links, and offer an unresolved/technician exit. Make cutting a confirmed failed device a technician operation.
+- **C006 · troubleshooting.json** — Contradictory or unknown answers still end in replacing IC5. Send negative/unknown answers to link and preamp checks. Send positive answers to inspection/localization, then require independent IC5 evidence before directing replacement.
+- **C007 · journeys.json** — A Variac is called a current limiter and tests run in the wrong power state. Require real current limiting for the preliminary qualified check. After clearing faults, isolate, disconnect the limiter and verify normal-voltage bias and DC before connecting any speaker with power off. Move listening tests after that transition.
+- **C008 · journeys.json** — Return-to-service checklist omits the specified leakage test. Before release, restore insulation, routing, fasteners and grounds and require a qualified shop to perform the applicable post-service safety tests. For the specified 120 V models cite page 3 with approved leakage-test equipment and both test polarities.
+- **C009 · refurbishment.json** — Low-risk beginner refurbishment includes touching energized components. Remove the touch test; use noncontact temperature observation by a qualified technician, with isolation and discharge before contact. Split safe owner tasks from energized adjustment and mains fixture construction; correct skill and risk labels.
+- **C010 · refurbishment.json** — Repairer is told to warm the amp before connecting the bias meter. Validate the bias circuit and setting before energizing. Connect insulated leads while isolated and discharged, monitor from switch-on, stop on excessive, rising or unexpectedly zero reading and verify the setup. Re-isolate and verify discharge before moving clips.
+- **C011 · troubleshooting.json** — Overheating branch gives too little overhead clearance and asks for an hour of playback. Use the owner-manual distances. On another trip or suspected fan failure power down, cool and refer for diagnosis; remove the one-hour listening instruction.
+- **C021 · troubleshooting.json** — Smoke stop outcome still tells a beginner to open the case. End the owner path with safe disconnection, no restart and qualified repair. Keep the summary available without instructing anyone to open the unit.
+- **C025 · pcb-b.json** — Several high-current harness markers miss the solder pads. Re-anchor all seven markers to the small inner solder circles. In the saved p48 [2290,1530,550,585] crop use original page coordinates approximately W319B [2385,1850], W303B [2420,1906], W318B [2367,1942], W320B [2662,1702], W321B [2604,1719], W323B [2604,1940], W322B [2670,1927]. Overlay-confirm before publishing and label this as foil-side identification only.
+- **C027 · pcb-b.json** — Clickable PCB trimmers have their own unsafe bias instructions. Use the corrected centralized technician procedure for all seven trimmers: isolate and confirm discharge before clipping to the correct element, monitor from switch-on, stop on abnormal readings, and isolate before moving clips. Retain the scanned wording separately.
+- **C030 · unit.json** — Anecdote promotes bias trimmers as DC-offset controls. Retain only as an attributed, disputed account. State that no factory offset-trim procedure is identified here. Never use those seven bias controls to chase speaker-terminal DC.
+- **C035 · journeys.json** — Repair-guide fuse cards still show the 125A misprint and universal clip numbers. Regenerate BOTH journey parts cards from corrected market-specific fuse data. Preserve the literal misprint only as an erratum. Include time and breaking-capacity markings and flag the unresolved stock-code conflict. Provide the correct clip pair per VIDEO board variant.
+- **C036 · journeys.json** — Standalone DIAG walkthrough omits the high-level and undecoded-output warning. Put a warning before the first high-gain/bypass selection in this walkthrough. Use a known suitable analog/PCM source, disconnected loudspeakers and qualified low-level measurements for these tests. Cite p16 as well.
+- **C042 · unit.json** — Blanket 4-ohm speaker advice ignores the front-effect minimum. Identify the forum suggestion as an individual account. Require compliance with the actual unit label and owner-manual per-channel minima and change the selector only with power off.
+- **C045 · journeys.json** — Speaker wires are moved without specifying the safe power state. Put switch-off and wall disconnection before each speaker change, then secure the conductors, inspect for stray strands and confirm the speaker load before powering up at minimum level. Power down before restoring the original wiring.
+- **C046 · troubleshooting.json** — Speaker-swap questions allow hot rewiring at amplifier terminals. Move isolation into the question itself, before either cable moves. Confirm that the substitution suits the channel impedance, inspect for loose strands, then reconnect AC and retest quietly.
+
+## Major findings
+
+- **C012 · journeys.json** — One probe reference is given for windings and DC rails. The 42.7 V AC annotation is across the two VI legs. The 15.7 V AC marking for YE is across the outer legs of YE/BR/YE. DC regulator annotations use circuit common. One leg to common cannot be compared to the full winding value.
+- **C013 · journeys.json** — A MAIN IN dropout is treated as proof of a bad relay. The direct input still feeds the power amplifier, muting, contacts, output wiring and speaker. A relay drive signal alone does not prove contact continuity.
+- **C014 · journeys.json** — DC protection is reduced to a channel near a supply rail. PRD is a common sensing node. DC well short of a rail, or a fault in the detector or its wiring, can trip protection. The manual gives a PRD window rather than an output-near-rail criterion.
+- **C015 · journeys.json** — Any fan voltage is treated as proof the motor must turn. **Addressed during review.** The later step requires an isolated, disconnected motor test before replacement. The earlier direct replacement instruction is gone.
+- **C017 · journeys.json** — Tone-control locator shows the wrong physical boards. The crop shows TONE CON (1); the controls are on TONE CON (2), (3) and (4) lower on the sheet.
+- **C018 · journeys.json** — Manual and filmed front-panel sequences are combined into contradictory actions. Page 8 says remove two knobs and four screws. The video distinguishes the filmed cabinet, hooked side panel, extra screws and a selector knob left in place.
+- **C019 · troubleshooting.json** — Unperformed or partial tests end with “nothing is broken”. The first case has no test result. Menu 7 injects internal test noise and bypasses the content and bass-routing conditions of normal playback.
+- **C020 · troubleshooting.json** — Rear speaker silence can be marked solved by a front-only setting. FRONT MIX redirects the front-effect channels; the rear channels remain separate.
+- **C022 · symptoms.json** — Pro Logic symptom leads to a digital-input guide without a Pro Logic test. A stereo analog matrix source can exercise Pro Logic. DIAG 4 is the dedicated test. The linked outcome mentions menu 4 but the journeys do not conduct it.
+- **C023 · pcb-a.json** — DSP D13 has two confident locations. The upper coordinate is inside a rectangular C10x footprint, with no diode symbol. The lower position has D13 next to its diode artwork and D14. The exact capacitor suffix at the upper position is unresolvable from scan.
+- **C024 · pcb-a.json** — Printed CB8 legends are exposed as electrical signal names. The PCB text indeed resembles /SRO twice. The inter-CPU schematic and CPU function give separate sub reset, sub request and main request nets. The artwork is not sufficient to assert installed contact numbering.
+- **C026 · pcb-b.json** — MLV is described as mute. MLV controls the main-level attenuation setting, separate from /FMT and speaker relay drive. Contacts on CB305 and FUNCTION CB1 have board-specific numbering.
+- **C029 · refurbishment.json** — A series lamp is described as preventing all damage and a Variac as equivalent protection. A lamp still passes current; charged reservoirs can supply faults downstream. A meter indicates current; an ordinary Variac changes voltage. The main transformer is relay-switched, so line-voltage ramping does not guarantee gradual DC application to each capacitor.
+- **C031 · unit.json** — Owner’s schematic reading is represented as a measurement and transformer specification. The archived post says “Looks like” and attaches an image. Those exact figures are factory annotations; there is no meter, load or measurement statement. 32+32 is 64 V, not the shown 74.4 V full winding.
+- **C032 · unit.json** — Forum advice conflates user speaker balancing with a front-panel test. The factory owner procedure uses TEST on the remote. The front-panel key ladder has no TEST key. The distinct DIAG 7 test noise can be accessed via the front-panel service controls.
+- **C033 · semiconductors.json** — Replacement transistor output capacitance differs from the cited table. The cited onsemi Rev. 3 electrical-characteristics table p2 prints 1.8 pF at VCB 30 V and 1 MHz. Its pinout is 1 emitter, 2 collector, 3 base. The source does not support the quoted 2.6 under those conditions.
+- **C034 · semiconductors.json** — Replacement candidates are indexed as aliases of originals. Manufacturer sheets distinguish Toshiba 2SC5200 and onsemi FJL4315. The latter uses TO-264 with 250 V/17 A headline ratings and the Toshiba original is 230 V/15 A. KSC1845 also has a different current rating from its proposed original.
+- **C037 · journeys.json** — DC heater bias can be mistaken for proof the filament is heated. Two filament ends can show the same DC bias with no heating voltage between them. The drawing shows a separate 6.9 V AC winding; the winding rating is not a specified at-tube loaded reading.
+- **C039 · refurbishment.json** — Filmed damage is presented as proof that C21 electrolyte destroyed IC5. At 11:00 the repairer explicitly says he is unsure whether electrolyte caused the visible IC5 damage. Memory improved after C21 replacement; audio and display recovered after the IC5 intervention. These observations do not identify the chemical cause or its frequency.
+- **C040 · troubleshooting.json** — Absence of stored history is treated as proof protection never operated. Page 11 describes retained history and conditions that clear it. The PS branch also warns that display supply failure can prevent a message. Missing history does not identify the cause.
+- **C041 · troubleshooting.json** — Rear center-speaker switch is presented as a selector between speaker sets. The owner manual specifies A OR B when a single speaker is on either pair and A + B when two are connected. There is no discrete select-A/select-B position.
+- **C043 · how-it-works.json** — DC alarm is stated as a confirmed output measurement. The CPU reads the combined PRD detector, not individual outputs. A fault in the detector, its reference or connector can cause the reading. The retained event may also precede the current symptoms.
+- **C044 · journeys.json** — Digital status and missing test noise are overinterpreted as component failures. Page 22 defines DEM MUTO and DIR unlock/error status. Page 13 lists possible fault areas, requires checking before and after the chips, and explicitly lists the connector, soldering, cable and pattern as an additional cause. A selected input does not establish that valid AC-3 RF reaches the unit.
+- **C047 · semiconductors.json** — Cross-reference omits the different Philips terminal-number convention. ROHM databook p802 Fig. 5 and its legend identify original 1 common, 2 output, 3 input. Philips PDTA144E-series p3 lists PDTA144EK as 1 base/input, 2 emitter/common, 3 collector/output. A numbered one-to-one mapping is wrong. This difference alone does not establish a physical footprint mismatch.
+
+## Minor findings
+
+- **C016 · journeys.json** — Several figures omit the detail promised by the caption. The V901 and rear coupler crops were enlarged and the V901 caption narrowed. The p8 opening-journey crop still omits the board key.
+- **C028 · refurbishment.json** — Single-unit total uses a 100-piece price break. Set C21 to $3.07 at quantity one and recalculate every dependent lower bound. Retain quantity breaks only in their own price rows.
+- **C038 · journeys.json** — Two video deep links open the wrong action. Use approximately 6:00–6:25 for joint inspection and 12:15–12:40 for the audio clues; verify exact cuts on playback. Retain 5:00 for panel cables and 11:30 for C21 replacement.
+
+## Coverage and observed error rates
+
+Each numerator counts distinct reviewed units with an observed finding. The denominator and unit are shown because a PCB page, wizard node and glossary term represent different amounts of work. A repeated unsafe instruction affects every journey that contains it. The rates include the one addressed item and are descriptive of the reviewed data. They do not estimate the error probability for individual pads or instructions.
+
+| File | Critical | Major | Minor | Units affected | Observed rate |
+|---|---:|---:|---:|---|---:|
+| pcb-a.json | 0 | 2 | 0 | 1/6 PCB pages | 16.7% |
+| pcb-b.json | 2 | 1 | 0 | 2/6 PCB pages | 33.3% |
+| journeys.json | 9 | 8 | 2 | 25/25 journeys, including shared safety text | 100.0% |
+| troubleshooting.json | 5 | 4 | 0 | 19/144 wizard nodes | 13.2% |
+| symptoms.json | 0 | 1 | 0 | 1/23 symptom entries | 4.3% |
+| how-it-works.json | 0 | 1 | 0 | 1/16 chapters | 6.2% |
+| glossary.json | 0 | 0 | 0 | 0/334 terms | 0.0% |
+| unit.json | 2 | 2 | 0 | 5/41 fact and fault-report records | 12.2% |
+| refurbishment.json | 2 | 2 | 1 | 5/15 substantive top-level sections | 33.3% |
+| semiconductors.json | 0 | 3 | 0 | 7/110 original part-type records | 6.4% |
+
+The semiconductor numerator is the union of the six alias-affected originals, the KSC3503 candidate on the 2SC2705 row, and the additional DTA144EK row. For refurbishment, the affected sections are first power-up, idling current, practices, tiers and effort. For unit research the denominator is 26 factual records and 15 fault reports. Navigation and source inventories are excluded from those two rates.
+
+### PCB drawings
+
+All twelve 300 dpi scans were checked using the project overlay tool. The per-view, deterministically seeded component sample was supplemented with named connectors, wiring points, fuses, test points, adjustments and resistor probe positions. The component column counts published component and landmark rows. The connection and test columns count separate records, so the columns should not be added together.
+
+| PDF page | Component and landmark locations checked | Views | Connection callouts | Test-point records | Trimmers |
+|---|---:|---:|---:|---:|---:|
+| 42 | 17/75 (22.7%) | 5 | 6 | 0 | 0 |
+| 43 | 35/209 (16.7%) | 4 | 5 | 1 | 0 |
+| 44 | 88/622 (14.1%) | 2 | 4 | 4 | 0 |
+| 45 | 40/235 (17.0%) | 1 | 10 | 0 | 0 |
+| 46 | 21/171 (12.3%) | 1 | 0 | 3 | 0 |
+| 47 | 50/239 (20.9%) | 7 | 13 | 0 | 0 |
+| 48 | 23/56 (41.1%) | 1 | 10 | 0 | 5 |
+| 49 | 29/51 (56.9%) | 3 | 19 | 0 | 0 |
+| 50 | 25/54 (46.3%) | 3 | 10 | 1 | 0 |
+| 51 | 25/68 (36.8%) | 3 | 9 | 0 | 2 |
+| 52 | 42/73 (57.5%) | 4 | 19 | 0 | 0 |
+| 53 | 7/13 (53.8%) | 3 | 3 | 0 | 0 |
+
+The audit covered 402 of 1,866 component and landmark rows (21.5%), 37 board views, all 108 connection callouts, 123 supplementary wire or plug locations, all nine test-point records and all eight waveform panels. I checked all seven trimmers, the nine listed resistor footprints and their probe locations, and fuse and holder positions on each illustrated market variant. Destination legends were compared with the board names and available mating-side drawings. The market variants on page 52 account for several occurrences of the same fuse number. A location on an illustrated foil view must be interpreted from that side of the board.
+
+The page 10 printed table does say R455 and R551. The drawn bias locations and MAIN board give R445 for CENTER and R511 for REAR L. The corrected refs are present on the PCB records. C027 concerns the independent procedure still attached to their trimmers. The source page 44 has crowded and duplicated legends. D13 could be distinguished from the neighboring capacitor footprint. I could not resolve a second apparent C427 or the full upper capacitor suffix from the scan, and have supplied no substitute designator. The PCB and schematic also leave an end-numbering conflict at DSP CB8. C024 preserves that uncertainty.
+
+### Guided diagnosis and explanations
+
+I read all 25 journeys from entry through the final action, including warnings, tiers, branching implications and the distinction between factory and authored instructions. The first substantive snapshot had 192 steps and the recheck had 194. I compared figures against the scans, including all 110 distinct rectangles in the initial figure contact sheets and all 36 newly positioned rectangles in the final set of 111. I checked structured part references by board, designator and stocked variant. Identically named IC5 devices on FUNCTION and DSP perform different jobs. The fact that an identifier resolves does not show that the named device has failed.
+
+All 144 wizard nodes are reachable from the 21 entry points, and every question has a path to an outcome. The 80 questions, 64 outcomes, 40 causes and 23 symptom mappings were checked for their structured links. The graph has valid destinations even where its logic is unsafe. Examples include an unperformed test reaching “nothing is broken,” a front-speaker setting resolving rear silence and an unknown answer leading to destructive IC removal. The semantic dead end for Pro Logic is C022.
+
+Both levels of the 16 explanatory chapters were read, including their 33 claim records. The 334 glossary entries and their cross-links were reviewed. The glossary definitions for the dim-bulb tester, protective earth, rail return and Variac are clearer than their use in several procedures. No separate glossary finding was recorded. The DC protection chapter makes the stronger assertion captured in C043.
+
+### Research and compatibility
+
+I joined every C.EL census entry to the manual parts lists by board and designator and compared value, voltage and part number. All 361 entries matched: FUNCTION 108, MAIN 57, DSP 105, VIDEO 65 and TONE CON 26. VIDEO C102 and C108 are R/T-only, leaving 359 entries common to the listed markets. This checks the stocked positions against the extraction. A technician still needs the market variant to determine what is present on a particular unit.
+
+The unit-research checks included the schematic-derived transformer voltages, the remote TEST control, speaker impedance and fan/relay repair anecdotes. The UK retail catalogue matched the sampled knob identifiers and prices (£45.64/£51.89/£51.89) and the sampled IX637430 transistor listing (£19.58). The backup capacitor quotation mixes quantity-one and quantity-100 prices. The historical $37.39 single-unit reservoir-capacitor quote could not be reproduced independently. All prices describe the supplier observations in the audit and can change. [Yamaha owner manual](https://usa.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf) · [FixPart DSP-A1 catalogue](https://fixpart.co.uk/amplifier-spare-parts/yamaha/dsp-a1) · [DigiKey C21 candidate](https://www.digikey.com/en/products/detail/cornell-dubilier-knowles/EDC473Z5R5V/10412873) · [DigiKey reservoir candidate](https://www.digikey.com/en/products/detail/cornell-dubilier-knowles/382LX273M080B082VS/2256593)
+
+The video checks compared timed claims to the supplied Bughunter index and the transcript. The page and board identifiers used by the repairer can be checked against the manual. The timing of the cable removal, joint inspection, C21 change and audio clues explains C038. At about 11:00 the repairer expresses uncertainty about the cause of the damage. A successful repair on that unit establishes neither the chemical cause nor a general replacement rule. The recommended revised links are approximate spoken segments. [Repair video](https://www.youtube.com/watch?v=i4gIRO4OwXs&t=660s)
+
+The semiconductor inventory contained 110 original part records. I reviewed the 61 proposed replacements under 42 originals and sampled the underlying original and candidate sheets, comparing polarity, power and voltage limits, terminal functions, package and the stated qualifications. The closest electrical matches still require mechanical and circuit checks. Specific comparisons included the following.
+
+- Toshiba 2SC5200, 2SC5200N and onsemi FJL4315 have distinct ordering and package specifications. FJL4315 is rated 250 V, 17 A in TO-264. The original 2SC5200 is rated 230 V, 15 A. The KSC1845 small-signal alternative has a 50 mA limit. The alias index currently discards those distinctions. [Toshiba 2SC5200](https://toshiba.semicon-storage.com/ap-en/semiconductor/product/bipolar-transistors/detail.2SC5200.html) · [onsemi FJL4315](https://www.onsemi.com/download/data-sheet/pdf/fjl4315-d.pdf) · [onsemi KSC1845](https://www.onsemi.com/pdf/datasheet/ksc1845-d.pdf)
+- KSC3503 and KSA1381 require independent gain, capacitance and stability checks. The quoted KSC3503 output capacitance is wrong under the cited test conditions. The emitter/collector/base sequence is specific to the cited outline. [onsemi KSC3503](https://www.onsemi.com/pdf/datasheet/ksc3503-d.pdf) · [onsemi KSA1381](https://www.onsemi.com/pdf/datasheet/ksa1381-d.pdf)
+- The Sharp 5 V regulator family includes both enable-input and trim-input versions. The ST 78/79 candidates require the corresponding regulator polarity, pin order, input headroom, capacitor network and heat-sink fit. The μPC4570HA single-in-line device and G2 surface-mount device need a pin-by-function adapter. AK5392-VS requires changes at the reference and digital interface. These were already presented as conditional or adaptation choices.
+- The ROHM DTA144EK original and Philips PDTA144EK candidate assign different numbers to all three terminal functions. C047 supplies the function crosswalk. The drawings must be oriented independently before deciding physical fit. [ROHM original databook, p802](https://datasheetq.com/pdf-view/DTC143XS-ROHM.pdf) · [Philips product specification, p3](https://docs.rs-online.com/6762/0900766b80617070.pdf#page=3)
+
+### Limits and concurrent changes
+
+The underlying service manual is a scan. Some foil digits, duplicated references and connector-end numbering remain unresolved. The component coordinate check is a sample except for the special classes listed above. No physical unit, extracted continuity netlist, installed-part orientation check, loaded measurement, stability test or safety certification was available. The 61 substitution descriptions were reviewed, but independent manufacturer documentation, live pricing and fit were not established for every candidate or historical listing. Some forum material was available only as archived excerpts. The timestamp checks use the indexed transcript and do not constitute frame-by-frame video playback.
+
+Reports A and B were read first. Their corrected data was considered when checking downstream copies, including the stored fuse descriptions, bias wording and DIAG warning. The initial and follow-up mtimes are retained per finding in the JSON. The final compared wizard file has mtime 2026-12-03 06:18:24 UTC. The journey file at 06:20:59 UTC also corrects two printed-page citations in the added digital-center step. At that cutoff C015 had been addressed and C016 partially addressed. The findings describe the versions identified by their mtimes.

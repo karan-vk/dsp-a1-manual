@@ -1,0 +1,271 @@
+{
+  "group": "C-signal-schottky-diodes",
+  "items": [
+    {
+      "specId": "s0032",
+      "type": "DIODE",
+      "desc": "1SS355",
+      "partNos": ["VT332900"],
+      "plain": "Small-signal silicon switching diode, 80 V reverse, 100 mA average, surface-mount UMD2 (SC-90 / SOD-323F) package. Original is ROHM 1SS355 (UMD2 / SC-90A), NRND.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "ROHM",
+          "mpn": "1SS355VMTE-17",
+          "series": "1SS355VM",
+          "specs": "80 V Vr (DC), 100 mA Io, trr 4 ns, UMD2 / SC-90 / SOD-323F, Active",
+          "why": "Same package (UMD2 / SC-90) and same 80 V / 100 mA / 4 ns ratings as the original 1SS355; the maker (ROHM) names it as the manufacturer-suggested substitute for 1SS355TE-17 (same pinout, per the research file).",
+          "fitNotes": "Surface-mount, same footprint as the original. Fit with the cathode mark matching the ROHM package drawing (original polarity). Pinout checked against the research file's manufacturer statement, not re-measured.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/rohm-semiconductor/1SS355VMTE-17/2673502",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.20000",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "1,254,858 in stock (cut tape)"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Stock and price are from the DigiKey US page as fetched; they differ by regional DigiKey site. Original 1SS355TE-17 is NRND per ROHM."
+    },
+    {
+      "specId": "s0100",
+      "type": "DIODE",
+      "desc": "1SS133",
+      "partNos": ["iF004600"],
+      "plain": "Small-signal silicon switching diode, 80 V reverse (VRM 90 V), 130 mA average, 4 ns, DO-34 glass axial. Used for signal switching, clamps and relay flyback (MAIN D301-D314).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "onsemi",
+          "mpn": "1N4148TR",
+          "series": "1N4148",
+          "specs": "100 V Vr (DC), 200 mA Io, trr 4 ns, DO-35 / DO-204AH axial glass, Active",
+          "why": "Ratings equal or better than 1SS133 (100 V vs 80 V, 200 mA vs 130 mA, trr 4 ns vs 4 ns). Standard glass axial with cathode band, the usual drop-in for DO-34 small-signal parts in THT boards.",
+          "fitNotes": "Package is DO-35 (larger glass body than DO-34). Check lead spacing and body clearance on the board; leads are the same axial format. Cathode band marks cathode, same as original.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/onsemi/1N4148TR/9356376",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.10000",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "707,581 in stock (cut tape); page also shows manufacturer lead time 56 weeks, which conflicts with stock"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Vishay 1N4148TR (the research file's evaluation candidate) was checked on DigiKey CA (part 3104054) and is NOT a full match: Vr max 75 V (below 1SS133's 80 V), Io 300 mA, trr 8 ns (above 4 ns). Not listed as an option for that reason. Relay-flyback duty should still be checked at the actual pulse, as the research file notes."
+    },
+    {
+      "specId": "s0102",
+      "type": "DIODE.SHOT",
+      "desc": "RB441Q-40 T-77",
+      "partNos": ["VU647200"],
+      "plain": "Small-signal Schottky diode, 40 V, 100 mA, DO-34 glass axial (ROHM RB441Q-40 T-77 through-hole packing).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "No verified in-production through-hole equivalent found. Possible lead, not verified at a distributor: Micro Commercial Components RB441Q (datasheet describes a 40 V, 0.1 A Schottky in a DO-35 glass case, with VF about 0.45-0.55 V at 100 mA). No DigiKey or Mouser listing was found for it, so it is not offered as an option. The ROHM RB441Q-40 T-77 is reported as obsolete in search snippets (not verified on a page). Surface-mount 40 V / 100 mA Schottkys (SOD-523, SOD-323, UMD2) exist but are not drop-in and would need a board change. Check the MCC part's package and distributor availability before any substitution."
+    },
+    {
+      "specId": "s0103",
+      "type": "DIODE",
+      "desc": "MA185",
+      "partNos": ["VC398400"],
+      "plain": "Small-signal silicon switching diode, 200 V reverse, 200 mA average, DO-34-A1 glass axial (Panasonic MA2C185 / MA185).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BAV21-TR",
+          "series": "BAV21",
+          "specs": "200 V Vr (DC), 250 mA Io, trr 50 ns, DO-35 / DO-204AH axial glass, Active",
+          "why": "Same 200 V reverse rating and higher average current (250 mA vs 200 mA) than MA185. Axial glass with cathode band.",
+          "fitNotes": "Package is DO-35, larger than DO-34-A1. Check lead spacing and body clearance. trr 50 ns is not stated for MA185 in the research file, so confirm MA185 switching speed is acceptable for the circuit (MAIN D324-D335). Cathode band marks cathode.",
+          "links": [
+            {
+              "distributor": "DigiKey (Canada site)",
+              "url": "https://www.digikey.ca/en/products/detail/vishay-general-semiconductor-diodes-division/BAV21-TR/3104129",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.58",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "60,845 in stock (cut tape); page also shows manufacturer lead time 28 weeks, which conflicts with stock"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Panjit BAV21-AY-00001 (DO-35, 200 V, 200 mA, 50 ns) was checked on DigiKey Mexico but its page states the product is no longer carried by DigiKey, so it is not offered. The 1N4148 family fails the 200 V requirement (100 V max)."
+    },
+    {
+      "specId": "s0272",
+      "type": "DIODE.SHOT",
+      "desc": "AK04 WK",
+      "partNos": ["VU391800"],
+      "plain": "Schottky diode, 40 V, 1 A average, small axial body (2.4 x 2.9 mm, Sanken AK04). Sanken lists AK04 as obsolete. Used in VIDEO D204/D205.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "SMC Diode Solutions",
+          "mpn": "SB140",
+          "series": "SB140",
+          "specs": "40 V Vr (DC), 1 A Io, 550 mV max at 1 A, Schottky, DO-41 (DO-204AL) axial, Active",
+          "why": "Matches the AK04 ratings where stated (40 V, 1 A, 0.55 V max at 1 A) and is a Schottky in the same functional class.",
+          "fitNotes": "DO-41 body is much larger than the AK04 (2.4 x 2.9 mm). It is a through-hole axial with the same lead style, but check lead spacing and body clearance on VIDEO D204/D205 before fitting. Cathode band marks cathode.",
+          "links": [
+            {
+              "distributor": "DigiKey (Canada site)",
+              "url": "https://www.digikey.ca/en/products/detail/smc-diode-solutions/SB140/6022604",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.48",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "37,597 in stock (cut tape); page shows manufacturer lead time 8 weeks"
+            }
+          ],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "Vishay",
+          "mpn": "1N5819-E3/73",
+          "series": "1N5819",
+          "specs": "40 V DC Vr, 1 A average, Schottky, DO-204AL (DO-41) axial, Active",
+          "why": "Same 40 V / 1 A Schottky class. Widely available.",
+          "fitNotes": "Same DO-41 body size issue as SB140. Repetitive peak reverse voltage is not shown on the page (only DC Vr 40 V). Cathode band marks cathode.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N5819-E3-73/4764824",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.78000",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "15,376 in stock (cut tape); manufacturer lead time 15 weeks"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Both options are axial DO-41 parts, much larger than the 2.4 x 2.9 mm AK04. If the board cannot take DO-41, no verified smaller 40 V / 1 A axial Schottky was found; check the board before ordering. Currency on the DigiKey .com page is assumed USD from the displayed $ sign."
+    },
+    {
+      "specId": "s0274",
+      "type": "DIODE",
+      "desc": "1SS270A",
+      "partNos": ["VN008700"],
+      "plain": "Small-signal silicon switching diode, 60 V reverse, 150 mA average, glass axial (Hitachi 1SS270A, MHD glass; one source says DO-34 glass). Used in VIDEO D302-D305.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "onsemi",
+          "mpn": "1N4148TR",
+          "series": "1N4148",
+          "specs": "100 V Vr (DC), 200 mA Io, trr 4 ns, DO-35 / DO-204AH axial glass, Active",
+          "why": "Ratings equal or better than 1SS270A (100 V vs 60 V, 200 mA vs 150 mA). Standard glass axial with cathode band.",
+          "fitNotes": "Package is DO-35, which is a different body from the MHD glass original. Check lead spacing and clearance on the VIDEO board. Cathode band marks cathode.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/onsemi/1N4148TR/9356376",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.10000",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "707,581 in stock (cut tape); page also shows manufacturer lead time 56 weeks, which conflicts with stock"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Vishay 1N4148TR (research-file evaluation candidate) checked on DigiKey CA: 75 V / 300 mA / 8 ns, active. Its 75 V rating is above 60 V so it would pass the voltage rating here, but it is not the preferred choice; onsemi is listed for consistency with 1SS133."
+    },
+    {
+      "specId": "s0327",
+      "type": "DIODE",
+      "desc": "1SR139-400",
+      "partNos": ["VU264100"],
+      "plain": "General-purpose silicon rectifier, 400 V repetitive, 1 A average, axial leaded (ROHM 1SR139-400). Used in TONE CONTROL D801/D802.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Diodes Incorporated",
+          "mpn": "1N4004G-T",
+          "series": "1N4004",
+          "specs": "400 V Vr (DC), 1 A Io, DO-41 (DO-204AL) axial, Active. VRRM not shown on page.",
+          "why": "Same 400 V / 1 A class as 1SR139-400, same axial package class (1N4004-class general-purpose rectifier), and a standard drop-in duty for a tone-control rectifier position.",
+          "fitNotes": "DO-41 body is larger than the original's axial body; check the board. The original's 40 A surge rating is not verified here; confirm surge against the 1N4004 datasheet if turn-on surge matters. Cathode band marks cathode.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4004G-T/111820",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.30",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "70,232 in stock (cut tape); manufacturer lead time 12 weeks"
+            }
+          ],
+          "confidence": "high"
+        },
+        {
+          "rank": 2,
+          "maker": "Vishay",
+          "mpn": "1N4004-E3/54",
+          "series": "1N4004",
+          "specs": "400 V Vr (DC), 1 A Io, DO-41 (DO-204AL) axial, Active. VRRM not shown on page.",
+          "why": "Same 400 V / 1 A rating class as the original, from a major maker.",
+          "fitNotes": "Same DO-41 body note as rank 1. The page's linked datasheet appears to be a different 1N400x file, so verify against the Vishay 1N4004 datasheet.",
+          "links": [
+            {
+              "distributor": "DigiKey (Canada site)",
+              "url": "https://www.digikey.ca/en/products/detail/vishay-general-semiconductor-diodes-division/1N4004-E3-54/754810",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.83000",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "103,012 in stock (cut tape)"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Plain 1N4004-class is used, not a fast-recovery part, because the research file gives no trr for the original and a fast-recovery diode changes the rectifier's behaviour. Onsemi UF4004 (DigiKey 1048957) was seen but is out of stock on the CA page and was not used. Check the tone-control circuit's duty before substituting."
+    }
+  ]
+}

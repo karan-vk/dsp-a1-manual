@@ -1,0 +1,24 @@
+{
+  "v": 3,
+  "createdOnFiles": {"v": 1, "at": "2026-12-03T03:45:00Z"},
+  "title": "DSP-A1 Service Manual — UI Design",
+  "launch": {"view": "canvas"},
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {"x": 0, "y": 0, "w": 1440, "h": 1560, "title": "Bench — home", "expand": "fill"},
+    "Troubleshoot.dc.html": {"x": 1520, "y": 0, "w": 1440, "h": 1280, "title": "Troubleshooter — guided diagnosis", "expand": "fill", "is_interactive": true},
+    "Schematic.dc.html": {"x": 3040, "y": 0, "w": 1440, "h": 1100, "title": "Schematic explorer", "expand": "fill", "is_interactive": true},
+    "Diag.dc.html": {"x": 0, "y": 1680, "w": 1440, "h": 1100, "title": "DIAG mode simulator", "expand": "fill", "is_interactive": true},
+    "Parts.dc.html": {"x": 1520, "y": 1680, "w": 1440, "h": 1100, "title": "Parts catalog + source viewer", "expand": "fill"},
+    "Mobile.dc.html": {"x": 3040, "y": 1680, "w": 390, "h": 844, "title": "Phone — at the bench"},
+    "Refurbish.dc.html": {"x": 3510, "y": 1680, "w": 1440, "h": 1360, "title": "Refurbish — cost-effective plan", "expand": "fill"},
+    "Journey.dc.html": {"x": 0, "y": 3160, "w": 1440, "h": 1640, "title": "Repair journey — guided fix", "expand": "fill"},
+    "Workbench.dc.html": {"x": 1520, "y": 3160, "w": 1440, "h": 1420, "title": "Workbench — case file and measurements", "expand": "fill"},
+    "Trace.dc.html": {"x": 3040, "y": 3160, "w": 1440, "h": 1280, "title": "Tracer — signal, power, boards", "expand": "fill"}
+  },
+  "order": ["Main.dc.html", "Troubleshoot.dc.html", "Schematic.dc.html", "Diag.dc.html", "Parts.dc.html", "Mobile.dc.html", "Refurbish.dc.html", "Journey.dc.html", "Workbench.dc.html", "Trace.dc.html"],
+  "notes": {
+    "heading": {"x": 0, "y": -300, "text": "DSP-A1 Service Manual — interface concept", "kind": "title1", "maxW": 4950}
+  },
+  "designSystems": []
+}

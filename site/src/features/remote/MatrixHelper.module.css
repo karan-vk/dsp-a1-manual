@@ -1,0 +1,19 @@
+.wrap { display: grid; gap: var(--sp-3); }
+.p { margin: 0; color: var(--text-2); font-size: var(--fs-ui); line-height: var(--lh-body); }
+.small { color: var(--text-3); font-size: var(--fs-small); }
+.box { overflow-x: auto; max-width: 100%; border: var(--hairline) solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
+.grid { border-collapse: separate; border-spacing: 4px; min-width: 460px; width: 100%; }
+.grid th { font-weight: 400; color: var(--text-3); font-size: 12px; text-align: center; padding: 2px 0; }
+.grid th small { display: block; font: 400 10px var(--font-mono); color: var(--text-4); }
+.grid tbody th { text-align: left; padding-left: 6px; white-space: nowrap; }
+.grid td { padding: 0; text-align: center; }
+.cell { width: 100%; min-width: 44px; height: 44px; border: var(--hairline) solid var(--line-strong); border-radius: 8px; background: var(--surface-2); color: var(--text); font: 500 14px var(--font-mono); cursor: pointer; }
+.cell:hover { border-color: var(--text-3); }
+.cell.on { border: 2px solid var(--danger); background: var(--danger-surface); color: var(--danger-text, var(--danger)); font-weight: 700; text-decoration: line-through; }
+.empty { display: inline-grid; place-items: center; width: 100%; min-width: 44px; height: 44px; border: var(--hairline) dashed var(--muted-line); border-radius: 8px; color: var(--text-4); font: 400 13px var(--font-mono); }
+.is27 { border-color: var(--accent); color: var(--accent); }
+.foot { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-4); align-items: center; justify-content: space-between; }
+.clear { min-height: var(--hit); padding: 0 14px; border: var(--hairline) solid var(--line-strong); border-radius: 8px; background: transparent; color: var(--text); font: 500 13px var(--font-sans); cursor: pointer; }
+.result { display: grid; gap: var(--sp-2); }
+.result h4 { margin: 0; }
+.srOnly { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }

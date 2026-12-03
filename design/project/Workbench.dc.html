@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DSP-A1 — My workbench: case file and measurements</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0;background:#0D0F11}
+a{color:inherit;text-decoration:none}a:hover{color:#FFB224}
+button,input{font:inherit}button{cursor:pointer}
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #0D0F11; color: #ECEAE4; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 14px; line-height: 1.5">
+
+<nav aria-label="Sections" style="flex: 1 1 232px; max-width: 100%; box-sizing: border-box; padding: 24px 16px; border-right: 1px solid #262B31; display: flex; flex-direction: column; gap: 20px">
+<a href="Main.dc.html" style="display: flex; flex-direction: column; gap: 2px; padding: 0 8px"><span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em">DSP-A1</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #A9AFB6">Service manual · rebuilt</span></a>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Diagnose</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Bench</a>
+<a href="Troubleshoot.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Diagnosis wizard</a>
+<a href="Journey.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Repair guides</a>
+<a href="Diag.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">DIAG mode</a>
+<a href="Workbench.dc.html" style="padding: 8px; border-radius: 6px; background: #1A1E22; color: #FFB224; font-weight: 500">My workbench</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Understand</span>
+<a href="Trace.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Signal and power tracer</a>
+<a href="Schematic.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Schematics and boards</a>
+<a href="Parts.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Parts</a>
+<a href="Refurbish.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Refurbish</a>
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px; padding: 32px; box-sizing: border-box; max-width: 1220px">
+
+<header style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Case file · saved on this device</span>
+<h1 style="margin: 0; font-size: 30px; line-height: 1.15; font-weight: 600; letter-spacing: -0.02em">[CASE NAME]</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #C9CDD2">
+<span style="padding: 3px 10px; border: 1px solid #343A42; border-radius: 999px">Market U · U.S.A.</span>
+<span style="padding: 3px 10px; border: 1px solid #343A42; border-radius: 999px">Serial [SERIAL]</span>
+<span style="padding: 3px 10px; border: 1px solid #343A42; border-radius: 999px">Main CPU M:[VERSION]</span>
+<span style="padding: 3px 10px; border: 1px solid #343A42; border-radius: 999px">Sub CPU S:[VERSION]</span>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button style="min-height: 44px; padding: 0 16px; border: 1px solid #343A42; border-radius: 8px; background: transparent; color: #ECEAE4">Print report</button>
+<button style="min-height: 44px; padding: 0 16px; border: 1px solid #343A42; border-radius: 8px; background: transparent; color: #ECEAE4">Export</button>
+<button style="min-height: 44px; padding: 0 16px; border: 0; border-radius: 8px; background: #FFB224; color: #14171A; font-weight: 600">Log a measurement</button>
+</div>
+</header>
+
+<section aria-label="Symptoms" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<span style="color: #A9AFB6">What it does:</span>
+<span style="padding: 6px 12px; background: #1A1E22; border-radius: 6px">Display flickers</span>
+<span style="padding: 6px 12px; background: #1A1E22; border-radius: 6px">Forgets settings when unplugged</span>
+<span style="padding: 6px 12px; background: #1A1E22; border-radius: 6px">Main left and right silent</span>
+<button style="min-height: 44px; padding: 0 12px; border: 1px dashed #6B7580; border-radius: 6px; background: transparent; color: #C9CDD2">Add a symptom</button>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+<div style="flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap">
+<h2 style="margin: 0; font-size: 18px; font-weight: 600">Idling current — seven channels</h2>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A9AFB6">target 2.5–6 mV DC · 10 min warm-up, no signal <a href="Parts.dc.html" style="margin-left: 6px; padding: 2px 8px; border: 1px solid #A9AFB6; border-radius: 999px; color: #ECEAE4">manual p.8</a></span>
+</div>
+<div style="overflow-x: auto; border: 1px solid #262B31; border-radius: 10px; background: #14171A">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; font-family: 'IBM Plex Mono', monospace; font-size: 13px">
+<thead><tr style="text-align: left; color: #8A929B; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase">
+<th style="padding: 10px 14px; font-weight: 500">Channel</th><th style="padding: 10px 14px; font-weight: 500">Measure across</th><th style="padding: 10px 14px; font-weight: 500">Trimmer</th><th style="padding: 10px 14px; font-weight: 500">You measured</th><th style="padding: 10px 14px; font-weight: 500">Result</th></tr></thead>
+<tbody>
+<tr style="border-top: 1px solid #1E2227"><td style="padding: 10px 14px">MAIN L</td><td style="padding: 10px 14px; color: #5CCFE6">R333 or R394</td><td style="padding: 10px 14px">VR304 · MAIN</td><td style="padding: 10px 14px">4.1 mV</td><td style="padding: 10px 14px; color: #6FD39B">in range</td></tr>
+<tr style="border-top: 1px solid #1E2227"><td style="padding: 10px 14px">MAIN R</td><td style="padding: 10px 14px; color: #5CCFE6">R334 or R393</td><td style="padding: 10px 14px">VR303 · MAIN</td><td style="padding: 10px 14px">3.8 mV</td><td style="padding: 10px 14px; color: #6FD39B">in range</td></tr>
+<tr style="border-top: 1px solid #1E2227; background: #2A1F08"><td style="padding: 10px 14px">CENTER</td><td style="padding: 10px 14px; color: #5CCFE6">[CENTER TEST RESISTOR]</td><td style="padding: 10px 14px">VR305 · MAIN</td><td style="padding: 10px 14px; color: #FFB224; font-weight: 500">9.2 mV</td><td style="padding: 10px 14px; color: #FFB224">high — adjust</td></tr>
+<tr style="border-top: 1px solid #1E2227"><td style="padding: 10px 14px">REAR L</td><td style="padding: 10px 14px; color: #5CCFE6">[REAR L TEST RESISTOR]</td><td style="padding: 10px 14px">VR301 · MAIN</td><td style="padding: 10px 14px"><label style="display: flex; align-items: center; gap: 6px"><input aria-label="Rear L measured millivolts" placeholder="—" style="width: 64px; min-height: 36px; padding: 0 8px; background: #0D0F11; border: 1px solid #6B7580; border-radius: 6px; color: #ECEAE4"> mV</label></td><td style="padding: 10px 14px; color: #A9AFB6">not measured</td></tr>
+<tr style="border-top: 1px solid #1E2227"><td style="padding: 10px 14px">REAR R</td><td style="padding: 10px 14px; color: #5CCFE6">R517</td><td style="padding: 10px 14px">VR302 · MAIN</td><td style="padding: 10px 14px; color: #A9AFB6">—</td><td style="padding: 10px 14px; color: #A9AFB6">not measured</td></tr>
+<tr style="border-top: 1px solid #1E2227"><td style="padding: 10px 14px">FRONT L</td><td style="padding: 10px 14px; color: #5CCFE6">R339</td><td style="padding: 10px 14px">VR301 · VIDEO</td><td style="padding: 10px 14px; color: #A9AFB6">—</td><td style="padding: 10px 14px; color: #A9AFB6">not measured</td></tr>
+<tr style="border-top: 1px solid #1E2227"><td style="padding: 10px 14px">FRONT R</td><td style="padding: 10px 14px; color: #5CCFE6">R350</td><td style="padding: 10px 14px">VR302 · VIDEO</td><td style="padding: 10px 14px; color: #A9AFB6">—</td><td style="padding: 10px 14px; color: #A9AFB6">not measured</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap">
+<h2 style="margin: 0; font-size: 18px; font-weight: 600">Supply rails</h2>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A9AFB6">the supplies the amplifier checks before it stays on <a href="Parts.dc.html" style="margin-left: 6px; padding: 2px 8px; border: 1px solid #A9AFB6; border-radius: 999px; color: #ECEAE4">manual p.9</a></span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; font-family: 'IBM Plex Mono', monospace">
+<div style="padding: 12px; background: #14171A; border: 1px solid #262B31; border-radius: 8px; display: flex; flex-direction: column; gap: 4px"><span style="color: #8A929B; font-size: 11px">+15</span><span style="font-size: 18px">+14.9 V</span><span style="font-size: 12px; color: #6FD39B">in range</span></div>
+<div style="padding: 12px; background: #14171A; border: 1px solid #262B31; border-radius: 8px; display: flex; flex-direction: column; gap: 4px"><span style="color: #8A929B; font-size: 11px">−15</span><span style="font-size: 18px">−15.1 V</span><span style="font-size: 12px; color: #6FD39B">in range</span></div>
+<div style="padding: 12px; background: #14171A; border: 1px solid #262B31; border-radius: 8px; display: flex; flex-direction: column; gap: 4px"><span style="color: #8A929B; font-size: 11px">+5</span><span style="font-size: 18px; color: #A9AFB6">—</span><span style="font-size: 12px; color: #A9AFB6">not measured</span></div>
+<div style="padding: 12px; background: #14171A; border: 1px solid #262B31; border-radius: 8px; display: flex; flex-direction: column; gap: 4px"><span style="color: #8A929B; font-size: 11px">−5</span><span style="font-size: 18px; color: #A9AFB6">—</span><span style="font-size: 12px; color: #A9AFB6">not measured</span></div>
+<div style="padding: 12px; background: #14171A; border: 1px solid #262B31; border-radius: 8px; display: flex; flex-direction: column; gap: 4px"><span style="color: #8A929B; font-size: 11px">+5D1</span><span style="font-size: 18px; color: #A9AFB6">—</span><span style="font-size: 12px; color: #A9AFB6">not measured</span></div>
+<div style="padding: 12px; background: #14171A; border: 1px solid #262B31; border-radius: 8px; display: flex; flex-direction: column; gap: 4px"><span style="color: #8A929B; font-size: 11px">+5D2</span><span style="font-size: 18px; color: #A9AFB6">—</span><span style="font-size: 12px; color: #A9AFB6">not measured</span></div>
+<div style="padding: 12px; background: #14171A; border: 1px solid #262B31; border-radius: 8px; display: flex; flex-direction: column; gap: 4px"><span style="color: #8A929B; font-size: 11px">VP</span><span style="font-size: 18px; color: #A9AFB6">—</span><span style="font-size: 12px; color: #A9AFB6">expect [VP VOLTAGE]</span></div>
+<a href="Trace.dc.html" style="padding: 12px; border: 1px dashed #343A42; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-align: center; font-family: 'IBM Plex Sans', sans-serif; color: #C9CDD2">Open the power tree</a>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 18px; font-weight: 600">Log</h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; border: 1px solid #262B31; border-radius: 10px; background: #14171A">
+<li style="display: flex; gap: 14px; padding: 12px 14px"><span style="flex: none; width: 92px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #8A929B">[DATE · TIME]</span><span>Ran DIAG menu 6 display check. Flicker on the all-on pattern, second line blank.</span></li>
+<li style="display: flex; gap: 14px; padding: 12px 14px; border-top: 1px solid #1E2227"><span style="flex: none; width: 92px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #8A929B">[DATE · TIME]</span><span>Fed a signal into MAIN IN — both channels play. Power amplifiers cleared.</span></li>
+<li style="display: flex; gap: 14px; padding: 12px 14px; border-top: 1px solid #1E2227"><span style="flex: none; width: 92px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #8A929B">[DATE · TIME]</span><span>Measured center idling current: 9.2 mV.</span></li>
+</ol>
+</section>
+</div>
+
+<aside style="flex: 2 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<section style="display: flex; flex-direction: column; gap: 12px; padding: 18px; background: #10262B; border: 1px solid #5CCFE6; border-radius: 10px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #5CCFE6">What your readings say</span>
+<p style="margin: 0; font-size: 15px">Both main channels fail together but play from MAIN IN. So the fault is before the power amplifiers, in something the left and right channels share.</p>
+<p style="margin: 0; color: #C9CDD2">Next best check: the analog switch that carries and mutes main L/R on the FUNCTION board.</p>
+<a href="Trace.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 44px; background: #5CCFE6; color: #0D0F11; border-radius: 8px; font-weight: 600">Show me where to probe</a>
+<span style="align-self: flex-start; font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 2px 8px; border: 1px dashed #5CCFE6; border-radius: 999px; color: #5CCFE6">derived from your log + schematic</span>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 10px; padding: 18px; background: #14171A; border: 1px solid #262B31; border-radius: 10px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 600">Pinned</h2>
+<a href="Schematic.dc.html" style="display: flex; justify-content: space-between; gap: 10px; padding: 10px 12px; background: #1A1E22; border-radius: 6px"><span style="font-family: 'IBM Plex Mono', monospace; color: #5CCFE6">FUNCTION · IC5</span><span style="color: #C9CDD2">LC78213 analog switch</span></a>
+<a href="Schematic.dc.html" style="display: flex; justify-content: space-between; gap: 10px; padding: 10px 12px; background: #1A1E22; border-radius: 6px"><span style="font-family: 'IBM Plex Mono', monospace; color: #5CCFE6">FUNCTION · C21</span><span style="color: #C9CDD2">0.047 F back-up capacitor</span></a>
+<a href="Journey.dc.html" style="display: flex; justify-content: space-between; gap: 10px; padding: 10px 12px; background: #1A1E22; border-radius: 6px"><span>Guide: the display flickers</span><span style="font-family: 'IBM Plex Mono', monospace; color: #A9AFB6">step 2 of 6</span></a>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 10px; padding: 18px; background: #14171A; border: 1px solid #262B31; border-radius: 10px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 600">Shopping list</h2>
+<div style="display: flex; justify-content: space-between; gap: 10px"><span>Back-up capacitor 0.047 F 5.5 V</span><span style="font-family: 'IBM Plex Mono', monospace; color: #A9AFB6">1 × [PRICE]</span></div>
+<div style="display: flex; justify-content: space-between; gap: 10px"><span>LC78213 analog switch</span><span style="font-family: 'IBM Plex Mono', monospace; color: #A9AFB6">1 × [PRICE]</span></div>
+<a href="Parts.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 44px; border: 1px solid #343A42; border-radius: 8px">Open the full list</a>
+</section>
+</aside>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1420}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

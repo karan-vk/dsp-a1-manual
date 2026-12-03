@@ -1,0 +1,1450 @@
+[
+  {
+    "id": "astra-A-001",
+    "file": "data/manual/adjustments.json",
+    "jsonPath": "$.idlingCurrent.rows[2,3].testRefs; $.idlingCurrent.procedure[2].plain; $.idlingCurrent.beginner",
+    "title": "Two default bias test points identify unrelated components",
+    "severity": "critical",
+    "confidence": "high",
+    "dataSays": "The primary testRefs and printed testPoint text name R455 and R551. The correction is in sibling fields, while the beginner and numbered procedures tell readers to probe the table references.",
+    "pageShows": "The table itself misprints both references. The page 10 drawing, the emitter pairs on page 61, and the dual-resistor parts entries identify CENTER R445 and REAR L R511. R455 is a 4.7 kΩ protection-path resistor and R551 is a 2.2 Ω resistor on the speaker-output network.",
+    "pdfPage": 10,
+    "bbox": [
+      277,
+      868,
+      1825,
+      99
+    ],
+    "sources": [
+      {
+        "pdfPage": 10,
+        "bbox": [
+          277,
+          868,
+          1825,
+          99
+        ]
+      },
+      {
+        "pdfPage": 10,
+        "bbox": [
+          300,
+          1450,
+          1790,
+          1470
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          4910,
+          2390,
+          600,
+          560
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          4910,
+          3310,
+          600,
+          470
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          5025,
+          1770,
+          500,
+          370
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          7110,
+          3030,
+          680,
+          410
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Set the operational testRefs to R445 (CENTER, MAIN VR305) and R511 (REAR L, MAIN VR301). Preserve R455/R551 and the original testPoint wording in explicitly printed-only fields. Name the corrected references in both procedures and use one outer lead and the common center of each dual resistor.",
+    "jsonPointers": [
+      "/idlingCurrent/rows/2",
+      "/idlingCurrent/rows/3",
+      "/idlingCurrent/procedure/2/plain",
+      "/idlingCurrent/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-002",
+    "file": "data/manual/adjustments.json",
+    "jsonPath": "$.idlingCurrent.procedure[3:8]; $.idlingCurrent.beginner",
+    "title": "Bias instructions postpone fault checks until after adjustment",
+    "severity": "critical",
+    "confidence": "high",
+    "dataSays": "The linear procedure waits ten minutes before the first reading, adjusts any out-of-range channel, moves the clips after switching off, and only then gives the shutdown rule for zero or climbing bias.",
+    "pageShows": "Page 10 defines the warm no-signal acceptance point only. It does not direct ten minutes of unattended operation or adjustment into a fault. Page 2 instructs switching the unit off for disassembly and rechecking work before power is applied. The powered bias network and reservoir circuits are shown on pages 60–61.",
+    "pdfPage": 10,
+    "bbox": [
+      269,
+      536,
+      1840,
+      586
+    ],
+    "sources": [
+      {
+        "pdfPage": 10,
+        "bbox": [
+          269,
+          536,
+          1840,
+          586
+        ]
+      },
+      {
+        "pdfPage": 2,
+        "bbox": [
+          790,
+          1520,
+          1510,
+          870
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          4910,
+          2390,
+          600,
+          560
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Separate the warm acceptance condition from initial monitoring. For a qualified bench check, attach insulated clips with the unit unplugged and stored voltage verified discharged. Monitor bias from power-up. Stop and isolate on zero, rapid rise or a gross abnormality and check the setup or repair before trimming. Re-isolate and verify discharge before each clip move. Identify these precautions as added bench guidance.",
+    "jsonPointers": [
+      "/idlingCurrent/procedure",
+      "/idlingCurrent/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-003",
+    "file": "data/manual/parts-b.json",
+    "jsonPath": "$.rows[63,65].rating; $.rows[63,65].manualErratum",
+    "title": "U.S./Canada MAIN fuse voltage is stored as 125 amperes",
+    "severity": "critical",
+    "confidence": "high",
+    "dataSays": "F101/F102 have value 4A, rating 125A, and a note calling 125V probable.",
+    "pageShows": "Page 67 prints the typo. Page 61 market row 4 explicitly gives 4A125V and VU07910 for U,C.",
+    "pdfPage": 67,
+    "bbox": [
+      1255,
+      976,
+      976,
+      190
+    ],
+    "sources": [
+      {
+        "pdfPage": 67,
+        "bbox": [
+          1255,
+          976,
+          976,
+          190
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          6925,
+          390,
+          1335,
+          280
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Store current 4 A and voltage 125 V in the usable fields. Keep the 125A typo in printed data, cite page 61 as confirmation and retain the listed Yamaha part VU079100. Keep the VIDEO fuse records board-qualified.",
+    "jsonPointers": [
+      "/rows/63",
+      "/rows/65"
+    ]
+  },
+  {
+    "id": "astra-A-004",
+    "file": "data/manual/parts-b.json",
+    "jsonPath": "$.rows[62,64]",
+    "title": "Five markets lack the time-delay specification for the MAIN fuses",
+    "severity": "critical",
+    "confidence": "high",
+    "dataSays": "The only specification on the R,T,A,B,G records for F101 and F102 is 4 A 250 V, Yamaha VT943100.",
+    "pageShows": "The schematic gives T4.0AL250 and code KB00079 in the corresponding row. The T and L markings specify time-delay and low breaking capacity. The market columns agree on those markings, but the two sources give different part codes.",
+    "pdfPage": 67,
+    "bbox": [
+      1255,
+      976,
+      976,
+      190
+    ],
+    "sources": [
+      {
+        "pdfPage": 67,
+        "bbox": [
+          1255,
+          976,
+          976,
+          190
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          6925,
+          390,
+          1335,
+          280
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Add the market-table marking and fuse characteristics to both records. Preserve both part codes with their respective sources and flag replacement identity for Yamaha service-part confirmation. Do not present an arbitrary 4 A/250 V fuse as a verified replacement.",
+    "jsonPointers": [
+      "/rows/62",
+      "/rows/64"
+    ]
+  },
+  {
+    "id": "astra-A-005",
+    "file": "data/manual/semiconductors.json",
+    "jsonPath": "$.groups[0].cells[1] (ic-02), especially pins, pinout, plain and caution",
+    "title": "Negative regulators have mirrored physical leads in the front-view description",
+    "severity": "critical",
+    "confidence": "high",
+    "dataSays": "The main fields place OUTPUT on the left and COMMON on the right for NJM79M05FA/15FA with the marked face forward. A secondary caution questions this.",
+    "pageShows": "The service chart draws leads numbered 3,2,1 and gives 1 COMMON, 2 INPUT, 3 OUTPUT. The NJR NJM79M00FA TO-220F front view shows the physical order from left to right as 1 COMMON, 2 INPUT, 3 OUTPUT. Page 60 confirms the regulator functions and negative rails.",
+    "pdfPage": 53,
+    "bbox": [
+      2994,
+      492,
+      302,
+      315
+    ],
+    "sources": [
+      {
+        "pdfPage": 53,
+        "bbox": [
+          2994,
+          492,
+          302,
+          315
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          4770,
+          980,
+          1060,
+          1350
+        ]
+      }
+    ],
+    "externalSources": [
+      "https://media.digikey.com/pdf/Data%20Sheets/NJR%20PDFs/NJM79M00%20Series.pdf#page=1",
+      "https://pccomponents.com/datasheets/NJRC-79M05A.pdf#page=1"
+    ],
+    "fix": "Supply a separate physical front-view pin map with leads down, left to right 1 COMMON, 2 INPUT, 3 OUTPUT. Preserve the page 53 numbers, positions and drawing only as the printed artwork. Remove the unsupported explanation of how the discrepancy arose.",
+    "jsonPointers": [
+      "/groups/0/cells/1"
+    ]
+  },
+  {
+    "id": "astra-A-006",
+    "file": "data/manual/semiconductors.json",
+    "jsonPath": "$.groups[0].cells[2] (ic-03), especially pins, pinout and plain",
+    "title": "Positive regulator pin numbers 1 and 3 are interchanged",
+    "severity": "critical",
+    "confidence": "high",
+    "dataSays": "For NJM78M15FA the structured entries say pin 1 OUTPUT, pin 2 COMMON, pin 3 INPUT and place pin 1 at the right. The physical left-to-right function order happens to agree with the device.",
+    "pageShows": "Page 53 prints that numbering. Nisshinbo’s NJM78M00FA TO-220F front-view numbering is 1 INPUT, 2 GND, 3 OUTPUT. Page 60 identifies the input and output by function.",
+    "pdfPage": 53,
+    "bbox": [
+      3296,
+      492,
+      292,
+      315
+    ],
+    "sources": [
+      {
+        "pdfPage": 53,
+        "bbox": [
+          3296,
+          492,
+          292,
+          315
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          5010,
+          1038,
+          1000,
+          722
+        ]
+      }
+    ],
+    "externalSources": [
+      "https://www.nisshinbo-microdevices.co.jp/en/pdf/datasheet/NJM78M00_E.pdf#page=1"
+    ],
+    "fix": "Publish front view, leads down, left to right 1 INPUT, 2 COMMON/GND, 3 OUTPUT. Retain the printed numbering in a separate facsimile field. Mark the discrepancy wherever pin numbers are presented for testing or installation.",
+    "jsonPointers": [
+      "/groups/0/cells/2"
+    ]
+  },
+  {
+    "id": "astra-A-007",
+    "file": "data/manual/diag.json",
+    "jsonPath": "$.menus[1].beginner",
+    "title": "Menu 2 invites listening across tests that can output undecoded noise or elevated levels",
+    "severity": "critical",
+    "confidence": "high",
+    "dataSays": "The summary tells readers to listen to each submenu and identifies the chip in the failing path as faulty.",
+    "pageShows": "Page 16 warns that CDSP DIRECT passes AC-3/DTS undecoded as noise. E. VOL FULL gives effective boosts up to +21 dB on rear/front. The printed reference is a low-level test source with readings at PRE OUT. Several components and connections may participate in a failing route.",
+    "pdfPage": 16,
+    "bbox": [
+      1330,
+      530,
+      970,
+      255
+    ],
+    "sources": [
+      {
+        "pdfPage": 16,
+        "bbox": [
+          1330,
+          530,
+          970,
+          255
+        ]
+      },
+      {
+        "pdfPage": 16,
+        "bbox": [
+          260,
+          1650,
+          1960,
+          250
+        ]
+      },
+      {
+        "pdfPage": 16,
+        "bbox": [
+          360,
+          2610,
+          965,
+          288
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Place the warning in the summary before the first test. Specify an appropriate analog or PCM signal for CDSP DIRECT and qualified bench measurements at PRE OUT for high-gain tests with loudspeakers disconnected. A failed route identifies a section to investigate. Verify power, clock, signals and connections before condemning an IC.",
+    "jsonPointers": [
+      "/menus/1/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-008",
+    "file": "data/manual/overview.json",
+    "jsonPath": "$.toServicePersonnel[0].beginner",
+    "title": "Safety-part substitution is reduced to matching a rating and approval",
+    "severity": "critical",
+    "confidence": "high",
+    "dataSays": "The beginner text permits a substitute with an identical rating and safety approval.",
+    "pageShows": "Yamaha requires equal specifications for parts marked with the safety symbol on pages 3 and 62. A matching nominal rating and general approval alone do not establish equivalent fuse breaking capacity, time characteristic, insulation, or flameproof behavior as applicable.",
+    "pdfPage": 3,
+    "bbox": [
+      212,
+      409,
+      960,
+      166
+    ],
+    "sources": [
+      {
+        "pdfPage": 3,
+        "bbox": [
+          212,
+          409,
+          960,
+          166
+        ]
+      },
+      {
+        "pdfPage": 62,
+        "bbox": [
+          1040,
+          285,
+          1290,
+          160
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Require the specified Yamaha part or a replacement verified to meet all safety-critical specifications of the original. Keep board and market restrictions. Remove the shorter substitution criterion.",
+    "jsonPointers": [
+      "/toServicePersonnel/0/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-009",
+    "file": "data/manual/diag.json",
+    "jsonPath": "$.protection.displays[3].causeNote; $.protection.displays[3].technician",
+    "title": "The protected bridge rectifier is identified as the temperature sensor",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The J/U/C explanation calls MAIN (3) D101 the sensor.",
+    "pageShows": "Page 11 describes the monitored heat sink at the diode bridge on J/U/C. The U/C parts entry identifies D101 as a safety-marked RBV1306 bridge rectifier. Page 60 separately depicts TH601, a thermistor on VIDEO (9), wired toward FUNCTION. The scan alone does not establish its precise mounting on every market variant.",
+    "pdfPage": 11,
+    "bbox": [
+      1155,
+      2765,
+      1095,
+      212
+    ],
+    "sources": [
+      {
+        "pdfPage": 11,
+        "bbox": [
+          1155,
+          2765,
+          1095,
+          212
+        ]
+      },
+      {
+        "pdfPage": 67,
+        "bbox": [
+          147,
+          1577,
+          840,
+          41
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          7210,
+          4310,
+          640,
+          290
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Describe the monitored location for each market. Identify D101 as the bridge at the monitored location. Trace THM through the connector and sensor circuit for the specific chassis before making a diagnosis or replacing anything.",
+    "jsonPointers": [
+      "/protection/displays/3/causeNote",
+      "/protection/displays/3/technician"
+    ]
+  },
+  {
+    "id": "astra-A-010",
+    "file": "data/manual/diag.json",
+    "jsonPath": "$.protection.displays[0].beginner",
+    "title": "A stored overcurrent message is treated as proof of a present internal fault",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "After disconnecting speakers, recurrence of the message is said to prove a damaged internal channel. The same entry separately acknowledges history.",
+    "pageShows": "The I PROTECTION example is history-only. The page 11 box explicitly describes displaying an old event during service even when no abnormality exists. The evidence of a new trip is a fresh immediate shutdown, not seeing the same saved text.",
+    "pdfPage": 11,
+    "bbox": [
+      334,
+      1870,
+      1940,
+      250
+    ],
+    "sources": [
+      {
+        "pdfPage": 11,
+        "bbox": [
+          334,
+          1870,
+          1940,
+          250
+        ]
+      },
+      {
+        "pdfPage": 11,
+        "bbox": [
+          226,
+          2798,
+          920,
+          412
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Distinguish startup history from a fresh shutdown with the external load disconnected. Only the latter warrants investigating an active internal fault, including the sensing circuit. Preserve history before any reset.",
+    "jsonPointers": [
+      "/protection/displays/0/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-011",
+    "file": "data/manual/ics-a.json",
+    "jsonPath": "$.ics[0].pins[33].protection.plain",
+    "title": "A THM reading above 40% is presented as a sensor failure",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The prose says above 40% means the temperature sensor or wiring is faulty.",
+    "pageShows": "Menu 9 gives THM normal 6–40%, shutdown below 5%, and says only that a detection-system abnormality is possible above 40%. Responding to a single high reading by replacing a sensor is unwarranted.",
+    "pdfPage": 21,
+    "bbox": [
+      215,
+      2940,
+      1900,
+      92
+    ],
+    "sources": [
+      {
+        "pdfPage": 21,
+        "bbox": [
+          215,
+          2940,
+          1900,
+          92
+        ]
+      },
+      {
+        "pdfPage": 26,
+        "bbox": [
+          273,
+          828,
+          2022,
+          51
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Say that readings above 40% warrant checking the temperature detection circuit and measurement conditions. Keep the separate normal range, below-5% shutdown rule, and neutral wording at exactly 5%.",
+    "jsonPointers": [
+      "/ics/0/pins/33/protection/plain"
+    ]
+  },
+  {
+    "id": "astra-A-012",
+    "file": "data/manual/ics-b.json",
+    "jsonPath": "$.ics[0].pins[18].explain",
+    "title": "A DC reading on the PLL loop filter is treated as proof of lock",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The VIN explanation says a steady reading near 3.5 V means the PLL has settled.",
+    "pageShows": "Page 33 identifies pin 19 as the filtered PLL input connected to CPO. It provides no lock-detect criterion there. An average control voltage cannot demonstrate the clock is locked to the reference.",
+    "pdfPage": 33,
+    "bbox": [
+      222,
+      1501,
+      2022,
+      50
+    ],
+    "sources": [
+      {
+        "pdfPage": 33,
+        "bbox": [
+          222,
+          1501,
+          2022,
+          50
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Describe 3.5 V as a schematic operating-point observation. Verify the reference and generated clock frequencies or an independently documented lock indication before concluding that the PLL is locked.",
+    "jsonPointers": [
+      "/ics/0/pins/18/explain"
+    ]
+  },
+  {
+    "id": "astra-A-013",
+    "file": "data/manual/internal-view.json",
+    "jsonPath": "$.callouts[3].beginner",
+    "title": "Six external-decoder input jacks are called outputs",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The DSP (5) description calls MAIN, SUB WOOFER, CENTER and SURROUND outputs.",
+    "pageShows": "The page 8 key gives the board identity. The rear-panel drawing groups the six sockets under EXTERNAL DECODER INPUT. These are the receiver’s inputs for the external decoder’s outputs.",
+    "pdfPage": 8,
+    "bbox": [
+      1568,
+      773,
+      400,
+      54
+    ],
+    "sources": [
+      {
+        "pdfPage": 8,
+        "bbox": [
+          1568,
+          773,
+          400,
+          54
+        ]
+      },
+      {
+        "pdfPage": 3,
+        "bbox": [
+          455,
+          2705,
+          277,
+          292
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Change the description to six discrete analog inputs, main L/R, subwoofer, center and surround L/R. Distinguish this group from the PRE OUT sockets.",
+    "jsonPointers": [
+      "/callouts/3/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-014",
+    "file": "data/manual/internal-view.json",
+    "jsonPath": "$.callouts[9].technician",
+    "title": "Three four-pin regulators are described as three-terminal devices",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The VIDEO (3) description calls all six heat-sinked regulators three-terminal devices.",
+    "pageShows": "Page 60 numbers four actual pins on IC203, IC205 and IC206. The page 77 parts table identifies all three as PQ05RF1, and page 53 gives its fourth lead as VC.",
+    "pdfPage": 8,
+    "bbox": [
+      1568,
+      1095,
+      400,
+      54
+    ],
+    "sources": [
+      {
+        "pdfPage": 8,
+        "bbox": [
+          1568,
+          1095,
+          400,
+          54
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          4770,
+          980,
+          1060,
+          1350
+        ]
+      },
+      {
+        "pdfPage": 53,
+        "bbox": [
+          3588,
+          492,
+          294,
+          315
+        ]
+      },
+      {
+        "pdfPage": 77,
+        "bbox": [
+          147,
+          773,
+          868,
+          187
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Describe the six devices as three three-terminal NJM regulators and three four-pin PQ05RF1 regulators. Identify the latter by reference and include their VC control input when discussing a missing 5 V rail.",
+    "jsonPointers": [
+      "/callouts/9/technician"
+    ]
+  },
+  {
+    "id": "astra-A-015",
+    "file": "data/manual/internal-view.json",
+    "jsonPath": "$.callouts[0].beginner",
+    "title": "The entire VIDEO (6) board is described as being at mains voltage",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The text says everything on the mains-entry board carries full mains voltage.",
+    "pageShows": "VIDEO (6) also includes the isolated standby-transformer secondary, marked 11.3 VAC, its rectifier and the low-voltage relay control. The mains primary and switched power paths are on this same board.",
+    "pdfPage": 8,
+    "bbox": [
+      1568,
+      612,
+      400,
+      54
+    ],
+    "sources": [
+      {
+        "pdfPage": 8,
+        "bbox": [
+          1568,
+          612,
+          400,
+          54
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          5820,
+          2870,
+          1160,
+          1230
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Identify the mains primary and the low-voltage standby secondary as separate domains on the same hazardous assembly. Retain the instruction to disconnect mains before handling the board.",
+    "jsonPointers": [
+      "/callouts/0/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-016",
+    "file": "data/manual/rear-panels.json",
+    "jsonPath": "$.panels[2].features[3].what",
+    "title": "The B-model convenience outlet is identified as a British three-pin receptacle",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "Its description specifies a three-rectangular-pin British pattern.",
+    "pageShows": "The stylized panel outline does not establish a third electrical contact or compatibility with a British mains plug. Mechanical ref 13 lists VJ775000 for B as AC OUTLET 2P. The B-panel rated output is 100 W maximum.",
+    "pdfPage": 4,
+    "bbox": [
+      1951,
+      849,
+      235,
+      213
+    ],
+    "sources": [
+      {
+        "pdfPage": 4,
+        "bbox": [
+          1951,
+          849,
+          235,
+          213
+        ]
+      },
+      {
+        "pdfPage": 82,
+        "bbox": [
+          326,
+          1226,
+          1714,
+          43
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Describe the B-model switched two-pole convenience outlet, part VJ775000, 100 W maximum. Omit a connector-standard or earth-contact claim unless independently documented.",
+    "jsonPointers": [
+      "/panels/2/features/3/what"
+    ]
+  },
+  {
+    "id": "astra-A-017",
+    "file": "data/manual/rear-panels.json",
+    "jsonPath": "$.impedanceSelector.tables[0].rows[4].min and associated uncertainty text",
+    "title": "The left-position front-effect minimum is unresolved in the repair data",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The usable field offers 6 Ω or 8 Ω as the minimum.",
+    "pageShows": "The service-panel lettering is tiny. Yamaha’s DSP-A1 owner’s manual, printed page 20, explicitly gives 6 Ω minimum per front-effect speaker for the left position, and 8 Ω for the right position.",
+    "pdfPage": 3,
+    "bbox": [
+      1937,
+      2337,
+      168,
+      69
+    ],
+    "sources": [
+      {
+        "pdfPage": 3,
+        "bbox": [
+          1937,
+          2337,
+          168,
+          69
+        ]
+      }
+    ],
+    "externalSources": [
+      "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=22"
+    ],
+    "fix": "Set the left-position front-effect minimum to 6 Ω and keep 8 Ω for the right. Attribute the resolution to the owner’s manual and keep any scan uncertainty in the diplomatic transcription.",
+    "jsonPointers": [
+      "/impedanceSelector/tables/0/rows/4/min"
+    ]
+  },
+  {
+    "id": "astra-A-018",
+    "file": "data/manual/specs.json",
+    "jsonPath": "$.groups[11].beginner",
+    "title": "Headphone fault tracing starts at the wrong amplifier",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The text says headphones are fed from the power amplifier through dropping resistors.",
+    "pageShows": "Page 5 specifies 0.2 V into 8 Ω and 100 Ω output impedance. Page 59 shows a dedicated headphone amplifier, IC804 NJM4556AL, feeding HL and HR via the two 100 Ω resistors R860/R861.",
+    "pdfPage": 5,
+    "bbox": [
+      205,
+      1847,
+      965,
+      134
+    ],
+    "sources": [
+      {
+        "pdfPage": 5,
+        "bbox": [
+          205,
+          1847,
+          965,
+          134
+        ]
+      },
+      {
+        "pdfPage": 59,
+        "bbox": [
+          2900,
+          2420,
+          905,
+          990
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Identify IC804 and R860/R861 as the headphone output path. Retain the measured load and output impedance. Trace that stage and its feed for a phones-only fault.",
+    "jsonPointers": [
+      "/groups/11/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-019",
+    "file": "data/manual/specs.json",
+    "jsonPath": "$.groups[21].beginner",
+    "title": "The subwoofer filter is described as removing every frequency above 90 Hz",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The explanation says everything above 90 Hz is removed.",
+    "pageShows": "Page 5 gives a 90 Hz cutoff and a 24 dB/octave slope. Output above the cutoff is expected and progressively attenuated.",
+    "pdfPage": 5,
+    "bbox": [
+      1285,
+      724,
+      965,
+      88
+    ],
+    "sources": [
+      {
+        "pdfPage": 5,
+        "bbox": [
+          1285,
+          724,
+          965,
+          88
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Describe a low-pass filter with cutoff 90 Hz and a 24 dB/octave roll-off. Do not use the presence of any output above 90 Hz as a fault test.",
+    "jsonPointers": [
+      "/groups/21/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-020",
+    "file": "data/manual/specs.json",
+    "jsonPath": "$.groups[15].beginner",
+    "title": "Audible noise is used as a pass/fail SNR test",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The explanation declares that any audibly humming or hissing unit fails this specification.",
+    "pageShows": "Page 5 specifies IHF-A weighting, a shorted input and separate reference conditions and limits. Listening conditions, gain and transducer sensitivity are uncontrolled in the proposed test.",
+    "pdfPage": 5,
+    "bbox": [
+      205,
+      2346,
+      965,
+      135
+    ],
+    "sources": [
+      {
+        "pdfPage": 5,
+        "bbox": [
+          205,
+          2346,
+          965,
+          135
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Keep audible noise as a symptom. Assess compliance by measuring the specified weighted ratio at the stated reference levels and settings.",
+    "jsonPointers": [
+      "/groups/15/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-021",
+    "file": "data/manual/set-menu.json",
+    "jsonPath": "$.setMenu[4].beginner",
+    "title": "BOTH is described as duplicating the LFE channel to the main speakers",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The 1D explanation groups LFE and redirected bass together and says either can be sent to both outputs.",
+    "pageShows": "Page 7 lists SW, MAIN and BOTH without spelling out the routing. Yamaha’s owner’s manual specifies that SW and BOTH send LFE and redirected bass to the subwoofer. With LARGE mains, BOTH additionally duplicates low bass originating in the main channels to the subwoofer.",
+    "pdfPage": 7,
+    "bbox": [
+      216,
+      635,
+      1682,
+      42
+    ],
+    "sources": [
+      {
+        "pdfPage": 7,
+        "bbox": [
+          216,
+          635,
+          1682,
+          42
+        ]
+      }
+    ],
+    "externalSources": [
+      "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=29"
+    ],
+    "fix": "Explain the three settings separately. In BOTH distinguish the main-channel bass duplicated to mains/subwoofer from the LFE channel sent to the subwoofer.",
+    "jsonPointers": [
+      "/setMenu/4/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-022",
+    "file": "data/manual/set-menu.json",
+    "jsonPath": "$.setMenu[15:17]",
+    "title": "Yamaha confirms that the repeated Dolby heading denotes DTS SET",
+    "severity": "minor",
+    "confidence": "high",
+    "dataSays": "The printed group-4 label is retained and the DTS interpretation is described as probable.",
+    "pageShows": "Service page 7 repeats the group-3 Dolby label. Yamaha’s owner’s manual explicitly names group 4 DTS SET and identifies 4A as the DTS LFE adjustment, −10 to +10 dB, preset 0 dB.",
+    "pdfPage": 7,
+    "bbox": [
+      216,
+      1090,
+      1682,
+      84
+    ],
+    "sources": [
+      {
+        "pdfPage": 7,
+        "bbox": [
+          216,
+          1090,
+          1682,
+          84
+        ]
+      }
+    ],
+    "externalSources": [
+      "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=36"
+    ],
+    "fix": "Keep the wording printed in the service manual and give DTS SET and 4A LFE LEVEL as the confirmed operational labels. Remove the residual uncertainty about the decoder.",
+    "jsonPointers": [
+      "/setMenu/15",
+      "/setMenu/16"
+    ]
+  },
+  {
+    "id": "astra-A-023",
+    "file": "data/manual/overview.json",
+    "jsonPath": "$.leakageTest.beginner",
+    "title": "The leakage-current acceptance limit is described as harmless",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The beginner text declares up to 0.5 mA harmless.",
+    "pageShows": "Page 3 sets a maximum leakage-test result for the specified 120 V models and measuring network, with both plug polarities. It gives no general harmless contact-current threshold.",
+    "pdfPage": 3,
+    "bbox": [
+      208,
+      593,
+      2042,
+      460
+    ],
+    "sources": [
+      {
+        "pdfPage": 3,
+        "bbox": [
+          208,
+          593,
+          2042,
+          460
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Call 0.5 mA the maximum permissible measured value under Yamaha’s specified post-service test. Retain the 1.5 kΩ parallel 0.15 µF network, both polarities and the applicable-model qualifier.",
+    "jsonPointers": [
+      "/leakageTest/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-024",
+    "file": "data/manual/overview.json",
+    "jsonPath": "$.importantNotice[1].beginner",
+    "title": "A generic ±60–70 V figure is presented as the amplifier’s operating rails",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The model warning assigns roughly ±60–70 V to its supply rails.",
+    "pageShows": "The warning on page 2 gives no rail voltages. The power-stage schematics show examples near +47.7/−47.6 V on the main channels and +27.2/−27.3 V on front effects. These are schematic operating points, not universal maxima for all selector positions.",
+    "pdfPage": 2,
+    "bbox": [
+      822,
+      1747,
+      1440,
+      100
+    ],
+    "sources": [
+      {
+        "pdfPage": 2,
+        "bbox": [
+          822,
+          1747,
+          1440,
+          100
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          4910,
+          2390,
+          600,
+          560
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          2490,
+          1070,
+          1710,
+          985
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Retain the hazardous stored-energy warning. Either remove the numerical range or use the identified schematic readings with stage, reference and measurement-condition qualifiers.",
+    "jsonPointers": [
+      "/importantNotice/1/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-025",
+    "file": "data/manual/display.json",
+    "jsonPath": "$.beginner",
+    "title": "The VFD safety paragraph declares a voltage harmless and gives unsupported power-amp rails",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The display’s roughly −30 V rail is called not dangerous and the amplifier’s power rails are given as ±60–70 V.",
+    "pageShows": "Pages 23–24 describe tube geometry and connections. The display schematic gives VP near −31.4 V relative to circuit common and a separately biased filament. The main and front-effect schematics show different power-stage readings. The numeric readings do not establish a blanket contact-safety judgment.",
+    "pdfPage": 24,
+    "bbox": [
+      333,
+      425,
+      1974,
+      1094
+    ],
+    "sources": [
+      {
+        "pdfPage": 24,
+        "bbox": [
+          333,
+          425,
+          1974,
+          1094
+        ]
+      },
+      {
+        "pdfPage": 58,
+        "bbox": [
+          2930,
+          730,
+          840,
+          700
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          4910,
+          2390,
+          600,
+          560
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          2490,
+          1070,
+          1710,
+          985
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Refer to the identified node and reference. Remove the blanket safety judgment and unsupported chassis-wide rail figure. Keep the live-chassis and stored-charge warning and cite the actual stage-specific measurements if included.",
+    "jsonPointers": [
+      "/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-026",
+    "file": "data/manual/disassembly.json",
+    "jsonPath": "$.procedures[1,3,4,5].minimumPrerequisites",
+    "title": "Structured shortcuts override the manual’s numbered removal sequence",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "Procedure 2 omits 1, procedures 4 and 5 require only 1, and procedure 6 lists 1–3. Some notes admit the minimum is uncertain.",
+    "pageShows": "Page 8 explicitly specifies numbered order. Page 9 illustrates intermediate disassembly, including an already-removed front panel. These drawings do not establish the physical minimum for separate access operations.",
+    "pdfPage": 8,
+    "bbox": [
+      1205,
+      1812,
+      770,
+      55
+    ],
+    "sources": [
+      {
+        "pdfPage": 8,
+        "bbox": [
+          1205,
+          1812,
+          770,
+          55
+        ]
+      },
+      {
+        "pdfPage": 9,
+        "bbox": [
+          205,
+          418,
+          2075,
+          1625
+        ]
+      },
+      {
+        "pdfPage": 9,
+        "bbox": [
+          205,
+          2294,
+          2020,
+          760
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Keep the manual’s numbered order as the supported workflow. Set unverified physical minimum dependencies to unknown. Preserve observations about access as notes rather than treating them as executable prerequisites.",
+    "jsonPointers": [
+      "/procedures/1/minimumPrerequisites",
+      "/procedures/3/minimumPrerequisites",
+      "/procedures/4/minimumPrerequisites",
+      "/procedures/5/minimumPrerequisites"
+    ]
+  },
+  {
+    "id": "astra-A-027",
+    "file": "data/manual/parts-d.json",
+    "jsonPath": "$.carbonResistors.explain.beginner; $.carbonResistors.sizeFigure.plain",
+    "title": "Lead spacing is offered as a way to choose resistor wattage",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The reader is directed to choose a wattage column from the old part’s size or mounting-hole spacing.",
+    "pageShows": "Page 90 places both the HF45 ¼ W and HF85 ⅙ W families above the same 5 mm lead-pitch drawing. A 5 mm pitch does not resolve the wattage column.",
+    "pdfPage": 90,
+    "bbox": [
+      1562,
+      2705,
+      748,
+      398
+    ],
+    "sources": [
+      {
+        "pdfPage": 90,
+        "bbox": [
+          1562,
+          2705,
+          748,
+          398
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Require the original power rating, identifiable original part family, or circuit documentation before selecting a column. Describe 5 and 10 mm as formed lead pitches and flag a 5 mm resistor of unknown rating as unresolved.",
+    "jsonPointers": [
+      "/carbonResistors/explain/beginner",
+      "/carbonResistors/sizeFigure/plain"
+    ]
+  },
+  {
+    "id": "astra-A-028",
+    "file": "data/manual/diag.json",
+    "jsonPath": "$.protection.cpuInputs[3].schematicVoltage; $.protection.displays[3].technician",
+    "title": "Two linked records give different primary THM operating-point readings",
+    "severity": "minor",
+    "confidence": "medium",
+    "dataSays": "DIAG favors 1.5 V while the IC entry favors 1.3 V. Both already mark the tiny digit uncertain.",
+    "pageShows": "The page 57 label at FUNCTION IC1 pin 34 reads most like 1.3 V. Menu 9 explicitly defines a percentage range, making the fine digit unnecessary for pass/fail.",
+    "pdfPage": 57,
+    "bbox": [
+      1050,
+      3825,
+      125,
+      60
+    ],
+    "sources": [
+      {
+        "pdfPage": 57,
+        "bbox": [
+          1050,
+          3825,
+          125,
+          60
+        ]
+      },
+      {
+        "pdfPage": 21,
+        "bbox": [
+          215,
+          2160,
+          1090,
+          105
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Use the same qualified schematic annotation in both files, about 1.3 V, final digit faint, or omit the exact value from normal-limit fields. Preserve the documented 6–40% normal band and its 5 V reference.",
+    "jsonPointers": [
+      "/protection/cpuInputs/3/schematicVoltage",
+      "/protection/displays/3/technician"
+    ]
+  },
+  {
+    "id": "astra-A-029",
+    "file": "data/manual/overview.json",
+    "jsonPath": "$.leakageTest.steps[5].plain; $.leakageTest.beginner",
+    "title": "Leakage procedure tells the reader to reverse a polarized wall plug",
+    "severity": "critical",
+    "confidence": "high",
+    "dataSays": "The directions say to pull the plug, turn it around and reinsert it in the wall outlet. They assume either of two pins can be live.",
+    "pageShows": "The service manual requires both supply polarities during the bench leakage test. The owner’s manual specifically identifies a wide blade on the Canadian model and requires the matching wide slot. Page 82 lists the same factory cord assembly for U/C. Physically reversing a polarized plug in a standard polarized outlet is not a valid test procedure.",
+    "pdfPage": 3,
+    "bbox": [
+      208,
+      593,
+      2042,
+      460
+    ],
+    "sources": [
+      {
+        "pdfPage": 3,
+        "bbox": [
+          208,
+          593,
+          2042,
+          460
+        ]
+      },
+      {
+        "pdfPage": 82,
+        "bbox": [
+          326,
+          1874,
+          1733,
+          41
+        ]
+      }
+    ],
+    "externalSources": [
+      "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=6"
+    ],
+    "fix": "Retain both test polarities. Specify a qualified service bench and an approved leakage tester or test arrangement that provides polarity reversal as designed. Do not reverse, force or modify the polarized plug or defeat its protective features.",
+    "jsonPointers": [
+      "/leakageTest/steps/5/plain",
+      "/leakageTest/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-030",
+    "file": "data/manual/specs.json",
+    "jsonPath": "$.groups[1].items[0:4]; $.groups[1].beginner",
+    "title": "Yamaha documents two different loads for the same R/T maximum-power figures",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The maximum-power table gives only 8 Ω for the 150 W / 45 W figures at 1 kHz and 10% THD. It faithfully transcribes the service page.",
+    "pageShows": "Service page 5 prints 8 Ω for all four entries. The owner’s manual explicitly identifies the China and General models and prints 6 Ω for the same power and distortion figures, with both channels driven. Which figure Yamaha intended as the acceptance load is unresolved.",
+    "pdfPage": 5,
+    "bbox": [
+      205,
+      598,
+      965,
+      215
+    ],
+    "sources": [
+      {
+        "pdfPage": 5,
+        "bbox": [
+          205,
+          598,
+          965,
+          215
+        ]
+      }
+    ],
+    "externalSources": [
+      "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=78"
+    ],
+    "fix": "Keep the 8 Ω service transcription and add the 6 Ω owner-manual specification, clearly attributed, along with its drive condition. Do not use this disputed high-distortion figure as a bench acceptance load without the applicable service revision.",
+    "jsonPointers": [
+      "/groups/1/items",
+      "/groups/1/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-031",
+    "file": "data/manual/specs.json",
+    "jsonPath": "$.groups[9].items[0,2,3]; $.groups[9].beginner",
+    "title": "Recorder impedance and subwoofer reference levels differ across Yamaha manuals",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The output table gives REC OUT 150 mV/1 kΩ, split subwoofer 2.0 V and mono subwoofer 4.0 V, all without noting the alternative test references.",
+    "pageShows": "Service page 5 prints those values. The owner’s manual specifies 150 mV/1.5 kΩ for REC OUT and, with EFFECT OFF, 1.2 V split and 2 V mono, both at 1.2 kΩ. The service table omits an effect condition for these rows.",
+    "pdfPage": 5,
+    "bbox": [
+      205,
+      1561,
+      965,
+      211
+    ],
+    "sources": [
+      {
+        "pdfPage": 5,
+        "bbox": [
+          205,
+          1561,
+          965,
+          211
+        ]
+      }
+    ],
+    "externalSources": [
+      "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=78"
+    ],
+    "fix": "Preserve the service values. Add the owner’s figures with EFFECT OFF on the two subwoofer entries. Identify the REC OUT impedance conflict explicitly. Establish the signal and mode before applying either set as a bench limit.",
+    "jsonPointers": [
+      "/groups/9/items/0",
+      "/groups/9/items/2",
+      "/groups/9/items/3",
+      "/groups/9/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-032",
+    "file": "data/manual/rear-panels.json",
+    "jsonPath": "$.panels[0].features[12].beginner",
+    "title": "The phono-to-line sensitivity ratio is overstated",
+    "severity": "minor",
+    "confidence": "high",
+    "dataSays": "PHONO MM is described as a hundred times more sensitive than the other inputs.",
+    "pageShows": "The amplifier specification gives 2.5 mV for PHONO MM and 150 mV for ordinary line inputs, a 60:1 voltage ratio. MAIN IN is a separate 1.0 V input.",
+    "pdfPage": 3,
+    "bbox": [
+      507,
+      2287,
+      132,
+      68
+    ],
+    "sources": [
+      {
+        "pdfPage": 3,
+        "bbox": [
+          507,
+          2287,
+          132,
+          68
+        ]
+      },
+      {
+        "pdfPage": 5,
+        "bbox": [
+          205,
+          1268,
+          965,
+          171
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Use about 60 times as sensitive as an ordinary 150 mV line input, or quote both specified input sensitivities directly.",
+    "jsonPointers": [
+      "/panels/0/features/12/beginner"
+    ]
+  },
+  {
+    "id": "astra-A-033",
+    "file": "data/manual/overview.json",
+    "jsonPath": "$.importantNotice[3].beginner",
+    "title": "An installed part is treated as authoritative when it disagrees with the manual",
+    "severity": "major",
+    "confidence": "high",
+    "dataSays": "The beginner paraphrase tells a reader to trust what is actually fitted and note the difference.",
+    "pageShows": "Yamaha acknowledges production changes and directs service personnel to its distributor’s Service Division if a discrepancy appears. An installed part could also be a prior incorrect replacement, including at a marked position.",
+    "pdfPage": 2,
+    "bbox": [
+      822,
+      2027,
+      1440,
+      142
+    ],
+    "sources": [
+      {
+        "pdfPage": 2,
+        "bbox": [
+          822,
+          2027,
+          1440,
+          142
+        ]
+      },
+      {
+        "pdfPage": 3,
+        "bbox": [
+          212,
+          409,
+          960,
+          166
+        ]
+      }
+    ],
+    "externalSources": [],
+    "fix": "Record the installed part, model and revision, then resolve the discrepancy using the applicable Yamaha service information or distributor before selecting a replacement. Preserve the source instruction in the beginner guidance.",
+    "jsonPointers": [
+      "/importantNotice/3/beginner"
+    ]
+  }
+]

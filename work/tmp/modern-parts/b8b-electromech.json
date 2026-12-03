@@ -1,0 +1,595 @@
+[
+ {
+  "specId": "s0224",
+  "type": "FLTR.LC",
+  "desc": "SBP-4930",
+  "partNos": [
+   "VT623200"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:L7"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0226",
+  "type": "JACK.PIN",
+  "desc": "6P",
+  "partNos": [
+   "VM726000",
+   "VM750600",
+   "VV577800"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "DSP:PJ402",
+   "DSP:PJ404",
+   "VIDEO:PJ502",
+   "VIDEO:PJ503"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0232",
+  "type": "SW.SLIDE",
+  "desc": "SL14-22AM5F",
+  "partNos": [
+   "VZ075500"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "DSP:SW701"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0233",
+  "type": "SW.TACT",
+  "desc": "SKHVAA",
+  "partNos": [
+   "VG392900"
+  ],
+  "count": 9,
+  "safety": false,
+  "refs": [
+   "DSP:SW901",
+   "DSP:SW902",
+   "DSP:SW903",
+   "DSP:SW904",
+   "DSP:SW905",
+   "DSP:SW906",
+   "DSP:SW907",
+   "DSP:SW908",
+   "DSP:SW909"
+  ],
+  "refsTotal": 9
+ },
+ {
+  "specId": "s0235",
+  "type": "FL.DSPLY",
+  "desc": "32-BT-04G",
+  "partNos": [
+   "VZ524400"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:V901"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0239",
+  "type": "RSNR.CE",
+  "desc": "20MHz",
+  "partNos": [
+   "Vi951800"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:XL5"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0240",
+  "type": "RESONATOR",
+  "desc": "1MHz DOC-49S1",
+  "partNos": [
+   "VZ820400"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:XL301"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0241",
+  "type": "SCR.TERM",
+  "desc": "MEP1700",
+  "partNos": [
+   "VP750600"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:None"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0242",
+  "type": "SUPRT",
+  "desc": "",
+  "partNos": [
+   "VZ628400"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:None"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0243",
+  "type": "SHEET",
+  "desc": "",
+  "partNos": [
+   "VZ628500"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:None"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0244",
+  "type": "CN.BS.PIN",
+  "desc": "14P",
+  "partNos": [
+   "VF982200"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "VIDEO:CB2",
+   "VIDEO:CB402"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0245",
+  "type": "CLIP.FUSE",
+  "desc": "EYF64BC",
+  "partNos": [
+   "VS996100"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "VIDEO:CB104",
+   "VIDEO:CB106"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0246",
+  "type": "CN.BS.PIN",
+  "desc": "5P",
+  "partNos": [
+   "VB858400"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:CB203"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0247",
+  "type": "CN.BS.PIN",
+  "desc": "9P",
+  "partNos": [
+   "VL845300"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:CB301"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0275",
+  "type": "FUSE",
+  "desc": "T5.0A 250V",
+  "partNos": [
+   "KB000780"
+  ],
+  "count": 2,
+  "safety": true,
+  "refs": [
+   "VIDEO:F101",
+   "VIDEO:F102"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0276",
+  "type": "FUSE",
+  "desc": "TH2.5A 250V",
+  "partNos": [
+   "VT942900"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:F101"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0277",
+  "type": "FUSE",
+  "desc": "12A 250V",
+  "partNos": [
+   "VU238300"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:F102"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0288",
+  "type": "CN.DIN",
+  "desc": "1P",
+  "partNos": [
+   "VT034300",
+   "VU245200"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "VIDEO:JK1",
+   "TONE CONTROL:JK801"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0289",
+  "type": "CN.DIN",
+  "desc": "2P",
+  "partNos": [
+   "VP113600",
+   "VT973000"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "VIDEO:JK2",
+   "VIDEO:JK3",
+   "VIDEO:JK4",
+   "VIDEO:JK5"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0291",
+  "type": "JACK.PIN",
+  "desc": "1P",
+  "partNos": [
+   "VN134600"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:PJ405"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0298",
+  "type": "FET",
+  "desc": "2SK246 Y",
+  "partNos": [
+   "iE102620"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:Q103"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0305",
+  "type": "R.MTL.FLM",
+  "desc": "4.7Ω 1W",
+  "partNos": [
+   "VP939700"
+  ],
+  "count": 2,
+  "safety": true,
+  "refs": [
+   "VIDEO:R206",
+   "VIDEO:R207"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0306",
+  "type": "R.MTL.FLM",
+  "desc": "1Ω 1W",
+  "partNos": [
+   "VP939500"
+  ],
+  "count": 2,
+  "safety": true,
+  "refs": [
+   "VIDEO:R208",
+   "VIDEO:R209"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0311",
+  "type": "RELAY",
+  "desc": "DC DH12D1-O/M",
+  "partNos": [
+   "VK539200"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:RY101"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0312",
+  "type": "RELAY",
+  "desc": "VS-12MB-NR",
+  "partNos": [
+   "VV950000"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:RY101"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0313",
+  "type": "TRANS.PWR",
+  "desc": "",
+  "partNos": [
+   "XC115B00",
+   "XC116B00",
+   "XC117B00"
+  ],
+  "count": 3,
+  "safety": true,
+  "refs": [
+   "VIDEO:T101",
+   "VIDEO:T101",
+   "VIDEO:T101"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0314",
+  "type": "TRANS",
+  "desc": "",
+  "partNos": [
+   "XK354A00"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:T101"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0315",
+  "type": "CN.OUTLET",
+  "desc": "3P",
+  "partNos": [
+   "VU107000"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:TE101"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0316",
+  "type": "POSISTOR",
+  "desc": "PTH9M04 BE (90°C)",
+  "partNos": [
+   "VM842400"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:TH601"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0317",
+  "type": "VR.TRIM",
+  "desc": "B470Ω",
+  "partNos": [
+   "VJ692800"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "VIDEO:VR301",
+   "VIDEO:VR302"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0320",
+  "type": "CN.BS.PIN",
+  "desc": "4P",
+  "partNos": [
+   "VB858300",
+   "VD004700"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:CB302",
+   "TONE CONTROL:CB805"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0321",
+  "type": "CN.BS.PIN",
+  "desc": "18P",
+  "partNos": [
+   "VQ962100",
+   "VQ963900"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:CB802",
+   "TONE CONTROL:CB803"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0331",
+  "type": "JACK.PHONE",
+  "desc": "HLJ5307",
+  "partNos": [
+   "VT749200"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:JK802"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0332",
+  "type": "JACK.PIN",
+  "desc": "3P",
+  "partNos": [
+   "VU459400"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:PJ801"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0333",
+  "type": "SW.RT.ENC",
+  "desc": "EC16B12202",
+  "partNos": [
+   "VZ630900"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:SW301"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0334",
+  "type": "SW.PUSH",
+  "desc": "SPUN12",
+  "partNos": [
+   "VD357300"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:SW801"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0335",
+  "type": "SW.RT",
+  "desc": "SRRM17",
+  "partNos": [
+   "VT904100"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:SW803"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0336",
+  "type": "VR",
+  "desc": "16KΩ",
+  "partNos": [
+   "VU145100"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:VR801"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0337",
+  "type": "VR",
+  "desc": "20KΩ",
+  "partNos": [
+   "VU145200"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:VR802"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0338",
+  "type": "VR",
+  "desc": "MN30KΩ",
+  "partNos": [
+   "VU145000"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:VR803"
+  ],
+  "refsTotal": 1
+ }
+]

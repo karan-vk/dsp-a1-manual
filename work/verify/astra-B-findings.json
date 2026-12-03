@@ -1,0 +1,1121 @@
+[
+  {
+    "id": "astra-B-001",
+    "file": "data/manual/schematic-p58.json",
+    "path": "regions[id=dsp6-transformer-tap-switch]; connectors[W701,W702]; signalPaths and crossSheet for DSP(6)",
+    "dataSays": "Both switch commons join and double up one conductor for current.",
+    "pageShows": "SW701 has two isolated moving contacts. The upper common runs to W701, the lower to W702. The dashed line between them is mechanical. The board artwork shows two distinct white leads to MAIN(3). Joining the two wires would short opposite ends of the selected secondary.",
+    "evidence": [
+      {
+        "pdfPage": 58,
+        "bbox": [
+          5380,
+          2570,
+          1050,
+          630
+        ]
+      },
+      {
+        "pdfPage": 42,
+        "bbox": [
+          3280,
+          2320,
+          890,
+          850
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          6310,
+          1020,
+          660,
+          490
+        ]
+      }
+    ],
+    "severity": "critical",
+    "confidence": "high",
+    "fix": "Draw two isolated changeover poles. In the position shown each white wire goes to a different red lead at CB701. In the other position each goes to a different BE lead at CB702. Identify SW701 as the Canadian MAIN 4 Ω/8 Ω impedance selector. Mark SW701 as a safety part. Its full parts-list number is VZ075500 (p74)."
+  },
+  {
+    "id": "astra-B-002",
+    "file": "data/manual/schematic-p60.json",
+    "path": "regions[id=front-effect-amp-l,front-effect-amp-r].technician",
+    "dataSays": "R337/R348 are 10 kΩ and the FRONT current detector monitors the upper 0.22 Ω.",
+    "pageShows": "Both base–emitter resistors read 18K. The two 5.6K sense resistors take signals from opposite outer ends of the dual emitter resistor. The centre terminal is the loudspeaker output. The reported value would change protection sensitivity.",
+    "evidence": [
+      {
+        "pdfPage": 60,
+        "bbox": [
+          3710,
+          1370,
+          260,
+          510
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          3720,
+          2140,
+          270,
+          430
+        ]
+      }
+    ],
+    "severity": "critical",
+    "confidence": "high",
+    "fix": "Use 18 kΩ for R337 and R348. Describe the differential sense across the outer ends of R339/R350 via R336/R340 or R347/R351. Keep the bias measurement centre-to-one-end."
+  },
+  {
+    "id": "astra-B-003",
+    "file": "data/manual/schematic-p61.json",
+    "path": "connectors[ref=CB305].pins; protection.PRI.path; protection.PRD.path; regions/function-connector-cb305; signalPaths",
+    "dataSays": "Imports the FUNCTION numbers onto MAIN. Tells the reader to probe PRI at CB305-16 and PRD at CB305-20.",
+    "pageShows": "The MAIN end has +5M at the double-circle end. Cable #1 on p57 numbers that end 1 on MAIN and 21 on FUNCTION. From +5M the sequence is PRD, P/N, SRY, /FMT, PRI. CB305-16/20 would select audio rather than either alarm.",
+    "evidence": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          445,
+          1630,
+          970,
+          1060
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          7430,
+          2160,
+          640,
+          655
+        ]
+      },
+      {
+        "pdfPage": 48,
+        "bbox": [
+          1560,
+          615,
+          468,
+          340
+        ]
+      }
+    ],
+    "severity": "critical",
+    "confidence": "high",
+    "fix": "Reverse the 21 MAIN pin numbers, retain the signal names. MAIN CB305 PRI 6 → FUNCTION CB1 16 → CPU 65. MAIN CB305 PRD 2 → CB1 20 → CPU 31. SRY is MAIN 4 → FUNCTION 18. Update every diagnostic reference."
+  },
+  {
+    "id": "astra-B-004",
+    "file": "data/manual/schematic-p57.json",
+    "path": "connectors[ref=CB3,CB5,CB6].pins; protectionInputs[PRV].sources and cross-references",
+    "dataSays": "The pin key doubles as a top/left-first index. CB3 pin 1 is +5V and 10 is +10. CB6 pin 1 is CLK and 12 is −5V. CB5 assigns contact 1 to CET. Its note calls the numbers drawing order, but its lookup key is pin.",
+    "pageShows": "The adjacent cable numerals on the FUNCTION-facing ends of #3 and #6 put 1 at +10 and −5V respectively. For #3, PRV2 is physical contact 4, or seventh from top. For #6, using the drawing index as a physical pin could put a supply on a logic line. On #5, both the local cable numeral 1 and the marked contact lie at E on the right. CET is at the opposite end, contact 19.",
+    "evidence": [
+      {
+        "pdfPage": 57,
+        "bbox": [
+          100,
+          2650,
+          445,
+          365
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          2220,
+          4740,
+          610,
+          605
+        ]
+      },
+      {
+        "pdfPage": 59,
+        "bbox": [
+          4560,
+          2530,
+          790,
+          1120
+        ]
+      },
+      {
+        "pdfPage": 56,
+        "bbox": [
+          6840,
+          590,
+          740,
+          770
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          535,
+          450,
+          640,
+          485
+        ]
+      }
+    ],
+    "severity": "critical",
+    "confidence": "high",
+    "fix": "Separate drawingPosition and connectorPin. On FUNCTION CB3 use +10=1, PRV2=4 and +5V=10. On CB5 use E=1, +15=15, −15=16, CET=19. On CB6 report local −5V=1, CLK=12 and flag that the two ends’ printed cable drawings for #6 disagree about the far end. Match by signal and board artwork before giving a cross-cable probe number."
+  },
+  {
+    "id": "astra-B-005",
+    "file": "data/manual/block-diagram.json",
+    "path": "supplyLinks[0:14]; nodes[id=main-transformer].safety; doubts about ±B1/±B2",
+    "dataSays": "Graph gives both B-rail pairs to all seven amps and describes the secondaries as supplying roughly ±60–70 V.",
+    "pageShows": "The five MAIN outputs have +47.7/−47.6 V collectors. The two front effects on VIDEO(5) have +27.2/−27.3 V collectors. Their detector collectors are on a different sense circuit. Both pairs feeding each amp would be a dangerous service assumption.",
+    "evidence": [
+      {
+        "pdfPage": 41,
+        "bbox": [
+          3256,
+          1400,
+          460,
+          300
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          2440,
+          1080,
+          1770,
+          1780
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          4500,
+          655,
+          1380,
+          970
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          4460,
+          4120,
+          1300,
+          680
+        ]
+      }
+    ],
+    "severity": "critical",
+    "confidence": "high",
+    "fix": "Keep B1 → MAIN L/R, CENTER, REAR L/R and B2 → FRONT L/R only. Use the four printed values for the stated condition, remove ±60–70 V, cite both schematics and qualify model/tap variations."
+  },
+  {
+    "id": "astra-B-006",
+    "file": "data/manual/schematic-p60.json",
+    "path": "transistors[VIDEO Q104,Q301–Q309,Q310A/C,Q312,Q313,Q314A/C,Q316]",
+    "dataSays": "Individual transistor records omit the safety designation attached to these replacement parts.",
+    "pageShows": "The safety triangles are present on the FRONT amplifier and VIDEO(8) drawings and in the VIDEO parts list. Several identically numbered MAIN parts have different requirements.",
+    "evidence": [
+      {
+        "pdfPage": 60,
+        "bbox": [
+          2440,
+          1080,
+          1770,
+          1780
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          7130,
+          3620,
+          840,
+          1030
+        ]
+      },
+      {
+        "pdfPage": 77,
+        "bbox": [
+          105,
+          2710,
+          980,
+          430
+        ]
+      },
+      {
+        "pdfPage": 77,
+        "bbox": [
+          1240,
+          492,
+          940,
+          465
+        ]
+      }
+    ],
+    "severity": "critical",
+    "confidence": "high",
+    "fix": "Add safety=true and the board-specific specified part number/rank to the 17 listed records, citing the VIDEO parts rows. Preserve the exact alternatives where Yamaha lists them."
+  },
+  {
+    "id": "astra-B-007",
+    "file": "data/manual/schematic-p61.json",
+    "path": "regions[id=prd-dc-detect-clamp].failureModes[].check",
+    "dataSays": "Lift each DC sensing resistor in turn if an output has DC.",
+    "pageShows": "These are the seven sampling paths upstream of the speaker relays. Lifting the suspect channel’s resistor hides that output’s DC fault from PRD. The drawing and DIAG text give no such live isolation procedure.",
+    "evidence": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          5850,
+          650,
+          680,
+          2120
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          5830,
+          3290,
+          730,
+          1780
+        ]
+      },
+      {
+        "pdfPage": 11,
+        "bbox": [
+          120,
+          1280,
+          2140,
+          1720
+        ]
+      }
+    ],
+    "severity": "critical",
+    "confidence": "high",
+    "fix": "Remove the lift-and-run diagnostic. Compare the output sides of the intact sense resistors and the common PRD node. If a component must be lifted to measure it, specify unpowered, discharged testing and restoration before energizing."
+  },
+  {
+    "id": "astra-B-008",
+    "file": "data/manual/schematic-p61.json",
+    "path": "regions[id=vp-regulator or *-power-amp].keyComponents/technician; resistor legend",
+    "dataSays": "Calls R111 and amplifier negative feed resistors such as R384 fusible parts.",
+    "pageShows": "The half-filled square denotes fire-proof carbon film. R111 is safety-marked HV455100, 100 Ω ¼ W. R383/R384 are HV454470, 47 Ω ¼ W. R382 on the preceding parts-list row is separately identified R.FUS.",
+    "evidence": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          640,
+          4610,
+          600,
+          330
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          4500,
+          655,
+          1380,
+          970
+        ]
+      },
+      {
+        "pdfPage": 68,
+        "bbox": [
+          1255,
+          1410,
+          1020,
+          185
+        ]
+      },
+      {
+        "pdfPage": 68,
+        "bbox": [
+          1250,
+          2720,
+          1030,
+          165
+        ]
+      }
+    ],
+    "severity": "critical",
+    "confidence": "high",
+    "fix": "Classify R111, R383, R384, R440 and R481 by their individual R.CAR.FP rows; retain their safety flags/part numbers. Remove assertions of specified fuse action and preserve actual R.FUS entries."
+  },
+  {
+    "id": "astra-B-009",
+    "file": "data/manual/block-diagram.json",
+    "path": "edges[e035,e036,e038,e039,e041,e042]; paths[dolby-digital-coax-to-center,dolby-digital-optical-to-rear,ac3-rf-laserdisc-to-center,dts-to-rear,pro-logic-analog] and associated branches",
+    "dataSays": "Associates IC30 output 7 / SI1 with surrounds and output 9 / SI2 with centre/LFE.",
+    "pageShows": "The DSP-1 input table explicitly assigns SI1=C/LFE and SI2=SL/SR for AC-3 and DTS. In Prologic SI1=C/S and SI2=Lt/Rt. The top (SI0) L/R branch is correct.",
+    "evidence": [
+      {
+        "pdfPage": 40,
+        "bbox": [
+          1960,
+          485,
+          690,
+          500
+        ]
+      },
+      {
+        "pdfPage": 56,
+        "bbox": [
+          2460,
+          3330,
+          455,
+          315
+        ]
+      },
+      {
+        "pdfPage": 55,
+        "bbox": [
+          3580,
+          330,
+          1170,
+          1160
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Keep physical pin numbers, swap the channel annotations and use sw-ic30-b for centre and sw-ic30-c for surround in AC-3/DTS paths. In Pro Logic use SI1 for C/S. Update node labels, descriptions, branches and mapping doubts."
+  },
+  {
+    "id": "astra-B-010",
+    "file": "data/manual/block-diagram.json",
+    "path": "controlLinks[to=front-level,rear-level]; notes on CEL2",
+    "dataSays": "Maps IC8/IC9 level enables to CEL1. Treats the IC3 connection to CEL2 as an assumption.",
+    "pageShows": "FUNCTION labels IC6/7 CEL1 and IC8/9 CEL2 at their pin 14. IC3/4/5 are labelled CEL2 at pin 13. On DSP(3), R926 leads from CEL2 to lower driver IC901’s CELB.",
+    "evidence": [
+      {
+        "pdfPage": 57,
+        "bbox": [
+          4370,
+          3120,
+          740,
+          420
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          4430,
+          3870,
+          700,
+          408
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          5180,
+          4120,
+          1020,
+          450
+        ]
+      },
+      {
+        "pdfPage": 58,
+        "bbox": [
+          4140,
+          2640,
+          1030,
+          600
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Change FRONT/REAR LEVEL enable to CPU pin 72 CEL2, retain SCK/SDT. Cite the FUNCTION sheet for IC3–5 and the display sheet for the shared enable."
+  },
+  {
+    "id": "astra-B-011",
+    "file": "data/manual/schematic-p61.json",
+    "path": "regions[id=fan-control].technician/voltages and failureModes",
+    "dataSays": "Reports 27.0 V at both emitter and collector of Q101 and suggests the print could show full fan drive.",
+    "pageShows": "The printed collector/FAN+ is 0 V, base and emitter 27.0 V. Q102 base and emitter are 0, collector is 26.9 V. The fan switch is off under the printed condition. CB108 FAN− is the return.",
+    "evidence": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          655,
+          3960,
+          820,
+          680
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Assign 0 V to Q101 collector and FAN+; retain 27.0 V at emitter and base. Describe the printed off state. Remove any inference of full drive at those readings."
+  },
+  {
+    "id": "astra-B-012",
+    "file": "data/manual/schematic-p61.json",
+    "path": "regions[id=supply-b2].technician; protection.PRV.path",
+    "dataSays": "Calls the B2 transformer winding untapped; describes the R102/R103 node as its midpoint.",
+    "pageShows": "CB104 carries just the two VI taps. P60 shows both VI taps on the same winding as BL and the outer B1 taps. BL enters on CB101 and establishes the supply common for both capacitor pairs. The resistor junction is a sensing node.",
+    "evidence": [
+      {
+        "pdfPage": 60,
+        "bbox": [
+          6310,
+          1020,
+          660,
+          490
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          420,
+          3000,
+          1200,
+          2130
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          585,
+          3580,
+          900,
+          410
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Describe a tapped common winding with two VI connections on CB104. Distinguish BL, the actual centre tap, from the R102/R103 electrical averaging node to PRV1."
+  },
+  {
+    "id": "astra-B-013",
+    "file": "data/manual/schematic-p60.json",
+    "path": "rails[name=+5M].destinations[ref=CB4]",
+    "dataSays": "Lists pin 4 of FUNCTION CB4 as a +5M destination.",
+    "pageShows": "The FUNCTION side of the #4 cable numbers CEL1 as 1, making contact 4 SDT and contact 10 +5M. DSP(3) CB901 has the opposite numbering and +5M on 4. The marked circle on the FUNCTION connector symbol is at FAN, so use the numbered cable-end drawing when explaining this mapping.",
+    "evidence": [
+      {
+        "pdfPage": 57,
+        "bbox": [
+          100,
+          3100,
+          450,
+          420
+        ]
+      },
+      {
+        "pdfPage": 58,
+        "bbox": [
+          4590,
+          2550,
+          840,
+          670
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "State that the #4 cable-end drawings give FUNCTION CB4-10 → DSP(3) CB901-4 for +5M. Distinguish the marked connector-symbol end from the numbered cable end and include the +5M signal label at each end."
+  },
+  {
+    "id": "astra-B-014",
+    "file": "data/manual/schematic-p60.json",
+    "path": "regions[id=front-effect-amp-l or front-effect-amp-r].technician",
+    "dataSays": "Reads the left PNP input pair’s tail feed as R305+R306 in series; identifies R319/R330 as part of the bias spreader base network.",
+    "pageShows": "R305 feeds the R306/R317 junction. R317 returns to the output-derived node. R319/R330 (680 Ω) run from the negative supply to the lower end of the spreader/driver node. The VR wiper/track and R316/R327 connect to the bias transistor base.",
+    "evidence": [
+      {
+        "pdfPage": 60,
+        "bbox": [
+          2440,
+          1080,
+          1770,
+          1780
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Describe the bootstrapped input feed and separate 680 Ω shunt/load, not a 680 Ω part of the VBE multiplier divider. Apply to both channels."
+  },
+  {
+    "id": "astra-B-015",
+    "file": "data/manual/schematic-p55.json",
+    "path": "regions[id=dsp2-dts-decoder-ic301,dsp2-ic304-inverters,dsp2-connector-cb301]; signalPaths[id=dts-boot,dts-host-control]",
+    "dataSays": "Says the main microprocessor sends the DTS serial clock, resets the decoder and talks to IC301.",
+    "pageShows": "The cable goes to DSP(1) CB7. TXD0/RXD0/SCK0, /DRST, /HREQ and /RSEL are on DSP(1) IC1 HD6473257P, the sub CPU. FUNCTION IC1 is a different CPU.",
+    "evidence": [
+      {
+        "pdfPage": 55,
+        "bbox": [
+          3580,
+          330,
+          1170,
+          1160
+        ]
+      },
+      {
+        "pdfPage": 56,
+        "bbox": [
+          430,
+          2900,
+          700,
+          890
+        ]
+      },
+      {
+        "pdfPage": 56,
+        "bbox": [
+          2950,
+          1970,
+          1320,
+          710
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Use “DSP(1) sub CPU IC1” for the direct host in text and traces. The FUNCTION CPU communicates with the sub CPU separately."
+  },
+  {
+    "id": "astra-B-016",
+    "file": "data/manual/schematic-p59.json",
+    "path": "regions[id=tc1-power-and-function-connectors].beginner",
+    "dataSays": "Describes R838 and R839 as acting like small fuses.",
+    "pageShows": "The drawing identifies ordinary fire-proof carbon film series drops, with separate part classification from fusible resistors. The parts list specifies HV453330 3.3 Ω ¼ W on both rails.",
+    "evidence": [
+      {
+        "pdfPage": 59,
+        "bbox": [
+          360,
+          1030,
+          1650,
+          1520
+        ]
+      },
+      {
+        "pdfPage": 78,
+        "bbox": [
+          1500,
+          2110,
+          1050,
+          220
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Describe them as flameproof series resistors which can open under fault. Preserve the specified part and omit claimed calibrated fuse action."
+  },
+  {
+    "id": "astra-B-017",
+    "file": "data/manual/schematic-p57.json",
+    "path": "regions[id=level-control-center-swm,level-control-front,level-control-rear,level-control-subwoofer-lr].voltages[].at",
+    "dataSays": "The voltage markers for IC6–IC9 put VCC, VDD and VEE on unrelated pins or nearby wires.",
+    "pageShows": "For example, IC8 VCC [4680,3350] highlights the lower left at pin 2. Actual VCC is pin 15 above the opposite bank. IC9 is similarly misplaced. The printed supplies are VCC 5.1, VDD 14.1, VEE −14.0 V.",
+    "evidence": [
+      {
+        "pdfPage": 57,
+        "bbox": [
+          4390,
+          2170,
+          670,
+          385
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          4370,
+          3120,
+          740,
+          420
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          4430,
+          3870,
+          700,
+          408
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          6265,
+          2780,
+          680,
+          395
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Re-anchor each of the 12 markers to the number adjoining the proper pin on its own split-symbol drawing. Keep pin numbers 15, 10 and 8; overlay all 12 before publishing probe guidance."
+  },
+  {
+    "id": "astra-B-018",
+    "file": "data/manual/schematic-p56.json",
+    "path": "connectors[ref=CB8].mate.note and #6 crossSheet",
+    "dataSays": "States that CB6 pin 10 confirms the unlabeled CB8 pin 4 under the rule 13−n.",
+    "pageShows": "In its own drawing-order convention, 13−4 is 9. The schematic shows the two +5D1 contacts joined on both ends. The #6 end numerals on p56/p57 are internally inconsistent if taken as a universal reversal.",
+    "evidence": [
+      {
+        "pdfPage": 56,
+        "bbox": [
+          6840,
+          590,
+          740,
+          770
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          2220,
+          4740,
+          610,
+          605
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Reference the two joined +5D1 contacts by name and drawing position. Cite CB6 drawing positions 9 and 10; omit claims of a physically verified universal pin permutation until resolved on hardware/artwork."
+  },
+  {
+    "id": "astra-B-019",
+    "file": "data/manual/block-diagram.json",
+    "path": "nodes[id=line-filter-1,line-filter-2]; edges[id=e294,e297]; paths[id=power-on].beginner",
+    "dataSays": "Calls the two boxed, two-slot symbols across the incoming and switched mains line-filter capacitors; says only T101 is live in standby.",
+    "pageShows": "These represent the rear AC receptacles. The separate TE101 drawing shows one outlet on unswitched AC2, two on switched AC4 and shared AC1 for J/U/C/R/T. The actual safety capacitor C104, 0.01 µF/275 V, spans the RY101 contacts. It is a different connection. The unswitched outlet remains live with the unit plugged in.",
+    "evidence": [
+      {
+        "pdfPage": 41,
+        "bbox": [
+          3190,
+          1060,
+          1310,
+          1000
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          5830,
+          2860,
+          1210,
+          1260
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          5975,
+          4190,
+          855,
+          515
+        ]
+      }
+    ],
+    "severity": "critical",
+    "confidence": "high",
+    "fix": "Relabel the two blocks switched/unswitched AC outlets, qualify them by market, and amend the power-on text. Give C104 its actual function and terminals only when citing the detailed sheet."
+  },
+  {
+    "id": "astra-B-020",
+    "file": "data/manual/block-diagram.json",
+    "path": "nodes[id=rect-low]; ioTerminals[id=rail-10,rail-5d-pos,rail-5d-neg]; paths[id=power-on].technician",
+    "dataSays": "Describes +10 as one of the exact regulated outputs and a separate negative digital 5 V supply as a service rail.",
+    "pageShows": "The block diagram prints +10, +5D and −5D. The service schematic shows +10 taken from the positive rectified feed, with about 8.9–9.0 V printed there; IC205 supplies +5D2 at 5.0 V and IC206 supplies +5D1 at 5.2 V. IC204 supplies −5V. There is no −5D-labeled output on this sheet.",
+    "evidence": [
+      {
+        "pdfPage": 41,
+        "bbox": [
+          3190,
+          1060,
+          1310,
+          1000
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          4320,
+          1160,
+          1570,
+          1500
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Retain original block labels as transcription, distinguish raw +10 from regulated outputs, and use +5D1/+5D2 and −5V as the service measurement names. Remove any expectation of a separately regulated −5D test point."
+  },
+  {
+    "id": "astra-B-021",
+    "file": "data/manual/block-diagram.json",
+    "path": "paths[id=center-none-phantom]; edges linking the centre tap and the phantom path into the MAIN summers",
+    "dataSays": "The repair path starts before the centre level stage at the output of TONE CON IC803 and omits FUNCTION IC5.",
+    "pageShows": "P40 is a simplified −3 dB branch. P57 explicitly ties the centre fold-down branches R276/R283 to the C231/R264 node after IC19 pin 7. The two feeds go through C240/C241, R286/R293 and IC5 contacts 5/26. IC5 commons 6/25 feed IC22 pins 2/6. FRONT MIX uses the other contacts in the same two changeovers. An open IC5 branch can lose phantom centre with normal centre output.",
+    "evidence": [
+      {
+        "pdfPage": 40,
+        "bbox": [
+          3650,
+          1230,
+          1080,
+          1080
+        ]
+      },
+      {
+        "pdfPage": 41,
+        "bbox": [
+          1230,
+          500,
+          520,
+          730
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          5890,
+          1280,
+          1070,
+          1180
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          4270,
+          1800,
+          1150,
+          740
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Keep a diagram-only view if desired. Give the service path from IC19-7/C231 through the two branch and mute networks to IC5 5→6 and 26→25, then IC22. Identify IC5 explicitly at the switch position and show the effect of the centre level path upstream."
+  },
+  {
+    "id": "astra-B-022",
+    "file": "data/manual/schematic-p54.json",
+    "path": "regions[id=dsp5-phono-eq-amp].beginner",
+    "dataSays": "Four film capacitors per channel set the RIAA correction.",
+    "pageShows": "The frequency-dependent feedback arms use C425/C426 on the right and C429/C430 on the left. C427/C428 are polarized 220 µF low-frequency return capacitors, one per channel. The technician text already lists the correct parts.",
+    "evidence": [
+      {
+        "pdfPage": 54,
+        "bbox": [
+          1100,
+          325,
+          1400,
+          1120
+        ]
+      }
+    ],
+    "severity": "minor",
+    "confidence": "high",
+    "fix": "Change the beginner text to two film capacitors per channel in the RIAA feedback arms and identify the separate electrolytic return if needed."
+  },
+  {
+    "id": "astra-B-023",
+    "file": "data/manual/schematic-p55.json",
+    "path": "signalPaths[id=dts-boot].beginner and steps; regions[id=dsp2-program-rom,dsp2-work-ram] where a timing claim is made",
+    "dataSays": "After loading the program the chip switches the ROM off and runs thereafter with RAM selected.",
+    "pageShows": "ROM_CS and RAM_CS are distinct lines. The drawing gives static voltmeter readings at its stated condition. It provides no time trace showing the boot sequence or proving that ROM never gets selected again.",
+    "evidence": [
+      {
+        "pdfPage": 55,
+        "bbox": [
+          2900,
+          450,
+          780,
+          2050
+        ]
+      },
+      {
+        "pdfPage": 55,
+        "bbox": [
+          890,
+          880,
+          1240,
+          1360
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Retain the separate selects and printed readings. Label a possible boot read as inference and remove the permanent ROM-off/RAM-selected claim. Do not turn the static values into a dynamic troubleshooting test."
+  },
+  {
+    "id": "astra-B-024",
+    "file": "data/manual/schematic-p56.json",
+    "path": "ics[ref=IC32,IC33,IC34,IC35].at; regions[id=dsp1-sub-cpu].keyComponents[ref=R244].at",
+    "dataSays": "Coordinates locate the four DAC output op-amps between the two drawn halves; R244 is located at the +5D feed arrow.",
+    "pageShows": "The existing points put the op-amp targets on the interstage wiring and give no way to locate the other channel. R244 is below its feed arrow, near [3780,2155]. Both actual amplifier symbols and their rail pins are legible.",
+    "evidence": [
+      {
+        "pdfPage": 56,
+        "bbox": [
+          5460,
+          2780,
+          900,
+          550
+        ]
+      },
+      {
+        "pdfPage": 56,
+        "bbox": [
+          5460,
+          3320,
+          900,
+          530
+        ]
+      },
+      {
+        "pdfPage": 56,
+        "bbox": [
+          5460,
+          3910,
+          820,
+          1100
+        ]
+      },
+      {
+        "pdfPage": 56,
+        "bbox": [
+          2950,
+          1970,
+          1320,
+          710
+        ]
+      }
+    ],
+    "severity": "minor",
+    "confidence": "high",
+    "fix": "Use separate anchors on both halves. Approximate upper/lower triangle centres are IC32 [5940,2850]/[5940,3220], IC33 [5940,3400]/[5940,3780], IC34 [5940,3960]/[5940,4340], IC35 [5940,4520]/[5940,4900]. Move R244 onto its resistor body."
+  },
+  {
+    "id": "astra-B-025",
+    "file": "data/manual/schematic-p59.json",
+    "path": "ics[ref=IC801,IC803].package",
+    "dataSays": "Specifies DIP-8 for both NJM2068LD parts, referring to the sheet’s pinout inset.",
+    "pageShows": "The inset labels NJM2068L and NJM4556AL and draws contacts 1–8 in one straight row. The same NJM2068LD part on p54 also has a single-in-line drawing. A DIP-8 package has a different footprint.",
+    "evidence": [
+      {
+        "pdfPage": 59,
+        "bbox": [
+          835,
+          930,
+          555,
+          410
+        ]
+      },
+      {
+        "pdfPage": 54,
+        "bbox": [
+          4600,
+          640,
+          950,
+          710
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Use 8-pin single-in-line (SIP) for IC801 and IC803; keep the existing pin functions and NJM2068LD identification."
+  },
+  {
+    "id": "astra-B-026",
+    "file": "data/manual/schematic-p60.json",
+    "path": "regions[id=ps-15v-regulators].beginner",
+    "dataSays": "R206–R209 were designed to burn open like fuses if the output shorts.",
+    "pageShows": "These are four safety-marked metal-film resistors. R206/207 are 4.7 Ω 1 W and R208/209 are 1 Ω 1 W. The same parts page distinguishes R.FUS. No specified fusing action is given for these four.",
+    "evidence": [
+      {
+        "pdfPage": 60,
+        "bbox": [
+          4320,
+          1160,
+          1570,
+          710
+        ]
+      },
+      {
+        "pdfPage": 77,
+        "bbox": [
+          1235,
+          1145,
+          1020,
+          405
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Use the metal-film type and ratings from the structured entries. Describe their series position and potential open-circuit failure without inventing fuse action."
+  },
+  {
+    "id": "astra-B-027",
+    "file": "data/manual/schematic-p61.json",
+    "path": "regions[id=fan-control].failureModes[0].check",
+    "dataSays": "Tells the technician to drive the CPU FAN line and apply 12 V directly to the fan, without a disconnection step or identified test procedure.",
+    "pageShows": "CB108 FAN+ is directly connected to Q101 and the feedback/protection network. FAN− is circuit return. Nothing on the schematic specifies an external source applied to the assembled board; applying one there can energize board circuitry. The printed off state is 0 V on the fan output.",
+    "evidence": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          655,
+          3960,
+          820,
+          680
+        ]
+      }
+    ],
+    "severity": "critical",
+    "confidence": "high",
+    "fix": "Remove the external-drive instructions from in-circuit diagnosis. Check the CPU command and connector voltages as signals. If a separate motor test is documented, specify unpowered disconnection of CB108, the motor-side terminals and the actual motor-rated test conditions."
+  },
+  {
+    "id": "astra-B-028",
+    "file": "data/manual/schematic-p61.json",
+    "path": "regions[id=protection-current-combiner].failureModes[0].check",
+    "dataSays": "Lists unplugging W311 followed by measuring every detector at 47.1 V, identifying a low one as the failed channel; attributes the procedure to Yamaha.",
+    "pageShows": "W311 carries both supply rails, the inputs and returns for FRONT L/R, and their shared detector line. Disconnecting it removes those two channels from the operating measurement altogether. P11 says I PROTECTION switches off instantly and recommends checking the channel detector transistors; it gives no unplug-and-measure sequence or universal 47.1 V criterion.",
+    "evidence": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          5290,
+          1430,
+          655,
+          300
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          3110,
+          4910,
+          410,
+          330
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          2440,
+          1080,
+          1770,
+          1780
+        ]
+      },
+      {
+        "pdfPage": 11,
+        "bbox": [
+          120,
+          1280,
+          2140,
+          1720
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Identify the factory hint separately. Specify monitoring the appropriate board-specific detector during the event, subject to the schematic’s operating state; restrict any connector change to an unpowered, discharged unit. Do not identify a failed transistor solely from a static post-trip voltage."
+  },
+  {
+    "id": "astra-B-029",
+    "file": "data/manual/schematic-p56.json",
+    "path": "ics[ref=IC16].pins[pin=1,7,8,14].net",
+    "dataSays": "Sends IC16 pin 1/R108 to AINL− and pin 14/R106 to AINL+; labels both right feeds simply AINR.",
+    "pageShows": "IC9 pin 5 AINL− goes up and right to the R106/diode node → IC16 pin 14. IC9 pin 4 AINL+ goes straight right to R108 → IC16 pin 1. IC9 pin 25 AINR+ runs to R109 → IC16 pin 7, and pin 24 AINR− steps down to R111 → IC16 pin 8.",
+    "evidence": [
+      {
+        "pdfPage": 56,
+        "bbox": [
+          4550,
+          1740,
+          1130,
+          880
+        ]
+      },
+      {
+        "pdfPage": 56,
+        "bbox": [
+          4510,
+          1680,
+          1820,
+          940
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Set IC16 1/R108 → IC9 4 AINL+, 14/R106 → IC9 5 AINL−, 7/R109 → IC9 25 AINR+, 8/R111 → IC9 24 AINR−. Preserve individual DC readings as printed at each end."
+  },
+  {
+    "id": "astra-B-030",
+    "file": "data/manual/schematic-p54.json",
+    "path": "regions[id=dsp5-6ch-buffer].failureModes",
+    "dataSays": "A hot supply resistor proves a shorted buffer IC and a failed follower can leave continuous DC at the speaker.",
+    "pageShows": "C458 and C459 also load the shared supply feeds, so the symptom cannot identify which component is shorted. DC coupling ends at later stages. For example the main-path FUNCTION buffers drive the volume control through C123/C124. A source offset can make a transient or cause clipping, but this circuit does not pass a static source offset all the way to a speaker.",
+    "evidence": [
+      {
+        "pdfPage": 54,
+        "bbox": [
+          3090,
+          2660,
+          770,
+          1500
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          2880,
+          1200,
+          710,
+          745
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Check the isolated rail, bypass capacitor and three buffers separately. Remove the conclusive shorted-chip and sustained-speaker-DC diagnoses. Keep the local zero-DC expectation and distinguish switching transients from a persistent amplifier-output fault."
+  },
+  {
+    "id": "astra-B-031",
+    "file": "data/manual/schematic-p56.json",
+    "path": "ics[ref=IC22,IC23,IC24].pins",
+    "dataSays": "The lookup tables expose VCC at pin 14 but omit ground on pin 7. IC22 has only two pins recorded across its entire package.",
+    "pageShows": "All three split NAND devices show their pin 7 return. For IC22, the CD pair alone also shows input pins 12/13, output 11 and inputs 4/5 feeding the recorded output 6. IC23 and IC24 show ground on their other drawn gate sections.",
+    "evidence": [
+      {
+        "pdfPage": 56,
+        "bbox": [
+          990,
+          945,
+          1450,
+          1720
+        ]
+      }
+    ],
+    "severity": "major",
+    "confidence": "high",
+    "fix": "Include pin 7 ground for each package. Populate IC22’s other printed gate contacts from their sections and mark genuinely unprinted values as unknown. Identify the table as partial if any drawn contacts remain absent."
+  }
+]

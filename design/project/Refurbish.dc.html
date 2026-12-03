@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DSP-A1 Service Manual — Refurbish</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0;background:#0D0F11}
+a{color:inherit;text-decoration:none}a:hover{color:#FFB224}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #0D0F11; color: #ECEAE4; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 14px; line-height: 1.5">
+
+<nav aria-label="Sections" style="flex: 1 1 232px; max-width: 100%; box-sizing: border-box; padding: 24px 16px; border-right: 1px solid #262B31; display: flex; flex-direction: column; gap: 24px">
+<a href="Main.dc.html" style="display: flex; flex-direction: column; gap: 2px; padding: 0 8px">
+<span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em">DSP-A1</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #A9AFB6">Service manual · rebuilt</span>
+</a>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Diagnose</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Bench</a>
+<a href="Troubleshoot.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Troubleshooter</a>
+<a href="Troubleshoot.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Protection messages</a>
+<a href="Diag.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">DIAG mode</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Understand</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">How it works</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Signal flow</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Glossary</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Reference</span>
+<a href="Schematic.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Schematics</a>
+<a href="Schematic.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Circuit boards</a>
+<a href="Parts.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">IC pinouts</a>
+<a href="Parts.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Parts</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Specifications</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Remote control</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Procedures</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Safety first</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Disassembly</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Adjustments</a>
+<a href="Refurbish.dc.html" style="padding: 8px; border-radius: 6px; background: #1A1E22; color: #FFB224; font-weight: 500">Refurbish</a>
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+<div style="display: flex; flex-direction: column; gap: 28px; padding: 32px 32px 56px; max-width: 1180px; width: 100%; box-sizing: border-box">
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #A9AFB6"><a href="Main.dc.html">Bench</a> / Refurbish</span>
+<h1 style="margin: 0; font-size: 28px; line-height: 1.2; font-weight: 600; letter-spacing: -0.01em">Refurbish it without overspending</h1>
+<p style="margin: 0; max-width: 70ch; font-size: 16px; color: #C9CDD2">This amplifier is about 28 years old. Most of what it needs is cleaning, checking and a short list of parts that age badly. Pick how far you want to go; the task list and shopping list follow your choice.</p>
+</div>
+
+<section aria-label="Plans" style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 12px">
+
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 20px; background: #14171A; border: 1px solid #262B31; border-radius: 12px; flex: 1 1 260px; min-width: 0; box-sizing: border-box">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Plan 1</span>
+<h2 style="margin: 0; font-size: 20px; font-weight: 600">Service</h2>
+<p style="margin: 0; color: #C9CDD2">Clean, inspect, measure. Replace nothing unless it tests bad.</p>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; color: #C9CDD2">
+<li>Safe first power-up</li>
+<li>Clean contacts, switches and relays</li>
+<li>Read the fault memory in DIAG mode</li>
+<li>Check idling current on all seven channels</li>
+</ul>
+<dl style="margin: auto 0 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; padding-top: 12px; border-top: 1px solid #262B31; font-family: 'IBM Plex Mono', monospace; font-size: 13px">
+<dt style="color: #A9AFB6">Effort</dt><dd style="margin: 0">[HOURS]</dd>
+<dt style="color: #A9AFB6">Skill</dt><dd style="margin: 0">Beginner with a multimeter</dd>
+<dt style="color: #A9AFB6">Parts</dt><dd style="margin: 0">[EST. COST]</dd>
+</dl>
+<button style="min-height: 44px; background: transparent; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">Choose Service</button>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 20px; background: #14171A; border: 1px solid #FFB224; border-radius: 12px; flex: 1 1 260px; min-width: 0; box-sizing: border-box">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #FFB224">Plan 2 · selected</span>
+<h2 style="margin: 0; font-size: 20px; font-weight: 600">Preventive</h2>
+<p style="margin: 0; color: #C9CDD2">Everything in Service, plus the few parts most likely to fail next.</p>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; color: #C9CDD2">
+<li>Memory-backup capacitor</li>
+<li>Small electrolytic capacitors near hot parts</li>
+<li>Speaker relays, if cleaning does not cure them</li>
+<li>Fresh thermal compound where it has dried</li>
+</ul>
+<dl style="margin: auto 0 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; padding-top: 12px; border-top: 1px solid #262B31; font-family: 'IBM Plex Mono', monospace; font-size: 13px">
+<dt style="color: #A9AFB6">Effort</dt><dd style="margin: 0">[HOURS]</dd>
+<dt style="color: #A9AFB6">Skill</dt><dd style="margin: 0">Comfortable soldering</dd>
+<dt style="color: #A9AFB6">Parts</dt><dd style="margin: 0; color: #FFB224">[EST. COST]</dd>
+</dl>
+<button aria-pressed="true" style="min-height: 44px; background: #FFB224; border: 0; border-radius: 8px; color: #14171A; font-weight: 600">Selected</button>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 20px; background: #14171A; border: 1px solid #262B31; border-radius: 12px; flex: 1 1 260px; min-width: 0; box-sizing: border-box">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Plan 3</span>
+<h2 style="margin: 0; font-size: 20px; font-weight: 600">Full restoration</h2>
+<p style="margin: 0; color: #C9CDD2">Everything in Preventive, plus every part with a limited life.</p>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; color: #C9CDD2">
+<li>All electrolytic capacitors, board by board</li>
+<li>Main reservoir capacitors, if they test out of range</li>
+<li>All speaker relays</li>
+<li>Re-check every adjustment afterwards</li>
+</ul>
+<dl style="margin: auto 0 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; padding-top: 12px; border-top: 1px solid #262B31; font-family: 'IBM Plex Mono', monospace; font-size: 13px">
+<dt style="color: #A9AFB6">Effort</dt><dd style="margin: 0">[HOURS]</dd>
+<dt style="color: #A9AFB6">Skill</dt><dd style="margin: 0">Experienced</dd>
+<dt style="color: #A9AFB6">Parts</dt><dd style="margin: 0">[EST. COST]</dd>
+</dl>
+<button style="min-height: 44px; background: transparent; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">Choose Full restoration</button>
+</div>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+<section style="flex: 3 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 600">Do these in order</h2>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #A9AFB6">2 of 7 done</span>
+</div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px; border: 1px solid #262B31; border-radius: 10px">
+<button role="checkbox" aria-checked="true" aria-label="Bring it up safely after storage" style="flex: none; width: 44px; height: 44px; background: transparent; border: 0; display: flex; align-items: center; justify-content: center"><span style="width: 22px; height: 22px; border-radius: 5px; background: #6FD39B; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#0D0F11" stroke-width="2"><path d="M3 7.5 6 10l5-6"></path></svg></span></button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; color: #A9AFB6">
+<strong style="font-weight: 600">1 · Bring it up safely after storage</strong>
+<span>A current-limited first power-up shows a fault before it can do damage.</span>
+</div>
+</div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px; border: 1px solid #262B31; border-radius: 10px">
+<button role="checkbox" aria-checked="true" aria-label="Read the fault memory in DIAG mode" style="flex: none; width: 44px; height: 44px; background: transparent; border: 0; display: flex; align-items: center; justify-content: center"><span style="width: 22px; height: 22px; border-radius: 5px; background: #6FD39B; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#0D0F11" stroke-width="2"><path d="M3 7.5 6 10l5-6"></path></svg></span></button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; color: #A9AFB6">
+<strong style="font-weight: 600">2 · Read the fault memory in DIAG mode</strong>
+<span>The amplifier stores why it last shut itself down.</span>
+</div>
+<a href="Diag.dc.html" style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px solid #A9AFB6; border-radius: 999px; white-space: nowrap">manual p.9</a>
+</div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start; padding: 16px; background: #14171A; border: 1px solid #FFB224; border-radius: 10px">
+<button role="checkbox" aria-checked="false" aria-label="Clean contacts, switches and relays" style="flex: none; width: 44px; height: 44px; background: transparent; border: 0; display: flex; align-items: center; justify-content: center"><span style="width: 22px; height: 22px; border-radius: 5px; border: 2px solid #FFB224; box-sizing: border-box"></span></button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<strong style="font-size: 16px; font-weight: 600">3 · Clean contacts, switches and relays</strong>
+<span style="color: #C9CDD2">Oxidised contacts cause dropouts and crackle that look like bigger faults. This costs almost nothing, so it comes before any part is replaced.</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-family: 'IBM Plex Mono', monospace; font-size: 12px">
+<span style="padding: 2px 8px; background: #1A1E22; border-radius: 4px">impact: high</span>
+<span style="padding: 2px 8px; background: #1A1E22; border-radius: 4px">difficulty: beginner</span>
+<span style="padding: 2px 8px; background: #1A1E22; border-radius: 4px">cost: [EST. COST]</span>
+<span style="padding: 1px 8px; border: 1px dashed #5CCFE6; border-radius: 999px; color: #5CCFE6">general practice</span>
+</div>
+<a href="Main.dc.html" style="align-self: flex-start; display: flex; align-items: center; min-height: 44px; padding: 0 16px; background: #FFB224; color: #14171A; border-radius: 8px; font-weight: 600">Open the steps</a>
+</div>
+</div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px; border: 1px solid #262B31; border-radius: 10px">
+<button role="checkbox" aria-checked="false" aria-label="Check and set idling current" style="flex: none; width: 44px; height: 44px; background: transparent; border: 0; display: flex; align-items: center; justify-content: center"><span style="width: 22px; height: 22px; border-radius: 5px; border: 2px solid #5A6570; box-sizing: border-box"></span></button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<strong style="font-weight: 600">4 · Check and set idling current on all seven channels</strong>
+<span style="color: #C9CDD2">2.5–6 mV per channel, after 10 minutes switched on with no signal.</span>
+</div>
+<a href="Main.dc.html" style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px solid #A9AFB6; border-radius: 999px; white-space: nowrap">manual p.8</a>
+</div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px; border: 1px solid #262B31; border-radius: 10px">
+<button role="checkbox" aria-checked="false" aria-label="Replace the memory-backup capacitor" style="flex: none; width: 44px; height: 44px; background: transparent; border: 0; display: flex; align-items: center; justify-content: center"><span style="width: 22px; height: 22px; border-radius: 5px; border: 2px solid #5A6570; box-sizing: border-box"></span></button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<strong style="font-weight: 600">5 · Replace the memory-backup capacitor</strong>
+<span style="color: #C9CDD2">It holds your settings while the amp is unplugged. <span style="font-family: 'IBM Plex Mono', monospace">[REF · VALUE]</span></span>
+</div>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px dotted #C9CDD2; border-radius: 999px; color: #C9CDD2; white-space: nowrap">external ↗</span>
+</div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px; border: 1px solid #262B31; border-radius: 10px">
+<button role="checkbox" aria-checked="false" aria-label="Inspect solder joints near hot parts" style="flex: none; width: 44px; height: 44px; background: transparent; border: 0; display: flex; align-items: center; justify-content: center"><span style="width: 22px; height: 22px; border-radius: 5px; border: 2px solid #5A6570; box-sizing: border-box"></span></button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<strong style="font-weight: 600">6 · Inspect solder joints near hot parts</strong>
+<span style="color: #C9CDD2">Years of heating and cooling crack joints on regulators, connectors and heavy parts.</span>
+</div>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px dashed #5CCFE6; border-radius: 999px; color: #5CCFE6; white-space: nowrap">general practice</span>
+</div>
+
+<div style="display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px; border: 1px solid #262B31; border-radius: 10px">
+<button role="checkbox" aria-checked="false" aria-label="Replace small electrolytic capacitors near hot parts" style="flex: none; width: 44px; height: 44px; background: transparent; border: 0; display: flex; align-items: center; justify-content: center"><span style="width: 22px; height: 22px; border-radius: 5px; border: 2px solid #5A6570; box-sizing: border-box"></span></button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<strong style="font-weight: 600">7 · Replace small electrolytic capacitors near hot parts</strong>
+<span style="color: #C9CDD2; font-family: 'IBM Plex Mono', monospace; font-size: 13px">MAIN [N] · FUNCTION [N] · DSP [N] · VIDEO [N] · TONE CON [N]</span>
+</div>
+<a href="Parts.dc.html" style="font-size: 13px; color: #5CCFE6; white-space: nowrap">See the list →</a>
+</div>
+</section>
+
+<aside aria-label="Shopping list" style="flex: 2 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 20px; background: #14171A; border: 1px solid #262B31; border-radius: 12px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 600">Shopping list</h2>
+<span style="font-size: 13px; color: #A9AFB6">for Preventive</span>
+</div>
+<div style="overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; font-size: 13px">
+<thead><tr style="color: #A9AFB6; font-family: 'IBM Plex Mono', monospace"><th scope="col" style="text-align: left; padding: 6px 0; font-weight: 500; border-bottom: 1px solid #262B31">Item</th><th scope="col" style="text-align: right; padding: 6px 8px; font-weight: 500; border-bottom: 1px solid #262B31">Qty</th><th scope="col" style="text-align: right; padding: 6px 0; font-weight: 500; border-bottom: 1px solid #262B31">Price</th></tr></thead>
+<tbody style="font-family: 'IBM Plex Mono', monospace">
+<tr><td style="padding: 8px 0; border-bottom: 1px solid #1E2227; font-family: 'IBM Plex Sans', system-ui, sans-serif">Contact cleaner</td><td style="padding: 8px; border-bottom: 1px solid #1E2227; text-align: right">1</td><td style="padding: 8px 0; border-bottom: 1px solid #1E2227; text-align: right">[PRICE]</td></tr>
+<tr><td style="padding: 8px 0; border-bottom: 1px solid #1E2227; font-family: 'IBM Plex Sans', system-ui, sans-serif">Memory-backup capacitor [VALUE]</td><td style="padding: 8px; border-bottom: 1px solid #1E2227; text-align: right">1</td><td style="padding: 8px 0; border-bottom: 1px solid #1E2227; text-align: right">[PRICE]</td></tr>
+<tr><td style="padding: 8px 0; border-bottom: 1px solid #1E2227; font-family: 'IBM Plex Sans', system-ui, sans-serif">Small electrolytic capacitors</td><td style="padding: 8px; border-bottom: 1px solid #1E2227; text-align: right">[QTY]</td><td style="padding: 8px 0; border-bottom: 1px solid #1E2227; text-align: right">[PRICE]</td></tr>
+<tr><td style="padding: 8px 0; border-bottom: 1px solid #1E2227; font-family: 'IBM Plex Sans', system-ui, sans-serif">Speaker relays [TYPE]</td><td style="padding: 8px; border-bottom: 1px solid #1E2227; text-align: right">[QTY]</td><td style="padding: 8px 0; border-bottom: 1px solid #1E2227; text-align: right">[PRICE]</td></tr>
+<tr><td style="padding: 8px 0; border-bottom: 1px solid #343A42; font-family: 'IBM Plex Sans', system-ui, sans-serif">Thermal compound</td><td style="padding: 8px; border-bottom: 1px solid #343A42; text-align: right">1</td><td style="padding: 8px 0; border-bottom: 1px solid #343A42; text-align: right">[PRICE]</td></tr>
+<tr><td style="padding: 10px 0; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-weight: 600">Estimated total</td><td style="padding: 10px 8px"></td><td style="padding: 10px 0; text-align: right; color: #FFB224; font-weight: 500">[EST. TOTAL]</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 0; font-size: 13px; color: #A9AFB6">Every price links to where it was found and the date it was checked. Quantities come from the amplifier's own parts list.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button style="flex: 1 1 120px; min-height: 44px; background: transparent; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">Export list</button>
+<button style="flex: 1 1 120px; min-height: 44px; background: transparent; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">Print checklist</button>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding-top: 12px; border-top: 1px solid #262B31">
+<h3 style="margin: 0; font-size: 14px; font-weight: 600">Tools for this plan</h3>
+<ul style="margin: 0; padding-left: 18px; color: #C9CDD2; display: flex; flex-direction: column; gap: 2px">
+<li>Multimeter that reads DC millivolts</li>
+<li>Temperature-controlled soldering iron</li>
+<li>Current-limited mains lead [BULB WATTAGE]</li>
+</ul>
+</div>
+</aside>
+
+</div>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1360}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

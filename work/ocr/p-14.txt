@@ -1,0 +1,76 @@
+# OCR of PDF page 14 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  148 | 2145:DSP-A1
+  260 | 2420:DSP-A1
+  327 | 275:Details of DIAG menu   680:• menu   800:nu
+  439 | 269:In each menu, "SPEAKERS" is always sel   269:In each menu, "SPEAKERS" is always set to "LARGE' and the electronic volume to "Odi   680:ER s always set to "LARG nd the electronic volume to "OdB" unless otherwise   800:always set to "LARGE" and the electronic volume to "Odt   1480:nic volume to "OdB' unless otherwise
+  488 | 269:specified. Also, CENTER GEQ and CINEMA EQ are set to "flat", D-RANGE to "MAX', LFE L   270:specified. Also, CENTER GEQ and CINEMA   680:GEQ and CINEMA EQ are set to "flat", D-RANGE to "MAX', LFE LEVEL to OdB (-10dB   800:and CINEMA EQ are set to "flat", D-RANGE to "MAX", LFE LI   1480:¡E to "MAX", LFE LEVEL to OdB (-10dB
+  531 | 269:at AC-3) and CENTER DELAY to 0ms.   679:ELAY to Oms.   799:o Oms.
+  621 | 269:1. ANALOG THR. (Analog through)   680:alog through)   800:hrough)
+  673 | 267:The input is fixed to use the analog (A/D) sy   269:The input is fixed to use the analog (A/D) system and has 3 sub-menu items.   680:the analog (A/D) system and has 3 sub-menu items.   800:log (A/D) system and has 3 sub-menu items.   1480:ms.
+  757 | 269:MAIN BYPASS
+  813 | 246:The main L/R signal is output through the a   266:he main Ln signals outputthrougn tne aa   269:The main L/R signal is output through the analog bypass without passing the DSP section.   680:utput through the analog bypass without passing the DSP section. The main L/R signal   800:rough the analog bypass without passing the DSP section.   800:rougn the analog Dypass witnout passing the DSP section.   1480:the DSP section. The main L/R signal
+  857 | 269:passing through the DSP is output through   269:passing through the DSP is output through C/LFE, FL/FR and RL/RR.   680:is output through C/LFE, FL/FR and RL/RR.   800:ut through C/LFE, FL/FR and RL/RR.
+  967 | 400:1. ANALOG THE,   405:1. ANALOG   484:ANALOG THR.   680:THE,
+ 1014 | 481:MAIN BYPASS   680:PASS
+ 1131 | 691:ANALOG   1044:AVD   2250:UR
+ 1146 | 691:•   2038:D/A
+ 1162 | 1023:AK5391   2255:>о
+ 1176 | 2015:AK4324
+ 1192 | 1313:AC3PLav
+ 1227 | 690:OPT(COAX)   1319:YSS249   1708:L/R   2169:C/LFE-L/R
+ 1246 | 1297:(PCM operation)   2038:D/A   2252:>0
+ 1274 | 1037:DIRZ   1755:CDSP   1756:CDS   2009:AK4324
+ 1304 | 1019:YM3436   1745:YSS   1745:YSS214
+ 1325 | 2038:D/A   2038:DIA   2171:FUFREWR
+ 1345 | 691:RE   693:RF   2255:>0
+ 1360 | 788:DEM   790:DEM:   793:PEI   800:JEМ   1310:DTS DED   2012:AK4324
+ 1390 | 770:PM4007   800:14007   1303:DSPI56009
+ 1407 | 2163:RURR-LR
+ 1420 | 2035:D/A
+ 1434 | 2252:>0
+ 1448 | 2012:AK4324
+ 1513 | 1752:1М   1753:TM oit
+ 1540 | 1752:SRAM   1752:SRA
+ 1580 | 382:CD ANALOG IN :   382:CD ANALOG IN : 1kHz, -30dBV.   651:1KHZ, - 300BV   680:<Hz, - 30dBV   680:ıHz, ~ 30aBV.   800:IBV.
+ 1609 | 382:VOLUME   619::. MAX   620:: MAX   654:MAX   680:AX
+ 1643 | 382:PRE OUT   617:: MAIN L/R   654:MAIN L/R   680:AIN L/R   848:- 13.5dBV
+ 1678 | 654:CENTER   680:ENTER   850:- 13.8dBV
+ 1718 | 654:REAR L/R   675:SЛ <n   680:EAR UR   850:- 13.9dBV   876:0.00bY   882:10.00DY   1167:The shaded square means that the eleme   1480:means that the element included in it does not operate.
+ 1742 | 654:FRONT L/R   680:RONT U/R   680:RONT UR - 13.9dBV   800:{ — 13.9dВV   850:- 13.9dBV   1188:The shaded square means that the element included in it does not operate.   1190:The shaded square means that the elemel
+ 1853 | 262:DSP 0dB   264:DSP OdB
+ 1905 | 261:The main L/R, C/LFE, FL/FR, RL/RR signals   262:The main L/R, C/LFE, FL/FR, RL/RR signals pass through the DSP section.   680:/FR, RLRR signals pass through the DSP section.   1480:n.
+ 1989 | 393:1=   397:1. ANALOG THR.   400:1. ANALOG   474:ANALOG THR.   670:THR.   680:THE.
+ 2036 | 502:DSP   586:ûdB   638:ØdB
+ 2130 | 683:ANALOG
+ 2148 | 1039:A/D   1714:UR   1720:JR   2027:D/A   2242:UR
+ 2171 | 1015:AK5391
+ 2183 | 2004:AK4324
+ 2200 | 1300:AC3PLAY
+ 2231 | 1308:YSS249   2161:C/LFE=U/R
+ 2247 | 683:OPT(COAX)   1290:(PCM operation)   2027:D/A   2158:CILFEGURO
+ 2271 | 680:o   887:>0   2004:AK4324
+ 2285 | 1031:DIRZ   1745:CDS   1745:CDSP
+ 2314 | 1014:YM3436   1065:43Б   1734:YSS214   1735:YSS2   2161:FUFR=UR
+ 2342 | 2027:D/A   2245:>0
+ 2365 | 683:RF   782:DEM   782:DEN   800:ẸM   1303:DTS DEC   2004:AK4324
+ 2380 | 678:o
+ 2396 | 765:PD4007   800:4007   1292:DSPI66009   1298:8SPI6600
+ 2422 | 2025:D/A   2150:RURR=UR   2156:RURR-UR
+ 2440 | 2246:>0   2266:•
+ 2456 | 2004:AK4324
+ 2520 | 376:OL ANALOG IN :   377:CD ANALOG IN :   631:1KHZ, - 30QBV   649:1KHz, - 30dBV   800:IBV   800:BV   1747:TM bit   1748:1М 6
+ 2550 | 374:VOLUME   612:: MAX   612::   646:MAX   680:4Х   1743:SRAI   1744:SRAM
+ 2583 | 374:PRE OUT   610:: MAIN L/R   646:MAIN L/R   680:AIN L/R   842:- 13.5dBV
+ 2619 | 649:CENTER   680:ENTER   842:- 13.80BV
+ 2651 | 649:REAR UR   680:EAR UR   840:- 13.9dBV
+ 2685 | 649:FRONT U/R   649:FRONT U/R - 13.9dBV   680:RONT UR   842:- 13.9dBV
+ 2737 | 1167:The shaded square means that the elemer   1185:The shaded square means that the element included in it does not operate.   1185:The shaded square means that the elemen   1480:neans that the element included in it does not operate.
+ 2806 | 259:DSP FULL BIT
+ 2855 | 256:The same applies as "DSP OdB" except that   256:The same applies as "DSP OdB" except that the digital data is output in full bit at D/A.   680:P OdB" except that the digital data is output in full bit at D/A.   1479:Ibit at D/A.
+ 2952 | 392:1. ANALOG THR.   392:1 =   470:ANALOG THR.   680:ГНRa   962:Fu   962:Full bit: The digital data is normally output with a head margin of 6dB for each of C, FLFR   963:Full bit: The digital data is normally output with a head m   1480:output with a head margin of 6dB for each of C, FLFR
+ 2987 | 960:and RLRR channels. In this menu, the head margin is not   960:and RLRR channels. In this menu, the head margin is not used and the digital data is output   962:an   1480:he head margin is not used and the digital data is output
+ 3009 | 474:DSP FULL BIT   678:_ BIT
+ 3027 | 956:in   957:in full bit so as to obtain the A/D and D/A characteristic   960:in full bit so as to obtain the A/D and D/A characteristics fully. Note that this means the   1480:nd D/A characteristics fully. Note that this means the
+ 3072 | 960:analog gain after D/A is +6dB for L/R channels. Also, the LFE channel which is normally   960:analog gain after D/A is +6dB for L/R channeis. Also, the   961:an   1480:/R channels. Also, the LFE channel which is normally
+ 3111 | 960:controlled by LFE MIX LEVEL of the set menu is also out   961:cO   1480:e set menu is also output in full bit.
+ 3304 | 2315:12

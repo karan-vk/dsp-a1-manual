@@ -1,0 +1,78 @@
+# OCR of PDF page 39 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  126 | 230:DSP-A1
+  240 | 71:DSP-A1
+  424 | 225:IC12 : M35013-076SP (P.C.B. VIDEO)   680:.C.B. VIDEO)   799:VIDEO)
+  474 | 230:Super Impose
+  593 | 303:OSC1   678:20 VDD1   682:20   719:VDD1   1402:• OSC 1   1412:OSC 1   1465:@ OSC2   1465:D OSC2   1763:@ HOR   1763:• HOR   1768:( HOR   1771:HOR   1815:• VERT   1817:VERT
+  618 | 1769:18-
+  659 | 306:OSC2   385:2   680:19   680:19 VERT   717:VERT   1564:SIGNAL   1567:TIMING
+  690 | 1544:SEPARATION   1769:TUI   1771:TUNING
+  716 | 338:CS   680:18 HOR   680:18   714:HOR   1774:SIC   1774:SIGNAL
+  732 | 969:cS   1428:OSC   1761:SELECTOR   1761:SELE
+  753 | 958:SCK   1083:INPUT   1405:(DISPLAY)   1878:TUNING   2017:• OSC IN   2034:OSC IN
+  778 | 319:SCK 4   323:SCK   391:4   680:17 OSCIN   680:17   717:OSCIN   1065:CONTROL   1609:H COUNTER   1878:SIGNAL   1894:OSC   2002:(1B)   2005:18 OSC OUT   2027:OSC OUT
+  792 | 964:SIN   965:SIN (5   965:SIN I
+  838 | 330:SIN   390:5   678:16   717:OSCOUT
+  867 | 1070:DATA   1240:ADDRESS   1625:DISPLAY
+  892 | 335:AC   385:6   678:15 P3   679:15!   680:15   715:PЗ   1052:CONTROL   1240:CONTROL   1612:DETECTOR   1617:POSITION
+  918 | 1415:TIMING   1878:TIMING
+  935 | 1397:GENERATOR   1860:GENERATOR
+  955 | 303:VDD2   390:7   678:14 P2   680:14   710:P2   714:PZ   1151:DISPLAY
+  969 | 1143:CONTROL   1593:ADDRESS READ
+  989 | 1141:REGISTER   1142:HEGISTER   1617:CONTROL
+ 1015 | 285:CVIDEO   288:CVIDEO : 8   678:13 P1
+ 1046 | 2030:CVIDEO
+ 1071 | 290:LECHA   390:9   675:12 P0   1180:DISPLAY DATA MEMORY   1622:DISPLAY   1883:NTSC   1883:VIDEO   2025:LECHA
+ 1089 | 1617:CONTROL   1876:OUTPUT
+ 1104 | 2033:CVIN
+ 1133 | 311:CVIN 10   314:CVIN   382:10   678:11 VSS   680:11   717:VSS
+ 1151 | 952:VOD1 (20   952:VDD1   999:(20   1003:20   2033:PO
+ 1168 | 1133:DISPLAY CHARACTER ROM   1481:BLANKING   1630:SHIFT
+ 1182 | 968:AC   968:AC €   1491:CIRCUIT   1604:REGISTER   2030:Pt
+ 1211 | 960:VSS   962:Vss   1005:11   2004:14)   2027:P2
+ 1243 | 950:VDD2   952:VDD2 1   952:VoD2   2030:PЗ
+ 1413 | 230:Pin No.   371:Symbol   602:Terminal name   680:linal name   800:ne   1520:Function
+ 1458 | 390:OSC1   547:External terminal for   680:terminal for   810:for   947:External terminal of oscillation circuit for display.   948:Ext   1479:it for display.
+ 1495 | 272:2   390:OSC2   544:oscillation circuit   680:n circuit   944:The standard oscillation frequency is about 7MHz.   945:The   1480:s about 7MHz.
+ 1532 | 944:The display position in the horizontal direction and width o   945:The   947:The display position in the horizontal direction and width of characters on the TV screen   1480:direction and width of characters on the TV screen
+ 1570 | 944:are determined according to this oscillation frequency.   946:are   1479:cillation frequency.
+ 1618 | 408:CS   546:Chip select input   680:ect input   946:Chi   947:Chip select terminal
+ 1652 | 955:"L"   955:*L" is set when the serial data is transferred.   1480:ansferred.
+ 1692 | 946:Hys   947:Hysteresis input. A pull-up resistor is built in.   1479:is built in.
+ 1738 | 269:4   398:SCK   544:Serial clock input   679:ck input   944:When CS terminal is 'L", the SIN serial data is taken in   944:When CS terminal is 'L", the SIN serial data is taken in at the SCK rise.   945:Wh   1480:erial data is taken in at the SCK rise.
+ 1775 | 944:Hysteresis input. A pull-up resistor is built in.   946:Hys   1479:is built in.
+ 1821 | 272:5   406:SIN   544:Serial data input   680:ta input   943:The   944:The data and addresses for the display control register and   944:The data and addresses for the display control register and display data memory are input   1480:y control register and display data memory are input
+ 1858 | 941:in serial form.   942:in s
+ 1897 | 946:Hys   947:Hysteresis input. A pull-up resistor is built in.   1480:is built in.
+ 1942 | 272:6   406:AC   544:Auto clear input   679:ur input   943:The   944:The IC internal circuit is reset when in "L" state.   1479:in "L" state.
+ 1979 | 944:Hysteresis input. A pull-up resistor is built in.   946:Hys   1479:is built in.
+ 2024 | 269:7   390:VDD2   544:Power supply terminal   680:pply terminal   799:minal   944:Analog type power supply terminal that should be connected to +5V.   944:Analog type power supply terminal that should be conne   945:Ana   1480:that should be connected to +5V.
+ 2071 | 269:8   369:CVIDEO   544:Composite video signal   680:te video signal   807:signal   944:Out   944:Output terminal for composite video signal   1480:signal
+ 2108 | 543:output   942:2Vp   942:2Vp-p composite video signal is output.   1480:put.
+ 2145 | 944:When making a superimposition, the character output an   944:When making a superimposition, the character output and other features are superim-   945:Wh   1480:e character output and other features are superim-
+ 2183 | 943:pos   944:posed on the composite video signals input through the CVIN terminal.   944:posed on the composite video signals input through the   945:posed on the composite video signals input through the t   1480:als input through the CVIN terminal.
+ 2229 | 269:9   377:LECHA   544:Character level input   680:r level input   798:put   939:Inpi   942:Input terminal to determine the output level for the characters in the composite video   942:Input terminal to determine the output level for the chara   1480:ut level for the characters in the composite video
+ 2266 | 942:signals. The color of characters is white.   943:sigr   1480:white.
+ 2312 | 262:10   392:CVIN   544:Video input   680:›ut   939:Inpi   942:Input terminal for external composite video signals.   1480:e video signals.
+ 2351 | 942:When making a superimposition, the character output and other features are superim-   944:When making a superimposition, the character output an   945:Wh   1480:character output and other features are superim-
+ 2388 | 942:pos   944:posed on these composite video signals.   1480:Inals.
+ 2432 | 262:11   400:VSs   544:Ground terminal   680:erminal   944:Connection to GND is made by using this terminal.   945:Cor   1480:ıg this terminal.
+ 2479 | 262:12   411:PO   413:P0   544:Port 0 output   679:Itput   944:Port terminal output or character background signals (BLNK1*) are output.   944:Port terminal output or character background signals (BL   945:Por   1480:ckground signals (BLNK1*) are output.
+ 2519 | 942:The polarity can be selected when determining the font f   943:The   946:rne   948:tne polarny can De selecteo wnen determining tne tont r   1480:determining the font ROM.   1480:determining tne тont нom.
+ 2562 | 262:13   408:P1   544:Port 1 output   679:itput   944:Port terminal output or character background signals (CC   944:Port terminal output or character background signals (CO1*) are output.   945:Por   1480:ckground signals (CO1*) are output.
+ 2597 | 942:The polarity can be selected when determining the font f   943:The   1480:dotarminina tho fant DONA   1480:determining the font ROM.
+ 2646 | 262:14   408:P2   544:Port 2 output   680:itput   944:Port terminal output or character background signals (BLNK2*) are output.   944:Port terminal output or character background signals (BL   945:Por   1480:ckground signals (BLNK2*) are output.
+ 2684 | 941:The   942:The polarity can be selected when determining the font F   1480:determining the font ROM.
+ 2730 | 262:15   410:РЗ   411:PЗ   544:Port 3 output   680:itput   942:Por   944:Port terminal output or character background signals (CO2*) are output.   944:Port terminal output or character background signals (CC   1480:ckground signals (CO2*) are output.
+ 2768 | 942:The   942:The polarity can be selected when determining the font f   1480:determining the font ROM.
+ 2813 | 262:16   361:OSCOUT   544:Oscillation circuit for   680:n circuit for   809:for   942:External terminal of the oscillation circuit for generation   942:External terminal of the oscillation circuit for generation of synchronous signals.   943:Extє   1480:ircuit for generation of synchronous signals.
+ 2850 | 262:17   376:OSCIN   541:generation of   680:n of   940:The   942:The oscillation frequency is 14.32MHZ when the NTSC system is used and 17.73MHz   942:The oscillation frequency is 14.32MHz when the NTSC s   1480:Hz when the NTSC system is used and 17.73MHz
+ 2889 | 542:synchronous signals   680:ous signals   800:als   939:when the PAL system is used.   942:whe
+ 2935 | 262:18   386:HOR*   544:Horizontal synchronous   680:Il synchronous   800:onous   943:Hori   944:Horizontal synchronous signals are input.   1480:input.
+ 2972 | 541:signal input   680:put   944:Hysteresis input   945:Hys
+ 3009 | 940:The   942:The polarity can be selected when determining the font I   1480:determining the font ROM.
+ 3054 | 262:19   379:VERT*   541:Vertical synchronous   680:ynchronous   800:ous   942:Vertical synchronous signals are input.   943:Ver   1480:ut.
+ 3094 | 541:signal input   680:put   942:Hys   944:Hysteresis input
+ 3130 | 942:The   942:The polarity can be selected when determining the font F   1480:determining the font ROM.
+ 3176 | 259:20   387:VDD1   542:Power supply terminal   680:pply terminal   800:minal   942:Digital type power supply terminal that should be connected to +5V.   942:Digital type power supply terminal that should be connec   943:Digi   1480:nat should be connected to +5V.
+ 3284 | 139:37

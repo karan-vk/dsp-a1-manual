@@ -1,0 +1,48 @@
+# OCR of PDF page 21 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  122 | 230:DSP-A1
+  238 | 63:DSP-A1
+  422 | 227:8. PRESET
+  476 | 227:This menu reserves and inhibits initialization of   228:This menu reserves and inhibits initialization of the back-up RAM (parameter, set menu contents,   680:ibits initialization of the back-up RAM (parameter, set menu contents, etc. for the sound   800:ialization of the back-up RAM (parameter, set menu contents,   1484:set menu contents, etc. for the sound
+  522 | 225:field program). The input signals are automatically identified in the priority order of AC-3-> PC   225:field program). The input signals are automati   680:gnals are automatically identified in the priority order of AC-3> PCM -> Analog. The   800:re automatically identified in the priority order of AC-3 -> PC   1480:rder of АС-3 -> PCМ > Analog. The
+  568 | 228:signals are processed in the same way as EFFECT OFF of No.4.   229:signals are processed in the same way as EFF   680:e same way as EFFECT OFF of No.4.   800:way as EFFECT OFF of No.4.
+  657 | 225:INHIBIT (Initialization inhibited)   680:bited)
+  705 | 230:RAM initialization is not executed. Select INHIE   230:RAM initialization is not executed. Select INHIBIT to protect the values set by the user.   680:cuted. Select INHIBIT to protect the values set by the user.   1479:y the user.
+  780 | 497:PRESET
+  830 | 471:INHIBIT
+  930 | 228:RESERVED
+  979 | 222:Initialization of the back-up RAM is reserved and it is executed when the power is turned ON afte   224:Initialization of the back-up RAM is reserved an   680:RAM is reserved and it is executed when the power is turned ON after canceling DIAG.   800:reserved and it is executed when the power is turned ON afte   1480:er is turned ON after canceling DIAG.
+ 1025 | 228:RESERVED should be selected when shipping out of the factory or resetting RAM.   229:RESERVED should be selected when shipping   680:cted when shipping out of the factory or resetting RAM.   800:nen shipping out of the factory or resetting RAM.   1480:J RAM.
+ 1100 | 494:PRESET
+ 1152 | 466:RESERVED
+ 1427 | 224:9. AD DATA CHK
+ 1480 | 224:The A/D conversion value (5ch) of the main   225:The A/D conversion value (5ch) of the main CPU (IC1 of the function circuit board) detectir   680:(5ch) of the main CPU (IC1 of the function circuit board) detecting the REC OUT   800:of the main CPU (IC1 of the function circuit board) detectir   1480:cuit board) detecting the REC OUT
+ 1528 | 225:selector, the main unit key, protection, etc. is divided into 2 pages and displayed in % by using tł   225:selector, the main unit key, protection, etc. is di   680:protection, etc. is divided into 2 pages and displayed in % by using the sub-menu. (5V   800:on, etc. is divided into 2 pages and displayed in % by using th   1480:yed in % by using the sub-menu. (5V
+ 1574 | 224:as 100%). While pages 1 and 2 are on display,   225:as 100%). While pages 1 and 2 are on display, it is possible to use functions of DIAG menu sele   680:10 2 are on display, it is possible to use functions of DIAG menu selection, power OFF   800:on display, it is possible to use functions of DIAG menu sele   1480:of DIAG menu selection, power OFF
+ 1619 | 221:and DIAG cancellation only. The signal proces   225:and DIAG cancellation only. The signal process remains in the state before execution of this me   680:. The signal process remains in the state before execution of this menu.   800:gnal process remains in the state before execution of this me   1480:execution of this menu.
+ 1783 | 379:а OЛDOTO ГНК   382:9. AD DATA CHK   432:ODDOTO   680:CHK   683:C   978:9. REC KEY THM   1036:REC SEY THM   1047:REC KEY THM   1057:PFC   1275:THM   1563:S. PRD PEU   1567:a. PRD Pf   1569:9. PRD PF   1593:EPRD PRU   1635:PRD PF   1643:PeD PRU   1644:PRD   1646:PRDl   1753:PF
+ 1835 | 1083:50 100 20   1086:50 100   1088:58 16 :   1298:20   1801:7
+ 1923 | 1059:<Page 1>   1638:<Page 2>
+ 2032 | 1368:Standard value of REC OUT   1480:d value of REC OUT   1789:Standard value of KEY (main
+ 2072 | 220:Page 1   1368:position   1789:unit panel key)
+ 2132 | 225:REC: Value at REC OUT position (10% step)   679:osition (10% step)   800:10% step)   1392:REC OUT   1480:UT   1614:Standard   1810:Main unit panel key   2108:Standard
+ 2177 | 221:KEY: Detection of main unit panel key operatio   225:KEY: Detection of main unit panel key operation (10% step)   680:panel key operation (10% step)   800:key operation (10% step)   1638:value   2127:enjen   2132:value
+ 2219 | 222:THM: Detection of heat sink temperature (Normal value 6 ~ 40)   222:THM: Detection of heat sink temperature (Norn   680:‹ temperature (Normal value 6 ~ 40)   800:rature (Normal value 6 ~ 40)   1389:TAPE1-CD   1480:-CD:   1656:60   1813:TAPE2 MONITOR
+ 2258 | 1392:SOURCE   1480:CE   1656:50   1810:INPUT MODE   2153:60
+ 2303 | 225:Page 2   1389:LD   1656:40   1813:EFFECT   2153:70
+ 2350 | 225:PRD: DC detect protection value (Normal value   225:PRD: DC detect protection value (Normal value 1 ~ 13)   680:value (Normal value 1 ~ 13)   800:Vormal value 1 ~ 13)   1392:TV/DBS   1480:S   1653:30   1812:PROGRAM +   2153:80
+ 2384 | 1389:VCR2   1656:20   1813:PROGRAM -   2150:90
+ 2407 | 224:rnv. rowel supply voltage protecten valde p   225:PRV: Power supply voltage protection value (Normal value 3 ~ 20)   225:PRV: Power supply voltage protection value (N   680:protection value (Normal value 3 ~ 20)   800:ion value (Normal value 3 ~ 20)   800:ron valde (volmial valde o ^ cu)
+ 2426 | 1389:VCR3/DVD   1480:DVD   1656:10   1813:NEXT   2150:30
+ 2469 | 1392:VIDE AUX   1480:\UX   1813:SET MENU +
+ 2510 | 1813:SET MENU -   2150:50
+ 2552 | 1813:KEY OFF state   2145:100
+ 2603 | 1776:N   1776:Note: The SET MENU + key is
+ 2638 | 1776:normal if the DIAG menu switches   1776:n
+ 2670 | 1776:fr   1776:from No.9 to No.10.
+ 2831 | 221:This menu checks the A/D input port of the mai   222:This menu checks the A/D input port of the main CPU and the resistance value for voltage divisi   680:nput port of the main CPU and the resistance value for voltage division.   1480:ue for voltage division.
+ 2876 | 216:• REC and KEY A/Ds fail to operate properly   267:REC and KEY A/Ds fail to operate properly if they are +4% off from the standard value. In thi   680:to operate properly if they are +4% off from the standard value. In this case, check the   800:ate properly if they are +4% off from the standard value. In this   1480:andard value. In this case, check the
+ 2924 | 279:constant of the partial pressure resistor, po   280:constant of the partial pressure resistor, poor soldering, etc.   680:essure resistor, poor soldering, etc.   803:resistor, poor soldering, etc.
+ 2968 | 215:• When THM becomes less than 5%, the prot   220:• When THM becomes less than 5%, the protection function works to turn off the power. Wher   680:ss than 5%, the protection function works to turn off the power. When it exceeds 40%,   800:5%, the protection function works to turn off the power. When   1480:off the power. When it exceeds 40%,
+ 3013 | 276:it is possible that there is an abnormality in   277:it is possible that there is an abnormality in the temperature detection system.   680:s an abnormality in the temperature detection system.   800:normality in the temperature detection system.   1478:tem.
+ 3059 | 215:• When the PRD/PRV value becomes abnorr   246:• When the PRD/PRV value becomes abnormal, the protection function works to turn off the p   263:When the PRD/PRV value becomes abnorr   680:ue becomes abnormal, the protection function works to turn off the power.   800:omes abnormal, the protection function works to turn off the p   1480:orks to turn off the power.
+ 3278 | 139:19

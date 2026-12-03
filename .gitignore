@@ -1,0 +1,38 @@
+# --- secrets / local ---
+.env
+.env.*
+*.pem
+.DS_Store
+.wrangler/
+.claude/
+
+# --- the original PDF (the per-page scans in work/pages/full are what the build uses) ---
+*.pdf
+
+# --- site build outputs ---
+site/node_modules/
+site/dist/
+site/.smoke/
+site/.shots/
+site/public/pages/
+site/public/data/
+site/tsconfig.tsbuildinfo
+site/vite.config.*.timestamp-*
+site/*.local.*
+
+# --- work/: keep inputs the build and the data builders need, drop scratch ---
+work/tmp/*
+!work/tmp/*.py
+!work/tmp/modern-parts/
+work/tmp/modern-parts/*
+!work/tmp/modern-parts/*.json
+work/pages/sheets/
+work/pages/thumb/
+work/verify/*/
+work/sources/
+work/ocr/raw/
+work/tools/ocr
+
+# agent scratch builds
+site/.build-*/
+site/.shots/

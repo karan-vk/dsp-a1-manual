@@ -1,0 +1,110 @@
+{
+  "_doc": "Structured summary of a first-hand DSP-A1 repair video the owner pointed us to as the model for easy, guided repair journeys. Written by the orchestrator from the video's auto-generated English subtitles (saved in work/sources/video-i4gIRO4OwXs-transcript.txt; do not ship the transcript on the site; cite and link the video instead). Every item is kind 'external', single first-hand source, with a timestamp (seconds) so the site can deep-link https://www.youtube.com/watch?v=i4gIRO4OwXs&t=<seconds>s. Part refs named in the video (C21, IC5, DSP-3 board, FUNCTION board) must be cross-checked against data/manual before being shown as fact; the video's own statements are quoted as the repairer's report.",
+  "_task": "orchestrator",
+  "kind": "external",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=i4gIRO4OwXs",
+    "title": "Servicing a Yamaha DSP-A1 Integrated Amplifier",
+    "channel": "Bughunter",
+    "channelUrl": "https://www.youtube.com/@dwwcommerce",
+    "uploaded": "2014-09-26",
+    "durationSeconds": 1097,
+    "type": "video",
+    "description": "Here's a tutorial on fixing the flickering display, lost user settings, and a failed L/R channel.",
+    "accessed": "2026-12-03",
+    "chapters": [
+      {"t": 0, "title": "Introduction to repair"},
+      {"t": 38, "title": "Initial disassembly"},
+      {"t": 194, "title": "Accessing circuit boards"},
+      {"t": 300, "title": "Repairing the display"},
+      {"t": 472, "title": "Testing display repair"},
+      {"t": 572, "title": "Fixing user settings"},
+      {"t": 696, "title": "Analyzing audio issues"},
+      {"t": 811, "title": "Replacing the IC chip"},
+      {"t": 926, "title": "Final reassembly and test"}
+    ]
+  },
+  "unitHistory": "Owner had the unit about 16 years at the time of filming (2014). Three faults at once: display flicker with the second line blank or garbled; user settings lost within about 15 minutes of losing power; main left and right channels almost never working.",
+  "repairs": [
+    {
+      "id": "display-flicker-cracked-joints",
+      "symptom": "Front display flickers (described as 'the well-known flickering problem').",
+      "cause": "Cracked solder joints, circular cracks around each pin, on the two rows of pins that connect the fluorescent display to the DSP (3) board.",
+      "fix": "Remove the DSP (3) board and re-solder both rows of display pins (the repairer counts 138 pins in total).",
+      "result": "Top line of the display stopped flickering. The second line was still blank; that turned out to be a separate fault (see 'second-display-line-blank-ic5').",
+      "board": "DSP (3)",
+      "parts": [],
+      "cost": "No parts; solder only.",
+      "skill": "Basic through-hole soldering.",
+      "timestamps": [{"t": 300, "what": "cracked joints shown close up"}, {"t": 385, "what": "re-soldering both rows"}, {"t": 472, "what": "test after repair"}],
+      "confidence": "medium",
+      "corroboration": "single-source (first-hand, shown on camera); the repairer calls the flicker 'well-known'"
+    },
+    {
+      "id": "lost-settings-backup-capacitor",
+      "symptom": "User settings are lost within about 15 minutes of the unit losing power.",
+      "cause": "The memory back-up capacitor has failed and leaked: a 47,000 µF (0.047 F) 5.5 V 'super capacitor', C21 on the FUNCTION board, connected at the supply pin of the main processor. The old part had residue on its terminals and a brown crust on its underside.",
+      "fix": "Replace C21 with a new 0.047 F 5.5 V capacitor (bought from DigiKey).",
+      "result": "Unit left unplugged for several days and kept its settings.",
+      "board": "FUNCTION",
+      "parts": [{"ref": "C21", "description": "0.047 F (47,000 µF) 5.5 V memory back-up capacitor"}],
+      "collateral": "IC5 next to it showed visible damage or corrosion, and IC5 turned out to be the cause of the next fault. The repairer was not sure the C21 leak caused that damage (\"i'm not sure if that's from the electrolyte leaking from c21\", about 11:00), so treat the link as a hypothesis. Anyone replacing C21 should inspect and clean the area around it, and replace IC5 only if electrical checks show it faulty.",
+      "timestamps": [{"t": 540, "what": "identifying C21 from the parts list and schematic"}, {"t": 660, "what": "first look at C21 and the residue"}, {"t": 720, "what": "underside crust, replacement"}],
+      "confidence": "medium",
+      "corroboration": "single-source (first-hand, shown on camera); the repairer says he first read about this cause 'on the internet'"
+    },
+    {
+      "id": "main-lr-dead-ic5-lc78213",
+      "symptom": "Main left and right channels both silent or heavily attenuated, always both together; MUTE has no effect on main L/R although it works on the other channels; centre and other channels fine.",
+      "diagnosis": [
+        "Both channels fail together → look for something common to L and R, not two separate amplifier faults.",
+        "Feeding a signal straight into the MAIN IN jacks on the rear panel gave normal sound → the power amplifiers are good; the fault is upstream.",
+        "Mute not working on L/R only → the part that handles L/R muting is suspect.",
+        "On the schematic, IC5 (LC78213 analog function switch) on the FUNCTION board carries the L/R signal and drives the L/R mute transistors → common link."
+      ],
+      "cause": "IC5 (LC78213) on the FUNCTION board had failed. It sits beside the leaking back-up capacitor C21 and showed visible corrosion; the repairer suspected the leak but said they were not sure (about 11:00), so the C21-to-IC5 link is a hypothesis, not proven.",
+      "fix": "Remove IC5 (the repairer cut it off first as a test), clear the plated holes with a solder sucker and braid, fit an IC socket and plug in a new LC78213 (two bought on eBay for about US$5 each in 2014).",
+      "result": "Left and right audio restored in stereo and Pro Logic; second display line also restored.",
+      "board": "FUNCTION",
+      "parts": [{"ref": "IC5", "description": "LC78213 analog function switch"}, {"description": "IC socket (repairer's choice, so a bad chip is easy to swap)"}],
+      "timestamps": [{"t": 696, "what": "the three clues"}, {"t": 770, "what": "IC5 on the schematic: signal path and mute"}, {"t": 811, "what": "control bus and chip-enable reasoning"}, {"t": 925, "what": "desoldering, socket, new chip"}, {"t": 990, "what": "final test"}],
+      "confidence": "medium",
+      "corroboration": "single-source (first-hand, shown on camera)"
+    },
+    {
+      "id": "second-display-line-blank-ic5",
+      "symptom": "Second (bottom) line of the display blank or garbled even after the display's solder joints are repaired and even though DIAG display check runs.",
+      "cause": "The faulty IC5 on the FUNCTION board was disturbing the serial control bus. The repairer traced on the schematic that the clock and data lines go to every chip on the bus and that the second chip-enable line serves both IC5 and the display-driver chip that controls the second display line.",
+      "test": "With IC5 cut off the board, the bottom line of the display came back and showed correct text.",
+      "fix": "Replace IC5 (same repair as 'main-lr-dead-ic5-lc78213').",
+      "board": "FUNCTION",
+      "timestamps": [{"t": 811, "what": "serial bus explanation"}, {"t": 870, "what": "decision to cut IC5 out"}, {"t": 900, "what": "bottom line working again"}],
+      "confidence": "medium",
+      "corroboration": "single-source (first-hand, shown on camera)",
+      "lesson": "A fault in one chip on a shared control bus can show up as a completely different symptom somewhere else. Unrelated-looking faults that appear together deserve a search for what they share."
+    }
+  ],
+  "disassemblyTips": [
+    {"tip": "Remove the bottom panel completely before trying to free the front panel; removing only its front screws works poorly.", "t": 45},
+    {"tip": "The volume knob pulls straight off with a firm pull; a wrap of electrical tape gives grip. The input selector knob does not need to come off.", "t": 110},
+    {"tip": "The side panel hooks onto the front panel, so the side panel comes off before the front panel.", "t": 190},
+    {"tip": "One screw holding the front panel is not listed in the service manual.", "t": 240},
+    {"tip": "Two screws sit underneath the front controls cover (the flip-down door area).", "t": 280},
+    {"tip": "One more screw behind the front fastens directly into the DSP (3) board; take it out before pulling the panel.", "t": 290},
+    {"tip": "Three wire ties have to be cut (have replacements), then three white ribbon cables and two green wire connectors unplug to let the front panel lift away. The repairer found both connector types reliable to unplug and replug.", "t": 300},
+    {"tip": "DSP (3) is held by a black plastic stopper at each side and by plastic holders that are eased back one at a time; the board then pops out.", "t": 340},
+    {"tip": "To take out the FUNCTION board: side panel off, two ribbon cables, four wire connectors, two screws and a bracket, one more ribbon cable.", "t": 580},
+    {"tip": "One ribbon cable should NOT be unplugged at its far connector; it is very hard to get back in. Lift the FUNCTION board out first, then unplug that cable from the board.", "t": 595}
+  ],
+  "diagUse": [
+    {"what": "DIAG is started by holding two buttons while switching on; the repairer used the display check: display off, all pixels on at full intensity, half intensity, then a lattice pattern.", "t": 500}
+  ],
+  "figuresQuoted": {
+    "boardsInside": "The repairer says there are 27 circuit boards inside (to be checked against the manual's board list).",
+    "displayPins": 138,
+    "totalRepairCostUSD2014": "about 12",
+    "lc78213PriceUSD2014": "about 5 each (eBay)"
+  },
+  "repairerVerdict": "Calls the unit very serviceable: almost all-metal construction that comes apart easily, and a very complete service manual.",
+  "journeyPattern": "What makes this video easy to follow, and what the site's guided journeys should copy: (1) starts from what the owner sees, in the owner's words; (2) says up front which board and which part, and why; (3) shows the manual's diagram next to the real thing; (4) gives the awkward practical tips the manual omits; (5) tests after each fix with the built-in diagnostics before going further; (6) explains the reasoning as clues → common link → test → fix; (7) ends with cost and a confidence check."
+}

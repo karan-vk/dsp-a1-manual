@@ -1,0 +1,4652 @@
+{
+  "_doc": "T22c refurbishment research for the Yamaha DSP-A1. Everything with a URL is kind 'external'; bench practice with no specific source is kind 'general' with a confidence; counts taken from the factory parts list are kind 'derived' with basis = the parts files. Schema follows work/tasks/T22c-research-refurb.md (agingMechanisms, practices, debates, capacitorGuide, prices, tools, effort, deadEnds) with these additions: `bomCensus` (electrolytic capacitors per board by value/voltage, counted from data/manual/parts-a..d.json, with refs, Yamaha part numbers and the price class used), `wearParts` (relays, fuses, trimmers, back-up capacitor, fan, fusible resistors, controls, thermal sensor, terminals, display, socket; counted the same way, each row with its parts-list src), `priceClasses` (how each capacitor size class is priced, with the page-read anchors), `tiers` (essential / recommended / full: parts and counts, cost ranges computed from the census × price classes, tools, time, skill, risk), `notWorthDoing`, `firstPowerUp` (with `audience`, `neverTouch`), `cleaning`, `idlingCurrent` (procedure follows the settled safe order: discharge, meter on with power off, watch from switch-on, stop on 0 mV / fast rise, then warm up and adjust; marked `audience: qualified technician`); each tier may carry `ownerSafeWork` and `qualifiedOnlyWork` (re-set procedure, values from data/manual/adjustments.json pdfPage 10). Each price row has `verification`: 'page-read' (product page fetched on the access date) or 'search-snippet' (price seen only in a search index; indicative). Prices are USD from the US storefronts unless stated, accessed 2026-12-03, single-piece unless a quantity is given; they drift, so ranges not point values are used in the tiers. Known-faults output from T22a had not landed in data/research/ when this was written (only a checkpoint note, data/notes/T22a.md); the Bughunter video summary (data/research/video-bughunter.json) is the only unit-specific fault evidence used.",
+  "_task": "T22c",
+  "_pages": [
+    5,
+    10,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    82,
+    83
+  ],
+  "searchedOn": "2026-12-03",
+  "inputsUsed": [
+    "data/manual/parts-a.json",
+    "data/manual/parts-b.json",
+    "data/manual/parts-c.json",
+    "data/manual/parts-d.json",
+    "data/manual/adjustments.json",
+    "data/manual/specs.json",
+    "data/research/video-bughunter.json",
+    "data/research/semiconductors.json",
+    "work/ocr/p-82.txt, p-83.txt + page images (fan rows of the mechanical parts list)"
+  ],
+  "bomCensus": {
+    "kind": "derived",
+    "basis": "Every row with type 'C.EL' in data/manual/parts-a.json … parts-d.json, keyed by board + ref (no duplicate board+ref among C.EL rows).",
+    "confidence": "high",
+    "totalElectrolytics": 361,
+    "fittedInAllMarkets": 359,
+    "marketOnly": [
+      {
+        "board": "VIDEO",
+        "ref": "C102",
+        "desc": "47µF 63V",
+        "markets": "RT"
+      },
+      {
+        "board": "VIDEO",
+        "ref": "C108",
+        "desc": "10µF 16V",
+        "markets": "RT"
+      }
+    ],
+    "byBoard": [
+      {
+        "board": "FUNCTION",
+        "total": 108,
+        "byValue": [
+          {
+            "value": "0.1µF",
+            "rating": "50V",
+            "count": 16,
+            "refs": [
+              "C176",
+              "C180",
+              "C181",
+              "C184",
+              "C185",
+              "C190",
+              "C191",
+              "C193",
+              "C195",
+              "C197",
+              "C198",
+              "C200",
+              "C254",
+              "C257",
+              "C262",
+              "C264"
+            ],
+            "partNos": [
+              "Vi844500"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "0.47µF",
+            "rating": "50V",
+            "count": 1,
+            "refs": [
+              "C10"
+            ],
+            "partNos": [
+              "Vi844800"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "1µF",
+            "rating": "50V",
+            "count": 3,
+            "refs": [
+              "C17",
+              "C25",
+              "C242"
+            ],
+            "partNos": [
+              "Vi844900"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "2.2µF",
+            "rating": "50V",
+            "count": 10,
+            "refs": [
+              "C26",
+              "C28",
+              "C129",
+              "C132",
+              "C133",
+              "C140",
+              "C141",
+              "C146",
+              "C147",
+              "C152"
+            ],
+            "partNos": [
+              "Vi845000"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "10µF",
+            "rating": "63V",
+            "count": 37,
+            "refs": [
+              "C15",
+              "C112",
+              "C113",
+              "C114",
+              "C115",
+              "C116",
+              "C117",
+              "C118",
+              "C119",
+              "C123",
+              "C124",
+              "C125",
+              "C126",
+              "C127",
+              "C128",
+              "C134",
+              "C159",
+              "C160",
+              "C163",
+              "C170",
+              "C171",
+              "C177",
+              "C178",
+              "C179",
+              "C182",
+              "C183",
+              "C186",
+              "C187",
+              "C188",
+              "C189",
+              "C205",
+              "C208",
+              "C243",
+              "C244",
+              "C247",
+              "C255",
+              "C256"
+            ],
+            "partNos": [
+              "Vi845900"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "47µF",
+            "rating": "50V",
+            "count": 27,
+            "refs": [
+              "C20",
+              "C107",
+              "C120",
+              "C121",
+              "C154",
+              "C157",
+              "C161",
+              "C162",
+              "C165",
+              "C166",
+              "C201",
+              "C202",
+              "C203",
+              "C204",
+              "C226",
+              "C227",
+              "C228",
+              "C229",
+              "C231",
+              "C238",
+              "C239",
+              "C240",
+              "C241",
+              "C245",
+              "C246",
+              "C252",
+              "C253"
+            ],
+            "partNos": [
+              "Vi845600"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "100µF",
+            "rating": "10V",
+            "count": 10,
+            "refs": [
+              "C136",
+              "C138",
+              "C143",
+              "C145",
+              "C149",
+              "C151",
+              "C153",
+              "C155",
+              "C156",
+              "C158"
+            ],
+            "partNos": [
+              "Vi841800"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "1000µF",
+            "rating": "6.3V",
+            "count": 3,
+            "refs": [
+              "C2",
+              "C22",
+              "C23"
+            ],
+            "partNos": [
+              "Vi841400"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "47000µF",
+            "rating": "5.5V",
+            "count": 1,
+            "refs": [
+              "C21"
+            ],
+            "partNos": [
+              "VU545000"
+            ],
+            "priceClass": "F-supercap"
+          }
+        ]
+      },
+      {
+        "board": "MAIN",
+        "total": 57,
+        "byValue": [
+          {
+            "value": "1µF",
+            "rating": "50V",
+            "count": 1,
+            "refs": [
+              "C108"
+            ],
+            "partNos": [
+              "Vi844900"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "2.2µF",
+            "rating": "50V",
+            "count": 1,
+            "refs": [
+              "C397"
+            ],
+            "partNos": [
+              "Vi845000"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "3.3µF",
+            "rating": "50V",
+            "count": 1,
+            "refs": [
+              "C384"
+            ],
+            "partNos": [
+              "Vi845100"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "4.7µF",
+            "rating": "50V",
+            "count": 1,
+            "refs": [
+              "C115"
+            ],
+            "partNos": [
+              "Vi845200"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "10µF",
+            "rating": "50V",
+            "count": 10,
+            "refs": [
+              "C322",
+              "C327",
+              "C328",
+              "C331",
+              "C332",
+              "C360",
+              "C363",
+              "C368",
+              "C372",
+              "C374"
+            ],
+            "partNos": [
+              "VH622100"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "10µF",
+            "rating": "63V",
+            "count": 10,
+            "refs": [
+              "C109",
+              "C117",
+              "C307",
+              "C308",
+              "C311",
+              "C312",
+              "C315",
+              "C317",
+              "C319",
+              "C463"
+            ],
+            "partNos": [
+              "Vi845900"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "10µF",
+            "rating": "100V",
+            "count": 6,
+            "refs": [
+              "C351",
+              "C352",
+              "C353",
+              "C354",
+              "C400",
+              "C404"
+            ],
+            "partNos": [
+              "Vi846900"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "22µF",
+            "rating": "50V",
+            "count": 5,
+            "refs": [
+              "C343",
+              "C344",
+              "C380",
+              "C389",
+              "C392"
+            ],
+            "partNos": [
+              "VH622200"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "22µF",
+            "rating": "63V",
+            "count": 2,
+            "refs": [
+              "C301",
+              "C302"
+            ],
+            "partNos": [
+              "Vi846000"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "47µF",
+            "rating": "50V",
+            "count": 1,
+            "refs": [
+              "C425"
+            ],
+            "partNos": [
+              "Vi845600"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "47µF",
+            "rating": "63V",
+            "count": 1,
+            "refs": [
+              "C110"
+            ],
+            "partNos": [
+              "Vi846200"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "47µF",
+            "rating": "100V",
+            "count": 4,
+            "refs": [
+              "C333",
+              "C334",
+              "C366",
+              "C375"
+            ],
+            "partNos": [
+              "VH574800"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "100µF",
+            "rating": "10V",
+            "count": 6,
+            "refs": [
+              "C339",
+              "C340",
+              "C378",
+              "C385",
+              "C388",
+              "C391"
+            ],
+            "partNos": [
+              "Vi841800"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "100µF",
+            "rating": "50V",
+            "count": 2,
+            "refs": [
+              "C116",
+              "C118"
+            ],
+            "partNos": [
+              "Vi845700"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "1000µF",
+            "rating": "35V",
+            "count": 1,
+            "refs": [
+              "C107"
+            ],
+            "partNos": [
+              "VK181600"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "2200µF",
+            "rating": "6.3V",
+            "count": 1,
+            "refs": [
+              "C398"
+            ],
+            "partNos": [
+              "VK179200"
+            ],
+            "priceClass": "C-large-radial"
+          },
+          {
+            "value": "4700µF",
+            "rating": "45V",
+            "count": 2,
+            "refs": [
+              "C113",
+              "C114"
+            ],
+            "partNos": [
+              "VG875500"
+            ],
+            "priceClass": "D-snapin-4700-50V"
+          },
+          {
+            "value": "27000µF",
+            "rating": "71V",
+            "count": 2,
+            "refs": [
+              "C111",
+              "C112"
+            ],
+            "partNos": [
+              "VZ726000"
+            ],
+            "priceClass": "E-reservoir-snapin"
+          }
+        ]
+      },
+      {
+        "board": "DSP",
+        "total": 105,
+        "byValue": [
+          {
+            "value": "0.47µF",
+            "rating": "50V",
+            "count": 1,
+            "refs": [
+              "C309"
+            ],
+            "partNos": [
+              "VJ839000"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "1µF",
+            "rating": "50V",
+            "count": 2,
+            "refs": [
+              "C404",
+              "C409"
+            ],
+            "partNos": [
+              "Vi844900"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "4.7µF",
+            "rating": "50V",
+            "count": 10,
+            "refs": [
+              "C422",
+              "C439",
+              "C441",
+              "C442",
+              "C444",
+              "C449",
+              "C450",
+              "C453",
+              "C454",
+              "C457"
+            ],
+            "partNos": [
+              "Vi845200"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "10µF",
+            "rating": "16V",
+            "count": 1,
+            "refs": [
+              "C910"
+            ],
+            "partNos": [
+              "VJ836900"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "10µF",
+            "rating": "63V",
+            "count": 31,
+            "refs": [
+              "C88",
+              "C89",
+              "C90",
+              "C91",
+              "C92",
+              "C93",
+              "C94",
+              "C97",
+              "C100",
+              "C101",
+              "C146",
+              "C149",
+              "C150",
+              "C153",
+              "C184",
+              "C185",
+              "C188",
+              "C189",
+              "C192",
+              "C193",
+              "C196",
+              "C197",
+              "C240",
+              "C424",
+              "C431",
+              "C436",
+              "C437",
+              "C438",
+              "C445",
+              "C458",
+              "C459"
+            ],
+            "partNos": [
+              "Vi845900"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "22µF",
+            "rating": "63V",
+            "count": 11,
+            "refs": [
+              "C4",
+              "C7",
+              "C10",
+              "C183",
+              "C186",
+              "C187",
+              "C190",
+              "C191",
+              "C194",
+              "C195",
+              "C198"
+            ],
+            "partNos": [
+              "Vi846000"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "47µF",
+            "rating": "16V",
+            "count": 1,
+            "refs": [
+              "C71"
+            ],
+            "partNos": [
+              "UN837470"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "47µF",
+            "rating": "50V",
+            "count": 26,
+            "refs": [
+              "C114",
+              "C115",
+              "C120",
+              "C121",
+              "C122",
+              "C123",
+              "C128",
+              "C129",
+              "C130",
+              "C131",
+              "C136",
+              "C137",
+              "C138",
+              "C139",
+              "C144",
+              "C145",
+              "C181",
+              "C182",
+              "C202",
+              "C203",
+              "C204",
+              "C205",
+              "C206",
+              "C207",
+              "C208",
+              "C209"
+            ],
+            "partNos": [
+              "Vi845600"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "100µF",
+            "rating": "10V",
+            "count": 15,
+            "refs": [
+              "C54",
+              "C61",
+              "C62",
+              "C65",
+              "C68",
+              "C72",
+              "C78",
+              "C80",
+              "C81",
+              "C85",
+              "C116",
+              "C124",
+              "C132",
+              "C140",
+              "C317"
+            ],
+            "partNos": [
+              "VF760000",
+              "Vi841800"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "100µF",
+            "rating": "16V",
+            "count": 2,
+            "refs": [
+              "C432",
+              "C435"
+            ],
+            "partNos": [
+              "Vi842600"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "220µF",
+            "rating": "6.3V",
+            "count": 2,
+            "refs": [
+              "C427",
+              "C428"
+            ],
+            "partNos": [
+              "Vi841100"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "330µF",
+            "rating": "6.3V",
+            "count": 1,
+            "refs": [
+              "C909"
+            ],
+            "partNos": [
+              "VJ836300"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "470µF",
+            "rating": "6.3V",
+            "count": 2,
+            "refs": [
+              "C180",
+              "C236"
+            ],
+            "partNos": [
+              "Vi841300"
+            ],
+            "priceClass": "B-medium"
+          }
+        ]
+      },
+      {
+        "board": "VIDEO",
+        "total": 65,
+        "byValue": [
+          {
+            "value": "1µF",
+            "rating": "50V",
+            "count": 4,
+            "refs": [
+              "C207",
+              "C209",
+              "C217",
+              "C219"
+            ],
+            "partNos": [
+              "Vi844900"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "4.7µF",
+            "rating": "50V",
+            "count": 4,
+            "refs": [
+              "C39",
+              "C44",
+              "C302",
+              "C308"
+            ],
+            "partNos": [
+              "Vi845200"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "10µF",
+            "rating": "16V",
+            "count": 1,
+            "refs": [
+              "C108"
+            ],
+            "partNos": [
+              "VJ836900"
+            ],
+            "priceClass": "A-small",
+            "marketNote": "Some refs fitted only in markets RT: C108"
+          },
+          {
+            "value": "10µF",
+            "rating": "63V",
+            "count": 13,
+            "refs": [
+              "C1",
+              "C5",
+              "C15",
+              "C17",
+              "C19",
+              "C20",
+              "C21",
+              "C22",
+              "C23",
+              "C36",
+              "C45",
+              "C409",
+              "C410"
+            ],
+            "partNos": [
+              "Vi845900"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "47µF",
+            "rating": "50V",
+            "count": 22,
+            "refs": [
+              "C24",
+              "C25",
+              "C26",
+              "C27",
+              "C33",
+              "C34",
+              "C42",
+              "C218",
+              "C220",
+              "C221",
+              "C222",
+              "C304",
+              "C311",
+              "C313",
+              "C314",
+              "C318",
+              "C320",
+              "C321",
+              "C325",
+              "C326",
+              "C411",
+              "C412"
+            ],
+            "partNos": [
+              "Vi845600"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "47µF",
+            "rating": "63V",
+            "count": 1,
+            "refs": [
+              "C102"
+            ],
+            "partNos": [
+              "UR877470"
+            ],
+            "priceClass": "A-small",
+            "marketNote": "Some refs fitted only in markets RT: C102"
+          },
+          {
+            "value": "100µF",
+            "rating": "50V",
+            "count": 2,
+            "refs": [
+              "C305",
+              "C306"
+            ],
+            "partNos": [
+              "Vi845700"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "1000µF",
+            "rating": "6.3V",
+            "count": 8,
+            "refs": [
+              "C2",
+              "C6",
+              "C16",
+              "C18",
+              "C402",
+              "C403",
+              "C405",
+              "C407"
+            ],
+            "partNos": [
+              "Vi841400"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "1000µF",
+            "rating": "16V",
+            "count": 2,
+            "refs": [
+              "C215",
+              "C216"
+            ],
+            "partNos": [
+              "VK180400"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "1000µF",
+            "rating": "25V",
+            "count": 1,
+            "refs": [
+              "C101"
+            ],
+            "partNos": [
+              "VK181000"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "4700µF",
+            "rating": "25V",
+            "count": 2,
+            "refs": [
+              "C206",
+              "C208"
+            ],
+            "partNos": [
+              "VK181300"
+            ],
+            "priceClass": "C-large-radial"
+          },
+          {
+            "value": "6800µF",
+            "rating": "16V",
+            "count": 5,
+            "refs": [
+              "C210",
+              "C211",
+              "C212",
+              "C213",
+              "C214"
+            ],
+            "partNos": [
+              "VK180800"
+            ],
+            "priceClass": "C-large-radial"
+          }
+        ]
+      },
+      {
+        "board": "TONE CONTROL",
+        "total": 26,
+        "byValue": [
+          {
+            "value": "1µF",
+            "rating": "50V",
+            "count": 5,
+            "refs": [
+              "C803",
+              "C806",
+              "C810",
+              "C812",
+              "C816"
+            ],
+            "partNos": [
+              "Vi844900"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "3.3µF",
+            "rating": "50V",
+            "count": 2,
+            "refs": [
+              "C807",
+              "C829"
+            ],
+            "partNos": [
+              "Vi845100"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "10µF",
+            "rating": "63V",
+            "count": 5,
+            "refs": [
+              "C821",
+              "C824",
+              "C827",
+              "C831",
+              "C834"
+            ],
+            "partNos": [
+              "Vi845900"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "22µF",
+            "rating": "63V",
+            "count": 2,
+            "refs": [
+              "C832",
+              "C833"
+            ],
+            "partNos": [
+              "Vi846000"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "33µF",
+            "rating": "16V",
+            "count": 2,
+            "refs": [
+              "C835",
+              "C836"
+            ],
+            "partNos": [
+              "Vi842400"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "47µF",
+            "rating": "50V",
+            "count": 4,
+            "refs": [
+              "C808",
+              "C813",
+              "C814",
+              "C853"
+            ],
+            "partNos": [
+              "Vi845600"
+            ],
+            "priceClass": "A-small"
+          },
+          {
+            "value": "100µF",
+            "rating": "10V",
+            "count": 2,
+            "refs": [
+              "C839",
+              "C840"
+            ],
+            "partNos": [
+              "Vi841800"
+            ],
+            "priceClass": "B-medium"
+          },
+          {
+            "value": "470µF",
+            "rating": "16V",
+            "count": 4,
+            "refs": [
+              "C843",
+              "C844",
+              "C857",
+              "C858"
+            ],
+            "partNos": [
+              "Vi842900"
+            ],
+            "priceClass": "B-medium"
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "FUNCTION": 108,
+      "MAIN": 57,
+      "DSP": 105,
+      "VIDEO": 65,
+      "TONE CONTROL": 26
+    },
+    "distinctValueVoltagePairs": 34,
+    "notElectrolytic": "Film (C.MYLAR 93, C.POL 63, C.PP 55, C.POLY 8, C.MYLAR.ML 17), ceramic (C.CE.M.CHP 193, C.CE.TUBLR 34, C.CE 17, C.CE.SMI 4) and mica (C.MICA 29) capacitors are not wear parts and are excluded (general practice, see notWorthDoing)."
+  },
+  "wearParts": {
+    "relays": {
+      "rows": [
+        {
+          "board": "MAIN",
+          "ref": "RY301",
+          "partNo": "KC002020",
+          "type": "RELAY",
+          "desc": "DH24D2-OT/M",
+          "model": "DH24D2-OT/M",
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1347,
+              1572,
+              764,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "RY302",
+          "partNo": "KC002020",
+          "type": "RELAY",
+          "desc": "DH24D2-OT/M",
+          "model": "DH24D2-OT/M",
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1348,
+              1621,
+              764,
+              37
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "RY303",
+          "partNo": "VK438300",
+          "type": "RELAY",
+          "desc": "DH24D2-OT/M2",
+          "model": "DH24D2-OT/M2",
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1347,
+              1671,
+              783,
+              37
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "RY304",
+          "partNo": "KC002020",
+          "type": "RELAY",
+          "desc": "DH24D2-OT/M",
+          "model": "DH24D2-OT/M",
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1348,
+              1722,
+              763,
+              36
+            ]
+          }
+        },
+        {
+          "board": "VIDEO",
+          "ref": "RY101",
+          "partNo": "VK539200",
+          "type": "RELAY",
+          "desc": "DC DH12D1-O/M",
+          "model": "DH12D1-O/M",
+          "markets": "RT",
+          "safety": true,
+          "src": {
+            "pdfPage": 77,
+            "bbox": [
+              1252,
+              2369,
+              955,
+              37
+            ]
+          }
+        },
+        {
+          "board": "VIDEO",
+          "ref": "RY101",
+          "partNo": "VV950000",
+          "type": "RELAY",
+          "desc": "VS-12MB-NR",
+          "model": "VS-12MB-NR",
+          "markets": "UCABG",
+          "safety": true,
+          "src": {
+            "pdfPage": 77,
+            "bbox": [
+              1252,
+              2419,
+              955,
+              37
+            ]
+          }
+        }
+      ],
+      "count": "4 speaker relays on MAIN (RY301, RY302, RY304 = DH24D2-OT/M, part KC002020; RY303 = DH24D2-OT/M2, part VK438300) + 1 power relay RY101 on VIDEO whose type depends on market (DH12D1-O/M for R,T; VS-12MB-NR for U,C,A,B,G; both safety-marked).",
+      "note": "RY303 has a different part number (…/M2) from the other three; the difference is not explained in the list. Replace like-for-like or confirm on the schematic before substituting."
+    },
+    "fuses": {
+      "rows": [
+        {
+          "board": "MAIN",
+          "ref": "F101",
+          "partNo": "VT943100",
+          "type": "FUSE",
+          "desc": "4A 250V(RTABG)",
+          "markets": "RTABG",
+          "safety": true,
+          "src": {
+            "pdfPage": 67,
+            "bbox": [
+              1255,
+              976,
+              976,
+              40
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "F101",
+          "partNo": "VU079100",
+          "type": "FUSE",
+          "desc": "4A 125A(UC)",
+          "markets": "UC",
+          "safety": true,
+          "src": {
+            "pdfPage": 67,
+            "bbox": [
+              1255,
+              1025,
+              916,
+              41
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "F102",
+          "partNo": "VT943100",
+          "type": "FUSE",
+          "desc": "4A 250V(RTABG)",
+          "markets": "RTABG",
+          "safety": true,
+          "src": {
+            "pdfPage": 67,
+            "bbox": [
+              1255,
+              1074,
+              975,
+              41
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "F102",
+          "partNo": "VU079100",
+          "type": "FUSE",
+          "desc": "4A 125A(UC)",
+          "markets": "UC",
+          "safety": true,
+          "src": {
+            "pdfPage": 67,
+            "bbox": [
+              1255,
+              1125,
+              916,
+              40
+            ]
+          }
+        },
+        {
+          "board": "VIDEO",
+          "ref": "F101",
+          "partNo": "KB000780",
+          "type": "FUSE",
+          "desc": "T5.0A 250V",
+          "markets": "RT",
+          "safety": true,
+          "src": {
+            "pdfPage": 76,
+            "bbox": [
+              1300,
+              2275,
+              919,
+              37
+            ]
+          }
+        },
+        {
+          "board": "VIDEO",
+          "ref": "F101",
+          "partNo": "VT942900",
+          "type": "FUSE",
+          "desc": "TH2.5A 250V",
+          "markets": "G",
+          "safety": true,
+          "src": {
+            "pdfPage": 76,
+            "bbox": [
+              1300,
+              2325,
+              899,
+              37
+            ]
+          }
+        },
+        {
+          "board": "VIDEO",
+          "ref": "F102",
+          "partNo": "KB000780",
+          "type": "FUSE",
+          "desc": "T5.0A 250V",
+          "markets": "ABG",
+          "safety": true,
+          "src": {
+            "pdfPage": 76,
+            "bbox": [
+              1300,
+              2374,
+              939,
+              38
+            ]
+          }
+        },
+        {
+          "board": "VIDEO",
+          "ref": "F102",
+          "partNo": "VU238300",
+          "type": "FUSE",
+          "desc": "12A 250V",
+          "markets": "UCRT",
+          "safety": true,
+          "src": {
+            "pdfPage": 76,
+            "bbox": [
+              1300,
+              2424,
+              958,
+              38
+            ]
+          }
+        }
+      ],
+      "count": "MAIN F101, F102 (4 A; 250 V part VT943100 for R,T,A,B,G; part VU079100 printed '4A 125A(UC)' for U,C; a misprint: the market fuse table on the MAIN schematic (pdfPage 61) gives 4A125V, VU07910). The pdfPage 61 table marks the R,T,A,B,G fuse T4.0AL250 (time-delay, low breaking capacity) with code KB00079, which does not match the parts-list VT943100; confirm the part with Yamaha. VIDEO F101/F102: market-specific (T5.0A 250V, TH2.5A 250V, 12A 250V). All safety-marked.",
+      "note": "Fuses are only replaced with the exact rating and type for the unit's market (the safety mark). The fuse is not a wear part; a blown fuse is a symptom."
+    },
+    "fuseHolders": {
+      "count": "8 HOLDER.FUS rows (EYF-52BC: MAIN CB102, CB103, CB105, CB106; VIDEO CB105–CB108, market-dependent) + 2 CLIP.FUSE (EYF64BC, VIDEO CB104, CB106 for U,C,R,T)",
+      "note": "Clips can lose grip or tarnish; clean and check tension (general practice)."
+    },
+    "trimmers": {
+      "rows": [
+        {
+          "board": "MAIN",
+          "ref": "VR301",
+          "partNo": "VJ692700",
+          "type": "VR.TRIM",
+          "desc": "B330Ω",
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1349,
+              2067,
+              657,
+              52
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "VR302",
+          "partNo": "VJ692700",
+          "type": "VR.TRIM",
+          "desc": "B330Ω",
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1349,
+              2117,
+              657,
+              52
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "VR303",
+          "partNo": "VJ692700",
+          "type": "VR.TRIM",
+          "desc": "B330Ω",
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1348,
+              2172,
+              658,
+              40
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "VR304",
+          "partNo": "VJ692700",
+          "type": "VR.TRIM",
+          "desc": "B330Ω",
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1348,
+              2222,
+              657,
+              40
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "VR305",
+          "partNo": "VJ692700",
+          "type": "VR.TRIM",
+          "desc": "B330Ω",
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1348,
+              2273,
+              658,
+              40
+            ]
+          }
+        },
+        {
+          "board": "VIDEO",
+          "ref": "VR301",
+          "partNo": "VJ692800",
+          "type": "VR.TRIM",
+          "desc": "B470Ω",
+          "src": {
+            "pdfPage": 77,
+            "bbox": [
+              1332,
+              2770,
+              657,
+              38
+            ]
+          }
+        },
+        {
+          "board": "VIDEO",
+          "ref": "VR302",
+          "partNo": "VJ692800",
+          "type": "VR.TRIM",
+          "desc": "B470Ω",
+          "src": {
+            "pdfPage": 77,
+            "bbox": [
+              1332,
+              2821,
+              657,
+              37
+            ]
+          }
+        }
+      ],
+      "count": "7 idling-current trimmers: MAIN VR301–VR305 (B330Ω, part VJ692700); VIDEO VR301, VR302 (B470Ω, part VJ692800). Plus 1 trimmer capacitor DSP D12 (KV1851-TL, listed as C.TRIM).",
+      "note": "Do not spray or replace; re-set idling current after any work on the power amplifiers."
+    },
+    "backupCapacitor": {
+      "rows": [
+        {
+          "board": "FUNCTION",
+          "ref": "C21",
+          "partNo": "VU545000",
+          "type": "C.EL",
+          "desc": "47000µF 5.5V",
+          "src": {
+            "pdfPage": 63,
+            "bbox": [
+              252,
+              2282,
+              826,
+              35
+            ]
+          }
+        }
+      ],
+      "count": "1: FUNCTION C21, 47000µF 5.5V (0.047 F), part VU545000."
+    },
+    "fan": {
+      "count": "1 DC fan motor in the exploded-view parts list: ref 18, part printed V2063800 (reads like VZ063800 in this typeface; not confirmed), 'DC FAN MOTOR', type 'DC MMS-06D24DU-ROE'. Also ref 65 SUPPORT FAN, ref 94 CUSHION FAN, ref 95 PLATE FAN COVER (UC).",
+      "src": {
+        "pdfPage": 82,
+        "note": "row 18 of the mechanical parts list; fan cushion/cover rows on pdfPage 83"
+      },
+      "sizeInference": {
+        "text": "The type code '06D24' suggests a 60 mm-class, 24 V fan (sibling Melco-style types MMF-06D24… are 60×60×25 mm, 24 V on retailer listings). Not confirmed: measure the frame and read the label before buying.",
+        "kind": "derived",
+        "basis": "type-code pattern + https://www.newegg.com/p/1YF-01C4-00D98 (MMF-06D24DM-AC4, 60×60×25 mm, 24 V)",
+        "confidence": "low"
+      },
+      "note": "The block diagram/PCB data mention a FAN connector on the VIDEO/power-supply board ('FROM: FAN'). Fan control voltage was not checked; a replacement must also start reliably at whatever reduced voltage the control circuit gives at low temperature."
+    },
+    "fusibleResistors": {
+      "rows": [
+        {
+          "board": "MAIN",
+          "ref": "R363",
+          "partNo": "VK188000",
+          "type": "R.FUS",
+          "desc": "150Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 68,
+            "bbox": [
+              1284,
+              1970,
+              907,
+              35
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R364",
+          "partNo": "VK188000",
+          "type": "R.FUS",
+          "desc": "150Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 68,
+            "bbox": [
+              1283,
+              2019,
+              907,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R379",
+          "partNo": "VK189500",
+          "type": "R.FUS",
+          "desc": "3.3KΩ 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 68,
+            "bbox": [
+              1282,
+              2571,
+              906,
+              35
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R380",
+          "partNo": "VK189500",
+          "type": "R.FUS",
+          "desc": "3.3KΩ 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 68,
+            "bbox": [
+              1282,
+              2621,
+              907,
+              35
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R381",
+          "partNo": "VK188700",
+          "type": "R.FUS",
+          "desc": "560Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 68,
+            "bbox": [
+              1282,
+              2670,
+              907,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R382",
+          "partNo": "VK188700",
+          "type": "R.FUS",
+          "desc": "560Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 68,
+            "bbox": [
+              1282,
+              2720,
+              907,
+              35
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R385",
+          "partNo": "VK189100",
+          "type": "R.FUS",
+          "desc": "1.2KΩ 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 68,
+            "bbox": [
+              1281,
+              2871,
+              907,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R386",
+          "partNo": "VK189100",
+          "type": "R.FUS",
+          "desc": "1.2KΩ 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 68,
+            "bbox": [
+              1281,
+              2921,
+              907,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R387",
+          "partNo": "VK188400",
+          "type": "R.FUS",
+          "desc": "330Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 68,
+            "bbox": [
+              1282,
+              2972,
+              906,
+              35
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R388",
+          "partNo": "VK188400",
+          "type": "R.FUS",
+          "desc": "330Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 68,
+            "bbox": [
+              1282,
+              3021,
+              906,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R405",
+          "partNo": "VE009700",
+          "type": "R.FUS",
+          "desc": "4.7Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              162,
+              924,
+              908,
+              37
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R406",
+          "partNo": "VE009700",
+          "type": "R.FUS",
+          "desc": "4.7Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              162,
+              975,
+              908,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R407",
+          "partNo": "VE009700",
+          "type": "R.FUS",
+          "desc": "4.7Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              162,
+              1025,
+              908,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R408",
+          "partNo": "VE009700",
+          "type": "R.FUS",
+          "desc": "4.7Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              161,
+              1075,
+              909,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R430",
+          "partNo": "VK188000",
+          "type": "R.FUS",
+          "desc": "150Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              162,
+              1226,
+              909,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R438",
+          "partNo": "VK189500",
+          "type": "R.FUS",
+          "desc": "3.3KΩ 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              162,
+              1526,
+              908,
+              35
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R439",
+          "partNo": "VK188700",
+          "type": "R.FUS",
+          "desc": "560Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              162,
+              1575,
+              908,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R441",
+          "partNo": "VK189100",
+          "type": "R.FUS",
+          "desc": "1.2KΩ 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              162,
+              1675,
+              908,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R442",
+          "partNo": "VK188400",
+          "type": "R.FUS",
+          "desc": "330Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              161,
+              1725,
+              909,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R471",
+          "partNo": "VK188000",
+          "type": "R.FUS",
+          "desc": "150Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              161,
+              2224,
+              909,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R473",
+          "partNo": "VK189500",
+          "type": "R.FUS",
+          "desc": "3.3KΩ 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              162,
+              2324,
+              908,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R478",
+          "partNo": "VK188700",
+          "type": "R.FUS",
+          "desc": "560Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              162,
+              2474,
+              908,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R482",
+          "partNo": "VK188000",
+          "type": "R.FUS",
+          "desc": "150Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              162,
+              2674,
+              909,
+              37
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R484",
+          "partNo": "VK189500",
+          "type": "R.FUS",
+          "desc": "3.3KΩ 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              163,
+              2774,
+              908,
+              37
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R490",
+          "partNo": "VK188700",
+          "type": "R.FUS",
+          "desc": "560Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              163,
+              2925,
+              908,
+              37
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R503",
+          "partNo": "VK189100",
+          "type": "R.FUS",
+          "desc": "1.2KΩ 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              163,
+              3076,
+              909,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R504",
+          "partNo": "VK188400",
+          "type": "R.FUS",
+          "desc": "330Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              162,
+              3125,
+              909,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R505",
+          "partNo": "VK189100",
+          "type": "R.FUS",
+          "desc": "1.2KΩ 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1268,
+              524,
+              906,
+              35
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R506",
+          "partNo": "VK188400",
+          "type": "R.FUS",
+          "desc": "330Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1268,
+              573,
+              906,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R519",
+          "partNo": "VE009700",
+          "type": "R.FUS",
+          "desc": "4.7Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1268,
+              922,
+              906,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "R526",
+          "partNo": "VE009700",
+          "type": "R.FUS",
+          "desc": "4.7Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1269,
+              1073,
+              905,
+              36
+            ]
+          }
+        },
+        {
+          "board": "VIDEO",
+          "ref": "R103",
+          "partNo": "VK187800",
+          "type": "R.FUS",
+          "desc": "100Ω 1/4W",
+          "markets": "RT",
+          "safety": true,
+          "src": {
+            "pdfPage": 77,
+            "bbox": [
+              1253,
+              1170,
+              977,
+              36
+            ]
+          }
+        },
+        {
+          "board": "VIDEO",
+          "ref": "R319",
+          "partNo": "VK188800",
+          "type": "R.FUS",
+          "desc": "680Ω 1/4W",
+          "src": {
+            "pdfPage": 77,
+            "bbox": [
+              1288,
+              1570,
+              871,
+              36
+            ]
+          }
+        },
+        {
+          "board": "VIDEO",
+          "ref": "R330",
+          "partNo": "VK188800",
+          "type": "R.FUS",
+          "desc": "680Ω 1/4W",
+          "src": {
+            "pdfPage": 77,
+            "bbox": [
+              1288,
+              1769,
+              870,
+              35
+            ]
+          }
+        },
+        {
+          "board": "VIDEO",
+          "ref": "R338",
+          "partNo": "VK188400",
+          "type": "R.FUS",
+          "desc": "330Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 77,
+            "bbox": [
+              1253,
+              1919,
+              905,
+              36
+            ]
+          }
+        },
+        {
+          "board": "VIDEO",
+          "ref": "R349",
+          "partNo": "VK188400",
+          "type": "R.FUS",
+          "desc": "330Ω 1/4W",
+          "safety": true,
+          "src": {
+            "pdfPage": 77,
+            "bbox": [
+              1243,
+              2119,
+              915,
+              35
+            ]
+          }
+        }
+      ],
+      "count": "36 R.FUS rows: MAIN 31 (all safety-marked), VIDEO 5 (R103 R,T only; R319, R330 not safety-marked; R338, R349 safety-marked).",
+      "note": "Check them with the meter (power off); they are designed to open on overload. Replace only with the same R.FUS type, never an ordinary resistor."
+    },
+    "controls": {
+      "rows": [
+        {
+          "board": "FUNCTION",
+          "ref": "VR101",
+          "partNo": "VZ621400",
+          "type": "VR.MTR",
+          "desc": "RK16Y18MCL",
+          "model": "RK16Y18MCL",
+          "src": {
+            "pdfPage": 65,
+            "bbox": [
+              183,
+              2783,
+              794,
+              36
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "SW301",
+          "partNo": "VT903900",
+          "type": "SW.SLIDE",
+          "desc": "SSAA22(RT)",
+          "model": "SSAA22",
+          "markets": "RT",
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1348,
+              1768,
+              735,
+              41
+            ]
+          }
+        },
+        {
+          "board": "MAIN",
+          "ref": "SW303",
+          "partNo": "VJ769200",
+          "type": "SW.SLIDE",
+          "desc": "ESD-2764",
+          "model": "ESD-2764",
+          "src": {
+            "pdfPage": 69,
+            "bbox": [
+              1348,
+              1822,
+              702,
+              41
+            ]
+          }
+        },
+        {
+          "board": "DSP",
+          "ref": "SW701",
+          "partNo": "VZ075500",
+          "type": "SW.SLIDE",
+          "desc": "SL14-22AM5F",
+          "model": "SL14-22AM5F",
+          "markets": "C",
+          "safety": true,
+          "src": {
+            "pdfPage": 74,
+            "bbox": [
+              1295,
+              2425,
+              899,
+              37
+            ]
+          }
+        },
+        {
+          "board": "DSP",
+          "ref": "SW901",
+          "partNo": "VG392900",
+          "type": "SW.TACT",
+          "desc": "SKHVAA",
+          "model": "SKHVAA",
+          "src": {
+            "pdfPage": 74,
+            "bbox": [
+              1376,
+              2476,
+              666,
+              35
+            ]
+          }
+        },
+        {
+          "board": "DSP",
+          "ref": "SW902",
+          "partNo": "VG392900",
+          "type": "SW.TACT",
+          "desc": "SKHVAA",
+          "model": "SKHVAA",
+          "src": {
+            "pdfPage": 74,
+            "bbox": [
+              1376,
+              2526,
+              665,
+              35
+            ]
+          }
+        },
+        {
+          "board": "DSP",
+          "ref": "SW903",
+          "partNo": "VG392900",
+          "type": "SW.TACT",
+          "desc": "SKHVAA",
+          "model": "SKHVAA",
+          "src": {
+            "pdfPage": 74,
+            "bbox": [
+              1376,
+              2576,
+              665,
+              35
+            ]
+          }
+        },
+        {
+          "board": "DSP",
+          "ref": "SW904",
+          "partNo": "VG392900",
+          "type": "SW.TACT",
+          "desc": "SKHVAA",
+          "model": "SKHVAA",
+          "src": {
+            "pdfPage": 74,
+            "bbox": [
+              1376,
+              2626,
+              665,
+              36
+            ]
+          }
+        },
+        {
+          "board": "DSP",
+          "ref": "SW905",
+          "partNo": "VG392900",
+          "type": "SW.TACT",
+          "desc": "SKHVAA",
+          "model": "SKHVAA",
+          "src": {
+            "pdfPage": 74,
+            "bbox": [
+              1376,
+              2676,
+              665,
+              36
+            ]
+          }
+        },
+        {
+          "board": "DSP",
+          "ref": "SW906",
+          "partNo": "VG392900",
+          "type": "SW.TACT",
+          "desc": "SKHVAA",
+          "model": "SKHVAA",
+          "src": {
+            "pdfPage": 74,
+            "bbox": [
+              1376,
+              2726,
+              665,
+              36
+            ]
+          }
+        },
+        {
+          "board": "DSP",
+          "ref": "SW907",
+          "partNo": "VG392900",
+          "type": "SW.TACT",
+          "desc": "SKHVAA",
+          "model": "SKHVAA",
+          "src": {
+            "pdfPage": 74,
+            "bbox": [
+              1376,
+              2777,
+              665,
+              35
+            ]
+          }
+        },
+        {
+          "board": "DSP",
+          "ref": "SW908",
+          "partNo": "VG392900",
+          "type": "SW.TACT",
+          "desc": "SKHVAA",
+          "model": "SKHVAA",
+          "src": {
+            "pdfPage": 74,
+            "bbox": [
+              1376,
+              2827,
+              665,
+              35
+            ]
+          }
+        },
+        {
+          "board": "DSP",
+          "ref": "SW909",
+          "partNo": "VG392900",
+          "type": "SW.TACT",
+          "desc": "SKHVAA",
+          "model": "SKHVAA",
+          "src": {
+            "pdfPage": 74,
+            "bbox": [
+              1376,
+              2877,
+              665,
+              35
+            ]
+          }
+        },
+        {
+          "board": "TONE CONTROL",
+          "ref": "JK802",
+          "partNo": "VT749200",
+          "type": "JACK.PHONE",
+          "desc": "HLJ5307",
+          "src": {
+            "pdfPage": 78,
+            "bbox": [
+              1546,
+              1885,
+              926,
+              50
+            ]
+          }
+        },
+        {
+          "board": "TONE CONTROL",
+          "ref": "SW301",
+          "partNo": "VZ630900",
+          "type": "SW.RT.ENC",
+          "desc": "EC16B12202",
+          "src": {
+            "pdfPage": 78,
+            "bbox": [
+              1503,
+              2483,
+              969,
+              50
+            ]
+          }
+        },
+        {
+          "board": "TONE CONTROL",
+          "ref": "SW801",
+          "partNo": "VD357300",
+          "type": "SW.PUSH",
+          "desc": "SPUN12",
+          "src": {
+            "pdfPage": 78,
+            "bbox": [
+              1546,
+              2533,
+              926,
+              50
+            ]
+          }
+        },
+        {
+          "board": "TONE CONTROL",
+          "ref": "SW803",
+          "partNo": "VT904100",
+          "type": "SW.RT",
+          "desc": "SRRM17",
+          "src": {
+            "pdfPage": 78,
+            "bbox": [
+              1546,
+              2582,
+              926,
+              50
+            ]
+          }
+        },
+        {
+          "board": "TONE CONTROL",
+          "ref": "VR801",
+          "partNo": "VU145100",
+          "type": "VR",
+          "desc": "16KΩ",
+          "src": {
+            "pdfPage": 78,
+            "bbox": [
+              1546,
+              2631,
+              926,
+              50
+            ]
+          }
+        },
+        {
+          "board": "TONE CONTROL",
+          "ref": "VR802",
+          "partNo": "VU145200",
+          "type": "VR",
+          "desc": "20KΩ",
+          "src": {
+            "pdfPage": 78,
+            "bbox": [
+              1546,
+              2681,
+              926,
+              50
+            ]
+          }
+        },
+        {
+          "board": "TONE CONTROL",
+          "ref": "VR803",
+          "partNo": "VU145000",
+          "type": "VR",
+          "desc": "MN30KΩ",
+          "src": {
+            "pdfPage": 78,
+            "bbox": [
+              1546,
+              2731,
+              926,
+              50
+            ]
+          }
+        }
+      ],
+      "count": "Pots: TONE CONTROL VR801 16KΩ, VR802 20KΩ, VR803 MN30KΩ; motor volume pot FUNCTION VR101 RK16Y18MCL. Switches: 9 tact (DSP SW901–909, SKHVAA), 3 slide (MAIN SW301 SSAA22 R,T only; MAIN SW303 ESD-2764; DSP SW701 SL14-22AM5F C only, safety-marked), push SW801 SPUN12, rotary SW803 SRRM17, encoder SW301 EC16B12202 (all TONE CONTROL), headphone jack JK802 HLJ5307.",
+      "note": "Scratchy pots and intermittent switches are cleaned first; replacement only if cleaning fails."
+    },
+    "thermal": {
+      "rows": [
+        {
+          "board": "VIDEO",
+          "ref": "TH601",
+          "partNo": "VM842400",
+          "type": "POSISTOR",
+          "desc": "PTH9M04 BE (90°C)",
+          "model": "PTH9M04 BE",
+          "src": {
+            "pdfPage": 77,
+            "bbox": [
+              1331,
+              2719,
+              876,
+              36
+            ]
+          }
+        }
+      ],
+      "count": "1 posistor VIDEO TH601 PTH9M04 BE (90°C): the heat-sink temperature sensor feeding the CPU's THM protection input (see data/notes/T05.md).",
+      "note": "Not a wear part; leave alone unless thermal protection trips falsely."
+    },
+    "speakerTerminals": {
+      "count": "MAIN TE551, TE552 (8P; VJ792600 for U,C,R,T,A; VV452500 for B,G)",
+      "note": "Clean with contact cleaner; check for loose screw posts."
+    },
+    "display": {
+      "rows": [
+        {
+          "board": "DSP",
+          "ref": "V901",
+          "partNo": "VZ524400",
+          "type": "FL.DSPLY",
+          "desc": "32-BT-04G",
+          "model": "32-BT-04G",
+          "src": {
+            "pdfPage": 74,
+            "bbox": [
+              1332,
+              2977,
+              768,
+              36
+            ]
+          }
+        }
+      ],
+      "count": "1 fluorescent display V901 32-BT-04G on DSP board",
+      "note": "Flicker on this model is reported as cracked solder joints on its pins (Bughunter video), not tube wear. No replacement tube source was searched."
+    },
+    "icSocket": {
+      "count": "1 SOCKET.IC DSP CB11 CLC3064-0101",
+      "note": "Reseat once if the DSP misbehaves (general)."
+    }
+  },
+  "priceClasses": {
+    "A-small": {
+      "what": "≤ 47 µF, ≤ 63 V radial (signal coupling, decoupling)",
+      "low": 0.19,
+      "high": 0.82,
+      "anchor": [
+        "p-47u50-fr",
+        "p-47u50-upv"
+      ],
+      "basis": "low = Panasonic EEU-FR1H470B at qty 100 ($0.1873); high = Nichicon UPV1H470MGD1TD at qty 1 ($0.82). Same size class; values 0.1–47 µF price alike."
+    },
+    "B-medium": {
+      "what": "100–1000 µF ≤ 35 V, and 10–47 µF at 100 V",
+      "low": 0.52,
+      "high": 1.22,
+      "anchor": [
+        "p-1000u6v3",
+        "p-1000u16",
+        "p-100u63-fr",
+        "p-470u50-upw"
+      ],
+      "basis": "low = Nichicon UHE0J102MPD 1000 µF 6.3 V ($0.52) and EEU-FR1J101 100 µF 63 V at qty 50 ($0.52); high = Nichicon UPW1H471MHD 470 µF 50 V at qty 1 ($1.22). The 100 V small values were not priced individually; they are assumed to fall inside this band (unverified)."
+    },
+    "C-large-radial": {
+      "what": "2200–6800 µF, 6.3–25 V radial",
+      "low": 1.45,
+      "high": 4.2,
+      "anchor": [
+        "p-6800u16-uvz",
+        "p-6800u16-upw",
+        "p-4700u25-uhe"
+      ],
+      "basis": "low = Nichicon UVZ1C682MHD at qty 100 ($1.4495); high = Nichicon UHE1E472MHD 4700 µF 25 V ($4.20, qty tier not shown)."
+    },
+    "D-snapin-4700-50V": {
+      "what": "4700 µF 50 V (replacing 45 V) snap-in",
+      "low": 2.67,
+      "high": 4.83,
+      "anchor": [
+        "p-4700u50-lgu"
+      ],
+      "basis": "Nichicon LGU1H472MELZ: $4.83 qty 1, $2.6692 qty 50 (backordered on the access date)."
+    },
+    "E-reservoir-snapin": {
+      "what": "27,000 µF 80 V snap-in (replacing 27,000 µF 71 V main reservoir)",
+      "low": 37.39,
+      "high": 42.29,
+      "anchor": [
+        "p-27000u80-85",
+        "p-27000u80-105"
+      ],
+      "basis": "Cornell Dubilier 382LX273M080B082VS (85 °C, 50×82 mm) $37.39 and 383LX273M080B102VS (105 °C, 50×107 mm) $42.29, qty 1."
+    },
+    "F-supercap": {
+      "what": "0.047 F 5.5 V memory back-up capacitor",
+      "low": 3.07,
+      "high": 3.07,
+      "anchor": [
+        "p-supercap"
+      ],
+      "basis": "Cornell Dubilier EDC473Z5R5V: $3.07 at quantity 1 (one C21 is needed, so the single-unit budget uses it); the $1.6341 quantity-100 price is kept only in the supplier row `p-supercap` (its quantity-break note)."
+    }
+  },
+  "agingMechanisms": [
+    {
+      "id": "electrolytic-drying",
+      "component": "aluminium electrolytic capacitors (361 in this unit)",
+      "what": "The liquid inside each can slowly escapes through the rubber seal. Less liquid means less capacitance and more internal resistance, so supplies get noisier and coupling caps start to colour or block the sound. Heat speeds this up a lot.",
+      "symptoms": [
+        "hum or buzz",
+        "noise or motor-boating in one section",
+        "regulator outputs that ripple or sag",
+        "intermittent faults that change as the unit warms",
+        "bulging tops or brown residue at the base"
+      ],
+      "likelihood": "high",
+      "consequence": "Mostly gradual performance loss; in supplies it can stress regulators and digital circuits; a shorting cap can blow fuses.",
+      "whereFirst": "Small caps next to hot parts (heat sinks, regulators, power resistors) and caps carrying ripple current in power supplies age fastest; big reservoir caps run cool and often survive (general practice consistent with the manufacturer temperature rule).",
+      "sources": [
+        {
+          "url": "https://www.chemi-con.co.jp/en/faq/detail.php?id=29BDBH5",
+          "title": "Lifetime of Aluminum Electrolytic Capacitors: Nippon Chemi-Con FAQ",
+          "type": "manufacturer FAQ",
+          "quote": "affected mainly by the loss of electrolyte as the result of diffusion through the rubber seal materials"
+        },
+        {
+          "url": "https://www.chemi-con.co.jp/en/faq/detail.php?id=29BDBH5",
+          "title": "Lifetime of Aluminum Electrolytic Capacitors: Nippon Chemi-Con FAQ",
+          "type": "manufacturer FAQ",
+          "quote": "the lifetime is approximately halved for every 10°C rise in ambient temperature"
+        }
+      ],
+      "kind": "external",
+      "confidence": "high (mechanism); medium (which positions fail first)"
+    },
+    {
+      "id": "storage-oxide-degradation",
+      "component": "aluminium electrolytic capacitors after years unpowered",
+      "what": "While unused, the thin oxide insulating layer inside an electrolytic slowly weakens. On first power-up it re-forms, drawing extra leakage current and warming the cap. Done gently this heals it; done suddenly it can overheat or vent a weak cap.",
+      "symptoms": [
+        "high current draw at first switch-on that falls over minutes",
+        "a cap that gets warm",
+        "fuse blowing on a unit that worked when stored"
+      ],
+      "likelihood": "medium",
+      "consequence": "Often tolerable if power is applied under current limiting, but not guaranteed harmless; a reason to make the first power-up a current-limited, monitored one (qualified person).",
+      "whereFirst": "Highest-voltage caps (main reservoir C111/C112 on the ±rails).",
+      "sources": [
+        {
+          "url": "https://forum.digikey.com/t/faq-aluminum-caps-storage-chemi-con/40871",
+          "title": "FAQ – Aluminum Caps & Storage (Chemi-con), DigiKey TechForum",
+          "type": "manufacturer guidance (reposted by distributor)",
+          "quote": "While it depends on the product, storage limits are 2 to 3 years."
+        },
+        {
+          "url": "https://www.nmr.mgh.harvard.edu/~reese/electrolytics/",
+          "title": "Strategies to Repair or Replace Old Electrolytic Capacitors (T. Reese)",
+          "type": "restoration guide",
+          "quote": "each capacitor is slowly brought up to working voltage by slowly raising the line voltage to the power supply"
+        }
+      ],
+      "kind": "external",
+      "confidence": "medium"
+    },
+    {
+      "id": "backup-supercap-leak",
+      "component": "memory back-up capacitor FUNCTION C21 (47000 µF / 0.047 F 5.5 V)",
+      "what": "A small 'super capacitor' keeps the settings alive when the amp is unplugged. With age it stops holding charge and can leak a corrosive electrolyte onto the board. On the one unit filmed (Bughunter, 2014) the repairer found residue on C21 and visible damage to the chip next to it (IC5, LC78213), and said at 11:00 that he was not sure whether the damage came from the C21 electrolyte or something else. The unit's settings were kept after C21 was replaced, and main L/R audio and the second display line came back after IC5 was replaced. Those are two separate repairs with separate observations; that C21's electrolyte destroyed IC5 is a hypothesis, and how often it happens is unknown.",
+      "symptoms": [
+        "settings lost within minutes or hours of unplugging",
+        "brown crust or residue under/around C21",
+        "main L/R silent with mute not working on them",
+        "second display line blank"
+      ],
+      "likelihood": "high (the part is ~28 years old)",
+      "consequence": "A cheap part, and a leaking one can damage nearby parts and traces (suspected on the filmed unit; not shown to be the cause there). Replacing it is a low-cost precaution, not a proven cure for IC5 faults.",
+      "whereFirst": "FUNCTION board, C21 beside IC5.",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=i4gIRO4OwXs",
+          "title": "Servicing a Yamaha DSP-A1 Integrated Amplifier (Bughunter, 2014)",
+          "type": "first-hand repair video"
+        },
+        {
+          "url": "https://www.diyaudio.com/community/threads/replace-memory-capacitor.357378",
+          "title": "replace memory capacitor (diyAudio thread, receiver memory cap)",
+          "type": "forum"
+        }
+      ],
+      "unitSpecific": {
+        "from": "data/research/video-bughunter.json",
+        "repairs": [
+          "lost-settings-backup-capacitor",
+          "main-lr-dead-ic5-lc78213",
+          "second-display-line-blank-ic5"
+        ]
+      },
+      "kind": "external",
+      "confidence": "medium (single first-hand source for this model; mechanism widely reported)"
+    },
+    {
+      "id": "cracked-solder-joints",
+      "component": "solder joints on heavy, hot or stressed pins",
+      "what": "Years of warming up and cooling down make solder joints on big or hot parts crack in a ring around the pin. The contact then comes and goes. On the DSP-A1 the display connection to the DSP (3) board is a reported weak spot.",
+      "symptoms": [
+        "display flicker (reported as 'well-known' on this model)",
+        "faults that appear when tapped or warm",
+        "intermittent channels"
+      ],
+      "likelihood": "high",
+      "consequence": "Intermittent faults; occasionally arcing/heat at power connectors.",
+      "whereFirst": "Display pins on DSP (3) (the video counts 138), regulator and power-transistor legs, connector pins, large capacitors and relays (general practice for the latter).",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=i4gIRO4OwXs&t=300s",
+          "title": "Servicing a Yamaha DSP-A1 Integrated Amplifier: display repair chapter",
+          "type": "first-hand repair video"
+        }
+      ],
+      "kind": "external",
+      "confidence": "medium"
+    },
+    {
+      "id": "relay-contact-oxidation",
+      "component": "speaker relays MAIN RY301–RY304 (DH24D2-OT/M family) and power relay VIDEO RY101",
+      "what": "Speaker relays carry the music. After decades their contacts tarnish, especially when used at low volume, so a channel crackles, drops out or sounds lopsided until it is 'woken up' by loud playback.",
+      "symptoms": [
+        "one channel cuts in and out",
+        "crackle at low volume that clears when loud",
+        "channel imbalance",
+        "clicks but no sound"
+      ],
+      "likelihood": "medium",
+      "consequence": "Annoying, rarely damaging; confirm the relay is the cause before replacing (switches, pots and joints give the same symptom).",
+      "whereFirst": "Speaker relays RY301–RY304 on the MAIN board.",
+      "sources": [
+        {
+          "url": "https://www.diyaudio.com/community/threads/cleaning-of-relay-contacts-or-replacement.18165",
+          "title": "cleaning of relay contacts or replacement (diyAudio)",
+          "type": "forum (page bot-protected on the access date; seen in search results)"
+        },
+        {
+          "url": "https://audiokarma.org/forums/threads/speaker-relays.278757/",
+          "title": "speaker relays (AudioKarma)",
+          "type": "forum (not opened: site blocks automated readers)"
+        }
+      ],
+      "kind": "external",
+      "confidence": "medium (forum consensus, anecdotal)"
+    },
+    {
+      "id": "dirty-controls-and-contacts",
+      "component": "pots, switches, input/output jacks, speaker terminals, ribbon and pin connectors",
+      "what": "Contacts tarnish and gather dust. Turning a scratchy control or reseating a connector often fixes noise and dropouts without any parts.",
+      "symptoms": [
+        "scratchy volume or tone control",
+        "input that cuts out",
+        "buttons that need several presses",
+        "noise when cables are touched"
+      ],
+      "likelihood": "high",
+      "consequence": "Nuisance; cheap to fix.",
+      "whereFirst": "Rear RCA jacks, speaker terminals TE551/TE552, tone pots VR801–VR803, the 9 front tact switches (DSP SW901–909), board-to-board connectors.",
+      "sources": [
+        {
+          "url": "https://store.caig.com/s.nl/ctype.KB/it.I/id.1828/KB.215/.f",
+          "title": "Vintage Audio System Maintenance: CAIG knowledge base",
+          "type": "manufacturer guidance",
+          "quote": "Sealed pots, found in newer equipment, cannot be restored, and must be replaced."
+        }
+      ],
+      "kind": "external",
+      "confidence": "high"
+    },
+    {
+      "id": "fan-bearing",
+      "component": "DC fan motor (MMS-06D24DU-ROE)",
+      "what": "Fan bearings dry out; the fan gets noisy, slow or stops, and the amp then runs hotter (which also ages capacitors faster).",
+      "symptoms": [
+        "grinding or ticking noise",
+        "fan does not start",
+        "thermal protection shutting the amp down after long loud use"
+      ],
+      "likelihood": "medium",
+      "consequence": "Overheating risk under heavy use.",
+      "whereFirst": "The single fan.",
+      "sources": [],
+      "kind": "general",
+      "confidence": "medium"
+    },
+    {
+      "id": "thermal-compound",
+      "component": "thermal grease under output transistors and regulators",
+      "what": "Silicone grease under transistors can dry, but a disturbed joint is worse than an old one. Re-grease only when a transistor is removed anyway.",
+      "symptoms": [
+        "one channel's heat sink area runs much hotter",
+        "thermal protection trips"
+      ],
+      "likelihood": "low",
+      "consequence": "Rarely a real problem in amplifiers of this age when undisturbed.",
+      "whereFirst": "n/a",
+      "sources": [],
+      "kind": "general",
+      "confidence": "medium"
+    },
+    {
+      "id": "fusible-resistor-drift",
+      "component": "fusible resistors (36 R.FUS rows)",
+      "what": "These resistors act as fuses inside the circuit. They open when something else fails. They are checked, not replaced preventively.",
+      "symptoms": [
+        "dead channel",
+        "missing supply rail",
+        "discoloured resistor body"
+      ],
+      "likelihood": "low",
+      "consequence": "Symptom of another failure.",
+      "whereFirst": "MAIN power-amp section (31 of 36).",
+      "sources": [],
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "vfd-dimming",
+      "component": "fluorescent display V901 (32-BT-04G)",
+      "what": "Vacuum fluorescent displays dim slowly with use. On this model, flicker is more often a solder-joint fault than a worn tube.",
+      "symptoms": [
+        "evenly dim display",
+        "flicker (→ check joints first)"
+      ],
+      "likelihood": "low",
+      "consequence": "Cosmetic; no replacement tube source was searched.",
+      "whereFirst": "n/a",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=i4gIRO4OwXs&t=300s",
+          "title": "Servicing a Yamaha DSP-A1: display flicker was cracked joints",
+          "type": "first-hand repair video"
+        }
+      ],
+      "kind": "external",
+      "confidence": "low"
+    },
+    {
+      "id": "glue-corrosion",
+      "component": "brown/yellow component glue",
+      "what": "Some 1980s–90s equipment used a glue that darkens and becomes conductive/corrosive. Whether the DSP-A1 has it was not found in any source.",
+      "symptoms": [
+        "dark brown brittle glue around parts",
+        "corroded leads under glue"
+      ],
+      "likelihood": "unknown",
+      "consequence": "If present and darkened, remove it carefully.",
+      "whereFirst": "Inspect during disassembly.",
+      "sources": [],
+      "kind": "general",
+      "confidence": "low"
+    }
+  ],
+  "practices": [
+    {
+      "id": "dim-bulb-tester",
+      "title": "Dim-bulb tester (series lamp) for the first switch-on",
+      "beginner": "A dim-bulb tester is an ordinary old-style (filament) light bulb wired in series with the amplifier's mains lead. If something inside is shorted, the bulb lights brightly and takes most of the voltage, so far less current flows than from the wall. That limits the damage; it does not make a fault harmless, because the lamp still passes current and the large charged capacitors inside can still release energy into a fault. It is mains-voltage equipment. Plug the amp into the tester, switch on: the bulb should flash bright for a moment (capacitors charging) and then settle dim. If it stays bright, switch off and look for the fault. LED or energy-saving bulbs do not work.",
+      "technician": "Incandescent lamp in series with the line (live) conductor, earthed metal box, protective cover over the lamp, fully insulated wiring. Start low and step up: the DSP-A1 is rated 500 W consumption (spec, pdfPage 5); a 60–100 W lamp (at the local mains voltage) is a sensible first step and 150–200 W lets the supply come up far enough for the protection relay to engage (general practice). With too small a lamp the rails sag under the bias/idle load and the protection may hold the speaker relays off or the CPU may cycle; that is expected, not a fault. Never judge idling current or play music through the tester.",
+      "cautions": [
+        "Mains voltage: build it in an earthed enclosure and insulate every connection.",
+        "It limits current but does not isolate from the mains.",
+        "LED/CFL bulbs regulate their own current and do not work.",
+        "In 220–240 V countries use 230 V lamps; the same wattage passes half the current of a 120 V lamp."
+      ],
+      "sources": [
+        {
+          "url": "https://pa3fwm.nl/technotes/tn29a-dim-bulb-tester.html",
+          "title": "The 'dim bulb tester': PA3FWM technote 29a",
+          "type": "explainer",
+          "quote": "Effectively, the light bulb acts as a current limiter."
+        },
+        {
+          "url": "https://applied-ee.github.io/ee-notebook/docs/debugging/tools-and-fixtures/dim-bulb-tester",
+          "title": "Dim Bulb Tester: EE Notebook",
+          "type": "explainer",
+          "quote": "Use the lowest wattage bulb that allows the DUT to power up."
+        },
+        {
+          "url": "https://applied-ee.github.io/ee-notebook/docs/debugging/tools-and-fixtures/dim-bulb-tester",
+          "title": "Dim Bulb Tester: EE Notebook",
+          "type": "explainer",
+          "quote": "The dim bulb tester limits current but does not provide isolation from mains."
+        },
+        {
+          "url": "https://spectrum.ieee.org/vintage-electronics-dim-bulb",
+          "title": "This DIY Test Equipment Could Save Your Radio: IEEE Spectrum, 2025",
+          "type": "magazine",
+          "quote": "you should resist the urge to just plug it in to see if it works"
+        },
+        {
+          "url": "https://hackaday.com/2024/01/18/a-dim-bulb-tester-is-for-testing-other-equipment-not-bulbs",
+          "title": "A Dim Bulb Tester Is For Testing Other Equipment, Not Bulbs: Hackaday",
+          "type": "magazine",
+          "quote": "you really need to know what you’re doing to use one safely, as mains voltages are involved."
+        }
+      ],
+      "sourceConflict": "PA3FWM suggests a bulb of about three times the equipment's wattage; EE Notebook says the lowest wattage that lets it power up. For a 500 W amplifier three times would be 1500 W, which no longer limits much; the step-up approach is used here (general).",
+      "kind": "external",
+      "confidence": "high (principle); medium (wattage choice for this unit)"
+    },
+    {
+      "id": "variac-bring-up",
+      "title": "Variac (variable transformer): a different tool from the dim bulb, not a substitute",
+      "beginner": "A variac lets you turn the mains voltage up slowly, like a dimmer. It changes the voltage; it does not limit the current if something is shorted, which is what a dim-bulb lamp does, and a current meter only shows the current, it does not limit it. So they are three different things: a lamp limits current, a meter monitors it, a variac adjusts voltage. Use a variac only together with a current limiter and a meter, and only if you know how to work safely with mains.",
+      "technician": "Raise line voltage in steps (e.g. 25 %, 50 %, 75 %, 100 % with several minutes at each) while watching line current and the rails. Below roughly 70–80 % the CPU/protection may not release the relays (expected). A variac does not limit fault current by itself: combine it with a series lamp (limiting) and a current meter (monitoring). In this unit the main transformer is switched by relay RY101 under CPU control, so ramping the line voltage does not guarantee that each reservoir capacitor sees a slow DC ramp (the relay closes at a threshold and the CPU may not release it at low line voltage); do not rely on a variac ramp to 'reform' the capacitors (general).",
+      "cautions": [
+        "A variac is an autotransformer: no isolation from the mains.",
+        "It does not limit fault current: it is not equivalent protection to a series lamp.",
+        "Hobby 3 A units are adequate for idle bring-up only."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nmr.mgh.harvard.edu/~reese/electrolytics/",
+          "title": "Strategies to Repair or Replace Old Electrolytic Capacitors (T. Reese)",
+          "type": "restoration guide",
+          "quote": "each capacitor is slowly brought up to working voltage by slowly raising the line voltage to the power supply"
+        },
+        {
+          "url": "https://spectrum.ieee.org/vintage-electronics-dim-bulb",
+          "title": "IEEE Spectrum, 2025",
+          "type": "magazine",
+          "quote": "Better to start it up gently to look for signs of trouble."
+        }
+      ],
+      "kind": "external",
+      "confidence": "medium"
+    },
+    {
+      "id": "capacitor-discharge",
+      "title": "Discharging the big capacitors before touching anything",
+      "beginner": "The two big capacitors (C111, C112: 27,000 µF each) can stay charged after the plug is pulled. Wait, then check with the meter that the voltage is near zero before working on the power board.",
+      "technician": "Unplug, wait several minutes, measure across each reservoir (±rails). If voltage remains, discharge through a resistor of a few hundred ohms, 5–10 W, held with insulated clips, never a screwdriver short. Re-measure (general practice).",
+      "cautions": [
+        "Shorting large caps with a tool can weld the tip and damage the cap."
+      ],
+      "sources": [],
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "reforming-debate-practice",
+      "title": "Reforming electrolytics after long storage",
+      "beginner": "Some restorers bring a stored amplifier up slowly (dim bulb, or a variac with a current limiter) and leave it idling while watching the current, instead of removing every capacitor to 'reform' it on a bench supply. That is a common practice, but it has not been shown to reform the capacitors in an assembled DSP-A1, and it is not a substitute for checking them. Replace any capacitor that bulges, leaks, or keeps drawing current.",
+      "technician": "Manufacturers describe voltage treatment through a current-limiting resistor for parts stored beyond 2–3 years. Restorers report that a slow line-voltage bring-up does something similar in circuit, but for this unit that is unverified: the transformer is relay-switched, the capacitors are fed through rectifiers, and no measurement of per-capacitor voltage or leakage during a bring-up is available here, so reforming of the assembled DSP-A1 is not demonstrated. Small signal-path caps see low voltage and reform trivially. Any cap that bulges, vents or won't reform is replaced.",
+      "cautions": [],
+      "sources": [
+        {
+          "url": "https://www.nmr.mgh.harvard.edu/~reese/electrolytics/",
+          "title": "Strategies to Repair or Replace Old Electrolytic Capacitors (T. Reese)",
+          "type": "restoration guide",
+          "quote": "If the electrolytic bulges, shows obvious loss of electrolyte, or simply can't be reformed you must replace it."
+        },
+        {
+          "url": "https://forum.digikey.com/t/faq-aluminum-caps-storage-chemi-con/40871",
+          "title": "FAQ – Aluminum Caps & Storage (Chemi-con)",
+          "type": "manufacturer guidance",
+          "quote": "room temperature of 5° to 35°C, and a relative humidity of 75% or lower"
+        }
+      ],
+      "kind": "external",
+      "confidence": "medium"
+    },
+    {
+      "id": "clean-pots-switches",
+      "title": "Cleaning pots and switches",
+      "beginner": "Spray a short burst of contact cleaner into the control (or switch) through its opening, then turn or press it 20–30 times. Use very little. Wipe off any overspray. If it is still scratchy after a second try, the control is worn.",
+      "technician": "Metal contacts (switches, encoder, jacks, terminals): DeoxIT D5. Carbon-track pots on a ~28-year-old unit: CAIG itself cautions that D5 can lift carbon on equipment older than about 5 years and recommends the 100 % DeoxIT spray (D100S) for rotary pots, or FaderLube F5 for lubrication. The motor-driven volume pot VR101 (RK16Y18MCL); clean only if accessible and noisy; it cannot be replaced cheaply. Never spray trimmers VR301–VR305 or the video-board trimmers.",
+      "cautions": [
+        "No silicone-based sprays.",
+        "Do not spray inside the display or onto the motor.",
+        "Flammable propellants: unit unplugged, ventilate, let it dry fully before power-up."
+      ],
+      "sources": [
+        {
+          "url": "https://store.caig.com/s.nl/ctype.KB/it.I/id.2255/KB.215/.f",
+          "title": "Silicone on Graphic Equalizer: CAIG knowledge base",
+          "type": "manufacturer guidance",
+          "quote": "If equipment is more than 5 yrs old, there may be some concern about the D5 removing some of the carbon from the surface."
+        },
+        {
+          "url": "https://store.caig.com/s.nl/ctype.KB/it.I/id.1828/KB.215/.f",
+          "title": "Vintage Audio System Maintenance: CAIG knowledge base",
+          "type": "manufacturer guidance",
+          "quote": "Rotary pots and linear faders respond best to DeoxIT® 100% spray (D100S) rather than the DeoxIT® 100% liquid in the needle dispenser (D100L-25C)"
+        },
+        {
+          "url": "https://store.caig.com/s.nl/ctype.KB/it.I/id.2255/KB.215/.f",
+          "title": "Silicone on Graphic Equalizer: CAIG knowledge base",
+          "type": "manufacturer guidance",
+          "quote": "Using a product containing silicone is not advisable for the following reasons:"
+        }
+      ],
+      "kind": "external",
+      "confidence": "high"
+    },
+    {
+      "id": "clean-connectors-relays",
+      "title": "Connectors, jacks, terminals and relays",
+      "beginner": "Unplug and replug every internal connector once (except the one the video warns about), and clean the rear jacks and speaker terminals with contact cleaner on a cotton bud. For relays: if a channel drops out, play the amp moderately loud for a while first; if it persists, the relay contacts are suspect.",
+      "technician": "Reseat board-to-board connectors one at a time and note orientation. Bughunter: one ribbon cable at the FUNCTION board should be unplugged at the board end only, after lifting the board (its far end is very hard to refit). Relays: confirm by bridging that channel's contacts briefly with the amp idle (protection is then bypassed; only for diagnosis) or by measuring contact resistance with the coil energised. Opening the relay cover to burnish contacts is possible on unsealed types; pitted contacts mean replacement.",
+      "cautions": [
+        "Do not spray contact cleaner into a sealed relay; it can leave residue on the contacts.",
+        "Bypassing a speaker relay removes speaker protection."
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=i4gIRO4OwXs&t=595s",
+          "title": "Servicing a Yamaha DSP-A1: FUNCTION board removal tip",
+          "type": "first-hand repair video"
+        }
+      ],
+      "kind": "external",
+      "confidence": "medium"
+    },
+    {
+      "id": "board-cleaning-after-leak",
+      "title": "Cleaning electrolyte residue (around C21 / IC5)",
+      "beginner": "After removing the old memory capacitor, scrub the area with isopropyl alcohol and a soft brush until no brown or white residue is left, and let it dry completely. Look closely at the chip next to it (IC5) for green or dark legs.",
+      "technician": "IPA ≥ 99 %, repeated; inspect traces and vias under magnification; check IC5 (LC78213) pins for corrosion; repair lifted traces with wire. Fit the new 0.047 F cap observing polarity.",
+      "cautions": [
+        "IPA is flammable."
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=i4gIRO4OwXs&t=660s",
+          "title": "Servicing a Yamaha DSP-A1: C21 residue",
+          "type": "first-hand repair video"
+        }
+      ],
+      "kind": "external",
+      "confidence": "medium"
+    },
+    {
+      "id": "dc-offset-check",
+      "title": "DC offset check at the speaker outputs",
+      "beginner": "With no speakers connected and no music playing, the meter across each speaker output should read almost nothing. A large reading means a fault; do not connect speakers.",
+      "technician": "Meter on 200 mV / 2 V DC across each speaker output after warm-up. The service manual (pdfPage 10) gives no offset figure; as general practice a few tens of mV or less is normal, and anything approaching 100 mV or rising deserves investigation before speakers are connected.",
+      "cautions": [
+        "The CPU's PRD protection input watches for DC at the speaker output and will hold the relays off if offset is large (see data/notes/T05.md)."
+      ],
+      "sources": [],
+      "kind": "general",
+      "confidence": "medium"
+    }
+  ],
+  "firstPowerUp": {
+    "kind": "general",
+    "confidence": "high",
+    "label": "General bench practice for a unit that has been stored; not from the Yamaha manual.",
+    "audience": "Steps 1–2 are unplugged inspection. Steps 3 onward energise the unit: the mains inlet, the power transformer and relay, and the ±47 V amplifier rails with 27,000 µF reservoirs are live or charged inside the case. They are for a qualified technician, or an experienced person with an earthed, insulated, enclosed dim-bulb tester. If you are not that person, stop after step 2 and have the powered tests done for you.",
+    "neverTouch": "Never touch energised parts, inside or outside the unit, to check for heat or anything else. Use an infrared thermometer or a thermocouple probe while it runs, or switch off, unplug, discharge the reservoir capacitors (measure C111/C112 until about 0 V) and only then feel.",
+    "steps": [
+      "Unplugged: open the cover, look for bulged or leaking capacitors (especially C21 on FUNCTION and the large cans on MAIN/VIDEO), burnt parts, loose screws or debris, and check the fuses are the rating printed in the parts list for this unit's market.",
+      "Unplugged: measure the mains plug pins with the power switch on: a dead short is a fault; an open circuit with the switch on may mean a blown fuse or the power relay path (the CPU switches the power transformer through relay RY101, see data/notes/T05.md, so a cold reading across the plug can look open on a healthy unit).",
+      "No speakers, no sources connected. Plug into a dim-bulb tester (60–100 W lamp first). The lamp limits current but does not make a fault harmless and gives no isolation from the mains; the large capacitors can still discharge into a fault.",
+      "Switch on and watch the lamp: it flashes then dims. If it stays bright, switch off, unplug, discharge and investigate.",
+      "Step up to a 150–200 W lamp (a variac may be added only together with the lamp and a current meter) and let it idle 30–60 minutes, watching the lamp and the current. Do not touch parts inside the unit while it is plugged in: watch for smell, smoke, noise and lamp brightness, and measure temperature with an infrared thermometer or thermocouple probe. To feel a part, switch off, unplug, discharge and confirm about 0 V on C111/C112 first.",
+      "Check the display comes up and the speaker relays click in after their delay. If they do not, read the protection cause in DIAG before going further (see data/manual/diag.json).",
+      "Measure DC offset at each speaker output with the speakers disconnected, using insulated probes at the speaker terminals. A large reading means a fault: do not connect speakers.",
+      "Idling current (bias): do NOT warm the unit up first. Unplug and discharge; clip the meter onto the channel's test resistor with the power OFF; switch on while watching the meter; stop (off, unplug, discharge) at 0 mV or a fast rise; only a steady plausible reading is warmed for 10 minutes and then adjusted. Follow idlingCurrent.procedure step by step; it is an energised adjustment inside an amplifier, for a qualified person.",
+      "Only then connect inexpensive speakers and play quietly."
+    ],
+    "sources": [
+      {
+        "url": "https://spectrum.ieee.org/vintage-electronics-dim-bulb",
+        "title": "IEEE Spectrum, 2025",
+        "type": "magazine",
+        "quote": "Better to start it up gently to look for signs of trouble."
+      }
+    ]
+  },
+  "cleaning": {
+    "what": [
+      "Dust: soft brush + vacuum or compressed air with the fan blades held still (spinning a fan with air can generate voltage and damage bearings; general).",
+      "Metal contacts (switches, encoder, rear RCA jacks, speaker terminals, connector pins): DeoxIT D5.",
+      "Carbon pots (TONE CONTROL VR801–VR803): DeoxIT D100S or FaderLube F5 per CAIG; avoid flooding.",
+      "Board residue and flux: 99 % isopropyl alcohol.",
+      "Do not spray: trimmers, the display, the fan motor, sealed relays."
+    ],
+    "products": [
+      "p-deoxit-d5-dk",
+      "p-deoxit-d5-ifixit",
+      "p-ipa"
+    ],
+    "sources": [
+      {
+        "url": "https://store.caig.com/s.nl/ctype.KB/it.I/id.1828/KB.215/.f",
+        "title": "Vintage Audio System Maintenance: CAIG",
+        "type": "manufacturer guidance",
+        "quote": "The DeoxIT® FaderLube, 100% solution offers LUBRICATION ONLY"
+      }
+    ],
+    "kind": "external",
+    "confidence": "high"
+  },
+  "idlingCurrent": {
+    "kind": "manual",
+    "src": {
+      "pdfPage": 10,
+      "manualPage": 8,
+      "file": "data/manual/adjustments.json"
+    },
+    "precondition": "Before this adjustment, wait for 10 minutes with no signal applied after the power is turned ON.",
+    "target": "2.5 mV to 6 mV DC across the test resistor, every channel",
+    "channels": [
+      {
+        "channel": "MAIN L",
+        "board": "MAIN",
+        "trimmer": "VR304",
+        "measure": "across R333 or R394 (single 0.22 Ω 5 W wire-wound; both ends)"
+      },
+      {
+        "channel": "MAIN R",
+        "board": "MAIN",
+        "trimmer": "VR303",
+        "measure": "across R334 or R393 (both ends)"
+      },
+      {
+        "channel": "CENTER",
+        "board": "MAIN",
+        "trimmer": "VR305",
+        "measure": "R445: centre lead and one end (dual 0.22 Ω + 0.22 Ω resistor)",
+        "erratum": "Table prints R455; drawing, schematic and parts list say R445 (settled erratum)."
+      },
+      {
+        "channel": "REAR L",
+        "board": "MAIN",
+        "trimmer": "VR301",
+        "measure": "R511: centre lead and one end",
+        "erratum": "Table prints R551; drawing, schematic and parts list say R511 (settled erratum)."
+      },
+      {
+        "channel": "REAR R",
+        "board": "MAIN",
+        "trimmer": "VR302",
+        "measure": "R517: centre lead and one end"
+      },
+      {
+        "channel": "FRONT L",
+        "board": "VIDEO",
+        "trimmer": "VR301",
+        "measure": "R339: centre lead and one end"
+      },
+      {
+        "channel": "FRONT R",
+        "board": "VIDEO",
+        "trimmer": "VR302",
+        "measure": "R350: centre lead and one end"
+      }
+    ],
+    "procedure": {
+      "kind": "general",
+      "confidence": "high",
+      "audience": "Qualified technician. Steps 5–8 are done with the amplifier energised and its covers off. This procedure follows the corrected centralised one in data/manual/adjustments.json (idlingCurrent.procedure); where the two ever differ, that one wins.",
+      "neverTouch": "Do not touch energised parts. Use an insulated trimmer tool, keep clips and fingers clear of everything else, and use a thermometer or IR gun, not a finger, to judge heat.",
+      "steps": [
+        "Unplug the amplifier and remove the top cover.",
+        "Discharge: measure the DC voltage across the big reservoir capacitors C111 and C112 (MAIN) and wait until it is close to 0 V.",
+        "Meter on its lowest DC range (tenths of a millivolt) with insulated clip probes.",
+        "With the power OFF and the capacitors discharged, clip the probes onto the channel's test resistor (both ends of R333/R394 or R334/R393; for CENTER R445, REAR L R511, REAR R R517, FRONT L R339 and FRONT R R350 the centre lead and one end). Check the clips cannot touch each other or neighbouring parts.",
+        "No speakers, no input signal, volume down. Switch on while watching the meter. After an output-stage repair use a current-limited supply with the trimmer at its MIN end. The schematic (pdfPage 61) marks a MIN end beside each trimmer symbol, but nothing printed says which way the screw turns to reach it, so do not rely on a pre-set: the protection is connecting the meter first and watching from switch-on.",
+        "STOP at once if the reading is 0 mV, rises quickly, or is far above 6 mV: switch off, unplug, and discharge before touching anything. The channel has a fault or a clip is on the wrong part; fix that before touching the trimmer. Do not warm up a channel that misbehaves at switch-on.",
+        "Only if the reading is steady and plausible, leave it with no signal for 10 minutes (the manual's condition, pdfPage 10), still watching the meter; a reading that keeps climbing is a fault, not something to trim away. Judge heat with a thermometer, not by touch.",
+        "Read it. If outside 2.5–6 mV (sign does not matter), turn that channel's trimmer very slowly with an insulated tool to inside the window (about 4 mV is a sensible target), pausing a minute after each small turn. VR301/VR302 exist on BOTH the MAIN and the VIDEO board; they are different channels.",
+        "Switch off, unplug, and re-measure about 0 V on C111/C112 before moving the clips to the next channel. Do all seven, then a final check of every channel with the unit fully warm."
+      ],
+      "why": "2.5–6 mV across 0.22 Ω is roughly 11–27 mA of standing current (derived: Ohm's law, see adjustments.json). Too low adds crossover distortion; too high makes the output stage run hot and can run away thermally."
+    },
+    "whenToDo": "After the first safe power-up of a stored unit; after replacing any capacitor, transistor or trimmer on the MAIN or VIDEO power-amp sections; after reseating heat-sink hardware."
+  },
+  "debates": [
+    {
+      "question": "Recap everything, or only what tests bad?",
+      "positions": [
+        {
+          "view": "Preventive full recap",
+          "argument": "Electrolytics are the main ageing part and a 28-year-old unit is past the rated life of most of them; one session replaces all and avoids repeat openings.",
+          "sources": [
+            {
+              "url": "https://www.nmr.mgh.harvard.edu/~reese/electrolytics/",
+              "title": "Strategies to Repair or Replace Old Electrolytic Capacitors (T. Reese)",
+              "type": "restoration guide",
+              "quote": "Electrolytic power supply caps likely constitute the single worst liability in old audio, radio and test equipment."
+            },
+            {
+              "url": "https://www.nmr.mgh.harvard.edu/~reese/electrolytics/",
+              "title": "Strategies to Repair or Replace Old Electrolytic Capacitors (T. Reese)",
+              "type": "restoration guide",
+              "quote": "preemptive \"recapping\" may be the best course to restore the equipment to functionally original condition."
+            }
+          ]
+        },
+        {
+          "view": "Test, then replace what is bad or high-risk",
+          "argument": "Each joint reworked is a chance to lift a pad or fit a part backwards; many old caps measure fine; filter caps often survive while small hot caps and coupling caps fail. An in-circuit ESR meter makes targeted replacement practical.",
+          "sources": [
+            {
+              "url": "https://www.diyaudio.com/community/threads/how-important-is-recapping-older-amps-preamps.402370/latest",
+              "title": "How important is recapping older amps/preamps (diyAudio)",
+              "type": "forum (seen via search; not opened)"
+            },
+            {
+              "url": "https://audiokarma.org/forums/threads/recap-restore-or-modify-what-why-and-how-an-engineers-perspective.806764/",
+              "title": "Recap, restore or modify: an engineer's perspective (AudioKarma)",
+              "type": "forum (seen via search; not opened; site blocks automated readers)"
+            }
+          ]
+        }
+      ],
+      "ourRecommendationInput": "For this unit, a staged approach: (1) replace the back-up capacitor C21 (cheap; on one filmed DSP-A1 it had residue and the neighbouring IC5 was damaged, cause not established); (2) replace the supply-class and hot-board electrolytics (the 'recommended' tier: 85 parts) because that is where heat concentrates the ageing; (3) leave the remaining small signal caps and the two big reservoir caps unless they measure poorly or show physical signs. 361 electrolytics across five boards, including a dense DSP board, makes a blanket recap a multi-day job with real rework risk, so it is offered as a 'full' tier rather than the default."
+    },
+    {
+      "question": "Reform old capacitors, or replace them?",
+      "positions": [
+        {
+          "view": "Reform in circuit by slow bring-up",
+          "argument": "Manufacturers document voltage treatment of individual capacitors after storage; some restorers report that a slow line-voltage increase does the same for the supply caps in place (not verified for an assembled DSP-A1, where the transformer is relay-switched).",
+          "sources": [
+            {
+              "url": "https://www.nmr.mgh.harvard.edu/~reese/electrolytics/",
+              "title": "T. Reese",
+              "type": "restoration guide",
+              "quote": "each capacitor is slowly brought up to working voltage by slowly raising the line voltage to the power supply"
+            }
+          ]
+        },
+        {
+          "view": "Replace anything doubtful",
+          "argument": "A cap that bulges, vents or keeps drawing current cannot be trusted.",
+          "sources": [
+            {
+              "url": "https://www.nmr.mgh.harvard.edu/~reese/electrolytics/",
+              "title": "T. Reese",
+              "type": "restoration guide",
+              "quote": "If the electrolytic bulges, shows obvious loss of electrolyte, or simply can't be reformed you must replace it."
+            }
+          ]
+        }
+      ],
+      "ourRecommendationInput": "A cautious current-limited bring-up (qualified person) is a sensible first look at a stored unit, but it is a safety check, not proof that the capacitors have been reformed; replace on evidence."
+    },
+    {
+      "question": "Are 'audiophile' capacitor upgrades worth it?",
+      "positions": [
+        {
+          "view": "Use audio-grade lines (Elna Silmic II, Nichicon Muse KZ/FG)",
+          "argument": "Some restorers prefer their sound in signal paths.",
+          "sources": [
+            {
+              "url": "https://audiokarma.org/forums/threads/substitutions-for-discontinued-capacitors.1029926/",
+              "title": "substitutions for discontinued capacitors (AudioKarma)",
+              "type": "forum (seen via search)"
+            }
+          ]
+        },
+        {
+          "view": "Use long-life general-purpose 105 °C lines",
+          "argument": "Several audio lines are discontinued or hard to find (Silmic II shown obsolete at Mouser per forum/search reports; KZ listed discontinued by a retailer); reliability, not tone, is the aim of a refurbishment.",
+          "sources": [
+            {
+              "url": "https://www.audiophonics.fr/en/nichicon/nichicon-kz-muse-hifi-audio-capacitor-100v-100f-p-5916.html",
+              "title": "Nichicon KZ Muse 100 V 100 µF: Audiophonics (listed discontinued)",
+              "type": "retailer"
+            }
+          ]
+        }
+      ],
+      "ourRecommendationInput": "Not worth it for a cost-effective refurbishment; use the same value, equal or higher voltage, 105 °C long-life parts of the same size."
+    }
+  ],
+  "capacitorGuide": [
+    {
+      "use": "power-supply smoothing and regulator input/output (100 µF – 6800 µF: VIDEO C206/208/210–216, C2/6/16/18/101/402–407; MAIN C107/C113/C114/C398; FUNCTION C2/C22/C23; DSP 220–470 µF; TONE 470 µF)",
+      "recommend": [
+        "105 °C low-impedance long-life radial lines, e.g. Nichicon UHE / UPW-successors (UPJ, UPM), Panasonic FR, Rubycon ZLH (examples priced in `prices`)"
+      ],
+      "why": "These carry ripple current and sit near regulators; long rated life at 105 °C and low impedance matter here. Life roughly doubles for every 10 °C cooler than rating (Chemi-Con).",
+      "avoid": "85 °C general-purpose parts; values far above the original (can stress rectifiers/regulators at switch-on) (general).",
+      "sources": [
+        {
+          "url": "https://www.chemi-con.co.jp/en/faq/detail.php?id=29BDBH5",
+          "title": "Lifetime of Aluminum Electrolytic Capacitors: Nippon Chemi-Con FAQ",
+          "type": "manufacturer FAQ",
+          "quote": "ambient temperature and heating due to the ripple current are crucial factors"
+        }
+      ],
+      "kind": "external"
+    },
+    {
+      "use": "main reservoir C111/C112 (27,000 µF 71 V)",
+      "recommend": [
+        "27,000 µF 80 V snap-in of the same diameter (50 mm) and pin pattern, e.g. Cornell Dubilier 382LX273M080B082VS (85 °C, 50×82) or 383LX273M080B102VS (105 °C, 50×107)"
+      ],
+      "why": "71 V is not a current standard rating; 80 V is the next standard step. Same capacitance keeps inrush and rail behaviour unchanged.",
+      "avoid": "Changing capacitance much; taller cans that hit the cover; parts with a different pin count/pitch from the board. Replace only if they measure poorly, bulge or leak (they usually survive).",
+      "sources": [
+        {
+          "url": "https://www.digikey.com/en/products/result?keywords=27000uF%2080V",
+          "title": "DigiKey search: 27000 µF 80 V",
+          "type": "distributor"
+        }
+      ],
+      "kind": "external"
+    },
+    {
+      "use": "signal coupling and small decoupling (0.1–47 µF, 16–100 V)",
+      "recommend": [
+        "Same value, same or higher voltage, 105 °C general-purpose or low-leakage radial of the same diameter and lead spacing."
+      ],
+      "why": "These see little ripple; physical fit and correct polarity matter more than series. Most are 5–8 mm cans.",
+      "avoid": "Swapping to film or bipolar parts without checking DC bias and space; non-polar where polarity matters does no harm electrically but often will not fit (general).",
+      "sources": [],
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "use": "memory back-up C21 (0.047 F 5.5 V)",
+      "recommend": [
+        "0.047 F 5.5 V coin-type EDLC with matching lead style, e.g. Cornell Dubilier EDC473Z5R5V"
+      ],
+      "why": "Same capacitance gives the same hold-up time; the repairer in the Bughunter video used a DigiKey 0.047 F 5.5 V part.",
+      "avoid": "Higher-capacitance parts without checking the charge resistor (longer charge time; usually harmless; general).",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=i4gIRO4OwXs&t=720s",
+          "title": "Bughunter: C21 replacement",
+          "type": "first-hand repair video"
+        }
+      ],
+      "kind": "external"
+    },
+    {
+      "use": "voltage and size rules",
+      "recommend": [
+        "Voltage rating equal to or one standard step above the original (6.3→6.3/10 V, 45→50 V, 71→80 V).",
+        "Same or slightly smaller diameter, same lead spacing; check height under brackets and the cover.",
+        "Observe polarity marked on the PCB silk-screen and photograph each area before removing parts."
+      ],
+      "why": "Fit and polarity mistakes are the commonest recap failures (general).",
+      "avoid": "Much higher voltage ratings in tiny spaces (bigger cans).",
+      "sources": [],
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "use": "where to buy (counterfeit avoidance)",
+      "recommend": [
+        "Authorised distributors (DigiKey, Mouser, Newark/Farnell, RS) or the maker's distributor list."
+      ],
+      "why": "Counterfeit branded electrolytics circulate on marketplaces; Nichicon publishes an authorised-distributor directory.",
+      "avoid": "Marketplace listings for branded electrolytics.",
+      "sources": [
+        {
+          "url": "https://www.nichicon.com/en-us/directory",
+          "title": "Sales & Distributor Directory: Nichicon",
+          "type": "manufacturer",
+          "quote": "Find authorized sales representatives and distributors near you."
+        },
+        {
+          "url": "https://mouser.com/ecia/",
+          "title": "Authorized Distributors: Mouser/ECIA",
+          "type": "distributor"
+        }
+      ],
+      "kind": "external"
+    },
+    {
+      "use": "lifecycle notes seen while pricing",
+      "recommend": [],
+      "why": "Nichicon UPW and UPV radial series were marked 'Not For New Designs' on DigiKey on the access date (pages read), and UVZ1J100MDD 'Obsolete'. Nichicon UHE and Panasonic FR were orderable.",
+      "avoid": "Planning around a specific series; pick an orderable equivalent on the day.",
+      "sources": [
+        {
+          "url": "https://www.digikey.com/en/products/detail/nichicon/UPW1C682MHD/589546",
+          "title": "DigiKey: Nichicon UPW1C682MHD",
+          "type": "distributor"
+        },
+        {
+          "url": "https://www.digikey.com/en/products/detail/nichicon/UVZ1J100MDD/589092",
+          "title": "DigiKey: Nichicon UVZ1J100MDD",
+          "type": "distributor"
+        }
+      ],
+      "kind": "external"
+    }
+  ],
+  "prices": [
+    {
+      "id": "p-supercap",
+      "item": "Memory back-up capacitor (replaces FUNCTION C21)",
+      "spec": "0.047 F, 5.5 V, through-hole, 11.5 mm dia × 13 mm, 5 mm lead spacing, 1000 h @ 70 °C",
+      "priceUSD": {
+        "low": 3.07,
+        "high": 3.07,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $3.07; qty 10 $2.126; qty 100 $1.6341",
+      "url": "https://www.digikey.com/en/products/detail/cornell-dubilier-knowles/EDC473Z5R5V/10412873",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Cornell Dubilier EDC473Z5R5V",
+      "status": "Active",
+      "note": "Check the original's lead spacing and height before ordering; the coin-type EDC series comes in several lead styles (suffixes C, H, V)."
+    },
+    {
+      "id": "p-27000u80-85",
+      "item": "Main reservoir capacitor (MAIN C111/C112), 85 °C option",
+      "spec": "27,000 µF 80 V snap-in, 5-lead, 50 × 82 mm, 3000 h @ 85 °C",
+      "priceUSD": {
+        "low": 37.39,
+        "high": 37.39,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1",
+      "url": "https://www.digikey.com/en/products/detail/cornell-dubilier-knowles/382LX273M080B082VS/2256593",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Cornell Dubilier 382LX273M080B082VS",
+      "status": "Active",
+      "note": "Read from a DigiKey keyword search result (https://www.digikey.com/en/products/result?keywords=27000uF%2080V). Pin count and pitch must match the board: the original's pin layout was not checked."
+    },
+    {
+      "id": "p-27000u80-105",
+      "item": "Main reservoir capacitor (MAIN C111/C112), 105 °C option",
+      "spec": "27,000 µF 80 V snap-in, 5-lead, 50 × 107 mm, 3000 h @ 105 °C",
+      "priceUSD": {
+        "low": 42.29,
+        "high": 42.29,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1",
+      "url": "https://www.digikey.com/en/products/detail/cornell-dubilier-knowles/383LX273M080B102VS/2256640",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Cornell Dubilier 383LX273M080B102VS",
+      "status": "Active",
+      "note": "107 mm tall: check head-room under the cover before choosing it. Only 19 in stock on the access date."
+    },
+    {
+      "id": "p-22000u80",
+      "item": "Alternative reservoir value",
+      "spec": "22,000 µF 80 V snap-in, 5-lead, 50 × 65 mm, 3000 h @ 85 °C",
+      "priceUSD": {
+        "low": 26.72,
+        "high": 38.56,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $38.56; qty 18 $28.23; qty 54 $26.72",
+      "url": "https://www.digikey.com/en/products/detail/cornell-dubilier-knowles/382LX223M080B062VS/2256592",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Cornell Dubilier 382LX223M080B062VS",
+      "status": "Active",
+      "note": "Shown for comparison only; the like-for-like 27,000 µF parts above cost about the same."
+    },
+    {
+      "id": "p-4700u50-lgu",
+      "item": "4700 µF snap-in (replaces MAIN C113/C114, 4700 µF 45 V)",
+      "spec": "4700 µF 50 V, 22 × 47 mm, 10 mm spacing, 3000 h @ 105 °C",
+      "priceUSD": {
+        "low": 2.67,
+        "high": 4.83,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $4.83; qty 10 $3.301; qty 50 $2.6692",
+      "url": "https://www.digikey.com/en/products/detail/nichicon/LGU1H472MELZ/2540634",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Nichicon LGU1H472MELZ",
+      "status": "Active",
+      "note": "0 in stock on the access date (250 expected 16 Dec 2026; 44-week factory lead time). Case diameter of the originals not checked."
+    },
+    {
+      "id": "p-6800u16-uvz",
+      "item": "6800 µF 16 V radial (replaces VIDEO C210–C214)",
+      "spec": "6800 µF 16 V, 16 × 37 mm, 7.5 mm spacing, 2000 h @ 105 °C",
+      "priceUSD": {
+        "low": 1.45,
+        "high": 2.99,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $2.99; qty 10 $1.995; qty 100 $1.4495",
+      "url": "https://www.digikey.com/en/products/detail/nichicon/UVZ1C682MHD/589032",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Nichicon UVZ1C682MHD",
+      "status": "Active"
+    },
+    {
+      "id": "p-6800u16-upw",
+      "item": "6800 µF 16 V radial, low-impedance long-life option",
+      "spec": "6800 µF 16 V, 18 × 35.5 mm, 7.5 mm spacing, 8000 h @ 105 °C",
+      "priceUSD": {
+        "low": 2.05,
+        "high": 4.07,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $4.07; qty 10 $2.762; qty 100 $2.0507",
+      "url": "https://www.digikey.com/en/products/detail/nichicon/UPW1C682MHD/589546",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Nichicon UPW1C682MHD",
+      "status": "Not For New Designs",
+      "note": "Marked 'Not For New Designs'; DigiKey lists UPJ1C682MHD as similar ($3.22)."
+    },
+    {
+      "id": "p-4700u25-uhe",
+      "item": "4700 µF 25 V radial (replaces VIDEO C206/C208)",
+      "spec": "4700 µF 25 V radial (UHE: 10000 h @ 105 °C per a distributor listing)",
+      "priceUSD": {
+        "low": 4.2,
+        "high": 4.2,
+        "per": "each"
+      },
+      "qtyBasis": "price shown in search result; quantity tier not stated",
+      "url": "https://www.digikey.com/en/products/result?keywords=UHE1E472MHD",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Nichicon UHE1E472MHD",
+      "note": "Product path shown: /en/products/detail/nichicon/UHE1E472MHD/589313."
+    },
+    {
+      "id": "p-470u50-upw",
+      "item": "Medium radial, price anchor",
+      "spec": "470 µF 50 V, 12.5 × 20 mm, 7000 h @ 105 °C",
+      "priceUSD": {
+        "low": 0.54,
+        "high": 1.22,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $1.22; qty 10 $0.78; qty 100 $0.5366",
+      "url": "https://www.digikey.com/en/products/detail/nichicon/UPW1H471MHD/589652",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Nichicon UPW1H471MHD",
+      "status": "Not For New Designs",
+      "note": "Not For New Designs. Used here as the upper anchor of the 'medium' class."
+    },
+    {
+      "id": "p-100u63-fr",
+      "item": "Medium radial, price anchor",
+      "spec": "100 µF 63 V, 10 × 14 mm, 6000 h @ 105 °C (Panasonic FR)",
+      "priceUSD": {
+        "low": 0.52,
+        "high": 1.09,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $1.09; qty 10 $0.69; qty 50 $0.5238",
+      "url": "https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1J101/3072282",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Panasonic EEU-FR1J101",
+      "status": "Active"
+    },
+    {
+      "id": "p-1000u6v3",
+      "item": "1000 µF 6.3 V radial (FUNCTION C2/C22/C23, VIDEO ×8)",
+      "spec": "1000 µF 6.3 V radial (Nichicon UHE)",
+      "priceUSD": {
+        "low": 0.52,
+        "high": 0.52,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 (tiers not shown)",
+      "url": "https://www.digikey.com/en/products/result?keywords=UHE0J102MPD",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Nichicon UHE0J102MPD",
+      "note": "Product path shown: /en/products/detail/nichicon/UHE0J102MPD/589208."
+    },
+    {
+      "id": "p-1000u16",
+      "item": "1000 µF 16 V radial (VIDEO C215/C216)",
+      "spec": "1000 µF 16 V radial (Nichicon UHE)",
+      "priceUSD": {
+        "low": 0.97,
+        "high": 0.97,
+        "per": "each"
+      },
+      "qtyBasis": "quantity tier not stated",
+      "url": "https://www.digikey.com/en/products/result?keywords=UHE1C102MPD",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Nichicon UHE1C102MPD",
+      "note": "Product path shown: /en/products/detail/nichicon/UHE1C102MPD/589267."
+    },
+    {
+      "id": "p-47u50-fr",
+      "item": "Small radial, price anchor",
+      "spec": "47 µF 50 V, 6.3 × 12.7 mm, 5000 h @ 105 °C (Panasonic FR)",
+      "priceUSD": {
+        "low": 0.19,
+        "high": 0.47,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $0.47; qty 10 $0.287; qty 100 $0.1873",
+      "url": "https://www.digikey.com/en/products/result?keywords=EEU-FR1H470B",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Panasonic EEU-FR1H470B",
+      "status": "Active",
+      "note": "0 in stock on the access date (2,000 expected 12 Feb 2027)."
+    },
+    {
+      "id": "p-47u50-upv",
+      "item": "Small radial, price anchor",
+      "spec": "47 µF 50 V, 8 × 13 mm, 5000 h @ 105 °C",
+      "priceUSD": {
+        "low": 0.35,
+        "high": 0.82,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $0.82; qty 10 $0.516; qty 100 $0.347",
+      "url": "https://www.digikey.com/en/products/detail/nichicon/UPV1H470MGD1TD/4320993",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Nichicon UPV1H470MGD1TD",
+      "status": "Not For New Designs",
+      "note": "Not For New Designs."
+    },
+    {
+      "id": "p-10u50-uhe",
+      "item": "Small radial, price anchor",
+      "spec": "10 µF 50 V radial (Nichicon UHE)",
+      "priceUSD": {
+        "low": 0.08,
+        "high": 0.08,
+        "per": "each"
+      },
+      "qtyBasis": "$0.07864 shown; quantity tier not stated (probably a reel tier)",
+      "url": "https://www.digikey.com/en/products/result?keywords=UHE1H100MDD",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Nichicon UHE1H100MDD",
+      "note": "Indicates how cheap the smallest values are in volume; single pieces will cost more."
+    },
+    {
+      "id": "p-relay-g2r",
+      "item": "24 V DPDT PCB relay: PRICE-CLASS EXAMPLE ONLY",
+      "spec": "Omron/Aratas G2R-2 DC24, DPDT 5 A, 24 V DC coil",
+      "priceUSD": {
+        "low": 5.61,
+        "high": 6.3,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $6.30; qty 10 $5.61",
+      "url": "https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/G2R-2-DC24/368766",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "G2R-2 DC24",
+      "status": "Active",
+      "note": "NOT a verified drop-in for the original DH24D2-OT/M: no data sheet for the original was found, so coil voltage, contact rating and pin layout must be read from the old relay and the board before choosing any substitute."
+    },
+    {
+      "id": "p-tta1943",
+      "item": "Output transistor (only if one has failed)",
+      "spec": "Toshiba TTA1943(Q), PNP 230 V 15 A 150 W TO-3P(L)",
+      "priceUSD": {
+        "low": 2.75,
+        "high": 4.19,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $4.19; qty 10 $2.75",
+      "url": "https://www.digikey.com/en/products/detail/toshiba-semiconductor-and-storage/TTA1943-Q/2520939",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "TTA1943(Q)",
+      "status": "Active at DigiKey; NRND at Toshiba",
+      "note": "72 in stock; DigiKey says backorders not accepted (constrained supply). Toshiba lists it 'Not Recommended for New Design' (see data/research/semiconductors.json)."
+    },
+    {
+      "id": "p-ttc5200",
+      "item": "Output transistor (only if one has failed)",
+      "spec": "Toshiba TTC5200(Q), NPN complement",
+      "priceUSD": {
+        "low": 2.19,
+        "high": 3.35,
+        "per": "each"
+      },
+      "qtyBasis": "Mouser 757-TTC5200Q: qty 1 $3.35, qty 10 $2.19: as reported by an aggregator, date unknown",
+      "url": "https://www.findchips.com/search/tc520",
+      "retailer": "Mouser (via FindChips aggregator)",
+      "accessed": "2026-12-03",
+      "verification": "search-snippet only (the search index showed this price; the page itself was not read); treat as indicative",
+      "partNo": "TTC5200(Q)",
+      "note": "Mouser's own page could not be reached (timeouts). Re-check at mouser.com."
+    },
+    {
+      "id": "p-fan-60",
+      "item": "60 × 25 mm 24 V fan: candidate if the original is confirmed 60 mm / 24 V",
+      "spec": "Sunon MF60252VX-1000U-A99, 60×60×25 mm, 24 V DC",
+      "priceUSD": {
+        "low": 9.71,
+        "high": 11.98,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $11.98; qty 10 $9.709",
+      "url": "https://www.digikey.com/en/products/detail/sunon-fans/MF60252VX-1000U-A99/6198985",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Sunon MF60252VX-1000U-A99",
+      "status": "Active",
+      "note": "Airflow/noise not checked against the original; confirm frame size, voltage, connector and start-up voltage first."
+    },
+    {
+      "id": "p-fuse-4a-t",
+      "item": "5 × 20 mm 4 A 250 V time-lag fuse (spare for MAIN F101/F102, R/T/A/B/G models)",
+      "spec": "Littelfuse 0218004.MXP (time-lag)",
+      "priceUSD": {
+        "low": 1.19,
+        "high": 1.56,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $1.56; qty 10 $1.191",
+      "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0218004-MXP/777602",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "0218004.MXP",
+      "status": "Active",
+      "note": "The parts list prints only '4A 250V', but the market fuse table on the MAIN schematic (pdfPage 61) marks the R,T,A,B,G fuse T4.0AL250: T = time-delay, L = low breaking capacity (glass body). This Littelfuse 218 is time-lag and glass-bodied; still confirm against the marking on the original fuse cap. U,C models use 4 A 125 V (VU079100)."
+    },
+    {
+      "id": "p-fuse-4a-f",
+      "item": "5 × 20 mm 4 A 250 V fast-acting fuse (alternative)",
+      "spec": "Littelfuse 0217004.MXP (fast)",
+      "priceUSD": {
+        "low": 0.44,
+        "high": 0.57,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $0.57; qty 10 $0.438",
+      "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0217004-MXP/777547",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "0217004.MXP",
+      "status": "Active",
+      "note": "Not the characteristic marked on the schematic (T4.0AL250 = time-delay). Do not substitute a fast fuse for MAIN F101/F102."
+    },
+    {
+      "id": "p-deoxit-d5-dk",
+      "item": "Contact cleaner, DeoxIT D5 spray (5 oz)",
+      "spec": "CAIG D5S-6",
+      "priceUSD": {
+        "low": 23.95,
+        "high": 23.95,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1",
+      "url": "https://www.digikey.com/en/products/detail/caig-laboratories-inc/D5S-6/17736892",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "D5S-6",
+      "status": "Active"
+    },
+    {
+      "id": "p-deoxit-d5-ifixit",
+      "item": "Contact cleaner, DeoxIT D5 spray (5 oz)",
+      "spec": "CAIG D5S-6",
+      "priceUSD": {
+        "low": 19.99,
+        "high": 19.99,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1",
+      "url": "https://www.ifixit.com/products/deoxit-d5-spray",
+      "retailer": "iFixit",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "D5S-6"
+    },
+    {
+      "id": "p-ipa",
+      "item": "99.9 % isopropyl alcohol, aerosol 450 g",
+      "spec": "MG Chemicals 824-450G",
+      "priceUSD": {
+        "low": 16.06,
+        "high": 18.25,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $18.25; qty 12 $16.06",
+      "url": "https://www.digikey.com/en/products/detail/mg-chemicals/824-450G/1884995",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "824-450G",
+      "status": "Active",
+      "note": "The 824-450G aerosol is not sold in the EU/UK (MG Chemicals data sheet); a bottle of electronics-grade IPA is equivalent."
+    },
+    {
+      "id": "p-thermal",
+      "item": "Thermal compound (only if a transistor is removed)",
+      "spec": "Wakefield 120-2, silicone/zinc-oxide, 2 oz jar",
+      "priceUSD": {
+        "low": 11.69,
+        "high": 11.69,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1",
+      "url": "https://www.digikey.com/en/products/filter/thermal-adhesives-epoxies-greases-pastes/220",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "search-snippet only (the search index showed this price; the page itself was not read); treat as indicative",
+      "partNo": "Wakefield 120-2",
+      "note": "Price seen only in a search snippet for the DigiKey 120-2 listing; the guessed product URL opened a different product, so the category page is cited."
+    },
+    {
+      "id": "p-braid",
+      "item": "Desoldering braid",
+      "spec": "Chemtronics Soder-Wick 40-4-5, 2.79 mm × 1.5 m, no-clean",
+      "priceUSD": {
+        "low": 7.0,
+        "high": 8.04,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1 $8.04; qty 10 $6.999",
+      "url": "https://www.digikey.com/en/products/detail/chemtronics/40-4-5/768496",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "40-4-5",
+      "status": "Active"
+    },
+    {
+      "id": "p-pump",
+      "item": "Desoldering pump",
+      "spec": "Engineer solder sucker (now model SS-03)",
+      "priceUSD": {
+        "low": 17.55,
+        "high": 19.5,
+        "per": "each"
+      },
+      "qtyBasis": "1–9 $19.50; 10+ $17.55",
+      "url": "https://www.adafruit.com/product/1597",
+      "retailer": "Adafruit",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "Engineer SS-03",
+      "note": "Out of stock on the access date."
+    },
+    {
+      "id": "p-pinecil",
+      "item": "Temperature-controlled soldering iron (budget)",
+      "spec": "PINE64 Pinecil V2",
+      "priceUSD": {
+        "low": 25.99,
+        "high": 35.99,
+        "per": "each"
+      },
+      "qtyBasis": "community price $25.99, retail $35.99",
+      "url": "https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/",
+      "retailer": "PINE64 store",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "PINECIL-BB2",
+      "note": "Needs a USB-C PD or DC power supply (not included in the price; not checked)."
+    },
+    {
+      "id": "p-hakko",
+      "item": "Temperature-controlled soldering station",
+      "spec": "Hakko FX-888DX",
+      "priceUSD": {
+        "low": 129.95,
+        "high": 133.81,
+        "per": "each"
+      },
+      "qtyBasis": "DigiKey qty 1 $133.81; SparkFun $129.95",
+      "url": "https://www.digikey.com/en/products/detail/american-hakko-products-inc/FX888DX-010BY/24390014",
+      "retailer": "DigiKey (also SparkFun https://www.sparkfun.com/hakko-fx-888dx-soldering-station.html)",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "FX888DX-010BY",
+      "status": "Active",
+      "note": "120 V version."
+    },
+    {
+      "id": "p-esr70",
+      "item": "In-circuit ESR meter",
+      "spec": "Peak Atlas ESR70",
+      "priceUSD": {
+        "low": 117.06,
+        "high": 117.06,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1",
+      "url": "https://www.digikey.com/en/products/detail/peak-electronic-design-limited/ESR70/9687220",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "page-read (product page fetched; figures from an automatic extract of a truncated page; re-check before ordering)",
+      "partNo": "ESR70",
+      "status": "Active"
+    },
+    {
+      "id": "p-ut33b",
+      "item": "Basic digital multimeter with 200 mV DC range",
+      "spec": "UNI-T UT33B+",
+      "priceUSD": {
+        "low": 12.0,
+        "high": 12.0,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1",
+      "url": "https://www.tme.com/id/en/details/ut33b+/portable-digital-multimeters/uni-t/",
+      "retailer": "TME",
+      "accessed": "2026-12-03",
+      "verification": "search-snippet only (the search index showed this price; the page itself was not read); treat as indicative",
+      "partNo": "UT33B+",
+      "note": "Search snippet only. Any meter with a 200 mV DC range (0.1 mV resolution) is enough for the 2.5–6 mV idling-current reading; a better meter (e.g. Fluke) costs several times more but was not priced from a verified page."
+    },
+    {
+      "id": "p-variac",
+      "item": "Variable autotransformer (variac), 0–130 V 3 A bench unit",
+      "spec": "Parts Express 120-840",
+      "priceUSD": {
+        "low": 56.98,
+        "high": 56.98,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1",
+      "url": "https://www.parts-express.com/3A-Variac-0-130-VAC-120-840",
+      "retailer": "Parts Express",
+      "accessed": "2026-12-03",
+      "verification": "search-snippet only (the search index showed this price; the page itself was not read); treat as indicative",
+      "partNo": "120-840",
+      "note": "Page fetch returned an empty page; price from search snippet. 120 V mains only. A 3 A unit is under-sized for full-power use of a 500 W amplifier but adequate for slow bring-up at idle (general)."
+    },
+    {
+      "id": "p-variac-staco",
+      "item": "Variable autotransformer, panel-mount, 120 V 3 A (authorised distributor)",
+      "spec": "Staco 291",
+      "priceUSD": {
+        "low": 330.0,
+        "high": 330.0,
+        "per": "each"
+      },
+      "qtyBasis": "qty 1",
+      "url": "https://www.digikey.ca/en/products/detail/staco-energy-products-company/291/3608477",
+      "retailer": "DigiKey",
+      "accessed": "2026-12-03",
+      "verification": "search-snippet only (the search index showed this price; the page itself was not read); treat as indicative",
+      "partNo": "Staco 291",
+      "note": "Search snippet only, from the DigiKey Canada page, the currency of the $330 figure was not confirmed. Shows that branded variacs at authorised distributors cost far more than hobby units."
+    }
+  ],
+  "tools": [
+    {
+      "tier": "minimum",
+      "item": "Digital multimeter with 200 mV DC range",
+      "why": "Idling current (mV), DC offset, fuses, fusible resistors, discharge check.",
+      "priceUSD": {
+        "low": 12.0,
+        "high": 12.0
+      },
+      "url": "https://www.tme.com/id/en/details/ut33b+/portable-digital-multimeters/uni-t/",
+      "priceRef": "p-ut33b"
+    },
+    {
+      "tier": "minimum",
+      "item": "Screwdrivers (Phillips, small flat insulated trimmer tool), cotton buds, soft brush",
+      "why": "Disassembly, trimmer adjustment, cleaning.",
+      "priceUSD": null,
+      "url": null,
+      "kind": "general",
+      "note": "Not priced."
+    },
+    {
+      "tier": "minimum",
+      "item": "Contact cleaner (DeoxIT D5) + isopropyl alcohol",
+      "why": "Cleaning controls/contacts; residue removal.",
+      "priceUSD": {
+        "low": 36.05,
+        "high": 42.2
+      },
+      "url": "https://www.digikey.com/en/products/detail/caig-laboratories-inc/D5S-6/17736892",
+      "priceRef": [
+        "p-deoxit-d5-dk",
+        "p-deoxit-d5-ifixit",
+        "p-ipa"
+      ]
+    },
+    {
+      "tier": "minimum",
+      "item": "Dim-bulb tester (home-built: incandescent lamp, holder, outlet box, earthed enclosure)",
+      "why": "Safe first power-up.",
+      "priceUSD": null,
+      "url": null,
+      "kind": "general",
+      "note": "Not priced: hardware-store parts; incandescent lamps may need a specialist/rough-service lamp where sale is restricted."
+    },
+    {
+      "tier": "intermediate",
+      "item": "Temperature-controlled soldering iron",
+      "why": "C21, display pins, capacitor swaps.",
+      "priceUSD": {
+        "low": 25.99,
+        "high": 133.81
+      },
+      "url": "https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/",
+      "priceRef": [
+        "p-pinecil",
+        "p-hakko"
+      ]
+    },
+    {
+      "tier": "intermediate",
+      "item": "Desoldering braid + pump",
+      "why": "Clearing through-holes without lifting pads.",
+      "priceUSD": {
+        "low": 24.55,
+        "high": 27.54
+      },
+      "url": "https://www.digikey.com/en/products/detail/chemtronics/40-4-5/768496",
+      "priceRef": [
+        "p-braid",
+        "p-pump"
+      ]
+    },
+    {
+      "tier": "intermediate",
+      "item": "In-circuit ESR meter",
+      "why": "Targets the capacitor replacement (test-then-replace).",
+      "priceUSD": {
+        "low": 117.06,
+        "high": 117.06
+      },
+      "url": "https://www.digikey.com/en/products/detail/peak-electronic-design-limited/ESR70/9687220",
+      "priceRef": "p-esr70"
+    },
+    {
+      "tier": "advanced",
+      "item": "Variac (variable autotransformer)",
+      "why": "Slow bring-up after a recap or reservoir change.",
+      "priceUSD": {
+        "low": 56.98,
+        "high": 330.0
+      },
+      "url": "https://www.parts-express.com/3A-Variac-0-130-VAC-120-840",
+      "priceRef": [
+        "p-variac",
+        "p-variac-staco"
+      ]
+    },
+    {
+      "tier": "advanced",
+      "item": "Oscilloscope, signal generator, 8 Ω dummy loads",
+      "why": "Checking for oscillation and clipping symmetry after power-amp work.",
+      "priceUSD": null,
+      "url": null,
+      "kind": "general",
+      "note": "Not priced in this research."
+    },
+    {
+      "tier": "advanced",
+      "item": "Desoldering station (vacuum gun)",
+      "why": "Speeds up a full recap of 361 parts and the snap-in caps.",
+      "priceUSD": null,
+      "url": null,
+      "kind": "general",
+      "note": "Not priced in this research."
+    }
+  ],
+  "tiers": [
+    {
+      "id": "essential",
+      "name": "Essential: service and protect (cheap, prevents damage)",
+      "goal": "Check a stored unit before it is run, replace the cheap memory back-up capacitor whose leakage was seen next to a damaged IC on one filmed unit (a hypothesis, not a proven cause), and fix the commonest faults with no parts.",
+      "work": [
+        "First power-up under a dim-bulb tester (qualified person; see firstPowerUp).",
+        "Replace memory back-up capacitor FUNCTION C21 (0.047 F 5.5 V) and clean the board round it; inspect IC5 (LC78213).",
+        "Re-solder the display pins on DSP (3) and any visibly cracked joints on regulators, connectors, relays and large parts.",
+        "Clean dust; clean switches, jacks, terminals with D5 and carbon pots per CAIG guidance; reseat connectors.",
+        "Check fan spins freely; check fuses are the correct rating for the market; meter the fusible resistors.",
+        "Measure DC offset; check and re-set idling current on all 7 channels (qualified person; energised adjustment)."
+      ],
+      "ownerSafeWork": [
+        "Visual inspection and cleaning with the unit unplugged and the reservoirs confirmed discharged.",
+        "Replacing C21 and re-soldering the display pins (low-voltage boards, unit unplugged and discharged).",
+        "Cleaning controls, jacks and terminals; re-seating connectors (unplugged).",
+        "Checking fuse ratings against the parts list (unplugged)."
+      ],
+      "qualifiedOnlyWork": [
+        "Building the dim-bulb tester (mains wiring in an earthed enclosure).",
+        "Any powered test: first power-up, idle watching, DC offset at the speaker terminals.",
+        "Idling-current check and trimmer adjustment (energised, covers off, ±47 V rails and charged reservoirs).",
+        "Variac or current-limited bring-up."
+      ],
+      "parts": [
+        {
+          "what": "0.047 F 5.5 V back-up capacitor (C21)",
+          "count": 1,
+          "priceRef": "p-supercap",
+          "subtotalUSD": {
+            "low": 3.07,
+            "high": 3.07
+          }
+        },
+        {
+          "what": "Contact cleaner + IPA (consumables)",
+          "count": 2,
+          "priceRef": [
+            "p-deoxit-d5-dk",
+            "p-deoxit-d5-ifixit",
+            "p-ipa"
+          ],
+          "subtotalUSD": {
+            "low": 36.05,
+            "high": 42.2
+          }
+        },
+        {
+          "what": "Solder",
+          "count": null,
+          "note": "Not priced."
+        }
+      ],
+      "partsCostUSD": {
+        "low": 39.12,
+        "high": 45.27,
+        "note": "Parts and consumables only, single-piece prices; shipping excluded."
+      },
+      "toolsCostUSD": {
+        "low": 44.99,
+        "high": 153.85,
+        "note": "Multimeter + soldering iron + braid, if not already owned; dim-bulb parts not priced."
+      },
+      "tools": [
+        "multimeter (200 mV DC)",
+        "dim-bulb tester (mains fixture: build or buy only if qualified)",
+        "infrared thermometer or thermocouple probe (instead of touching parts)",
+        "temperature-controlled iron",
+        "braid",
+        "insulated trimmer tool"
+      ],
+      "hours": {
+        "low": 4,
+        "high": 8
+      },
+      "hoursKind": "general",
+      "hoursConfidence": "low",
+      "skill": "Unplugged tasks (inspection, cleaning, C21, display pins): beginner-to-intermediate soldering. Powered tests, the dim-bulb tester build and the idling-current adjustment: qualified technician.",
+      "risk": "Unplugged tasks: low, provided the reservoir capacitors are confirmed discharged first. Powered tasks: high. Mains is present on the inlet, transformer and relay, ±47 V rails and 27,000 µF reservoirs stay charged, and adjustments are made inside the energised unit. Also the FUNCTION ribbon cable that is hard to refit (Bughunter tip).",
+      "valueNote": "C21 costs about $3 for one. On the filmed unit it had leaked residue and IC5 beside it was damaged; the repairer was unsure whether one caused the other, so treat the benefit as a low-cost precaution, not a demonstrated cure."
+    },
+    {
+      "id": "recommended",
+      "name": "Recommended: preventive capacitors where heat and ripple are",
+      "goal": "Replace the electrolytics statistically most likely to fail next: every electrolytic on the hot MAIN power-amp board except the two big reservoirs, plus the supply-class (≥220 µF) caps on the other boards.",
+      "work": [
+        "Everything in Essential.",
+        "Replace the electrolytics listed in `parts` (85 parts, fitted in all markets).",
+        "Clean or, if pitted/intermittent after cleaning, replace speaker relays RY301–RY304 (conditional).",
+        "Replace the fan if noisy or slow (conditional; confirm size and voltage first).",
+        "Current-limited (dim-bulb) bring-up after the work, then re-set idling current on all 7 channels (qualified person; energised steps)."
+      ],
+      "parts": [
+        {
+          "what": "Electrolytic capacitors: selection",
+          "counts": {
+            "MAIN (all electrolytics except C111/C112)": 55,
+            "FUNCTION ≥220 µF (C2, C22, C23)": 3,
+            "DSP ≥220 µF (C180, C236 470µF; plus 330/220 µF)": 5,
+            "VIDEO ≥220 µF (1000–6800 µF)": 18,
+            "TONE CONTROL ≥220 µF (C843, C844, C857, C858)": 4
+          },
+          "total": 85,
+          "byPriceClass": [
+            {
+              "priceClass": "A-small",
+              "count": 33,
+              "unitUSD": {
+                "low": 0.19,
+                "high": 0.82
+              },
+              "subtotalUSD": {
+                "low": 6.27,
+                "high": 27.06
+              }
+            },
+            {
+              "priceClass": "B-medium",
+              "count": 42,
+              "unitUSD": {
+                "low": 0.52,
+                "high": 1.22
+              },
+              "subtotalUSD": {
+                "low": 21.84,
+                "high": 51.24
+              }
+            },
+            {
+              "priceClass": "C-large-radial",
+              "count": 8,
+              "unitUSD": {
+                "low": 1.45,
+                "high": 4.2
+              },
+              "subtotalUSD": {
+                "low": 11.6,
+                "high": 33.6
+              }
+            },
+            {
+              "priceClass": "D-snapin-4700-50V",
+              "count": 2,
+              "unitUSD": {
+                "low": 2.67,
+                "high": 4.83
+              },
+              "subtotalUSD": {
+                "low": 5.34,
+                "high": 9.66
+              }
+            }
+          ],
+          "subtotalUSD": {
+            "low": 45.05,
+            "high": 121.56
+          },
+          "kind": "derived",
+          "basis": "census × price classes (priceClasses)"
+        },
+        {
+          "what": "C21 back-up capacitor (from Essential)",
+          "count": 1,
+          "subtotalUSD": {
+            "low": 3.07,
+            "high": 3.07
+          }
+        },
+        {
+          "what": "Speaker relays RY301–RY304 (conditional)",
+          "count": 4,
+          "priceRef": "p-relay-g2r",
+          "subtotalUSD": {
+            "low": 22.44,
+            "high": 25.2
+          },
+          "note": "Price class only, no verified drop-in for DH24D2-OT/M was found; RY303 is a different variant (…/M2)."
+        },
+        {
+          "what": "Fan (conditional)",
+          "count": 1,
+          "priceRef": "p-fan-60",
+          "subtotalUSD": {
+            "low": 9.71,
+            "high": 11.98
+          }
+        }
+      ],
+      "partsCostUSD": {
+        "low": 84.17,
+        "high": 166.83,
+        "withConditionalLow": 116.32,
+        "withConditionalHigh": 204.01,
+        "note": "Capacitors + C21 + consumables; 'withConditional' adds 4 relays and the fan. Single-piece/low-quantity prices; small-order shipping excluded (can be a large share of an order this small)."
+      },
+      "toolsCostUSD": {
+        "low": 62.54,
+        "high": 290.41,
+        "note": "Adds a desoldering pump; ESR meter optional (high end)."
+      },
+      "tools": [
+        "Essential tools",
+        "desoldering pump",
+        "ESR meter (optional)",
+        "variac (optional)"
+      ],
+      "hours": {
+        "low": 8,
+        "high": 16
+      },
+      "hoursKind": "general",
+      "hoursConfidence": "low",
+      "skill": "intermediate: confident through-hole desoldering on double-sided boards, polarity discipline, board removal (MAIN, VIDEO, FUNCTION, DSP, TONE CONTROL).",
+      "risk": "Moderate. Lifted pads/traces, reversed polarity, mis-routed cables on reassembly. Power-amp work requires the idle re-set afterwards."
+    },
+    {
+      "id": "full",
+      "name": "Full: complete electrolytic recap and wear-part renewal",
+      "goal": "Every electrolytic renewed, including the two main reservoir caps; relays and fan renewed.",
+      "work": [
+        "Everything in Recommended.",
+        "Replace all 359 electrolytics fitted in every market (361 on the R/T market variant, which adds VIDEO C102 47µF 63V and C108 10µF 16V).",
+        "Replace C111/C112 with 27,000 µF 80 V snap-ins of matching diameter and pin pattern.",
+        "Replace the four speaker relays and (optionally) the power relay RY101 with the market-correct type.",
+        "Bring up under a series lamp with a current meter (a variac only alongside them), re-set idling current, check offset and (ideally) look for oscillation on a scope with dummy loads."
+      ],
+      "parts": [
+        {
+          "what": "All electrolytic capacitors",
+          "total": 359,
+          "byPriceClass": [
+            {
+              "priceClass": "A-small",
+              "count": 273,
+              "unitUSD": {
+                "low": 0.19,
+                "high": 0.82
+              },
+              "subtotalUSD": {
+                "low": 51.87,
+                "high": 223.86
+              }
+            },
+            {
+              "priceClass": "B-medium",
+              "count": 73,
+              "unitUSD": {
+                "low": 0.52,
+                "high": 1.22
+              },
+              "subtotalUSD": {
+                "low": 37.96,
+                "high": 89.06
+              }
+            },
+            {
+              "priceClass": "C-large-radial",
+              "count": 8,
+              "unitUSD": {
+                "low": 1.45,
+                "high": 4.2
+              },
+              "subtotalUSD": {
+                "low": 11.6,
+                "high": 33.6
+              }
+            },
+            {
+              "priceClass": "D-snapin-4700-50V",
+              "count": 2,
+              "unitUSD": {
+                "low": 2.67,
+                "high": 4.83
+              },
+              "subtotalUSD": {
+                "low": 5.34,
+                "high": 9.66
+              }
+            },
+            {
+              "priceClass": "E-reservoir-snapin",
+              "count": 2,
+              "unitUSD": {
+                "low": 37.39,
+                "high": 42.29
+              },
+              "subtotalUSD": {
+                "low": 74.78,
+                "high": 84.58
+              }
+            },
+            {
+              "priceClass": "F-supercap",
+              "count": 1,
+              "unitUSD": {
+                "low": 3.07,
+                "high": 3.07
+              },
+              "subtotalUSD": {
+                "low": 3.07,
+                "high": 3.07
+              }
+            }
+          ],
+          "subtotalUSD": {
+            "low": 184.62,
+            "high": 443.83
+          },
+          "kind": "derived",
+          "basis": "census × price classes"
+        },
+        {
+          "what": "Speaker relays RY301–RY304",
+          "count": 4,
+          "priceRef": "p-relay-g2r",
+          "subtotalUSD": {
+            "low": 22.44,
+            "high": 25.2
+          },
+          "note": "Price class only."
+        },
+        {
+          "what": "Fan",
+          "count": 1,
+          "priceRef": "p-fan-60",
+          "subtotalUSD": {
+            "low": 9.71,
+            "high": 11.98
+          }
+        },
+        {
+          "what": "Power relay RY101",
+          "count": 1,
+          "note": "Not priced: market-specific type (VS-12MB-NR or DH12D1-O/M); no source searched."
+        }
+      ],
+      "partsCostUSD": {
+        "low": 252.82,
+        "high": 523.21,
+        "note": "Includes C21 (it is one of the 359) and consumables; excludes RY101, solder and shipping."
+      },
+      "toolsCostUSD": {
+        "low": 119.52,
+        "high": 620.41,
+        "note": "Adds a variac; scope/dummy loads not priced."
+      },
+      "tools": [
+        "Recommended tools",
+        "variac",
+        "oscilloscope + dummy loads (advisable)",
+        "desoldering station (time saver)"
+      ],
+      "hours": {
+        "low": 20,
+        "high": 40
+      },
+      "hoursKind": "general",
+      "hoursConfidence": "low",
+      "skill": "advanced hobbyist / technician: about 720 solder joints (two per capacitor) on five boards including the dense DSP board; snap-in reservoir caps on the power board.",
+      "risk": "Highest. Rework damage scales with the number of joints; the DSP and FUNCTION boards carry the parts that are hardest to replace (CPU, DSP chips, IC5). Mistakes on the power board can destroy output transistors that are now NRND (see semiconductors.json)."
+    }
+  ],
+  "notWorthDoing": [
+    {
+      "item": "Preventive replacement of output transistors (5 × 2SA1943/2SC5200 pairs on MAIN) or drivers",
+      "why": "Not wear parts; originals are now NRND/discontinued and counterfeits are common; replacing them risks more than it saves. Replace only on failure, as matched pairs, then re-set idle.",
+      "kind": "external",
+      "sources": [
+        {
+          "url": "data/research/semiconductors.json",
+          "title": "semiconductor research (project file, not a web page)"
+        }
+      ]
+    },
+    {
+      "item": "Replacing film, ceramic and mica capacitors (C.MYLAR, C.POL, C.PP, C.POLY, C.CE, C.MICA; over 500 parts)",
+      "why": "No liquid electrolyte to dry out; failure rate is very low.",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "item": "'Audiophile' capacitor upgrades",
+      "why": "Costs more, several lines discontinued, no reliability gain over 105 °C long-life parts.",
+      "kind": "external",
+      "sources": [
+        {
+          "url": "https://www.audiophonics.fr/en/nichicon/nichicon-kz-muse-hifi-audio-capacitor-100v-100f-p-5916.html",
+          "title": "Nichicon KZ listed discontinued (Audiophonics)",
+          "type": "retailer"
+        }
+      ]
+    },
+    {
+      "item": "Replacing the two 27,000 µF reservoir caps by default",
+      "why": "≈$75–85 for the pair, the most expensive line in the recap, and big reservoir caps usually survive; replace if they bulge, leak, run warm or measure low.",
+      "kind": "external",
+      "sources": [
+        {
+          "url": "https://www.digikey.com/en/products/result?keywords=27000uF%2080V",
+          "title": "DigiKey prices",
+          "type": "distributor"
+        }
+      ]
+    },
+    {
+      "item": "Replacing trimmers, fusible resistors, fuses, ICs or the thermal sensor preventively",
+      "why": "They are not wear items; check and replace on evidence only.",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "item": "Removing transistors just to renew thermal compound",
+      "why": "Disturbing insulators and mounting torque risks shorts; old silicone grease rarely causes faults.",
+      "kind": "general",
+      "confidence": "medium"
+    },
+    {
+      "item": "Reforming every capacitor individually on a bench supply",
+      "why": "An in-circuit slow bring-up does the same job for free; replace any that misbehave.",
+      "kind": "external",
+      "sources": [
+        {
+          "url": "https://www.nmr.mgh.harvard.edu/~reese/electrolytics/",
+          "title": "T. Reese",
+          "type": "restoration guide"
+        }
+      ]
+    },
+    {
+      "item": "Spraying contact cleaner into trimmers, sealed relays, the display or the fan",
+      "why": "Can shift settings, leave residue on contacts or damage parts.",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "item": "Buying branded capacitors from marketplaces",
+      "why": "Counterfeit risk; buy from authorised distributors.",
+      "kind": "external",
+      "sources": [
+        {
+          "url": "https://www.nichicon.com/en-us/directory",
+          "title": "Nichicon distributor directory",
+          "type": "manufacturer"
+        }
+      ]
+    }
+  ],
+  "effort": [
+    {
+      "task": "Dim-bulb tester build (mains wiring in an earthed enclosure)",
+      "hours": {
+        "low": 1,
+        "high": 2
+      },
+      "difficulty": "qualified person only",
+      "kind": "general",
+      "confidence": "medium",
+      "sources": []
+    },
+    {
+      "task": "Disassembly to reach FUNCTION and DSP (3) boards (front panel off)",
+      "hours": {
+        "low": 1,
+        "high": 2
+      },
+      "difficulty": "intermediate",
+      "kind": "external",
+      "confidence": "low",
+      "note": "Bughunter shows the front-panel and board removal sequence in a 4–5 minute chapter; real time is longer.",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=i4gIRO4OwXs&t=38s",
+          "title": "Bughunter: disassembly chapters",
+          "type": "first-hand repair video"
+        }
+      ]
+    },
+    {
+      "task": "C21 replacement + cleaning",
+      "hours": {
+        "low": 0.5,
+        "high": 1
+      },
+      "difficulty": "beginner",
+      "kind": "general",
+      "confidence": "medium",
+      "sources": []
+    },
+    {
+      "task": "Re-solder 138 display pins",
+      "hours": {
+        "low": 0.5,
+        "high": 1.5
+      },
+      "difficulty": "intermediate",
+      "kind": "general",
+      "confidence": "medium",
+      "sources": []
+    },
+    {
+      "task": "Cleaning controls/contacts",
+      "hours": {
+        "low": 1,
+        "high": 2
+      },
+      "difficulty": "beginner",
+      "kind": "general",
+      "confidence": "medium",
+      "sources": []
+    },
+    {
+      "task": "Idling current re-set (7 channels; energised adjustment)",
+      "hours": {
+        "low": 0.5,
+        "high": 1
+      },
+      "difficulty": "qualified person only",
+      "kind": "general",
+      "confidence": "high",
+      "sources": []
+    },
+    {
+      "task": "Electrolytic replacement rate",
+      "hours": {
+        "low": 0.05,
+        "high": 0.15
+      },
+      "difficulty": "intermediate",
+      "kind": "general",
+      "confidence": "low",
+      "note": "Per capacitor, once the board is out: roughly 3–9 minutes including desoldering, cleaning holes, fitting and checking polarity. No sourced restorer time figures were found for comparable AV amplifiers."
+    }
+  ],
+  "deadEnds": [
+    "No data sheet or cross-reference found for the speaker relay DH24D2-OT/M (or the DH24D2 family); substitutes must be chosen from the physical relay and board.",
+    "No listing found for the fan type MMS-06D24DU-ROE; only sibling MMF-06D24… 60 mm 24 V types on marketplace listings.",
+    "Mouser category and product pages timed out for the automated reader on 2026-12-03; Mouser prices only via an aggregator.",
+    "KEMET 'rebuilding the dielectric' page now redirects to a YAGEO landing page with no article; ROHM 10 °C-rule page returned 404; Würth 'Afraid of aging' PDF could not be text-extracted.",
+    "diyAudio, AudioKarma and BadCaps threads are bot-protected or 403 for the automated reader: cited only as 'seen via search', never quoted.",
+    "No sourced time-per-job figures for recapping a comparable AV amplifier; all hours are labelled general/low confidence.",
+    "No source on whether the DSP-A1 uses the darkening 'brown glue'; inspect during disassembly.",
+    "T22a (unit known-faults) output had not landed in data/research/ at writing; only the Bughunter video was used for model-specific faults.",
+    "Power relay RY101 (VS-12MB-NR / DH12D1-O/M) and the VIDEO-board market-specific fuses were not priced.",
+    "Wakefield 120-2 thermal compound price seen only in a search snippet (guessed product URL showed a different product)."
+  ]
+}

@@ -1,0 +1,271 @@
+/*
+ * Design tokens: the only place colours, type, spacing, radii and motion are defined.
+ * Feature code uses var(--token) in CSS Modules; never hard-code a colour.
+ * Themes: [data-theme="dark"] (default, "bench") and [data-theme="light"] ("paper").
+ * Any element can carry data-theme to scope a theme (used by /_kitchen).
+ * Values and names follow design/DESIGN.md §2 (canonical). A few older aliases are kept at the end of
+ * each block (accent-text, on-accent, fl-on, fl-off, focus) so existing code keeps working.
+ * Contrast of every text/background pair is checked by scripts/contrast.ts (>= 4.5:1).
+ */
+
+:root {
+  /* type */
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --fs-label: 0.75rem;   /* 12: mono labels, uppercase, +0.08em */
+  --fs-small: 0.8125rem; /* 13 */
+  --fs-ui: 0.875rem;     /* 14: dense body / UI */
+  --fs-body: 1rem;       /* 16: reading body */
+  --fs-section: 1.25rem; /* 20 */
+  --fs-title: 1.75rem;   /* 28 */
+  --fs-hero: 2.75rem;    /* 44 */
+  --lh-tight: 1.15;
+  --lh-snug: 1.3;
+  --lh-body: 1.55;
+  --tracking-label: 0.08em;
+  --measure: 72ch;
+
+  /* spacing 4/8/12/16/24/32/40/56 */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 40px;
+  --sp-8: 56px;
+
+  /* shape */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-pill: 999px;
+  --hairline: 1px;
+
+  /* sizing */
+  --hit: 44px;           /* minimum hit target */
+  --topbar-h: 76px;
+  --sidebar-w: 232px;
+  --content-max: 1180px;
+  --content-wide: 1480px;
+
+  /* motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 120ms;
+  --dur: 200ms;
+  --dur-slow: 320ms;
+
+  /* layers */
+  --z-sticky: 10;
+  --z-nav: 30;
+  --z-overlay: 50;
+  --z-toast: 70;
+}
+
+/* ---------- dark: "bench" (default) ---------- */
+:root,
+:root[data-theme='dark'],
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0d0f11;
+  --surface: #14171a;
+  --surface-2: #1a1e22;
+  --surface-3: #21262b;
+  --line: #262b31;
+  --line-strong: #343a42;
+  --control-line: #6b7580;    /* outline of inputs / checkboxes (>= 3:1) */
+  --row-line: #1e2227;        /* table row separators */
+  --muted-line: #5a6570;      /* dashed "bypassed / not yet" outlines */
+  --text: #eceae4;
+  --text-2: #c9cdd2;
+  --text-3: #a9afb6;
+  --text-4: #8a929b;
+  --nav-text: #d5d8dc;
+
+  --accent: #ffb224;          /* amber as text / outline */
+  --accent-fill: #ffb224;     /* amber as a fill (primary button, selected segment) */
+  --accent-ink: #14171a;      /* text on --accent-fill */
+  --accent-line: #ffb224;
+  --accent-surface: #2a1f08;  /* selected row / answer ground */
+  --accent-hover: #f0a515;    /* primary hover: ~6% darker fill */
+
+  --signal: #5ccfe6;          /* signal path, links to circuitry, derived */
+  --signal-surface: #10262b;
+  --signal-line: #2f7d8c;
+
+  --warn-text: #f1e3c8;
+  --warn-surface: #1d1508;
+  --warn-line: #5a3a12;
+  --warn-icon: #ffb224;
+
+  --danger: #ff7a59;
+  --danger-text: #ffd5c9;
+  --danger-surface: #26120c;
+  --danger-line: #6b2a1a;
+
+  --ok: #6fd39b;
+  --ok-surface: #0f2219;
+  --ok-line: #2c6a48;
+
+  --info-surface: #14171a;
+  --info-line: #262b31;
+
+  --scrim: rgba(4, 5, 6, 0.72);
+  --shadow-pop: 0 12px 32px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--line-strong);
+
+  /* fluorescent display: same in both themes */
+  --fl-bg: #060707;
+  --fl-lit: #ffb224;
+  --fl-unlit: #2a1c06;
+  --fl-glow: rgba(255, 178, 36, 0.4);
+
+  /* scanned line art: black-on-white scans become light lines on the graphite ground */
+  --lineart-filter: invert(1) hue-rotate(180deg) brightness(0.93);
+  --lineart-paper: #121212;   /* what white paper becomes under the filter */
+  --paper: #ffffff;           /* "original paper" mode background */
+
+  /* aliases (older names) */
+  --accent-text: var(--accent);
+  --on-accent: var(--accent-ink);
+  --focus: var(--accent);
+  --fl-on: var(--fl-lit);
+  --fl-off: var(--fl-unlit);
+}
+
+/* ---------- light: "paper" ---------- */
+:root[data-theme='light'],
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f6f5f1;
+  --surface: #ffffff;
+  --surface-2: #eeece6;
+  --surface-3: #e7e4dc;
+  --line: #dad7ce;
+  --line-strong: #bdb9ae;
+  --control-line: #857f72;
+  --row-line: #e7e4dc;
+  --muted-line: #857f72;
+  --text: #15171a;
+  --text-2: #3a3f45;
+  --text-3: #565c64;
+  --text-4: #636970;
+  --nav-text: #2b2f34;
+
+  --accent: #8f5200;
+  --accent-fill: #ffb224;
+  --accent-ink: #14171a;
+  --accent-line: #b86e00;
+  --accent-surface: #fcefd2;
+  --accent-hover: #f0a515;
+
+  --signal: #0b6e7c;
+  --signal-surface: #e1f1f3;
+  --signal-line: #7fbec7;
+
+  --warn-text: #4a3000;
+  --warn-surface: #fff4dc;
+  --warn-line: #d9a441;
+  --warn-icon: #8f5200;
+
+  --danger: #b93815;
+  --danger-text: #6e1e0c;
+  --danger-surface: #fdece6;
+  --danger-line: #eaa591;
+
+  --ok: #1b7448;
+  --ok-surface: #e6f5ec;
+  --ok-line: #8fcaa7;
+
+  --info-surface: #ffffff;
+  --info-line: #dad7ce;
+
+  --scrim: rgba(21, 23, 26, 0.45);
+  --shadow-pop: 0 12px 32px rgba(20, 23, 26, 0.16), 0 0 0 1px var(--line-strong);
+
+  --fl-bg: #060707;
+  --fl-lit: #ffb224;
+  --fl-unlit: #2a1c06;
+  --fl-glow: rgba(255, 178, 36, 0.4);
+
+  --lineart-filter: none;
+  --lineart-paper: #ffffff;
+  --paper: #ffffff;
+
+  --accent-text: var(--accent);
+  --on-accent: var(--accent-ink);
+  --focus: var(--accent);
+  --fl-on: var(--fl-lit);
+  --fl-off: var(--fl-unlit);
+}
+
+/* ---------- amber: high-contrast amber-on-black (bench option) ----------
+ * Applied as data-hc="amber" on <html> together with data-theme="dark" (settings theme 'amber').
+ * Amber text on true black; "selected / act here" (--accent) becomes pale so it still differs from body
+ * text, and the usual non-hue cues (weight, border) carry the rest. Cyan stays for signal/derived. */
+:root[data-hc='amber'],
+[data-hc='amber'] {
+  color-scheme: dark;
+  --bg: #000000;
+  --surface: #0a0805;
+  --surface-2: #17110a;
+  --surface-3: #21180c;
+  --line: #3d2e14;
+  --line-strong: #6a4f1f;
+  --control-line: #b07a1f;
+  --row-line: #261c0c;
+  --muted-line: #8a6420;
+  --text: #ffc861;
+  --text-2: #f6b94a;
+  --text-3: #e6a73c;
+  --text-4: #d29733;
+  --nav-text: #ffc861;
+
+  --accent: #fff0cf;
+  --accent-fill: #ffb224;
+  --accent-ink: #000000;
+  --accent-line: #fff0cf;
+  --accent-surface: #3a2806;
+  --accent-hover: #ffc04d;
+
+  --signal: #7fe3f5;
+  --signal-surface: #04222a;
+  --signal-line: #3a9aab;
+
+  --warn-text: #ffe2a8;
+  --warn-surface: #1d1300;
+  --warn-line: #9a6a12;
+  --warn-icon: #ffb224;
+
+  --danger: #ff8a66;
+  --danger-text: #ffd5c9;
+  --danger-surface: #2a0f06;
+  --danger-line: #8a3418;
+
+  --ok: #7fe0a8;
+  --ok-surface: #04200f;
+  --ok-line: #2f7a4f;
+
+  --info-surface: #0a0805;
+  --info-line: #3d2e14;
+
+  --scrim: rgba(0, 0, 0, 0.8);
+  --shadow-pop: 0 12px 32px rgba(0, 0, 0, 0.6), 0 0 0 1px var(--line-strong);
+
+  /* scans: amber lines on black */
+  --lineart-filter: invert(1) sepia(1) saturate(5) hue-rotate(-12deg) brightness(0.95);
+  --lineart-paper: #000000;
+
+  --accent-text: var(--accent);
+  --on-accent: var(--accent-ink);
+  --focus: var(--accent);
+}
+
+/* ---------- bench mode: bigger type and targets (data-bench on <html>) ----------
+ * Every rem-based size scales by 1.1875 (16 → 19 px); hit targets grow to 56 px. */
+:root[data-bench] {
+  font-size: 118.75%;
+  --hit: 56px;
+  --sidebar-w: 264px;
+  --topbar-h: 88px;
+}

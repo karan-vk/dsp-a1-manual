@@ -1,0 +1,149 @@
+# OCR of PDF page 10 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  145 | 2150:DSP-   2150:DSP-A1
+  260 | 2422:DSP-A1
+  452 | 283:• ADJU   314:I ADJUSTMENTS   344:ADJU   600:MENTS   700:JTS
+  561 | 272:• IDLING CURRENT ADJUSTMENT   299:• IDLING   309:IDLING CURRENT A   350:DLING CURRENT ADJ   600:RENT ADJUSTMENT   700:IT ADJUSTMENT   880:ISTMENT
+  626 | 278:Before this :   279:Before this adjustment, wait   279:Before this adjustment, wait for 10 minutes with no signal   350:re this adjustment, wait for   600:ment, wait for 10 minutes with no signal   700:wait for 10 minutes with n   880:O minutes with no signal   1049:s with no signal   1200:• sıgnal
+  669 | 276:applied after   276:applied after the power is turn   277:applied after the power is turned ON.   350:ied after the power is turned   600:ower is turned ON.   700:s turned ON.   880:N.
+  747 | 358:Item   879:Test Point   1481:Adjustr   1482:Adjustment point   1482:Adju   1680:ooint   1680:point   1875:Rating (DC)   1876:Rating (   1877:R   1980:(DC)
+  795 | 323:MAIN L   324:ЛДINN   350:AIN L   567:Between terminals of R333, or R394, at both ends   570:Ratwaon tormin   570:Between termin   600:twaan tarminale nt D222 ar D204 at hath onde   700:terminals of R333, or R394, at bot   887:R333, or R394, at both ends   1050:394, at both ends   1200:n ando   1200:h ends   1447:VD204 /MAIN D O P1   1449:VR304   1449:VR304 (MAIN P.C.B.)   1449:VR304 (M   1680:.C.B.)
+  821 | 1873:2.5mV~6mV   1874:2.5mV~   1980:~6mV
+  845 | 322:MAIN D   323:MAIN R   350:AIN D   350:AIN R   560:Between terminals of R334, or R393, at both ends   567:Between termin   569:Ratwaon tarminale   600:etween terminals of R334, or R393, at both ends   700:tarminale of D224 ~r D202 at hat   700:terminals of R334, or R393, at bot   887:R334, or R393, at both ends   1050:202 ot hath anre   1050:393, at both ends   1200:h ends   1448:ND202   1449:WR202 /MAIN D C R1   1449:VR303   1449:VR303 (MAIN P.C.B.)   1449:VR303 (M   1680:.C.B.)
+  896 | 323:CENTER   350:ENTER   567:Between terminals   567:Between terminals of R455, at the center and one end   568:Between termin   700:terminals of R455, at the center a   887:R455, at the center and one end   1050:e center and one end   1200:ad one end   1449:VR305   1449:VR305 (MAIN P.C.B.)   1449:VR305 (M   1680:.C.B.)   1873:2.5mV~6mV   1874:2.   1874:2.5mV~{   1980:~6mV
+  946 | 323:REAR L   350:EAR L   567:Between terminals of R551, at the center and one end   568:Between terminals   569:Between termin   700:terminals of R551, at the center a   880:R551, at the center and one end   1050:e center and one end   1200:ad one end   1447:VR301 (MAIN P.C.B.)   1448:VR301 (M   1449:VR301   1678:.C.B.)
+  970 | 1872:2.5mV~6mV   1874:2.   1874:2.5mV~{   1980:~6mV
+  996 | 323:REAR R   350:EAR R   567:Between terminals of R517, at the center and one end   568:Between terminals   568:Between termin   700:terminals of R517, at the center a   880:R517, at the center and one end   1050:e center and one end   1200:ad one end   1449:VR302 (MAIN P.C.B.)   1449:VR302   1449:VR302 (M   1680:.C.B.)
+ 1046 | 321:FRONT L   350:RONT L   528:Between terminals of R339, at the center and one end   531:• Between termin   568:Between terminals   700:terminals of R339, at the center a   882:R339, at the center and one end   1050:e center and one end   1200:ad one end   1447:VR301 (VIDEO P.C.B.)   1447:VR301 (V   1448:VR301   1680:P.C.B.)   1750:B.)
+ 1071 | 1871:2.5mV~6mV   1873:2.5mV~   1980:~6mV
+ 1096 | 323:FRONT R   350:RONT R   567:Between termin   567:Between terminals   567:Between terminals of R350, at the center and one end   700:terminals of R350, at the center al   880:R350, at the center and one end   1050:e center and one end   1200:ad one end   1447:VR302 (VIDEO P.C.B.)   1448:VR302   1449:VR302 (V   1680:P.C.B.)   1749:B.)
+ 1372 | 266:• Test Po   267:• Test Point   350:rest Point
+ 1531 | 510:pu
+ 1847 | 58:. *   515:UUUUUUU   1041:• VR303   1045:• VR30   1047:VR303
+ 1883 | 735:VR304   1039:4 • VR303
+ 1909 | 737:e
+ 1970 | 772:= R333   776:= R3   981:R393   984:1393
+ 2014 | 771:= R394   774:— R394   777:• R3   1037:R334   1050:HODL
+ 2064 | 730:VR3   734:VR301
+ 2152 | 977:R445   1014:• • •   1629:А or B   1679:r B
+ 2181 | 723:R339
+ 2210 | 718:...   756:..   761:•   788:•
+ 2232 | 1043:B
+ 2265 | 1002:VR305   1050:305
+ 2304 | 1612:B<
+ 2353 | 735:VR302   736:VR3   1905:R445
+ 2405 | 1906:R511
+ 2420 | 736:..   771:•   800:•
+ 2450 | 742:R350   743:R35   1905:R517
+ 2525 | 790:• • •   973:VRSOE   1043:VR302   1050:D VHSUZ   1903:R339
+ 2546 | 714:VR301   1903:R350
+ 2564 | 791:o
+ 3305 | 971:..   2339:8
+
+# SIDEWAYS TEXT (rot=90 means text reads top-to-bottom... i.e. page must be rotated to read): x,y,w,h rot | text
+74,1247,10,35 r90 | . ..
+267,533,533,57 r270 | • IDLING CURRENT A
+269,1348,229,52 r90 | • Test Pc
+305,540,195,37 r270 | › IDLING
+312,1351,260,40 r90 | Test Point
+314,540,185,37 r90 | IDLING
+319,2326,126,335 r270 | 000|4
+324,780,101,19 r270 | MAINI
+326,780,101,20 r90 | MAIN I
+328,430,472,44 r90 | ADJUSTMENTS
+333,2509,86,133 r90 | 000
+336,2493,52,107 r90 | 100
+337,2543,50,83 r90 | 0 0
+341,2494,47,31 r90 | O
+557,830,243,28 r270 | • Between termin
+568,1030,232,28 r270 | Between termin
+569,779,271,30 r90 | Between terminals
+569,832,272,28 r90 | Between terminals
+570,780,229,20 r90 | Ratwaen termin
+570,780,230,19 r270 | Ratwaon tormin.
+600,429,200,45 r90 | VENTS
+600,779,703,43 r90 | tween terminals of R333, or R394, at both ends
+600,781,702,19 r90 | twaen terminale nf D222 or R204 at hath ande
+600,881,759,39 r90 | etween terminals of R455, at the center and one end
+600,931,759,38 r90 | tween terminals of R551, at the center and one end
+600,981,759,38 r90 | tween terminals of R517, at the center and one end
+600,1031,759,37 r90 | etween terminals of R339, at the center and one end
+600,1079,758,41 r90 | etween terminals of R350, at the center and one end
+601,777,700,22 r270 | tweon terminale of D222 or D201 at hath onde
+601,1026,757,43 r270 | tween terminals of R339, at the center and one end
+601,1079,756,40 r270 | tween terminals of R350, at the center and one end
+603,638,325,52 r270 | wer is turned ON.
+691,2512,16,23 r270 | —
+700,831,499,19 r90 | terminale of R224 or D202 at hat
+700,1077,500,43 r270 | terminals of R350, at the center a
+701,830,499,20 r270 | torminale of D224 or D202 at hat
+701,979,498,42 r90 | terminals of R517, at the center al
+702,928,498,41 r270 | terminals of R551, at the center al
+715,2502,26,94 r270 | LOEUA
+724,2169,88,26 r90 | • R339
+733,2169,66,26 r90 | R33
+733,2201,69,15 r270 | ..•
+734,1050,45,4 r270 | alor per pet e
+735,1863,100,25 r270 | TOEA
+736,1863,63,26 r90 | VR3I
+736,2337,64,27 r270 | VR3I
+744,2530,26,28 r90 | •
+772,1964,78,24 r270 | — R3
+772,1993,114,26 r270 | • R394
+772,1994,78,24 r270 | = R3
+772,2370,23,26 r90 | D
+783,2451,18,9 r90 | C
+790,2499,9,12 r90 | •
+793,1993,98,28 r90 | I R394
+809,1960,81,30 r90 | R333
+814,2500,26,77 r90 | R511
+870,1460,515,160 r90 | 1000000
+882,537,202,42 r270 | STMENT
+882,602,454,41 r270 | 0 minutes with no signal
+965,1918,74,144 r90 | 1g R393
+976,2486,26,84 r90 | R517
+977,1923,44,110 r90 | . R393
+983,1924,26,76 r90 | 9393
+984,1926,25,73 r270 | 8393
+1000,2196,93,87 r270 | VRЗOE
+1013,2498,10,71 r270 | ...
+1015,2133,9,15 r270 | •
+1042,1984,23,16 r90 | 4
+1042,2474,28,133 r90 | • VR302
+1049,1779,25,144 r90 | D VR30S
+1049,2476,19,105 r90 | VHSUZ
+1050,833,251,17 r90 | 202 at hath andc
+1050,1783,23,83 r90 | R303
+1051,832,249,17 r270 | 202 at hath ande
+1052,1781,21,148 r270 | U VRSOS
+1200,606,138,38 r90 | • signal
+1200,783,102,17 r90 | hn ondo
+1200,883,158,26 r90 | nd one end
+1200,1033,158,27 r90 | nd one end
+1201,781,99,17 r270 | h ando
+1201,933,157,26 r270 | nd one end
+1446,729,153,39 r90 | . Adjustr
+1447,1030,153,33 r270 | VR301 (VI
+1449,781,323,19 r90 | WR204 /MAIN D O R1
+1449,830,101,19 r270 | wD20a
+1449,831,322,19 r90 | WR202 /MAIN D O R1
+1449,831,324,18 r270 | WR202 /MAIN D 0 R1
+1449,1079,151,35 r270 | VR302 (VI
+1450,832,100,18 r90 | wpane
+1455,1567,32,294 r270 | coaeaeaaae
+1460,2000,23,80 r90 | NE =:
+1481,730,119,35 r270 | Adjustn
+1483,732,66,33 r90 | Adjı
+1629,2119,102,30 r90 | A or B
+1728,2238,29,12 r90 | 1
+1873,1054,126,34 r90 | 2.5mV~{
+1873,1054,127,34 r270 | 2.5mV~€
+1874,802,126,37 r90 | 2.5mV~{
+1874,955,124,31 r90 | 2.5mV~
+1906,2330,86,44 r270 | Ř445
+1906,2450,78,14 r270 | ne r
+1908,2451,78,14 r90 | no r
+1980,805,81,29 r270 | -6mV
+1980,1057,83,27 r90 | -6mV
+1981,956,79,28 r270 | лшд-
+2448,989,10,15 r270 | ..
+2467,1795,7,20 r90 | www

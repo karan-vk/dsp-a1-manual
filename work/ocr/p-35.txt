@@ -1,0 +1,62 @@
+# OCR of PDF page 35 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  132 | 222:DSP-A1
+  248 | 63:DSP-A1
+  432 | 217:IC6 : PM4007A
+  482 | 220:АС-3 RF Demodulator
+  580 | 769:GND   801:VDD   837:MUTI   837:— MUTI   866:1F0   868:* C1F0   869:C1F0   901:C1F1   902:* C1F1   931:→ C2F0   935:C2F0   965:* C2F1   968:C2F1   997:TI8   1028:DASEL   1062:DAIN   1094:* DAOUT   1097:DAOUT   1125:→ DASYO   1159:→ VLDY   1190:T15   1193:- TI5   1194:TI5   1222:→ MUTO   1256:PDDIS   1258:— PDDIS   1287:- T14   1290:- TI4   1319:→ PDO   1353:→ TDO   1384:→ TRP   1415:— TCK   1447:- TLDB   1447:— TLDB   1481:T13   1483:- ТІ3   1515:- TI2   1544:→ VOUT   1578:- VIN   1611:TI1   1611:- TI1   1612:— TI1   1640:GND   1674:VDD   1706:→ DBO
+  682 | 856:DIC
+  713 | 772:80   1644:LO
+  731 | 578:AVDD   746:81   1808:-* DB1   1847:DB1
+  764 | 581:CPIN   586:CPIN -   743:82   1719:49   1803:-* DB2   1852:DB2
+  797 | 581:CMIN   740:83   1719:48   1803:-→ DB3   1855:DB3
+  830 | 573:AGND   743:84   1719:47   1803:—* DB4   1855:D84
+  862 | 581:TM4   593:TM4 —   743:85   1719:46   1803:—→ DB5   1855:DB5
+  894 | 581:VDD   743:86   1719:45   1827:• DB6   1854:DB6
+  926 | 581:DIN   743:87   1719:44   1804:-* DB7   1855:DB7
+  959 | 573:DOUT   577:DOUT •   743:88   1719:43   1803:—→ А10   1852:A 10
+  991 | 562:DOUTB   564:DOUTB →   564:DOUTB •   743:89   1719:42   1813:→ ОЕВ   1822:→   1847:OЕB
+ 1025 | 581:C9M   590:C9M *   743:90   1719:41   1847:A11
+ 1058 | 581:GND   743:91   1847:GND
+ 1092 | 562:WINGT   743:92   1839:• А9
+ 1123 | 568:SYSTO   743:93   1719:38   1817:→   1834:- A8.
+ 1156 | 568:SYST1 •   746:94   1719:37   1842:A13
+ 1188 | 565:ADSTO *   743:95   1719:36   1826:* WEB
+ 1220 | 568:ADST1   743:96   1720:35   1823:→   1847:A14
+ 1254 | 581:TM5   743:97   1717:34   1847:A12
+ 1287 | 570:BUNRI   743:98   1847:VDD
+ 1319 | 573:AGND   743:99   1719:32   1847:GND
+ 1351 | 576:AVDD   743:100   1719:31   1834:• А7
+ 1374 | 1515:24   1609:27   1707:30
+ 1495 | 1062:IDO →   1288:AO →   1445:A5 *   1480:TM2.   1512:TM3 ￾   1544:—→ ІПОХ   1577:- NIX   1703:A6 →   1707:A6 4
+ 1523 | 767:GND   801:VDD   832:RESET   863:OSCON   897:DATA   929:MCK   963:MLTB   997:IDS   1094:TMC   1122:ECCK   1156:DEN   1188:DRY   1219:MSYC   1253:LWL   1285:AO   1476:TM2   1510:ТМ3   1541:XOUT   1572:XIN   1606:EXT   1606:XEXT   1638:GND   1640:GNC   1641:OND   1672:VDD   1672:VD   1703:AE
+ 1738 | 249:No.   379:Name   549:I/O   1279:Function
+ 1785 | 272:1   361:GND   657:Ground (OV)   680:round (OV)   800:V)   800:JV)
+ 1839 | 267:2   358:VDD   656:+5V power supply   799:er supply
+ 1889 | 267:З   361:RESET   657:System resetting terminal (reset at "L')   657:System resetting termir   800:setting terminal (reset at "L')
+ 1937 | 267:4   358:OSCON   657:Oscillation control term   657:Oscillation control terminal. Oscillation ON at "H", set to "H" normally and to "L   680:scillation control terminal. Oscillation ON at "H", set to "H" normally and to "L" when in standby state   800:1 control terminal. Oscillation ON at "H", set to "H' normally and to "L'   1480:"H" normally and to "L" when in standby state
+ 1989 | 267:5   361:DATA   654:IC test terminal, norma   654:IC test terminal, normally connected to ground (or unconnected)   800:minal, normally connected to ground (or unconnected)   1480:nected)
+ 2039 | 267:6   356:MCK   654:IC test terminal, normally connected to ground (or unconnected)   654:IC test terminal, norma   800:minal, normally connected to ground (or unconnected)   1480:nected)
+ 2088 | 267:7   358:MLTB   651:IC test terminal, normally connected to ground (or unconnected)   654:IC test terminal, norma   800:minal, normally connected to ground (or unconnected)   1480:nected)
+ 2136 | 267:8   356:IDST   657:Output terminal for IC test   800:minal for IC test
+ 2187 | 267:9   356:IDCK   656:Output terminal for IC test   800:minal for IC test
+ 2236 | 259:10   356:IDO   657:Output terminal for IC t   657:Output terminal for IC test   800:minal for IC test
+ 2289 | 259:11   358:TMO   654:IC test terminal, normally connected to ground (or unconnected)   654:Io test terminal, normally connected to g   654:IC test terminal, norma   800:minal, normally connected to ground (or unconnected)   1243:rouna (or unconnected)   1480:nected)
+ 2337 | 256:12   358:ECCK   657:Output terminal for IC t   657:Output terminal for IC test   680:utput terminal for IC test   800:minal for IC test
+ 2387 | 256:13   361:DEN   657:Output terminal for IC test   800:minal for IC test
+ 2438 | 256:14   361:DRY   657:Output terminal for IC t   657:Output terminal for IC test   800:minal for IC test
+ 2488 | 259:15   356:MSYC   657:Output terminal for IC test   680:utput terminal for IC test   800:minal for IC test
+ 2540 | 256:16   356:TM1   654:IC test terminal, normal   654:IC test terminal, normally connected to ground (or unconnected)   800:minal, normally connected to ground (or unconnected)   1480:nected)
+ 2588 | 256:17   358:AO   657:External RAM address output. Address 0 (LSB)   658:External RAM address   800:RAM address outout. Address 0 (LSB)   800:RAM address output. Address 0 (LSB)
+ 2638 | 256:18   358:A1   657:External RAM address output. Address 1   658:External RAM address   800:TAM address output. Address 1
+ 2689 | 259:19   358:A2   657:External RAM address output. Address 2   658:External RAM address   680:xternal RAM address output. Address 2   800:1AM address output. Address 2
+ 2738 | 256:20   358:АЗ   657:External RAM address output. Address 3   658:External RAM address   800:RAM address output. Address 3
+ 2789 | 256:21   358:A4   657:External RAM address output. Address 4   658:External RAM address   800:RAM address output. Address 4
+ 2838 | 256:22   358:А5   657:External RAM address output. Address 5   658:External RAM address   800:RAM address output. Address 5
+ 2890 | 256:23   358:TM2   654:IC test terminal, normally connected to ground (or unconnected)   654:IC test terminal, normal   800:minal, normally connected to ground (or unconnected)   1480:nected)
+ 2940 | 256:24   355:ТМЗ   651:IC test terminal, normally connected to ground (or unconnected)   654:IC test terminal, norma   800:minal, normally connected to ground (or unconnected)   1480:nected)
+ 2988 | 256:25   358:XOUT   563:•   654:Output terminal for IC test   657:Output terminal for IC t   799:minal for 1C test
+ 3040 | 256:26   358:XIN   649:IC test terminal, norma   651:IC test terminal, normally connected to ground (or unconnected)   800:minal, normally connected to ground (or unconnected)   1480:nected)
+ 3089 | 256:27   358:ХEXT   359:XEХT   647:C test terminal, norma   651:IC test terminal, normally connected to ground (or unconnected)   800:minal, normally connected to ground (or unconnected)   1480:nected)
+ 3137 | 256:28   358:GND   657:Ground terminal (OV)   800:erminal (OV)
+ 3188 | 256:29   358:VDD   654:+5V power supply   800:ır supply
+ 3292 | 133:33

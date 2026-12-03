@@ -1,0 +1,226 @@
+{
+  "_doc": "Maps symptom ids to the diagnosis wizard. `existing` = the ids in site/src/lib/symptoms.ts (not edited; URL contract), each with the entry point and node to start at and the journeys it usually ends in. `new` = ids proposed for the Bench, one per wizard entry point, with label and (for protection messages) the protection display id from diag.json. The site owner decides whether to add them to symptoms.ts.",
+  "_task": "SYNTH-diagnosis",
+  "_pages": [],
+  "existing": [
+    {
+      "id": "shuts-off",
+      "entryPoint": "ep-shuts-off",
+      "node": "q-off-1",
+      "journeys": [
+        "j-protect-i",
+        "j-protect-ps",
+        "j-protect-dc",
+        "j-protect-tmp",
+        "j-diag-mode"
+      ],
+      "note": "The manual’s symptom covers all four protection messages; the wizard first asks which message DIAG shows."
+    },
+    {
+      "id": "no-digital",
+      "entryPoint": "ep-digital",
+      "node": "q-dig-1",
+      "journeys": [
+        "j-no-digital"
+      ]
+    },
+    {
+      "id": "no-ac3",
+      "entryPoint": "ep-digital",
+      "node": "q-dig-ac3",
+      "journeys": [
+        "j-no-digital"
+      ],
+      "note": "Enters the digital branch at the Dolby Digital (AC-3) question."
+    },
+    {
+      "id": "no-pro-logic",
+      "entryPoint": "ep-digital",
+      "node": "q-pl-1",
+      "journeys": [
+        "j-pro-logic"
+      ],
+      "note": "Starts with the source and settings, then DIAG menu 4 tests the Pro Logic decoder on its own (astra-C-022)."
+    },
+    {
+      "id": "no-effect",
+      "entryPoint": "ep-dsp-effects",
+      "node": "q-fx-1",
+      "journeys": [
+        "j-effects-wrong"
+      ]
+    },
+    {
+      "id": "other",
+      "entryPoint": "ep-not-sure",
+      "node": "q-triage",
+      "journeys": []
+    }
+  ],
+  "new": [
+    {
+      "id": "wont-turn-on",
+      "label": "It won’t turn on",
+      "entryPoint": "ep-wont-turn-on",
+      "journeys": [
+        "j-wont-turn-on",
+        "j-fuses"
+      ],
+      "node": "q-dead-1"
+    },
+    {
+      "id": "i-protection",
+      "label": "It switches off instantly (I PROTECTION)",
+      "entryPoint": "ep-i-protection",
+      "protection": "I PROTECTION",
+      "journeys": [
+        "j-protect-i"
+      ],
+      "node": "q-ip-1"
+    },
+    {
+      "id": "ps-prt",
+      "label": "It switches off after 2 seconds (PS PRT)",
+      "entryPoint": "ep-ps-prt",
+      "protection": "PS PRT",
+      "journeys": [
+        "j-protect-ps",
+        "j-fuses"
+      ],
+      "node": "q-ps-1"
+    },
+    {
+      "id": "dc-prt",
+      "label": "It switches off after about 3 seconds (DC PRT)",
+      "entryPoint": "ep-dc-prt",
+      "protection": "DC PRT",
+      "journeys": [
+        "j-protect-dc"
+      ],
+      "node": "q-dc-1"
+    },
+    {
+      "id": "tmp-prt",
+      "label": "It switches off when hot (TMP PRT)",
+      "entryPoint": "ep-tmp-prt",
+      "protection": "TMP PRT",
+      "journeys": [
+        "j-protect-tmp",
+        "j-fan"
+      ],
+      "node": "q-tmp-1"
+    },
+    {
+      "id": "no-sound",
+      "label": "No sound from some or all speakers",
+      "entryPoint": "ep-no-sound",
+      "journeys": [
+        "j-one-channel-silent",
+        "j-speaker-relays"
+      ],
+      "node": "q-ns-scope"
+    },
+    {
+      "id": "main-lr-silent",
+      "label": "Main left and right are silent or weak",
+      "entryPoint": "ep-main-lr",
+      "journeys": [
+        "j-main-lr-silent"
+      ],
+      "node": "q-ns-lr"
+    },
+    {
+      "id": "one-channel",
+      "label": "One speaker or one pair is silent",
+      "entryPoint": "ep-one-channel",
+      "journeys": [
+        "j-one-channel-silent",
+        "j-speaker-relays"
+      ],
+      "node": "q-ns-pair"
+    },
+    {
+      "id": "distortion-hum",
+      "label": "One channel distorted, or hum",
+      "entryPoint": "ep-distortion-hum",
+      "journeys": [
+        "j-hum",
+        "j-idling-current"
+      ],
+      "node": "q-dist-kind"
+    },
+    {
+      "id": "display",
+      "label": "Display flickers, has a blank line, or is dim",
+      "entryPoint": "ep-display",
+      "journeys": [
+        "j-display-flicker",
+        "j-display-second-line",
+        "j-display-dark-dim"
+      ],
+      "node": "q-disp-kind"
+    },
+    {
+      "id": "forgets-settings",
+      "label": "It forgets my settings",
+      "entryPoint": "ep-forgets-settings",
+      "journeys": [
+        "j-settings-forgotten"
+      ],
+      "node": "q-mem-1"
+    },
+    {
+      "id": "controls",
+      "label": "Buttons or remote not responding",
+      "entryPoint": "ep-controls",
+      "journeys": [
+        "j-buttons-remote"
+      ],
+      "node": "q-ctrl-1"
+    },
+    {
+      "id": "noise-controls",
+      "label": "Crackle when turning the volume or switching",
+      "entryPoint": "ep-noise-controls",
+      "journeys": [
+        "j-clean-controls"
+      ],
+      "node": "q-noise-1"
+    },
+    {
+      "id": "video",
+      "label": "Picture or on-screen menus missing",
+      "entryPoint": "ep-video",
+      "journeys": [
+        "j-video-osd"
+      ],
+      "node": "q-vid-1"
+    },
+    {
+      "id": "smoke",
+      "label": "It smells hot or smokes",
+      "entryPoint": "ep-smoke",
+      "urgent": true,
+      "journeys": [],
+      "node": "o-stop-smoke"
+    },
+    {
+      "id": "stored-unit",
+      "label": "It has been stored for years",
+      "entryPoint": "ep-stored",
+      "journeys": [
+        "j-first-power-up"
+      ],
+      "node": "o-first-power"
+    },
+    {
+      "id": "after-refurb",
+      "label": "I have just repaired or refurbished it",
+      "entryPoint": "ep-after-refurb",
+      "journeys": [
+        "j-after-refurb"
+      ],
+      "node": "q-refurb-1"
+    }
+  ]
+}

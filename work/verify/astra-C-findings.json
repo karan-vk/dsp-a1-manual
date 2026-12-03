@@ -1,0 +1,2052 @@
+[
+  {
+    "id": "astra-C-001",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-main-lr-silent steps 2–3, 8; j-one-channel-silent step 4; j-speaker-relays step 2",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Direct MAIN IN test bypasses the volume control and invalidates the next test",
+    "dataSays": "Connect a CD player, switch on with volume low, then run menu 7 to confirm a preamp fault.",
+    "pageShows": "The rear links lie after the master volume. A fixed-output CD player can drive a power stage to full output. The disconnected links also prevent internal test noise reaching those stages even in a healthy amplifier.",
+    "pdfPage": 3,
+    "bbox": [
+      1040,
+      2620,
+      500,
+      360
+    ],
+    "sources": [
+      {
+        "pdfPage": 3,
+        "bbox": [
+          1040,
+          2620,
+          500,
+          360
+        ]
+      },
+      {
+        "pdfPage": 41,
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      },
+      {
+        "pdfPage": 20,
+        "bbox": [
+          215,
+          1920,
+          2090,
+          1050
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "First inspect and restore the links. Restrict direct injection to a demonstrably adjustable, attenuated source starting at zero. Power down before changing connections, remove the source and reinstall both links before DIAG or normal playback. Retest before any repair. For CENTER use its own IN contact on the CENTER coupler, not a MAIN L/R input.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-002",
+    "file": "data/synth/troubleshooting.json",
+    "jsonPath": "q-ns-mainin, q-ns-lr-mainin, q-ns-one-mainin (question, help, not-sure)",
+    "fileMtime": "2026-12-03T05:51:35.536268+00:00",
+    "fileMtimeNs": "1796277095536267937",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Wizard invites fixed-level sources directly into a speaker amplifier",
+    "dataSays": "The question invites a source directly into MAIN IN. Help names a CD player and says to turn the source down, while Not sure says any line-level source.",
+    "pageShows": "Many CD outputs have fixed level. The receiver volume is upstream of the coupler and cannot attenuate this connection.",
+    "pdfPage": 3,
+    "bbox": [
+      1040,
+      2620,
+      500,
+      360
+    ],
+    "sources": [
+      {
+        "pdfPage": 3,
+        "bbox": [
+          1040,
+          2620,
+          500,
+          360
+        ]
+      },
+      {
+        "pdfPage": 41,
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Require a verified variable output or external attenuator initially at zero. Put the condition in the question before the action. Provide a skip route and require power down and link restoration after testing.",
+    "recheckedFileMtimeNs": "1796278704285271578",
+    "recheckedFileMtime": "2026-12-03T06:18:24.285272+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-003",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-display-second-line step 6; j-speaker-relays step 7; j-hum step 5; j-no-digital step 8; j-effects-wrong step 4; j-video-osd step 4",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Six journeys classified as unplugged or none include internal energized tests",
+    "dataSays": "Examples include watching CELB while lifting chips, looking for supply ripple and measuring SRY or a running OSD oscillator.",
+    "pageShows": "The targets are powered signals inside the chassis. VIDEO (6) has a permanently connected standby primary. MAIN (3) stores energy. Lifting an IC while watching a live bus risks injury and board damage.",
+    "pdfPage": 58,
+    "bbox": [
+      2180,
+      2960,
+      890,
+      790
+    ],
+    "sources": [
+      {
+        "pdfPage": 58,
+        "bbox": [
+          2180,
+          2960,
+          890,
+          790
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          5590,
+          2890,
+          1900,
+          1310
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          480,
+          3090,
+          1080,
+          875
+        ]
+      },
+      {
+        "pdfPage": 50,
+        "bbox": [
+          3320,
+          2630,
+          720,
+          600
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Gate each internal test behind a qualified live-bench handoff, set the journey and step metadata to the highest applicable hazard, and end the beginner branch at cover-on checks. Explicitly isolate and verify discharge before lifting, soldering, reconnecting or relocating probes.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-004",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "shared discharge step and safety text; j-protect-ps steps 2–4; j-opening-unit steps 1–3",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Harness handling is placed before access and stored-charge verification",
+    "dataSays": "The repeated plain step orders an internal voltage measurement before removing any screw. The PS guide orders reseating before opening or verifying discharge. The beginner wording checks only B1.",
+    "pageShows": "C111/C112 and C113/C114 are separate positive and negative reservoir pairs. Standby alone leaves the mains primary powered. Removing the plug does not establish their voltage.",
+    "pdfPage": 61,
+    "bbox": [
+      480,
+      3090,
+      1080,
+      875
+    ],
+    "sources": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          480,
+          3090,
+          1080,
+          875
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          5590,
+          2890,
+          1900,
+          1310
+        ]
+      },
+      {
+        "pdfPage": 8,
+        "bbox": [
+          225,
+          1860,
+          1070,
+          645
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Put wall disconnection first, then safe cover removal without board contact, then a qualified check of each relevant reservoir to its own return before touching connectors or boards. Stop the beginner path if the reference or pads cannot be positively identified.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-005",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-main-lr-silent summary, steps 3, 8; j-display-second-line steps 2, 6",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "An audio symptom sends the reader directly to destructive IC removal",
+    "dataSays": "The shared fault is asserted to be IC5. Step 8 cuts all its legs. A single coincident symptom in the lower-row guide is enough to enter this route.",
+    "pageShows": "The tape shows corrosion and a successful intervention on one unit. The schematic also has common power, controller signals, volume, links and other switch/control stages. MUTE gives little information on an already silent pair. At 11:00 the repairer explicitly says the cause of visible IC5 damage is uncertain.",
+    "pdfPage": 57,
+    "bbox": [
+      5280,
+      3910,
+      1800,
+      560
+    ],
+    "sources": [
+      {
+        "pdfPage": 57,
+        "bbox": [
+          5280,
+          3910,
+          1800,
+          560
+        ]
+      },
+      {
+        "pdfPage": 45,
+        "bbox": [
+          1850,
+          1150,
+          550,
+          550
+        ]
+      },
+      {
+        "pdfPage": 3,
+        "bbox": [
+          1040,
+          2620,
+          500,
+          360
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://www.youtube.com/watch?v=i4gIRO4OwXs&t=870s"
+    ],
+    "fix": "Require positive electrical or physical localization at FUNCTION IC5 before removal, verify its rails, controls, route and links, and offer an unresolved/technician exit. Make cutting a confirmed failed device a technician operation.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-006",
+    "file": "data/synth/troubleshooting.json",
+    "jsonPath": "q-ns-lr, q-ns-lr-display, o-ic5",
+    "fileMtime": "2026-12-03T05:51:35.536268+00:00",
+    "fileMtimeNs": "1796277095536267937",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Contradictory or unknown answers still end in replacing IC5",
+    "dataSays": "Both MUTE answers converge. Yes, No and Not sure about the video clues all reach o-ic5, which says to replace IC5 and C21.",
+    "pageShows": "The direct input split only isolates a region. The filmed part replacement followed inspection of visible damage and checking the shared control bus.",
+    "pdfPage": 57,
+    "bbox": [
+      5280,
+      3910,
+      1800,
+      560
+    ],
+    "sources": [
+      {
+        "pdfPage": 57,
+        "bbox": [
+          5280,
+          3910,
+          1800,
+          560
+        ]
+      },
+      {
+        "pdfPage": 45,
+        "bbox": [
+          1850,
+          1150,
+          550,
+          550
+        ]
+      },
+      {
+        "pdfPage": 3,
+        "bbox": [
+          1040,
+          2620,
+          500,
+          360
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://www.youtube.com/watch?v=i4gIRO4OwXs&t=870s"
+    ],
+    "fix": "Send negative/unknown answers to link and preamp checks. Send positive answers to inspection/localization, then require independent IC5 evidence before directing replacement.",
+    "recheckedFileMtimeNs": "1796278704285271578",
+    "recheckedFileMtime": "2026-12-03T06:18:24.285272+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-007",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-first-power-up tools and steps 3, 6–7; j-after-refurb steps 2, 5, 8",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "A Variac is called a current limiter and tests run in the wrong power state",
+    "dataSays": "The two guides specify a Variac or series lamp interchangeably; one checks bias and connects speakers without leaving reduced voltage, the other asks for hiss with no speakers attached.",
+    "pageShows": "A variable transformer adjusts voltage and by itself has no fault-current limiting action. Undervoltage changes relay operation, bias and protection readings. Page 10 specifies a warm no-signal acceptance check.",
+    "pdfPage": 10,
+    "bbox": [
+      265,
+      590,
+      1870,
+      570
+    ],
+    "sources": [
+      {
+        "pdfPage": 10,
+        "bbox": [
+          265,
+          590,
+          1870,
+          570
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          480,
+          3090,
+          1080,
+          875
+        ]
+      },
+      {
+        "pdfPage": 20,
+        "bbox": [
+          215,
+          1920,
+          2090,
+          1050
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Require real current limiting for the preliminary qualified check. After clearing faults, isolate, disconnect the limiter and verify normal-voltage bias and DC before connecting any speaker with power off. Move listening tests after that transition.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-008",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-after-refurb steps 1–10",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Return-to-service checklist omits the specified leakage test",
+    "dataSays": "The checklist culminates in a soak and return to use after any refurbishment.",
+    "pageShows": "For 120 V models page 3 explicitly requires testing exposed conductive surfaces after service, in both test polarities, with its specified network and maximum 0.5 mA. Playing music cannot test leakage.",
+    "pdfPage": 3,
+    "bbox": [
+      210,
+      320,
+      2060,
+      1420
+    ],
+    "sources": [
+      {
+        "pdfPage": 3,
+        "bbox": [
+          210,
+          320,
+          2060,
+          1420
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Before release, restore insulation, routing, fasteners and grounds and require a qualified shop to perform the applicable post-service safety tests. For the specified 120 V models cite page 3 with approved leakage-test equipment and both test polarities.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-009",
+    "file": "data/research/refurbishment.json",
+    "jsonPath": "firstPowerUp.steps[4]; tiers[essential].skill/risk; effort (dim-bulb tester build)",
+    "fileMtime": "2026-12-03T05:53:32.960717+00:00",
+    "fileMtimeNs": "1796277212960717299",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Low-risk beginner refurbishment includes touching energized components",
+    "dataSays": "After up to an hour energized the reader is told to feel capacitors and resistors. The essential tier includes live bias checks and mains work as low risk; tester construction is called beginner.",
+    "pageShows": "Mains remains present on VIDEO (6); reservoir energy and power-stage rails remain present on MAIN (3). Component bodies and exposed parts can be hot or electrically live.",
+    "pdfPage": 60,
+    "bbox": [
+      5590,
+      2890,
+      1900,
+      1310
+    ],
+    "sources": [
+      {
+        "pdfPage": 60,
+        "bbox": [
+          5590,
+          2890,
+          1900,
+          1310
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          480,
+          3090,
+          1080,
+          875
+        ]
+      },
+      {
+        "pdfPage": 10,
+        "bbox": [
+          265,
+          590,
+          1870,
+          570
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Remove the touch test; use noncontact temperature observation by a qualified technician, with isolation and discharge before contact. Split safe owner tasks from energized adjustment and mains fixture construction; correct skill and risk labels.",
+    "recheckedFileMtimeNs": "1796277212960717299",
+    "recheckedFileMtime": "2026-12-03T05:53:32.960717+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-010",
+    "file": "data/research/refurbishment.json",
+    "jsonPath": "idlingCurrent.procedure.steps[0:5]; firstPowerUp.steps[4:8]",
+    "fileMtime": "2026-12-03T05:53:32.960717+00:00",
+    "fileMtimeNs": "1796277212960717299",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Repairer is told to warm the amp before connecting the bias meter",
+    "dataSays": "Set the low-current end although its direction is unknown; energize at normal mains and wait ten minutes, then probe and trim.",
+    "pageShows": "The ten minutes are the warm acceptance condition. An abnormal bias stage can fail during that interval. Page 10 does not identify a safe end stop.",
+    "pdfPage": 10,
+    "bbox": [
+      265,
+      590,
+      1870,
+      570
+    ],
+    "sources": [
+      {
+        "pdfPage": 10,
+        "bbox": [
+          265,
+          590,
+          1870,
+          570
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          480,
+          3090,
+          1080,
+          875
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Validate the bias circuit and setting before energizing. Connect insulated leads while isolated and discharged, monitor from switch-on, stop on excessive, rising or unexpectedly zero reading and verify the setup. Re-isolate and verify discharge before moving clips.",
+    "recheckedFileMtimeNs": "1796277212960717299",
+    "recheckedFileMtime": "2026-12-03T05:53:32.960717+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-011",
+    "file": "data/synth/troubleshooting.json",
+    "jsonPath": "q-tmp-vent, q-tmp-fan (Not sure)",
+    "fileMtime": "2026-12-03T05:51:35.536268+00:00",
+    "fileMtimeNs": "1796277095536267937",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Overheating branch gives too little overhead clearance and asks for an hour of playback",
+    "dataSays": "Allow a hand’s width at the top and sides; after an hour of playing listen for the fan.",
+    "pageShows": "Yamaha specifies at least 30 cm above and 10 cm behind and on both sides. A prior thermal trip with uncertain cooling is a poor condition for a prolonged unsupervised playback test.",
+    "pdfPage": 21,
+    "bbox": [
+      205,
+      1400,
+      2080,
+      1710
+    ],
+    "sources": [
+      {
+        "pdfPage": 21,
+        "bbox": [
+          205,
+          1400,
+          2080,
+          1710
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          570,
+          3990,
+          850,
+          620
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://usa.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf"
+    ],
+    "fix": "Use the owner-manual distances. On another trip or suspected fan failure power down, cool and refer for diagnosis; remove the one-hour listening instruction.",
+    "recheckedFileMtimeNs": "1796278704285271578",
+    "recheckedFileMtime": "2026-12-03T06:18:24.285272+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-012",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-protect-ps step 6",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "major",
+    "confidence": "high",
+    "title": "One probe reference is given for windings and DC rails",
+    "dataSays": "Measure each supply against ground, including VI ×2 and YE ×2.",
+    "pageShows": "The 42.7 V AC annotation is across the two VI legs. The 15.7 V AC marking for YE is across the outer legs of YE/BR/YE. DC regulator annotations use circuit common. One leg to common cannot be compared to the full winding value.",
+    "pdfPage": 61,
+    "bbox": [
+      480,
+      3090,
+      1080,
+      875
+    ],
+    "sources": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          480,
+          3090,
+          1080,
+          875
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          4350,
+          1038,
+          1650,
+          1702
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Separate qualified AC winding measurements across the specified terminal pair from DC output-to-common checks. Include meter mode and terminal names beside each expected reading.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-013",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-speaker-relays steps 1–2, 6–7",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "major",
+    "confidence": "high",
+    "title": "A MAIN IN dropout is treated as proof of a bad relay",
+    "dataSays": "If direct-input sound stays intermittent, the guide says the fault is after the amp and directs relay replacement.",
+    "pageShows": "The direct input still feeds the power amplifier, muting, contacts, output wiring and speaker. A relay drive signal alone does not prove contact continuity.",
+    "pdfPage": 3,
+    "bbox": [
+      1040,
+      2620,
+      500,
+      360
+    ],
+    "sources": [
+      {
+        "pdfPage": 3,
+        "bbox": [
+          1040,
+          2620,
+          500,
+          360
+        ]
+      },
+      {
+        "pdfPage": 41,
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          1050,
+          900,
+          1010,
+          830
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Check speaker/cable and coupler first, then compare amplifier output before the relay with output after the contact during the fault. Check the coil drive. Replace only the localized defective part.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-014",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-protect-dc step 7",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "major",
+    "confidence": "high",
+    "title": "DC protection is reduced to a channel near a supply rail",
+    "dataSays": "A faulty output sits near a rail; measure all outputs in the seconds before shutdown.",
+    "pageShows": "PRD is a common sensing node. DC well short of a rail, or a fault in the detector or its wiring, can trip protection. The manual gives a PRD window rather than an output-near-rail criterion.",
+    "pdfPage": 61,
+    "bbox": [
+      5990,
+      560,
+      350,
+      4500
+    ],
+    "sources": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          5990,
+          560,
+          350,
+          4500
+        ]
+      },
+      {
+        "pdfPage": 21,
+        "bbox": [
+          205,
+          1400,
+          2080,
+          1710
+        ]
+      },
+      {
+        "pdfPage": 11,
+        "bbox": [
+          325,
+          1860,
+          1950,
+          1125
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Use a qualified, preconnected measurement setup. Compare pre-relay DC per channel and the detector path; stop on abnormal DC and avoid hurried probe moves or repeated start attempts.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-015",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-fan step 6",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Any fan voltage is treated as proof the motor must turn",
+    "dataSays": "Replace a 24 V motor whenever voltage is present but the fan is stationary.",
+    "pageShows": "The drawing shows CPU-controlled variable drive at CB108. A small voltage need not meet motor starting requirements. The parts row identifies an assembly but gives no verified start voltage.",
+    "pdfPage": 61,
+    "bbox": [
+      570,
+      3990,
+      850,
+      620
+    ],
+    "sources": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          570,
+          3990,
+          850,
+          620
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Verify command, connector, loaded voltage and the requirements of the fitted assembly before diagnosing the motor; retain Yamaha V2063800 as the listed assembly.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "addressed during audit",
+    "recheckNote": "The later step requires an isolated, disconnected motor test before replacement. The earlier direct replacement instruction is gone."
+  },
+  {
+    "id": "astra-C-016",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-display-flicker step 6 figures[1]; j-opening-unit step 2; all reused rear-coupler crops",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "minor",
+    "confidence": "high",
+    "title": "Several figures omit the detail promised by the caption",
+    "dataSays": "Caption promises V901 pin connections, internal board key, or identified main couplers.",
+    "pageShows": "The p23 crop shows only the heading and tube type. The p8 crop stops before the key; the four-socket p3 crop excludes the names that distinguish OUT from IN.",
+    "pdfPage": 23,
+    "bbox": [
+      204,
+      1570,
+      2170,
+      1590
+    ],
+    "sources": [
+      {
+        "pdfPage": 23,
+        "bbox": [
+          204,
+          1570,
+          2170,
+          1590
+        ]
+      },
+      {
+        "pdfPage": 3,
+        "bbox": [
+          1040,
+          2620,
+          500,
+          360
+        ]
+      },
+      {
+        "pdfPage": 8,
+        "bbox": [
+          395,
+          390,
+          1580,
+          1160
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "For the VFD include the electrode/pin drawings from pp23–24; use p8 [395,390,1580,1160] for the photo and key; widen the rear crop to p3 [1040,2620,500,360] to show the jack names.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "partially addressed",
+    "recheckNote": "The V901 and rear coupler crops were enlarged and the V901 caption narrowed. The p8 opening-journey crop still omits the board key."
+  },
+  {
+    "id": "astra-C-017",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-clean-controls step 6 figure",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Tone-control locator shows the wrong physical boards",
+    "dataSays": "The guide names VR801/802/803, SW801, SW301 and SW803 with a single upper-left p47 crop.",
+    "pageShows": "The crop shows TONE CON (1); the controls are on TONE CON (2), (3) and (4) lower on the sheet.",
+    "pdfPage": 47,
+    "bbox": [
+      415,
+      1920,
+      3120,
+      1100
+    ],
+    "sources": [
+      {
+        "pdfPage": 47,
+        "bbox": [
+          415,
+          1920,
+          3120,
+          1100
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Give separately labelled figures using the p47 views tonecon2, tonecon3 and tonecon4. Leave the volume VR101 figure attached to FUNCTION.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-018",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-display-flicker and j-opening-unit step 4",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Manual and filmed front-panel sequences are combined into contradictory actions",
+    "dataSays": "The primary instruction removes both knobs, whereas its own video tip says leave the selector in place. The extra fixings are presented as part of a manual step.",
+    "pageShows": "Page 8 says remove two knobs and four screws. The video distinguishes the filmed cabinet, hooked side panel, extra screws and a selector knob left in place.",
+    "pdfPage": 8,
+    "bbox": [
+      225,
+      1860,
+      1070,
+      645
+    ],
+    "sources": [
+      {
+        "pdfPage": 8,
+        "bbox": [
+          225,
+          1860,
+          1070,
+          645
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://www.youtube.com/watch?v=i4gIRO4OwXs&t=110s",
+      "https://www.youtube.com/watch?v=i4gIRO4OwXs&t=190s"
+    ],
+    "fix": "Preserve the numbered factory procedure as manual; give the filmed variation separately, identify its case/fastener assumptions and stop if the panel is still tethered. Apply the same separation to both journeys.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-019",
+    "file": "data/synth/troubleshooting.json",
+    "jsonPath": "q-dead-mains.answers[not-sure]; q-ns-sub-menu7.answers[yes]; o-fixed-user",
+    "fileMtime": "2026-12-03T05:51:35.536268+00:00",
+    "fileMtimeNs": "1796277095536267937",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Unperformed or partial tests end with “nothing is broken”",
+    "dataSays": "An unknown wall-socket result and a subwoofer that works only with internal test noise can both mark the fault fixed.",
+    "pageShows": "The first case has no test result. Menu 7 injects internal test noise and bypasses the content and bass-routing conditions of normal playback.",
+    "pdfPage": 20,
+    "bbox": [
+      215,
+      1920,
+      2090,
+      1050
+    ],
+    "sources": [
+      {
+        "pdfPage": 20,
+        "bbox": [
+          215,
+          1920,
+          2090,
+          1050
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Offer retest/unknown and technician exits for the socket. After successful LFE test noise, check normal source content, bass routing, levels and actual recovery. Only reach fixed after the owner confirms normal operation.",
+    "recheckedFileMtimeNs": "1796278704285271578",
+    "recheckedFileMtime": "2026-12-03T06:18:24.285272+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-020",
+    "file": "data/synth/troubleshooting.json",
+    "jsonPath": "q-ns-pair (rear pair) → q-ns-effects",
+    "fileMtime": "2026-12-03T05:51:35.536268+00:00",
+    "fileMtimeNs": "1796277095536267937",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Rear speaker silence can be marked solved by a front-only setting",
+    "dataSays": "Both front and rear pairs enter the same FRONT MIX ON-5ch question and a yes goes to fixed.",
+    "pageShows": "FRONT MIX redirects the front-effect channels; the rear channels remain separate.",
+    "pdfPage": 41,
+    "bbox": [
+      715,
+      440,
+      2570,
+      1905
+    ],
+    "sources": [
+      {
+        "pdfPage": 41,
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      },
+      {
+        "pdfPage": 20,
+        "bbox": [
+          215,
+          1920,
+          2090,
+          1050
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Split rear and front paths. For rear silence check effect mode, rear configuration, signal content and rear menu-7 output; confirm audible recovery before calling it fixed.",
+    "recheckedFileMtimeNs": "1796278704285271578",
+    "recheckedFileMtime": "2026-12-03T06:18:24.285272+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-021",
+    "file": "data/synth/troubleshooting.json",
+    "jsonPath": "o-stop-smoke",
+    "fileMtime": "2026-12-03T05:51:35.536268+00:00",
+    "fileMtimeNs": "1796277095536267937",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Smoke stop outcome still tells a beginner to open the case",
+    "dataSays": "After unplugging and cooling the reader is told they can safely look for scorch marks with the cover off.",
+    "pageShows": "The mains board and independently charged reservoir pairs remain hazards. Cooling is not proof of discharge.",
+    "pdfPage": 60,
+    "bbox": [
+      5590,
+      2890,
+      1900,
+      1310
+    ],
+    "sources": [
+      {
+        "pdfPage": 60,
+        "bbox": [
+          5590,
+          2890,
+          1900,
+          1310
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          480,
+          3090,
+          1080,
+          875
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "End the owner path with safe disconnection, no restart and qualified repair. Keep the summary available without instructing anyone to open the unit.",
+    "recheckedFileMtimeNs": "1796278704285271578",
+    "recheckedFileMtime": "2026-12-03T06:18:24.285272+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-022",
+    "file": "data/synth/symptoms.json",
+    "jsonPath": "existing[id=no-pro-logic].journeys and node=o-pl",
+    "fileMtime": "2026-12-03T05:51:35.548509+00:00",
+    "fileMtimeNs": "1796277095548508747",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Pro Logic symptom leads to a digital-input guide without a Pro Logic test",
+    "dataSays": "The principal linked journey starts with coax/optical/bitstream checks; the alternate effects guide does not walk the reader through menu 4.",
+    "pageShows": "A stereo analog matrix source can exercise Pro Logic. DIAG 4 is the dedicated test. The linked outcome mentions menu 4 but the journeys do not conduct it.",
+    "pdfPage": 20,
+    "bbox": [
+      215,
+      1920,
+      2090,
+      1050
+    ],
+    "sources": [
+      {
+        "pdfPage": 20,
+        "bbox": [
+          215,
+          1920,
+          2090,
+          1050
+        ]
+      },
+      {
+        "pdfPage": 41,
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      },
+      {
+        "pdfPage": 18,
+        "bbox": [
+          268,
+          408,
+          2060,
+          2490
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Map this symptom to a dedicated Pro Logic branch with a known stereo/matrix source, center configuration and DIAG 4 test, with source-versus-decoder and channel-specific exits.",
+    "recheckedFileMtimeNs": "1796278558403177118",
+    "recheckedFileMtime": "2026-12-03T06:15:58.403177+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-023",
+    "file": "data/manual/pcb-a.json",
+    "jsonPath": "pages[pdfPage=44].views[dsp1-b].components[ref=D13]",
+    "fileMtime": "2026-12-03T05:44:41.494444+00:00",
+    "fileMtimeNs": "1796276681494443951",
+    "severity": "major",
+    "confidence": "high",
+    "title": "DSP D13 has two confident locations",
+    "dataSays": "Both [4334,1349] and [4357,1841] are published as D13.",
+    "pageShows": "The upper coordinate is inside a rectangular C10x footprint, with no diode symbol. The lower position has D13 next to its diode artwork and D14. The exact capacitor suffix at the upper position is unresolvable from scan.",
+    "pdfPage": 44,
+    "bbox": [
+      4259,
+      1284,
+      150,
+      130
+    ],
+    "sources": [
+      {
+        "pdfPage": 44,
+        "bbox": [
+          4259,
+          1284,
+          150,
+          130
+        ]
+      },
+      {
+        "pdfPage": 44,
+        "bbox": [
+          4282,
+          1776,
+          150,
+          130
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Remove the upper D13 assignment. Keep the lower D13. Do not introduce a capacitor ref at the upper point without independent confirmation.",
+    "recheckedFileMtimeNs": "1796276681494443951",
+    "recheckedFileMtime": "2026-12-03T05:44:41.494444+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-024",
+    "file": "data/manual/pcb-a.json",
+    "jsonPath": "pages[pdfPage=44].views[dsp1-a].connections[connectorRef=CB8].pins and carries",
+    "fileMtime": "2026-12-03T05:44:41.494444+00:00",
+    "fileMtimeNs": "1796276681494443951",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Printed CB8 legends are exposed as electrical signal names",
+    "dataSays": "The usable pin list has /SRO twice, /MRO, and an unnamed fourth line. The note only speculates about the repeated name.",
+    "pageShows": "The PCB text indeed resembles /SRO twice. The inter-CPU schematic and CPU function give separate sub reset, sub request and main request nets. The artwork is not sufficient to assert installed contact numbering.",
+    "pdfPage": 44,
+    "bbox": [
+      600,
+      1080,
+      510,
+      320
+    ],
+    "sources": [
+      {
+        "pdfPage": 44,
+        "bbox": [
+          600,
+          1080,
+          510,
+          320
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Keep the foil lettering and order verbatim, add a separately sourced electrical-net map using /SBR, /SRQ and /MRQ, identify the return by its schematic net, and preserve the unresolved end-numbering conflict noted in B.",
+    "recheckedFileMtimeNs": "1796276681494443951",
+    "recheckedFileMtime": "2026-12-03T05:44:41.494444+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-025",
+    "file": "data/manual/pcb-b.json",
+    "jsonPath": "pages[pdfPage=48].views[main1].connections[W318B…].also",
+    "fileMtime": "2026-12-03T05:08:49.785046+00:00",
+    "fileMtimeNs": "1796274529785046396",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Several high-current harness markers miss the solder pads",
+    "dataSays": "also claims each point locates a particular power or return pad. Some points fall on adjacent REF lettering, the drawn wire or traces rather than the pad.",
+    "pageShows": "At [2420,1850] the marker is near J319B lettering to the right of the W319B pad; [2390,1975] falls on the W318B label/below the pad. The W320B marker is left/below the blue pad. These are near opposite-polarity supply connections.",
+    "pdfPage": 48,
+    "bbox": [
+      2290,
+      1530,
+      550,
+      585
+    ],
+    "sources": [
+      {
+        "pdfPage": 48,
+        "bbox": [
+          2290,
+          1530,
+          550,
+          585
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          480,
+          3090,
+          1080,
+          875
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Re-anchor all seven markers to the small inner solder circles. In the saved p48 [2290,1530,550,585] crop use original page coordinates approximately W319B [2385,1850], W303B [2420,1906], W318B [2367,1942], W320B [2662,1702], W321B [2604,1719], W323B [2604,1940], W322B [2670,1927]. Overlay-confirm before publishing and label this as foil-side identification only.",
+    "recheckedFileMtimeNs": "1796274529785046396",
+    "recheckedFileMtime": "2026-12-03T05:08:49.785046+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-026",
+    "file": "data/manual/pcb-b.json",
+    "jsonPath": "pages[pdfPage=48].views[main1].connections[CB305].carries",
+    "fileMtime": "2026-12-03T05:08:49.785046+00:00",
+    "fileMtimeNs": "1796274529785046396",
+    "severity": "major",
+    "confidence": "high",
+    "title": "MLV is described as mute",
+    "dataSays": "The CB305 description calls MLV mute.",
+    "pageShows": "MLV controls the main-level attenuation setting, separate from /FMT and speaker relay drive. Contacts on CB305 and FUNCTION CB1 have board-specific numbering.",
+    "pdfPage": 61,
+    "bbox": [
+      305,
+      1860,
+      450,
+      680
+    ],
+    "sources": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          305,
+          1860,
+          450,
+          680
+        ]
+      },
+      {
+        "pdfPage": 41,
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Describe MLV as MAIN LEVEL 0/−10 dB control; retain /FMT separately as muting.",
+    "recheckedFileMtimeNs": "1796274529785046396",
+    "recheckedFileMtime": "2026-12-03T05:08:49.785046+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-027",
+    "file": "data/manual/pcb-b.json",
+    "jsonPath": "pages[pdfPage=48,51].views[].adjustments[].procedure.plain",
+    "fileMtime": "2026-12-03T05:08:49.785046+00:00",
+    "fileMtimeNs": "1796274529785046396",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Clickable PCB trimmers have their own unsafe bias instructions",
+    "dataSays": "The plain procedures direct the reader to power up, wait ten minutes, then probe and turn the trimmer until in range.",
+    "pageShows": "The p10 warm condition is correct, but an abnormal stage can fail during that interval. A separate adjustment-file fix does not change these seven embedded procedures. On the three-terminal dual resistors select the common and one end; the two outer terminals span both elements.",
+    "pdfPage": 10,
+    "bbox": [
+      265,
+      590,
+      1870,
+      570
+    ],
+    "sources": [
+      {
+        "pdfPage": 10,
+        "bbox": [
+          265,
+          590,
+          1870,
+          570
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          480,
+          3090,
+          1080,
+          875
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Use the corrected centralized technician procedure for all seven trimmers: isolate and confirm discharge before clipping to the correct element, monitor from switch-on, stop on abnormal readings, and isolate before moving clips. Retain the scanned wording separately.",
+    "recheckedFileMtimeNs": "1796274529785046396",
+    "recheckedFileMtime": "2026-12-03T05:08:49.785046+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-028",
+    "file": "data/research/refurbishment.json",
+    "jsonPath": "tiers[essential].parts[C21].subtotalUSD and partsCostUSD; derived tiers",
+    "fileMtime": "2026-12-03T05:53:32.960717+00:00",
+    "fileMtimeNs": "1796277212960717299",
+    "severity": "minor",
+    "confidence": "high",
+    "title": "Single-unit total uses a 100-piece price break",
+    "dataSays": "One C21 is budgeted at $1.63–3.07 and the total is labelled single-piece pricing.",
+    "pageShows": "The quoted supplier row itself assigns $3.07 to quantity one and $1.6341 to 100. For this one-part purchase, the essential low end is $36.05 + $3.07 = $39.12 using the recorded consumable prices.",
+    "pdfPage": 57,
+    "bbox": [
+      1085,
+      4370,
+      350,
+      330
+    ],
+    "sources": [
+      {
+        "pdfPage": 57,
+        "bbox": [
+          1085,
+          4370,
+          350,
+          330
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://www.digikey.com/en/products/detail/cornell-dubilier-knowles/EDC473Z5R5V/10412873",
+      "https://www.digikey.com/en/product-highlight/c/cornell-dubilier-knowles/edc-and-eds-series-coin-cell-supercapacitors"
+    ],
+    "fix": "Set C21 to $3.07 at quantity one and recalculate every dependent lower bound. Retain quantity breaks only in their own price rows.",
+    "recheckedFileMtimeNs": "1796277212960717299",
+    "recheckedFileMtime": "2026-12-03T05:53:32.960717+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-029",
+    "file": "data/research/refurbishment.json",
+    "jsonPath": "practices[dim-bulb-tester, variac-bring-up, reforming-debate-practice]; firstPowerUp",
+    "fileMtime": "2026-12-03T05:53:32.960717+00:00",
+    "fileMtimeNs": "1796277212960717299",
+    "severity": "major",
+    "confidence": "high",
+    "title": "A series lamp is described as preventing all damage and a Variac as equivalent protection",
+    "dataSays": "If something shorts, “nothing burns”; a current meter is proposed alongside a lamp as an alternative. Bringing up the complete unit supposedly reforms it like individual capacitors.",
+    "pageShows": "A lamp still passes current; charged reservoirs can supply faults downstream. A meter indicates current; an ordinary Variac changes voltage. The main transformer is relay-switched, so line-voltage ramping does not guarantee gradual DC application to each capacitor.",
+    "pdfPage": 61,
+    "bbox": [
+      480,
+      3090,
+      1080,
+      875
+    ],
+    "sources": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          480,
+          3090,
+          1080,
+          875
+        ]
+      },
+      {
+        "pdfPage": 60,
+        "bbox": [
+          5590,
+          2890,
+          1900,
+          1310
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://pa3fwm.nl/technotes/tn29a-dim-bulb-tester.html"
+    ],
+    "fix": "Remove the guarantee and equivalence. Distinguish current limiting, monitoring and voltage adjustment. Remove the claim of verified capacitor reforming in the assembled DSP-A1.",
+    "recheckedFileMtimeNs": "1796277212960717299",
+    "recheckedFileMtime": "2026-12-03T05:53:32.960717+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-030",
+    "file": "data/research/unit.json",
+    "jsonPath": "facts[id=practice-dc-offset-jp].claim, caveat; faultReports[id=relay-not-engaging-jp].reportedFix",
+    "fileMtime": "2026-12-03T05:08:34.136091+00:00",
+    "fileMtimeNs": "1796274514136091130",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Anecdote promotes bias trimmers as DC-offset controls",
+    "dataSays": "A report presents adjusting DC balance with trimmers and asks the reader to use Yamaha’s figure if available.",
+    "pageShows": "The maker’s seven trimmers control idling current measured across emitter resistors. This is a different measurement from speaker output DC. The blog reports its own belief about 5 mV.",
+    "pdfPage": 10,
+    "bbox": [
+      265,
+      590,
+      1870,
+      570
+    ],
+    "sources": [
+      {
+        "pdfPage": 10,
+        "bbox": [
+          265,
+          590,
+          1870,
+          570
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          5990,
+          560,
+          350,
+          4500
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://ameblo.jp/narthex-1037/entry-11633826761.html"
+    ],
+    "fix": "Retain only as an attributed, disputed account. State that no factory offset-trim procedure is identified here. Never use those seven bias controls to chase speaker-terminal DC.",
+    "recheckedFileMtimeNs": "1796274514136091130",
+    "recheckedFileMtime": "2026-12-03T05:08:34.136091+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-031",
+    "file": "data/research/unit.json",
+    "jsonPath": "facts[id=practice-transformer].claim, detail, caveat",
+    "fileMtime": "2026-12-03T05:08:34.136091+00:00",
+    "fileMtimeNs": "1796274514136091130",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Owner’s schematic reading is represented as a measurement and transformer specification",
+    "dataSays": "Gives 32-0-32 V as fact and says an owner measured 74.4/42.7 VAC and +47.7/−47.6 V.",
+    "pageShows": "The archived post says “Looks like” and attaches an image. Those exact figures are factory annotations; there is no meter, load or measurement statement. 32+32 is 64 V, not the shown 74.4 V full winding.",
+    "pdfPage": 61,
+    "bbox": [
+      480,
+      3090,
+      1080,
+      875
+    ],
+    "sources": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          480,
+          3090,
+          1080,
+          875
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://www.diyaudio.com/community/threads/yamaha-dsp-a1-transformer-specs.348818/"
+    ],
+    "fix": "Distinguish the first forum estimate from the later schematic reading. Attribute 74.4 and 42.7 V AC end-to-end and 6.9 V heater AC to p61 under its illustrated conditions. Remove the measurement and universal transformer-spec claims; scope XU312A00 to its listed market.",
+    "recheckedFileMtimeNs": "1796274514136091130",
+    "recheckedFileMtime": "2026-12-03T05:08:34.136091+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-032",
+    "file": "data/research/unit.json",
+    "jsonPath": "facts[id=owner-front-panel-without-remote]",
+    "fileMtime": "2026-12-03T05:08:34.136091+00:00",
+    "fileMtimeNs": "1796274514136091130",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Forum advice conflates user speaker balancing with a front-panel test",
+    "dataSays": "States that the normal speaker calibration tone can be started using the front flap keys.",
+    "pageShows": "The factory owner procedure uses TEST on the remote. The front-panel key ladder has no TEST key. The distinct DIAG 7 test noise can be accessed via the front-panel service controls.",
+    "pdfPage": 42,
+    "bbox": [
+      915,
+      2428,
+      1578,
+      232
+    ],
+    "sources": [
+      {
+        "pdfPage": 42,
+        "bbox": [
+          915,
+          2428,
+          1578,
+          232
+        ]
+      },
+      {
+        "pdfPage": 20,
+        "bbox": [
+          215,
+          1920,
+          2090,
+          1050
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://www.avforums.com/threads/yamaha-dsp-a1-centre-channel-issues.980520/page-2",
+      "https://usa.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf"
+    ],
+    "fix": "Replace the blanket claim with these two documented procedures and explicitly distinguish ordinary speaker calibration from service mode; keep the forum answer as unverified.",
+    "recheckedFileMtimeNs": "1796274514136091130",
+    "recheckedFileMtime": "2026-12-03T05:08:34.136091+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-033",
+    "file": "data/research/semiconductors.json",
+    "jsonPath": "parts[type=2SC2705].replacements[type starts KSC3503].caveats",
+    "fileMtime": "2026-12-03T05:20:07.570176+00:00",
+    "fileMtimeNs": "1796275207570176145",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Replacement transistor output capacitance differs from the cited table",
+    "dataSays": "KSC3503 is quoted as 2.6 pF.",
+    "pageShows": "The cited onsemi Rev. 3 electrical-characteristics table p2 prints 1.8 pF at VCB 30 V and 1 MHz. Its pinout is 1 emitter, 2 collector, 3 base. The source does not support the quoted 2.6 under those conditions.",
+    "pdfPage": null,
+    "bbox": null,
+    "sources": [],
+    "externalUrls": [
+      "https://www.onsemi.com/pdf/datasheet/ksc3503-d.pdf"
+    ],
+    "fix": "Use 1.8 pF with the test condition and specific revision. Preserve gain-grade, package, compensation and stability qualifications.",
+    "recheckedFileMtimeNs": "1796275207570176145",
+    "recheckedFileMtime": "2026-12-03T05:20:07.570176+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-034",
+    "file": "data/research/semiconductors.json",
+    "jsonPath": "parts[type=2SC5200,2SA1943,2SC2705,2SA1145,2SC2240,2SA970].aka",
+    "fileMtime": "2026-12-03T05:20:07.570176+00:00",
+    "fileMtimeNs": "1796275207570176145",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Replacement candidates are indexed as aliases of originals",
+    "dataSays": "TTC5200 and FJL4315 are listed as aliases for Toshiba 2SC5200; other rows mix candidates of different gain, current rating or footprint with the original’s marking.",
+    "pageShows": "Manufacturer sheets distinguish Toshiba 2SC5200 and onsemi FJL4315. The latter uses TO-264 with 250 V/17 A headline ratings and the Toshiba original is 230 V/15 A. KSC1845 also has a different current rating from its proposed original.",
+    "pdfPage": null,
+    "bbox": null,
+    "sources": [],
+    "externalUrls": [
+      "https://www.onsemi.com/download/data-sheet/pdf/fjl4315-d.pdf",
+      "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/bipolar-transistors/detail.2SC5200.html",
+      "https://www.onsemi.com/pdf/datasheet/ksc1845-d.pdf"
+    ],
+    "fix": "Keep true markings and ordering aliases in aka. Expose candidates as separately identified devices linked by replacements with manufacturer, lead map, package and operating limits attached.",
+    "recheckedFileMtimeNs": "1796275207570176145",
+    "recheckedFileMtime": "2026-12-03T05:20:07.570176+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-035",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-fuses step 3 and parts; j-protect-ps parts",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Repair-guide fuse cards still show the 125A misprint and universal clip numbers",
+    "dataSays": "Parts cards show “4A 125A(UC)” and a generic 4 A / 250 V row for the two MAIN fuses. The VIDEO step identifies CB104/CB106 without a market condition.",
+    "pageShows": "On p61 MAIN uses 4 A/125 V for J/U/C and T4.0AL250 for the other illustrated markets; the parts and schematic stocking codes differ. On p52 F102 is between CB106/CB104 on J/U/C and R/T but CB106/CB105 on G and A/B.",
+    "pdfPage": 61,
+    "bbox": [
+      6900,
+      480,
+      1300,
+      245
+    ],
+    "sources": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          6900,
+          480,
+          1300,
+          245
+        ]
+      },
+      {
+        "pdfPage": 52,
+        "bbox": [
+          908,
+          2308,
+          700,
+          250
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Regenerate BOTH journey parts cards from corrected market-specific fuse data. Preserve the literal misprint only as an erratum. Include time and breaking-capacity markings and flag the unresolved stock-code conflict. Provide the correct clip pair per VIDEO board variant.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-036",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-diag-mode steps 3–4; safety",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Standalone DIAG walkthrough omits the high-level and undecoded-output warning",
+    "dataSays": "This beginner journey introduces menu 2 as an ordinary chip-finding test, with an empty safety list. Its figure ends on page 15 before the caution.",
+    "pageShows": "Page 16 warns about undecoded compressed audio through CDSP DIRECT and shows boosted E. VOL FULL levels. These cautions now appear in two other journeys, but this entry point omits them.",
+    "pdfPage": 16,
+    "bbox": [
+      205,
+      370,
+      2100,
+      2700
+    ],
+    "sources": [
+      {
+        "pdfPage": 16,
+        "bbox": [
+          205,
+          370,
+          2100,
+          2700
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Put a warning before the first high-gain/bypass selection in this walkthrough. Use a known suitable analog/PCM source, disconnected loudspeakers and qualified low-level measurements for these tests. Cite p16 as well.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-037",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-display-dark-dim steps 5–6",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "major",
+    "confidence": "high",
+    "title": "DC heater bias can be mistaken for proof the filament is heated",
+    "dataSays": "The guide lists about −25 V DC at F1/F2, then permits tube replacement if supplies are right.",
+    "pageShows": "Two filament ends can show the same DC bias with no heating voltage between them. The drawing shows a separate 6.9 V AC winding; the winding rating is not a specified at-tube loaded reading.",
+    "pdfPage": 42,
+    "bbox": [
+      3320,
+      650,
+      700,
+      320
+    ],
+    "sources": [
+      {
+        "pdfPage": 42,
+        "bbox": [
+          3320,
+          650,
+          700,
+          320
+        ]
+      },
+      {
+        "pdfPage": 61,
+        "bbox": [
+          480,
+          3090,
+          1080,
+          875
+        ]
+      },
+      {
+        "pdfPage": 58,
+        "bbox": [
+          2180,
+          2960,
+          890,
+          790
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Before a tube diagnosis, require a qualified differential AC check across the actual filament ends, and separately verify the bias to circuit common, connector continuity, driver operation and dimmer. Explicitly isolate and discharge before subsequent soldering.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-038",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-display-flicker step 6 tips[t=300]; j-main-lr-silent step 1 tips[t=696]",
+    "fileMtime": "2026-12-03T05:51:35.543805+00:00",
+    "fileMtimeNs": "1796277095543805365",
+    "severity": "minor",
+    "confidence": "high",
+    "title": "Two video deep links open the wrong action",
+    "dataSays": "The 5:00 tip promises a crack close-up; 11:36 is labelled an explanation of the three audio clues.",
+    "pageShows": "At 5:00 the transcript is unplugging the panel cables. The crack close-up starts in the 6:00 block. At 11:30 the speaker is replacing the capacitor; the three audio clues begin in the 12:00–12:30 blocks. Some mismatches originate in the timestamp summary.",
+    "pdfPage": 42,
+    "bbox": [
+      3320,
+      650,
+      700,
+      320
+    ],
+    "sources": [
+      {
+        "pdfPage": 42,
+        "bbox": [
+          3320,
+          650,
+          700,
+          320
+        ]
+      },
+      {
+        "pdfPage": 45,
+        "bbox": [
+          1850,
+          1150,
+          550,
+          550
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://www.youtube.com/watch?v=i4gIRO4OwXs&t=360s",
+      "https://www.youtube.com/watch?v=i4gIRO4OwXs&t=735s"
+    ],
+    "fix": "Use approximately 6:00–6:25 for joint inspection and 12:15–12:40 for the audio clues; verify exact cuts on playback. Retain 5:00 for panel cables and 11:30 for C21 replacement.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-039",
+    "file": "data/research/refurbishment.json",
+    "jsonPath": "tiers[essential].goal/valueNote; related C21 causal claims",
+    "fileMtime": "2026-12-03T05:53:32.960717+00:00",
+    "fileMtimeNs": "1796277212960717299",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Filmed damage is presented as proof that C21 electrolyte destroyed IC5",
+    "dataSays": "The tier says the leak has been filmed killing IC5 and uses this causal claim to justify routine work.",
+    "pageShows": "At 11:00 the repairer explicitly says he is unsure whether electrolyte caused the visible IC5 damage. Memory improved after C21 replacement; audio and display recovered after the IC5 intervention. These observations do not identify the chemical cause or its frequency.",
+    "pdfPage": 45,
+    "bbox": [
+      1850,
+      1150,
+      550,
+      550
+    ],
+    "sources": [
+      {
+        "pdfPage": 45,
+        "bbox": [
+          1850,
+          1150,
+          550,
+          550
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          1085,
+          4370,
+          350,
+          330
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://www.youtube.com/watch?v=i4gIRO4OwXs&t=660s"
+    ],
+    "fix": "Report the two repairs and physical observations separately; label electrolyte damage as a hypothesis. Remove claims of demonstrated causation or frequency.",
+    "recheckedFileMtimeNs": "1796277212960717299",
+    "recheckedFileMtime": "2026-12-03T05:53:32.960717+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-040",
+    "file": "data/synth/troubleshooting.json",
+    "jsonPath": "q-off-nohistory, o-off-nohistory",
+    "fileMtime": "2026-12-03T05:51:35.536268+00:00",
+    "fileMtimeNs": "1796277095536267937",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Absence of stored history is treated as proof protection never operated",
+    "dataSays": "The outcome declares that protection did not trip and the computer or relay must be losing power.",
+    "pageShows": "Page 11 describes retained history and conditions that clear it. The PS branch also warns that display supply failure can prevent a message. Missing history does not identify the cause.",
+    "pdfPage": 11,
+    "bbox": [
+      325,
+      1860,
+      1950,
+      1125
+    ],
+    "sources": [
+      {
+        "pdfPage": 11,
+        "bbox": [
+          325,
+          1860,
+          1950,
+          1125
+        ]
+      },
+      {
+        "pdfPage": 57,
+        "bbox": [
+          1085,
+          4370,
+          350,
+          330
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Ask whether history was readable and retained and whether symptoms recur. Keep actual protection and loss of standby power as possibilities and route an unresolved shutdown to a qualified diagnosis.",
+    "recheckedFileMtimeNs": "1796278704285271578",
+    "recheckedFileMtime": "2026-12-03T06:18:24.285272+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-041",
+    "file": "data/synth/troubleshooting.json",
+    "jsonPath": "q-ns-center.question",
+    "fileMtime": "2026-12-03T05:51:35.536268+00:00",
+    "fileMtimeNs": "1796277095536267937",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Rear center-speaker switch is presented as a selector between speaker sets",
+    "dataSays": "The check asks whether the switch is on the wrong speaker set.",
+    "pageShows": "The owner manual specifies A OR B when a single speaker is on either pair and A + B when two are connected. There is no discrete select-A/select-B position.",
+    "pdfPage": 41,
+    "bbox": [
+      715,
+      440,
+      2570,
+      1905
+    ],
+    "sources": [
+      {
+        "pdfPage": 41,
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://usa.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf"
+    ],
+    "fix": "Ask how many center speakers are connected. With power off verify the appropriate A OR B / A + B configuration, impedance and wiring, and separately check the CENTER SPEAKER size setting.",
+    "recheckedFileMtimeNs": "1796278704285271578",
+    "recheckedFileMtime": "2026-12-03T06:18:24.285272+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-042",
+    "file": "data/research/unit.json",
+    "jsonPath": "faultReports[id=shutdown-external-causes].reportedFix",
+    "fileMtime": "2026-12-03T05:08:34.136091+00:00",
+    "fileMtimeNs": "1796274514136091130",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Blanket 4-ohm speaker advice ignores the front-effect minimum",
+    "dataSays": "The reported fix says to set the impedance switch to the 4-ohm position for 6/4-ohm speakers.",
+    "pageShows": "The lower-impedance position still requires at least 6 Ω per front-effect speaker in the owner manual. The published rules also depend on the center configuration and market. Selecting the switch cannot clear an overload or short.",
+    "pdfPage": 41,
+    "bbox": [
+      715,
+      440,
+      2570,
+      1905
+    ],
+    "sources": [
+      {
+        "pdfPage": 41,
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://usa.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf"
+    ],
+    "fix": "Identify the forum suggestion as an individual account. Require compliance with the actual unit label and owner-manual per-channel minima and change the selector only with power off.",
+    "recheckedFileMtimeNs": "1796274514136091130",
+    "recheckedFileMtime": "2026-12-03T05:08:34.136091+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-043",
+    "file": "data/synth/how-it-works.json",
+    "jsonPath": "chapters[protection].messages[DC PRT].beginner",
+    "fileMtime": "2026-12-03T05:16:18.804517+00:00",
+    "fileMtimeNs": "1796274978804516627",
+    "severity": "major",
+    "confidence": "high",
+    "title": "DC alarm is stated as a confirmed output measurement",
+    "dataSays": "The beginner text says a power-amplifier output showed unwanted steady voltage.",
+    "pageShows": "The CPU reads the combined PRD detector, not individual outputs. A fault in the detector, its reference or connector can cause the reading. The retained event may also precede the current symptoms.",
+    "pdfPage": 61,
+    "bbox": [
+      5990,
+      560,
+      350,
+      4500
+    ],
+    "sources": [
+      {
+        "pdfPage": 61,
+        "bbox": [
+          5990,
+          560,
+          350,
+          4500
+        ]
+      },
+      {
+        "pdfPage": 11,
+        "bbox": [
+          325,
+          1860,
+          1950,
+          1125
+        ]
+      },
+      {
+        "pdfPage": 21,
+        "bbox": [
+          205,
+          1400,
+          2080,
+          1710
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Explain that the DC detector reported a reading outside its expected range, which may indicate output DC. Confirm actual pre-relay output voltages and the sensing path before identifying a faulty channel. Carry the same distinction into the protection glossary.",
+    "recheckedFileMtimeNs": "1796274978804516627",
+    "recheckedFileMtime": "2026-12-03T05:16:18.804517+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-044",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-no-digital steps 4 and 8",
+    "fileMtime": "2026-12-03T06:15:58.398890+00:00",
+    "fileMtimeNs": "1796278558398889734",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Digital status and missing test noise are overinterpreted as component failures",
+    "dataSays": "Bit 7 high with an RF source means the RF input or PM4007 has failed. If noise is absent at connector #7 the CDSP or DAC is faulty.",
+    "pageShows": "Page 22 defines DEM MUTO and DIR unlock/error status. Page 13 lists possible fault areas, requires checking before and after the chips, and explicitly lists the connector, soldering, cable and pattern as an additional cause. A selected input does not establish that valid AC-3 RF reaches the unit.",
+    "pdfPage": 22,
+    "bbox": [
+      262,
+      400,
+      2040,
+      2790
+    ],
+    "sources": [
+      {
+        "pdfPage": 22,
+        "bbox": [
+          262,
+          400,
+          2040,
+          2790
+        ]
+      },
+      {
+        "pdfPage": 13,
+        "bbox": [
+          575,
+          896,
+          1707,
+          535
+        ]
+      }
+    ],
+    "externalUrls": [],
+    "fix": "Verify a known-good AC-3 RF source, input selection and cabling first. Treat status as a clue to a section. At the output end distinguish a missing signal upstream from a faulty connector or common supply, clock or control before naming a chip.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-045",
+    "file": "data/synth/journeys.json",
+    "jsonPath": "j-one-channel-silent step 1; j-first-power-up step 7",
+    "fileMtime": "2026-12-03T06:15:58.398890+00:00",
+    "fileMtimeNs": "1796278558398889734",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Speaker wires are moved without specifying the safe power state",
+    "dataSays": "The opening step asks the reader to swap wires at amplifier terminals. The first-power guide tells the reader to connect old speakers after energized tests. Neither action tells the reader to power down before moving wires.",
+    "pageShows": "The owner manual requires completing connections before applying AC and warns that bare strands touching the chassis or each other can damage the unit or speaker (printed pp10,18). Speaker outputs on the service block diagram are fed from the power stages through the relays.",
+    "pdfPage": 41,
+    "bbox": [
+      715,
+      440,
+      2570,
+      1905
+    ],
+    "sources": [
+      {
+        "pdfPage": 41,
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://usa.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf"
+    ],
+    "fix": "Put switch-off and wall disconnection before each speaker change, then secure the conductors, inspect for stray strands and confirm the speaker load before powering up at minimum level. Power down before restoring the original wiring.",
+    "recheckedFileMtimeNs": "1796278859209018762",
+    "recheckedFileMtime": "2026-12-03T06:20:59.209019+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-046",
+    "file": "data/synth/troubleshooting.json",
+    "jsonPath": "q-dist-one.question; q-ns-swap.question and help",
+    "fileMtime": "2026-12-03T06:15:58.390800+00:00",
+    "fileMtimeNs": "1796278558390800219",
+    "severity": "critical",
+    "confidence": "high",
+    "title": "Speaker-swap questions allow hot rewiring at amplifier terminals",
+    "dataSays": "q-dist-one gives a direct instruction to swap speakers without a power-down instruction. q-ns-swap puts switch-off advice in optional help below the instruction.",
+    "pageShows": "The owner manual requires completing wiring before power is applied and warns that shorting exposed speaker wire can damage the amplifier or speaker (printed pp10,18).",
+    "pdfPage": 41,
+    "bbox": [
+      715,
+      440,
+      2570,
+      1905
+    ],
+    "sources": [
+      {
+        "pdfPage": 41,
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      }
+    ],
+    "externalUrls": [
+      "https://usa.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf"
+    ],
+    "fix": "Move isolation into the question itself, before either cable moves. Confirm that the substitution suits the channel impedance, inspect for loose strands, then reconnect AC and retest quietly.",
+    "recheckedFileMtimeNs": "1796278704285271578",
+    "recheckedFileMtime": "2026-12-03T06:18:24.285272+00:00",
+    "status": "open"
+  },
+  {
+    "id": "astra-C-047",
+    "file": "data/research/semiconductors.json",
+    "jsonPath": "parts[type=DTA144EK].pinout and replacements[type=PDTA144EK]",
+    "fileMtime": "2026-12-03T05:20:07.570176+00:00",
+    "fileMtimeNs": "1796275207570176145",
+    "severity": "major",
+    "confidence": "high",
+    "title": "Cross-reference omits the different Philips terminal-number convention",
+    "dataSays": "The original row lists pins 1 common, 2 output, 3 input. The Philips replacement card only asks the reader to check the package. It provides no candidate pin numbers.",
+    "pageShows": "ROHM databook p802 Fig. 5 and its legend identify original 1 common, 2 output, 3 input. Philips PDTA144E-series p3 lists PDTA144EK as 1 base/input, 2 emitter/common, 3 collector/output. A numbered one-to-one mapping is wrong. This difference alone does not establish a physical footprint mismatch.",
+    "pdfPage": null,
+    "bbox": null,
+    "sources": [],
+    "externalUrls": [
+      "https://datasheetq.com/pdf-view/DTC143XS-ROHM.pdf",
+      "https://docs.rs-online.com/6762/0900766b80617070.pdf#page=3"
+    ],
+    "fix": "Add a function-by-function crosswalk: original 1 to Philips 2, original 2 to Philips 3, original 3 to Philips 1. Link both package drawings and state the viewing orientation for installation. Do not infer a need to rotate or rewire the device from numbering alone.",
+    "recheckedFileMtimeNs": "1796275207570176145",
+    "recheckedFileMtime": "2026-12-03T05:20:07.570176+00:00",
+    "status": "open"
+  }
+]

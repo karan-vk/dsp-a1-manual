@@ -1,0 +1,6 @@
+node_modules
+dist
+.smoke
+public/pages
+public/data
+tsconfig.tsbuildinfo

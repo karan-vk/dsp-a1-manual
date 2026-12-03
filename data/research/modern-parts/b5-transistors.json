@@ -1,0 +1,670 @@
+{
+  "_doc": "Modern replacement research for batch b5 (transistors, digital transistors, chip transistors) from the DSP-A1 parts list. Starts from data/research/semiconductors.json. Each option states pinout and package match explicitly. Safety-critical items (safety: true) carry an exact-spec match only where every safety characteristic was checked; otherwise noModernEquivalent is true and the candidate is described in notes only. Output and driver pairs: TTA1943 + TTC5200 (O grade, both 80–160); 2SC2412K + 2SA1037AK (ROHM, same grade letter); 2SC1815 Y + KSA1015 Y. Links marked linkVerified false could not be opened (distributor bot protection); LCSC pages were opened and their MPN title checked. No prices or stock were recorded because none were read from an opened page.",
+  "batch": "b5-transistors",
+  "accessed": "2026-12-03",
+  "items": [
+    {
+      "specId": "s0044",
+      "type": "TR",
+      "desc": "2SA933S Q,R",
+      "partNos": [
+        "iA093320"
+      ],
+      "plain": "PNP small-signal switching and muting transistor, −40 V −100 mA 300 mW, ROHM SPT through-hole, Q/R gain. 7 positions (FUNCTION Q1, Q4–Q7; MAIN Q336, Q367).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "No verified in-production through-hole equivalent. One index lists a ROHM 2SA933ASTPS (50 V, 150 mA) but status and pinout were not verified, so it is not offered. Check ROHM lifecycle for the 2SA933AS family before purchase."
+    },
+    {
+      "specId": "s0045",
+      "type": "TR",
+      "desc": "2SC1740S R,S",
+      "partNos": [
+        "iC174020"
+      ],
+      "plain": "NPN small-signal transistor, 50 V 150 mA 300 mW, ROHM SPT through-hole, R/S gain. 3 positions (FUNCTION Q2, MAIN Q361, VIDEO Q102). Yamaha factory alternate 2SC2603 E/F is also permitted.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "ROHM lists 2SC1740STP as obsolete. ROHM's suggested SMT replacement 2SC4081U3 is surface mount with different dissipation and gain range; it needs a board adaptation and was not verified. No through-hole drop-in found."
+    },
+    {
+      "specId": "s0046",
+      "type": "TR.DGT",
+      "desc": "DTC144ES",
+      "partNos": [
+        "VG722000"
+      ],
+      "plain": "NPN digital transistor, 47 kΩ base / 47 kΩ base-emitter, 100 mA, ROHM SPT through-hole (1 E, 2 C, 3 input), 1 position FUNCTION Q3.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "No through-hole digital drop-in verified. The SMT ROHM DTC144EKAT146 (47 kΩ / 47 kΩ) exists and is listed active on one aggregator, but it is SOT-346 with a different pin order, so it needs an adapter board and pin re-map. Not offered as a match. Nexperia PDTC144ES was not found in TO-92 form."
+    },
+    {
+      "specId": "s0047",
+      "type": "TR",
+      "desc": "2SD1915F S,T",
+      "partNos": [
+        "VK432900"
+      ],
+      "plain": "NPN small-signal switching and muting transistor, 20 V 300 mA, 3-lead through-hole, S/T gain. 21 positions (FUNCTION Q105–Q109; MAIN Q301–Q307 and others).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "No replacement found. Panasonic's sheet covers the element inside a dual package (XN1504), not this single device. A DIY audio thread reports no usable replacement. Pinout (B-C-E in Yamaha PDF page 53) cannot be confirmed from the composite sheet."
+    },
+    {
+      "specId": "s0112",
+      "type": "TR",
+      "desc": "2SBM",
+      "partNos": [
+        "VS548300"
+      ],
+      "plain": "PNP power transistor, −60 V −3 A, Toshiba 2-10R1A (TO-220NIS-type, fully moulded), main power supply / fan-control / −VP regulator (MAIN Q101, Q103). Original type 2SB1375 (parts list truncates the name).",
+      "safety": true,
+      "safetyNote": "Safety-critical: no exact-spec modern replacement established. Recommend the original Yamaha part (or NOS of the original type) fitted by a qualified technician; the candidates in notes are NOT accepted as exact-spec matches.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Toshiba 2SB1375 is legacy; one distributor listing for the Toshiba part (2SB1375-CLARIONF-M) shows Obsolete. Its NPN complement 2SD2012 is named in the Toshiba sheet but its status was not verified, and no drop-in PNP was found. Candidate for technician review only: NOS 2SB1375 stock. Order by the Yamaha part number VS548300."
+    },
+    {
+      "specId": "s0113",
+      "type": "TR",
+      "desc": "2SC1815 Y",
+      "partNos": [
+        "iC1815C0"
+      ],
+      "plain": "NPN small-signal transistor, 60 V 150 mA 400 mW, TO-92 (Toshiba 2-5F1B), E-C-B (1 E, 2 C, 3 B), Y gain 120–240. Driver pair with 2SA1015 Y (s0296).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "onsemi",
+          "mpn": "KSC1815YTA",
+          "series": "KSC1815 (NPN)",
+          "specs": "50 V VCEO, 60 V VCBO, 150 mA, 400 mW, fT 80 MHz min, hFE Y 120–240 at 6 V / 2 mA, TO-92",
+          "why": "Same TO-92 package and E-C-B lead order as the original, Y gain grade, same ratings. Complement of KSA1015YTA (s0296).",
+          "pinoutMatch": "YES: 1 emitter, 2 collector, 3 base (onsemi KSC1815 sheet; same as original 2SC1815).",
+          "packageMatch": "YES: TO-92 (JEITA SC-43). Supplied on formed-lead tape; straighten or trim leads.",
+          "fitNotes": "Drop-in for the Y grade. Check the formed-lead tape orientation against the board.",
+          "links": [
+            {
+              "distributor": "DigiKey (search index only)",
+              "url": "https://www.digikey.com/en/products/detail/onsemi/KSC1815YTA/1047381",
+              "linkVerified": false,
+              "reason": "DigiKey/RS/Mouser pages refuse automated fetch (bot protection); URL taken from search index, product page not opened"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Lifecycle: DigiKey Canada and onsemi show Active. Lead times differ by region (8 to 29 weeks), and DigiKey Germany has a purchase limit. Source from a US distributor and verify stock before ordering."
+    },
+    {
+      "specId": "s0114",
+      "type": "TR",
+      "desc": "2SA970 GR,BL",
+      "partNos": [
+        "iA097000"
+      ],
+      "plain": "PNP low-noise small-signal transistor, −120 V −100 mA, TO-92 (E-C-B), 300 mW, GR/BL gain grades. 15 positions, mostly MAIN signal stages.",
+      "safety": true,
+      "safetyNote": "Safety-critical: no exact-spec modern replacement established. Recommend the original Yamaha part (or NOS of the original type) fitted by a qualified technician; the candidates in notes are NOT accepted as exact-spec matches.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Toshiba 2SA970 is obsolete (Toshiba part-life code). The onsemi KSA992 (TO-92, E-C-B, same ranks in F grade) is rated −50 mA, half the original −100 mA, so it is not an exact-spec match. Not offered."
+    },
+    {
+      "specId": "s0115",
+      "type": "TR",
+      "desc": "2SC2705 O,Y",
+      "partNos": [
+        "VE198800"
+      ],
+      "plain": "NPN high-voltage driver, 150 V 50 mA 800 mW, TO-92MOD (Toshiba 2-5J1A), E-C-B (1 E, 2 C, 3 B), fT 200 MHz, O/Y gain. 12 positions in MAIN and VIDEO.",
+      "safety": true,
+      "safetyNote": "Safety-critical: no exact-spec modern replacement established. Recommend the original Yamaha part (or NOS of the original type) fitted by a qualified technician; the candidates in notes are NOT accepted as exact-spec matches.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "DigiKey lists 2SC2705-O(TPE6,F) as Obsolete; remaining stock is NOS. The KSC3503 (300 V, 100 mA, TO-126, hFE 60–120) and Toshiba TTC004B (TO-126N, Cob 12 pF vs 1.8 pF) differ in package, gain and capacitance, so neither is an exact-spec match. Technician review and NOS of the original only."
+    },
+    {
+      "specId": "s0116",
+      "type": "TR",
+      "desc": "2SA1145 O,Y",
+      "partNos": [
+        "VE198700"
+      ],
+      "plain": "PNP driver, −150 V −50 mA 800 mW, TO-92MOD (Toshiba 2-5J1A), E-C-B, fT 200 MHz, O/Y gain. Complement of 2SC2705 (s0115).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Candidate: onsemi KSA1381 (E grade only, −300 V, −100 mA, TO-126). Pinout E-C-B matches, but the package is TO-126, not TO-92MOD, and the gain grade (E 100–200) does not match O or Y. Not accepted. Toshiba TTA004B (TO-126N) is Not Recommended for New Design and also not TO-92MOD. No TO-92MOD equivalent found."
+    },
+    {
+      "specId": "s0117",
+      "type": "TR",
+      "desc": "2SC1846 S",
+      "partNos": [
+        "VC398100"
+      ],
+      "plain": "NPN power transistor (bias), 35 V 1 A 1.2 W (5 W with heat sink), Panasonic TO-126B-A1 (fully moulded, no insulating washer), E-C-B, S rank (170–340). Mounted on the heat sink as the Vbe-multiplier bias transistor (MAIN Q325, Q326, Q372, Q390, Q391).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Panasonic",
+          "mpn": "2SC18460S",
+          "series": "2SC1846 successor code (TO-126B-A1)",
+          "specs": "35 V VCEO, 1 A, TO-126B-A1 (fully moulded); the S gain grade suffix must be confirmed",
+          "why": "Same maker, same TO-126B-A1 package, same 35 V / 1 A rating as the original 2SC1846.",
+          "pinoutMatch": "YES (to be confirmed on Panasonic sheet): E-C-B, same as original 2SC1846 TO-126B-A1 lead order.",
+          "packageMatch": "YES: TO-126B-A1, fully moulded, no mica or silicone washer needed.",
+          "fitNotes": "Use in the bias position. Verify the hFE grade (S 170–340) on the Panasonic sheet, set idle current again, and confirm the thermal contact to the heat sink.",
+          "links": [
+            {
+              "distributor": "DigiKey (search index only)",
+              "url": "https://www.digikey.be/en/products/detail/panasonic-industry/2SC18460S/279295",
+              "linkVerified": false,
+              "reason": "DigiKey/RS/Mouser pages refuse automated fetch (bot protection); URL taken from search index, product page not opened"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Status: Panasonic's Feb 2003 data sheet is the only maker sheet found for the original. 2SC18460S listed by DigiKey as 35 V 1 A TO-126B-A1 (the 0S suffix suggests the S grade). Confirm against Panasonic before buying."
+    },
+    {
+      "specId": "s0118",
+      "type": "TR",
+      "desc": "2SC2240 GR,BL",
+      "partNos": [
+        "iC224000",
+        "iC224030"
+      ],
+      "plain": "NPN low-noise audio transistor, 120 V 100 mA 300 mW, TO-92 (Toshiba 2-5F1B), E-C-B, GR/BL gain grades. 11 positions.",
+      "safety": true,
+      "safetyNote": "Safety-critical: no exact-spec modern replacement established. Recommend the original Yamaha part (or NOS of the original type) fitted by a qualified technician; the candidates in notes are NOT accepted as exact-spec matches.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Toshiba original appears discontinued (not confirmed from a Toshiba notice). Candidate found: 2SC2240 from BLUE ROCKET, LCSC C328606 (page opened: TO-92, 120 V, 100 mA, 300 mW, low-noise audio). Not accepted as exact: lead order, noise figure and GR/BL grade are unverified against the Blue Rocket sheet. KSC1845-F (50 mA, 120 V) is half the current rating. Technician must verify before any fit. Page: https://www.lcsc.com/product-detail/C328606.html"
+    },
+    {
+      "specId": "s0119",
+      "type": "TR.DGT",
+      "desc": "DTC143XS",
+      "partNos": [
+        "VD488500"
+      ],
+      "plain": "NPN digital transistor, 4.7 kΩ / 10 kΩ, 100 mA, ROHM SPT through-hole (1 E, 2 C, 3 input), 3 positions (MAIN Q362, Q363; VIDEO Q101).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Nexperia PDTC143XS was not found as a through-hole part; the Nexperia PDTC143XT series is SOT-23 (different package). ROHM DTC143XCA is SMT. Not a drop-in."
+    },
+    {
+      "specId": "s0120",
+      "type": "TR",
+      "desc": "2SA1837 O,Y",
+      "partNos": [
+        "iX632610"
+      ],
+      "plain": "PNP power transistor, −230 V −1 A, Toshiba 2-10R1A (TO-220NIS, fully moulded), B-C-E, fT 70 MHz, 20 W. Half of the 2SA1837/2SC4793 driver pair.",
+      "safety": true,
+      "safetyNote": "Safety-critical: no exact-spec modern replacement established. Recommend the original Yamaha part (or NOS of the original type) fitted by a qualified technician; the candidates in notes are NOT accepted as exact-spec matches.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Closest candidate: Unisonic 2SA1837 (TO-220F, B-C-E). Datasheet ratings match (230 V, 1 A, 20 W, fT 70 MHz, hFE 100–320), but the DigiKey listing for the same MPN shows 50 W and 40 MHz, the listing maker is not clearly Unisonic, and UTC grades are A/B, not O/Y. Gain-grade mapping is unverified, so not accepted. Technician verification required. DigiKey listing: https://www.digikey.com/en/products/detail/evvo/2SA1837/22674746 (not opened)."
+    },
+    {
+      "specId": "s0121",
+      "type": "TR",
+      "desc": "2SC4793 O,Y",
+      "partNos": [
+        "iX632620"
+      ],
+      "plain": "NPN driver, 230 V 1 A 20 W, Toshiba 2-10R1A (TO-220NIS, fully moulded), B-C-E, fT 100 MHz. Pairs with 2SA1837 (s0120).",
+      "safety": true,
+      "safetyNote": "Safety-critical: no exact-spec modern replacement established. Recommend the original Yamaha part (or NOS of the original type) fitted by a qualified technician; the candidates in notes are NOT accepted as exact-spec matches.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Candidate: Unisonic 2SC4793 (TO-220F, B-C-E, 230 V, 1 A, 20 W, hFE 100–320 as A/B ranks). Not accepted as exact: DigiKey listing for the MPN shows 50 W and 40 MHz, a second DigiKey listing from a different maker shows 2 W and 70 MHz, and the O/Y to A/B grade mapping is unverified. Technician verification required."
+    },
+    {
+      "specId": "s0122",
+      "type": "TR",
+      "desc": "2SA1943 O,R",
+      "partNos": [
+        "iX637430"
+      ],
+      "plain": "PNP audio output transistor, −230 V −15 A, 150 W, Toshiba TO-3P(L) (2-21F1A), collector = heat-sink metal, 1 B 2 C 3 E. Gain ranks O (80–160) and R (55–110). Five pairs in MAIN with 2SC5200.",
+      "safety": true,
+      "safetyNote": "Partial match. Toshiba TTA1943 matches the original on type, package, pinout (1 B, 2 C, 3 E), and the −230 V / −15 A / 150 W ratings. Its gain is 80–160 only, which equals the O rank. It does NOT match R-ranked positions (55–110). Use only in O positions, and only as a complete pair with TTC5200 (s0123). Each channel must be re-set for idle current by a technician. Maker lists it as Not Recommended for New Design.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Toshiba",
+          "mpn": "TTA1943",
+          "series": "TTA1943 (PNP)",
+          "specs": "−230 V, −15 A, 150 W, fT 30 MHz typ, hFE 80–160 at −5 V/−1 A, TO-3P(L)",
+          "why": "Same maker, same package and pinout as the original. Complement of TTC5200 (s0123). Gain grade O only.",
+          "pinoutMatch": "YES: 1 base, 2 collector, 3 emitter (same as original 2SA1943).",
+          "packageMatch": "YES: TO-3P(L) / 2-21F1A, same mounting (collector on the heat-sink face).",
+          "fitNotes": "Use only with TTC5200 in O positions. R positions have no match. Re-set idle current. Keep one generation per channel.",
+          "links": [
+            {
+              "distributor": "Toshiba (product page)",
+              "url": "https://toshiba.semicon-storage.com/ap-en/semiconductor/product/bipolar-transistors/detail.TTA1943.html",
+              "linkVerified": false,
+              "reason": "Toshiba product page cited in the research file; not opened in this run"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Safety-critical. Original O/R pair and the O-only candidate are both on the same Yamaha part. onsemi 2SA1943OTU/FJL4215OTU (TO-264, −250 V, −17 A) is discontinued. Counterfeit TO-3P listings are common on marketplaces: buy only from authorised distributors. For R positions, use Yamaha part or NOS and a technician."
+    },
+    {
+      "specId": "s0123",
+      "type": "TR",
+      "desc": "2SC5200 O,R",
+      "partNos": [
+        "iX637440"
+      ],
+      "plain": "NPN audio output transistor, 230 V 15 A 150 W, Toshiba TO-3P(L), 1 B 2 C 3 E, collector = heat-sink metal, gain O/R. Partner of 2SA1943 (s0122).",
+      "safety": true,
+      "safetyNote": "Partial match. TTC5200 matches type, package, pinout (1 B, 2 C, 3 E) and ratings. Gain is 80–160, which is the O rank only. Use in O positions only, as a matched pair with TTA1943 (s0122). R positions have no match. Re-set idle current and check the heat-sink insulation.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Toshiba",
+          "mpn": "TTC5200(Q)",
+          "series": "TTC5200 (NPN)",
+          "specs": "230 V, 15 A, 150 W, hFE 80–160 at 5 V/1 A, TO-3P(L)",
+          "why": "Same maker, package, pinout and ratings as the original. Complement of TTA1943 (s0122). O grade only.",
+          "pinoutMatch": "YES: 1 base, 2 collector, 3 emitter (matches original).",
+          "packageMatch": "YES: TO-3P(L) / 2-21F1A (same package as original).",
+          "fitNotes": "Pair only with TTA1943 in O positions. Do not mix with onsemi or UTC parts without gain check. Replace NPN and PNP of a channel together.",
+          "links": [
+            {
+              "distributor": "LCSC",
+              "url": "https://www.lcsc.com/product-detail/C146457.html",
+              "linkVerified": true
+            },
+            {
+              "distributor": "DigiKey (search index only)",
+              "url": "https://punchouttest.digikey.com.mx/en/products/detail/toshiba-semiconductor-and-storage/TTC5200-Q/2520938",
+              "linkVerified": false,
+              "reason": "DigiKey/RS/Mouser pages refuse automated fetch (bot protection); URL taken from search index, product page not opened"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Safety-critical. Toshiba 2SC5200N (TO-3P(N)) is smaller, not a drop-in. onsemi 2SC5200OTU/FJL4315OTU (TO-264, 250 V / 17 A) differs in package and must not be mixed in one pair. The R rank has no match."
+    },
+    {
+      "specId": "s0227",
+      "type": "TR.CHP",
+      "desc": "2SC2412K Q,R,S",
+      "partNos": [
+        "iC241200"
+      ],
+      "plain": "NPN small-signal transistor, 50 V 150 mA 200 mW, SMT3 / SOT-346, pins 1 E, 2 B, 3 C (single collector lead). DSP board switching Q1 and display Q901–Q916. Driver pair with 2SA1037 (s0228).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "ROHM",
+          "mpn": "2SC2412KT146R",
+          "series": "2SC2412K (NPN)",
+          "specs": "50 V, 150 mA, 200 mW, fT 180 MHz typ, hFE Q 120–270 / R 180–390 at 6 V / 1 mA; SOT-346",
+          "why": "Same maker and same part family, same SOT-346 package and pinout, same ratings. Q and R ranks are the ROHM ranks.",
+          "pinoutMatch": "YES: 1 emitter, 2 base, 3 collector (same as original 2SC2412K).",
+          "packageMatch": "YES: SMT3 / SC-59 / SOT-346 (same as original).",
+          "fitNotes": "Surface mount. The S grade is also listed by DigiKey (2SC2412KT146S), but the ROHM sheet covers Q and R only; check the S grade on the ROHM sheet before using it in an S position. Marked as a drop-in for Q and R.",
+          "links": [
+            {
+              "distributor": "LCSC",
+              "url": "https://www.lcsc.com/product-detail/C111699.html",
+              "linkVerified": true
+            },
+            {
+              "distributor": "DigiKey (search index, S variant)",
+              "url": "https://www.digikey.com/en/products/detail/rohm-semiconductor/2SC2412KT146S/650653",
+              "linkVerified": false,
+              "reason": "DigiKey/RS/Mouser pages refuse automated fetch (bot protection); URL taken from search index, product page not opened"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Lifecycle: ROHM product page shows Active for 2SC2412KT146. Use with 2SA1037AKT146R (s0228) as the complementary pair."
+    },
+    {
+      "specId": "s0228",
+      "type": "TR",
+      "desc": "2SA1037 Q,R,S",
+      "partNos": [
+        "iA103700"
+      ],
+      "plain": "PNP small-signal transistor, −50 V −150 mA 200 mW, SMT3 / SOT-346, collector on single lead. DSP Q2 switching. Complement of 2SC2412K (s0227).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "ROHM",
+          "mpn": "2SA1037AKT146R",
+          "series": "2SA1037AK (PNP)",
+          "specs": "−50 V, −150 mA, 200 mW, fT 140 MHz, SOT-346; gain Q/R ranks",
+          "why": "Same maker, package and ratings family as the original 2SA1037K (the research file says the AK sheet applies to the K suffix). Complement of 2SC2412K.",
+          "pinoutMatch": "YES per ROHM AK sheet: same SMT3 pin order as 2SC2412K family (verify the single lead is the collector before fitting).",
+          "packageMatch": "YES: SMT3 / SOT-346.",
+          "fitNotes": "Pair with 2SC2412KT146R (s0227) in the same grade letter. Surface mount: needs a SOT-23 / SMT adapter if the DSP pads are through-hole.",
+          "links": [
+            {
+              "distributor": "LCSC",
+              "url": "https://www.lcsc.com/product-detail/C111697.html",
+              "linkVerified": true
+            }
+          ],
+          "confidence": "high"
+        },
+        {
+          "rank": 2,
+          "maker": "ROHM",
+          "mpn": "2SA1037AKT146S",
+          "series": "2SA1037AK (PNP)",
+          "specs": "−50 V, −150 mA, 200 mW, SOT-346; S-suffix variant",
+          "why": "Same part, S-grade suffix, for S positions.",
+          "pinoutMatch": "YES: same as option 1.",
+          "packageMatch": "YES: SMT3 / SOT-346.",
+          "fitNotes": "DigiKey marks the S variant Not For New Designs; LCSC lists it. Check stock before ordering.",
+          "links": [
+            {
+              "distributor": "LCSC",
+              "url": "https://www.lcsc.com/product-detail/C5157661.html",
+              "linkVerified": true
+            },
+            {
+              "distributor": "DigiKey (search index)",
+              "url": "https://www.digikey.ca/en/products/detail/rohm-semiconductor/2SA1037AKT146S/3769163",
+              "linkVerified": false,
+              "reason": "DigiKey/RS/Mouser pages refuse automated fetch (bot protection); URL taken from search index, product page not opened"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "The research file's K suffix maps to the AK type. Confirm the ordering suffix on the ROHM sheet."
+    },
+    {
+      "specId": "s0229",
+      "type": "TR.DGT",
+      "desc": "DTA144EK",
+      "partNos": [
+        "VC124000"
+      ],
+      "plain": "PNP digital transistor (built-in 47 kΩ base and 47 kΩ base-emitter resistors), −50 V −100 mA, SMT3 / SOT-346, ROHM numbering: 1 common (E), 2 output (C), 3 input (B). 8 positions in DSP Q3–Q10.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "ROHM",
+          "mpn": "DTA144EKAT146",
+          "series": "DTA144EK (PNP digital)",
+          "specs": "−50 V, −100 mA, 47 kΩ / 47 kΩ, 200 mW, SOT-346 (SMT3)",
+          "why": "Same ROHM part family and resistor values. The AT146 suffix is the ROHM ordering code, and RS lists it as the same PNP digital transistor.",
+          "pinoutMatch": "YES: 1 common (emitter), 2 output (collector), 3 input (base), same ROHM numbering as the original DTA144EK.",
+          "packageMatch": "YES: SMT3 / SOT-346 (same package as original).",
+          "fitNotes": "Drop-in if the board pads are SOT-346. Confirm the AT146 suffix matches your order code, since the research file lists DTA144EK without it. Do not use the Nexperia PDTA144EK without re-mapping pins (1 base, 2 emitter, 3 collector).",
+          "links": [
+            {
+              "distributor": "RS (search index)",
+              "url": "https://uk.rs-online.com/web/p/bipolar-transistors/2461722",
+              "linkVerified": false,
+              "reason": "RS UK page refused automated fetch (403); URL from search index"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Octopart and Future list the AT146 part as active. Nexperia PDTA144EK is a cross-reference with different pin numbers (see research file pinCrosswalk)."
+    },
+    {
+      "specId": "s0230",
+      "type": "TR",
+      "desc": "2SC3326 A,B",
+      "partNos": [
+        "VD303700"
+      ],
+      "plain": "NPN muting transistor, 20 V 300 mA 150 mW, SOT-346, pins 1 B, 2 E, 3 C (Toshiba numbering), A (200–700) and B (350–1200) gain grades. 8 positions in DSP Q11–Q18.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Toshiba",
+          "mpn": "2SC3326-A(TE85L,F)",
+          "series": "2SC3326 (NPN muting)",
+          "specs": "20 V VCEO, 300 mA, 150 mW, fT 140 MHz, hFE A 200–700, SOT-346",
+          "why": "Same maker and part; the A grade is the currently stocked grade. Same package and pinout as the original.",
+          "pinoutMatch": "YES: 1 base, 2 emitter, 3 collector (same as original 2SC3326).",
+          "packageMatch": "YES: SOT-346 (same package as original).",
+          "fitNotes": "Drop-in for the A grade. The B grade (2SC3326-B) was listed as currently unavailable at RS, so an A-grade fit is the usable option; check the B positions on stock.",
+          "links": [
+            {
+              "distributor": "RS (search index)",
+              "url": "https://uk.rs-online.com/web/p/bipolar-transistors/8902642",
+              "linkVerified": false,
+              "reason": "RS UK page refused automated fetch (403); URL from search index"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Toshiba's own product page lists 2SC3326 as RoHS compliant and Available. VEBO 25 V suits muting use."
+    },
+    {
+      "specId": "s0292",
+      "type": "TR",
+      "desc": "2SC2603 E,F",
+      "partNos": [
+        "iC260320"
+      ],
+      "plain": "NPN small-signal transistor, 50 V 200 mA 300 mW, Mitsubishi 3-lead through-hole (1.25 mm pitch), E/F gain. 10 positions (VIDEO Q1–Q10, Q401, Q402).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "No current-production equivalent found. Yamaha-permitted alternates 2SC1740S (ROHM, obsolete) and 2SC3311A (Panasonic, legacy) were not verified as in production. Current production status of the Mitsubishi original is unverified."
+    },
+    {
+      "specId": "s0293",
+      "type": "TR",
+      "desc": "2SC2878 A,B",
+      "partNos": [
+        "iC287820"
+      ],
+      "plain": "NPN muting transistor, 20 V 300 mA 400 mW, Toshiba 2-5F1B (TO-92), E-C-B, A/B gain. 1 position, VIDEO analog muting Q2.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Closest candidate: Toshiba 2SC3326-A (SOT-346, pins B-E-C). Ratings are similar, but the pinout order differs from the original E-C-B and the package is surface mount. Pinout/package mismatch; a rotated-leg adapter would be needed. Not a drop-in, not offered as a match."
+    },
+    {
+      "specId": "s0294",
+      "type": "TR.DGT",
+      "desc": "DTA143ES",
+      "partNos": [
+        "VH964100"
+      ],
+      "plain": "PNP digital transistor, 4.7 kΩ / 4.7 kΩ, −100 mA, ROHM SPT through-hole (1 E, 2 C, 3 input), 1 position VIDEO Q4.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "No through-hole equivalent verified. An onsemi DTA143E in TO-92 appears on a datasheet aggregator but its pin order and resistor values were not verified."
+    },
+    {
+      "specId": "s0295",
+      "type": "TR.DGT",
+      "desc": "DTC114ES",
+      "partNos": [
+        "VD678700"
+      ],
+      "plain": "NPN digital transistor, 10 kΩ / 10 kΩ, 100 mA, ROHM SPT through-hole, 1 position VIDEO Q11.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "No through-hole equivalent verified. An onsemi DTC114E in TO-92 appears on a datasheet aggregator; its pin order and resistor values were not verified."
+    },
+    {
+      "specId": "s0296",
+      "type": "TR",
+      "desc": "2SA1015 Y",
+      "partNos": [
+        "iA101521"
+      ],
+      "plain": "PNP small-signal transistor, −50 V −150 mA 400 mW, TO-92 (Toshiba 2-5F1B), E-C-B, Y gain 120–240. Complement of 2SC1815 Y (s0113). 1 position, VIDEO Q12.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "onsemi",
+          "mpn": "KSA1015YTA",
+          "series": "KSA1015 (PNP)",
+          "specs": "−50 V VCEO, −150 mA, 400 mW, TO-92, Y gain grade",
+          "why": "Same TO-92 package and E-C-B pinout as the original, same ratings, Y grade. Complement of KSC1815YTA.",
+          "pinoutMatch": "YES: 1 emitter, 2 collector, 3 base (matches original 2SA1015).",
+          "packageMatch": "YES: TO-92 (formed leads).",
+          "fitNotes": "Drop-in for Y grade. Lifecycle conflicts: DigiKey Germany shows Obsolete; octopart, RS and LCSC list stock. Confirm stock before buying.",
+          "links": [
+            {
+              "distributor": "LCSC",
+              "url": "https://www.lcsc.com/product-detail/C424491.html",
+              "linkVerified": true
+            },
+            {
+              "distributor": "RS (search index)",
+              "url": "https://uk.rs-online.com/web/p/bipolar-transistors/8064403",
+              "linkVerified": false,
+              "reason": "RS UK page refused automated fetch (403); URL from search index"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Lifecycle conflict noted above. If obsolete at the chosen distributor, use the KSC1815YTA pair (s0113) as the matched driver pair."
+    },
+    {
+      "specId": "s0297",
+      "type": "TR",
+      "desc": "2SC535 A,B,C",
+      "partNos": [
+        "iC053540"
+      ],
+      "plain": "NPN small-signal transistor, 20 V 20 mA 100 mW, Hitachi TO-92, E-C-B (1 E, 2 C, 3 B), A/B/C gain. 1 position, VIDEO Q15.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "No modern equivalent found for these ratings. Modern small-signal NPN parts (e.g., 2SC1815) have higher current and different Cob, so they are not verified for this position. Use the original NOS or a bench-tested replacement."
+    },
+    {
+      "specId": "s0299",
+      "type": "TR",
+      "desc": "2SD2396 J,K",
+      "partNos": [
+        "VR510800"
+      ],
+      "plain": "NPN power transistor, 60 V 3 A, ROHM TO-220FN (molded fin), B-C-E, J/K gain 600–2000 (Darlington-like high gain). 1 position, safety-marked.",
+      "safety": true,
+      "safetyNote": "Safety-critical: no exact-spec modern replacement established. Recommend the original Yamaha part (or NOS of the original type) fitted by a qualified technician; the candidates in notes are NOT accepted as exact-spec matches.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Only candidate found: Secos 2SD2396 (J range, 60 V, 3 A), same type number but a different maker, and its data sheet gives a 2 W ambient limit without the 30 W heat-sunk rating. Not accepted as exact-spec match (K grade not covered, heat-sunk SOA unverified)."
+    },
+    {
+      "specId": "s0300",
+      "type": "TR",
+      "desc": "2SC4488 S,T",
+      "partNos": [
+        "VP872700"
+      ],
+      "plain": "NPN small-signal transistor, 100 V 1 A 1 W, Sanyo NMP (SC-71), E-C-B, S/T gain. 2 positions, safety-marked (VIDEO Q309, Q313).",
+      "safety": true,
+      "safetyNote": "Safety-critical: no exact-spec modern replacement established. Recommend the original Yamaha part (or NOS of the original type) fitted by a qualified technician; the candidates in notes are NOT accepted as exact-spec matches.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "No documented substitute. onsemi KSC2690A is an engineering comparison only (higher Cob, gain specified at different current). Not an exact-spec match."
+    },
+    {
+      "specId": "s0301",
+      "type": "TR",
+      "desc": "2SA1694 O,P,Y",
+      "partNos": [
+        "iX615750"
+      ],
+      "plain": "PNP power transistor, −120 V −8 A, 80 W, Sanken MT-100 (TO-3P), B-C-E, O/P/Y gain. Half of the 2SA1694/2SC4467 pair.",
+      "safety": true,
+      "safetyNote": "Safety-critical: no exact-spec modern replacement established. Recommend the original Yamaha part (or NOS of the original type) fitted by a qualified technician; the candidates in notes are NOT accepted as exact-spec matches.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Only candidate: Sanken 2SA1695 (140 V, 10 A, 100 W), complement of 2SC4468. Ratings are higher, but the sheet limits and SOA differ, and it is not an exact match. DigiKey listing shows zero stock and no-stock status. Technician or Yamaha part only."
+    },
+    {
+      "specId": "s0302",
+      "type": "TR",
+      "desc": "2SC4467 O,P,Y",
+      "partNos": [
+        "iX615760"
+      ],
+      "plain": "NPN power transistor, 160 V 8 A 80 W, Sanken MT-100 (TO-3P), B-C-E, O/P/Y gain. Half of the 2SC4467/2SA1694 pair.",
+      "safety": true,
+      "safetyNote": "Safety-critical: no exact-spec modern replacement established. Recommend the original Yamaha part (or NOS of the original type) fitted by a qualified technician; the candidates in notes are NOT accepted as exact-spec matches.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Only candidate: Sanken 2SC4468 (140 V, 10 A, 100 W), listed on DigiKey (about USD 4 single unit). Sanken rates it higher, but its SOA, gain ranks and collector isolation differ. Not an exact match; do not pair with a different maker's PNP. Technician or Yamaha part only."
+    },
+    {
+      "specId": "s0303",
+      "type": "TR",
+      "desc": "2SA1708 S,T",
+      "partNos": [
+        "VP872600"
+      ],
+      "plain": "PNP small-signal transistor, −100 V −1 A 1 W, Sanyo NMP (SC-71), E-C-B, S/T gain. 2 positions, safety-marked (VIDEO Q312, Q316).",
+      "safety": true,
+      "safetyNote": "Safety-critical: no exact-spec modern replacement established. Recommend the original Yamaha part (or NOS of the original type) fitted by a qualified technician; the candidates in notes are NOT accepted as exact-spec matches.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "No documented substitute. onsemi KSA1220A is an engineering comparison only (higher Cob, different gain test current). Not an exact-spec match."
+    }
+  ]
+}

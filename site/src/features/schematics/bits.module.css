@@ -1,0 +1,75 @@
+.flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 24px;
+  padding: 0 8px;
+  border: var(--hairline) dashed var(--accent);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  cursor: pointer;
+  vertical-align: middle;
+  position: relative;
+}
+/* keep the visual small but the hit area at 44 px */
+.flag::after { content: ''; position: absolute; inset: -10px -4px; }
+.flag svg { width: 13px; height: 13px; }
+.flagCompact { padding: 0 5px; }
+.flag:hover { background: var(--surface-2); }
+.flagPanel { display: flex; flex-direction: column; gap: var(--sp-2); font-size: var(--fs-small); color: var(--text-2); }
+.flagPanel p { margin-top: 2px; }
+.dim { color: var(--text-3); font-size: var(--fs-small); }
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding: 8px 10px;
+  border: var(--hairline) solid transparent;
+  border-radius: var(--radius-sm);
+  background: var(--signal-surface);
+  font-family: var(--font-mono);
+}
+.tile.ok { border-color: var(--ok); }
+.tile.bad { border-color: var(--danger); }
+.tileName { font-size: var(--fs-label); color: var(--text-3); overflow-wrap: anywhere; }
+.tileVal { color: var(--signal); font-size: var(--fs-ui); }
+.uncertain { text-decoration: underline dashed; text-underline-offset: 3px; }
+.measured { font-size: var(--fs-label); color: var(--text-2); }
+.ok .measured { color: var(--ok); }
+.bad .measured { color: var(--danger); }
+
+.logBtn {
+  align-self: flex-start;
+  min-height: 32px;
+  margin-top: 2px;
+  padding: 0 8px;
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text-2);
+  font-family: var(--font-sans);
+  font-size: var(--fs-label);
+  cursor: pointer;
+  position: relative;
+}
+.logBtn::after { content: ''; position: absolute; inset: -6px -2px; }
+.logBtn:hover { border-color: var(--text-3); color: var(--text); }
+.logForm { display: flex; flex-direction: column; gap: var(--sp-3); }
+.logLabel { font-size: var(--fs-small); color: var(--text-2); }
+.logRow { display: flex; align-items: center; gap: var(--sp-2); }
+.logInput {
+  flex: 1;
+  min-width: 0;
+  height: var(--hit);
+  padding: 0 var(--sp-3);
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-mono);
+}

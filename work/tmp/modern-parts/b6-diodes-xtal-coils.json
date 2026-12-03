@@ -1,0 +1,553 @@
+[
+ {
+  "specId": "s0032",
+  "type": "DIODE",
+  "desc": "1SS355",
+  "partNos": [
+   "VT332900"
+  ],
+  "count": 41,
+  "safety": false,
+  "refs": [
+   "FUNCTION:D1",
+   "FUNCTION:D4",
+   "FUNCTION:D5",
+   "FUNCTION:D6",
+   "FUNCTION:D7",
+   "FUNCTION:D8",
+   "FUNCTION:D9",
+   "FUNCTION:D10",
+   "FUNCTION:D12",
+   "FUNCTION:D13",
+   "DSP:D1",
+   "DSP:D2"
+  ],
+  "refsTotal": 41
+ },
+ {
+  "specId": "s0033",
+  "type": "DIODE.ZENR",
+  "desc": "UDZ 6.8BTE-17 6.8V",
+  "partNos": [
+   "VU172200"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "FUNCTION:D2"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0034",
+  "type": "DIODE.ZENR",
+  "desc": "UDZ 4.7BTE-17 4.7V",
+  "partNos": [
+   "VU171800"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "FUNCTION:D3",
+   "FUNCTION:D11"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0035",
+  "type": "DIODE.ZENR",
+  "desc": "UDZ 5.1BTE-17 5.1V",
+  "partNos": [
+   "VU171900"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "FUNCTION:D101"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0095",
+  "type": "DIODE.BRG",
+  "desc": "RBV1306(UC)",
+  "partNos": [
+   "V2261600"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "MAIN:D101"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0096",
+  "type": "DIODE.BRG",
+  "desc": "D15XB20(RTABG)",
+  "partNos": [
+   "VZ755200"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "MAIN:D101"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0097",
+  "type": "DIODE.BRG",
+  "desc": "D3SBA20 4A 200V",
+  "partNos": [
+   "VN011300"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "MAIN:D102"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0098",
+  "type": "DIODE.ZENR",
+  "desc": "MTZJ27B 27V",
+  "partNos": [
+   "VG442900"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "MAIN:D103"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0099",
+  "type": "DIODE.ZENR",
+  "desc": "MTZJ30D 30V",
+  "partNos": [
+   "VG443500"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "MAIN:D104"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0100",
+  "type": "DIODE",
+  "desc": "1SS133",
+  "partNos": [
+   "iF004600"
+  ],
+  "count": 33,
+  "safety": false,
+  "refs": [
+   "MAIN:D301",
+   "MAIN:D302",
+   "MAIN:D303",
+   "MAIN:D304",
+   "MAIN:D305",
+   "MAIN:D306",
+   "MAIN:D307",
+   "MAIN:D308",
+   "MAIN:D309",
+   "MAIN:D311",
+   "MAIN:D312",
+   "MAIN:D314"
+  ],
+  "refsTotal": 33
+ },
+ {
+  "specId": "s0101",
+  "type": "DIODE.ZENR",
+  "desc": "MTZJ15B 15V",
+  "partNos": [
+   "VG440800"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "MAIN:D320"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0102",
+  "type": "DIODE.SHOT",
+  "desc": "RB441Q-40 T-77",
+  "partNos": [
+   "VU647200"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "MAIN:D323",
+   "VIDEO:D208",
+   "VIDEO:D209"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0103",
+  "type": "DIODE",
+  "desc": "MA185",
+  "partNos": [
+   "VC398400"
+  ],
+  "count": 10,
+  "safety": false,
+  "refs": [
+   "MAIN:D324",
+   "MAIN:D325",
+   "MAIN:D326",
+   "MAIN:D327",
+   "MAIN:D328",
+   "MAIN:D329",
+   "MAIN:D330",
+   "MAIN:D333",
+   "MAIN:D334",
+   "MAIN:D335"
+  ],
+  "refsTotal": 10
+ },
+ {
+  "specId": "s0104",
+  "type": "DIODE.ZENR",
+  "desc": "MTZJ2.0B 2.0V",
+  "partNos": [
+   "VG435100"
+  ],
+  "count": 6,
+  "safety": false,
+  "refs": [
+   "MAIN:D336",
+   "MAIN:D337",
+   "MAIN:D338",
+   "MAIN:D339",
+   "MAIN:D340",
+   "VIDEO:D6"
+  ],
+  "refsTotal": 6
+ },
+ {
+  "specId": "s0108",
+  "type": "COIL",
+  "desc": "0.95µH",
+  "partNos": [
+   "VC664100"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "MAIN:L301",
+   "MAIN:L302",
+   "MAIN:L303"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0109",
+  "type": "COIL",
+  "desc": "1.5µH",
+  "partNos": [
+   "VU751000"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "MAIN:L304",
+   "MAIN:L305",
+   "MAIN:L306",
+   "MAIN:L307"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0154",
+  "type": "L.DTCT",
+  "desc": "1P TORX178A",
+  "partNos": [
+   "VT620100"
+  ],
+  "count": 5,
+  "safety": false,
+  "refs": [
+   "DSP:CB1",
+   "DSP:CB2",
+   "DSP:CB4",
+   "DSP:CB5",
+   "DSP:CB6"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0197",
+  "type": "DIODE.ZENR",
+  "desc": "MTZJ5.1B 5.1V",
+  "partNos": [
+   "VG437400"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "DSP:D901",
+   "TONE CONTROL:D302"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0198",
+  "type": "DIODE.ZENR",
+  "desc": "MTZJ6.8B 6.8V",
+  "partNos": [
+   "VG438300"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:D902"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0223",
+  "type": "COIL",
+  "desc": "68µH",
+  "partNos": [
+   "GE901970"
+  ],
+  "count": 6,
+  "safety": false,
+  "refs": [
+   "DSP:L1",
+   "DSP:L2",
+   "DSP:L3",
+   "DSP:L4",
+   "DSP:L5",
+   "DSP:L6"
+  ],
+  "refsTotal": 6
+ },
+ {
+  "specId": "s0225",
+  "type": "COIL",
+  "desc": "220µH",
+  "partNos": [
+   "VB056900"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "DSP:L401",
+   "DSP:L402"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0234",
+  "type": "L.DTCT",
+  "desc": "SPS-424-1",
+  "partNos": [
+   "VR023400"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:U901"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0236",
+  "type": "RSNR.CRYS",
+  "desc": "10.0MHz",
+  "partNos": [
+   "VM651900"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:XL2"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0237",
+  "type": "RSNR.CRYS",
+  "desc": "12.288MHz",
+  "partNos": [
+   "Vi552000"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:XL3"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0238",
+  "type": "RSNR.CRYS",
+  "desc": "18.432MHz",
+  "partNos": [
+   "VT928600"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:XL4"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0269",
+  "type": "DIODE.BRG",
+  "desc": "S1NB20 1.0A 200V",
+  "partNos": [
+   "VR253700"
+  ],
+  "count": 2,
+  "safety": true,
+  "refs": [
+   "VIDEO:D101",
+   "VIDEO:D201"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0270",
+  "type": "DIODE.ZENR",
+  "desc": "MTZJ11B 11V",
+  "partNos": [
+   "VG439900"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:D103"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0271",
+  "type": "DIODE.BRG",
+  "desc": "RBA-406B 4.0A 60V",
+  "partNos": [
+   "VM705800"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:D202"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0272",
+  "type": "DIODE.SHOT",
+  "desc": "AK04 WK",
+  "partNos": [
+   "VU391800"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "VIDEO:D204",
+   "VIDEO:D205"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0273",
+  "type": "DIODE.ZENR",
+  "desc": "MTZJ12C 12V",
+  "partNos": [
+   "VG440300"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:D301"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0274",
+  "type": "DIODE",
+  "desc": "1SS270A",
+  "partNos": [
+   "VN008700"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "VIDEO:D302",
+   "VIDEO:D303",
+   "VIDEO:D304",
+   "VIDEO:D305"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0290",
+  "type": "COIL",
+  "desc": "15µH",
+  "partNos": [
+   "VM703900"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:L1"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0318",
+  "type": "RSNR.CRYS",
+  "desc": "14.3181MHz",
+  "partNos": [
+   "VD980900"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:XL1"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0319",
+  "type": "RSNR.CRYS",
+  "desc": "17.734475MHz",
+  "partNos": [
+   "VV949900"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:XL1"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0327",
+  "type": "DIODE",
+  "desc": "1SR139-400",
+  "partNos": [
+   "VU264100"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:D801",
+   "TONE CONTROL:D802"
+  ],
+  "refsTotal": 2
+ }
+]

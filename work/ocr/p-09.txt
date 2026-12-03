@@ -1,0 +1,132 @@
+# OCR of PDF page 9 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  140 | 209:DSP-A1
+  257 | 47:DSP-A1
+  435 | 208:4. Removal of D   209:4. Removal of DSP P.C.B. (1) & (2)   248:Removal of DSP P.C.B. (1) &   350:oval of DSP P.C.B. (1) & (2)   600:C.B. (1) & (2)   700:(1) & (2)   1302:Note
+  479 | 209:a. Remove 14 screws (6 ) and remove the right upper   210:a. Remove 14 so   210:a. Remove 14 screws (6 ) and re   350:ove 14 screws (6 ) and remo   350:ve 14 screws (f )   600:(6 ) and remove the right upper   685:and remo   700:and remove the right upper   880:e the right upper   1056:upper   1309:1. When the rear t   1309:1.When the rear panel has been removec   1310:1 When the re   1327:When the rear panel has been removed, the ground   1400:en the rear panel has been rei   1680:has been removed, the ground   1980:d, the ground
+  518 | 256:frame in Fig. 2.   350:in Fig. 2.   1337:wire of the   1338:wire of the input/output pin jack bec   1338:NIE   1396:e of the input/output pin jack becomes loose   1400:e of the input/output pin jacl   1680:itput pin jack becomes loose.   1750:pin lack becomes loose.   1980:comes loose.
+  557 | 1342:Cor   1343:Connect it to the chassis by using a lead 1   1363:onnect   1400:inect it to the chassis by using   1680:assis by using a lead wire.   1750:i by using a lead wire   1980:ad wire
+  728 | 1521:DSP (   1522:DSP (1)
+  948 | 1912:Upper Frame   1912:Upper   1980:r Frame
+  973 | 1575:- DSP (2)   1587:DSP (2)
+ 1087 | 979:шлиининииннии
+ 1273 | 1759:6
+ 1324 | 211:5. Removal of Main P.C.B. (3)   211:5. Removal of N   350:oval of Main P.C.B. (3)   600:.C.B. (3)   700:(3)   1884:Fig. 2
+ 1371 | 211:a. Remove 5 screws (O ) and 1 screw (8 ) and then   211:a. Remove 5 screws () and 1   211:a. Remove 5 scı   254:Remove 5 screws (I ) and 1   350:ove 5 screws (I ) and 1 scr   600:I) and 1 screw (8 ) and then   700:nd 1 screw (8 ) and then   879:v (® ) and then   1050:d then
+ 1417 | 257:remove the left side frame in Fi   260:remove the left side frame in Fig. 3.   262:remove the le   350:ve the left side frame in Fig. 3   600:frame in Fig. 3.   700:e in Fig. 3.
+ 1532 | 944:Side Frame (L)   1050:ime (L)   1295:MAIN (3   1295:MAIN (3)
+ 1610 | 890:8
+ 2160 | 31:L J--WN-J
+ 2236 | 1565:Fi   1568:Fig. 3
+ 2313 | 213:6. Removal of V   214:6.   214:6. Removal of VIDEO P.C.B. (3)   350:oval of VIDEO P.C.B. (3)   608:P.C.B. (3)   700:З_ (З)
+ 2357 | 212:a. Remove 7 screws (9) and 2 screws (0 ) and then   213:a. Remove 7 screws (9 ) and 2 s   213:а. Remove 7 scr   350:ove 7 screws (9 ) and 2 scre   609:9 ) and 2 screws (1) and then   699:nd 2 screws ( ) and then   879:s (1) and then   1050:id then
+ 2406 | 256:remove the sub chassis in Fig.   262:remove the sub chassis in Fig. 4.   264:remove the sı   350:ve the sub chassis in Fig. 4.   600:ssis in Fig. 4.   600:Sss | ry.4.   700:ı Fig. 4.
+ 2539 | 835:VIDEO (3)   880:EO (3)
+ 2930 | 831:9
+ 3087 | 1605:Fig. 4   1680:4
+ 3234 | 855:..
+ 3295 | 147:7
+
+# SIDEWAYS TEXT (rot=90 means text reads top-to-bottom... i.e. page must be rotated to read): x,y,w,h rot | text
+30,909,7,21 r270 | • —
+30,1144,5,81 r270 | wwwwwwww
+31,2090,7,137 r270 | Tт-w4--лT
+31,2100,5,129 r270 | TтL.WWU-.rT
+31,2969,12,22 r90 | ...
+32,500,5,140 r90 | • /. .--- -.... .... .
+32,2103,4,97 r90 | LJ--MWT
+32,2149,4,44 r90 | -TULAT
+32,3107,6,32 r270 | --- ---
+56,1792,27,23 r270 | ..
+209,458,949,51 r90 | a. Remove 14 screws (6 ) and remove the right üpper
+209,461,292,42 r270 | a. Remove 14 sc
+210,421,32,77 r90 | • +
+210,461,290,41 r90 | а. Remove 14 sc
+211,1345,952,50 r90 | a. Remove 5 screws (1) and 1 screw (® ) and then
+212,1351,288,42 r90 | a. Remove 5 scl
+213,1345,578,59 r90 | a. Remove 5 screws (I ) and 1
+214,1365,33,26 r90 | a.
+214,2334,954,49 r90 | a. Remove 7 screws (9) and 2 screws () and then
+214,2334,949,46 r270 | a. Remove 7 screws (9 ) and 2 screws () and then
+214,2337,286,41 r90 | a. Remove 7 scr
+251,405,549,56 r270 | Removal of DSP P.C.B. (1) & (
+256,459,543,42 r90 | Remove 14 screws (6 ) and re
+258,509,241,39 r90 | frame in Fig. z
+258,2401,541,21 r90 | Tenove te sau casso riy.
+259,1347,540,51 r90 | Remove 5 screws (Q ) and 1
+259,2293,527,41 r90 | Removal of VIDEO P.C.B. (3)
+259,2341,540,36 r90 | Remove 7 screws ( (9) ) and 2 s
+263,1306,487,38 r270 | Removal of Main P.C.B. (3)
+263,1348,537,42 r270 | Remove 5 screws () and 1
+265,2388,235,31 r90 | remove the su
+266,2337,534,40 r270 | Remove 7 screws ((9)) and 2 s
+350,408,498,52 r90 | val of DSP P.C.B. (1) & (2)
+350,457,500,46 r270 | ve 14 screws (f ) and remo
+350,460,499,40 r90 | ve 14 screws (6 ) and remo
+350,1346,328,46 r90 | ve 5 screws (O)
+600,1348,563,43 r90 | I ) and 1 screw (® ) and then
+600,2401,229,21 r90 | S00 T9. 9.
+601,2400,229,21 r270 | S38 1 Г9. 9.
+603,2331,561,46 r270 | 9 ) and 2 screws (D) and then
+607,1347,555,46 r270 | I ) and 1 screw (8 ) and then
+612,2338,551,38 r90 | 9) and 2 screws ((0 ) and then
+673,1355,177,29 r90 | and 1 scr
+699,2327,467,56 r90 | nd 2 screws (D) and then
+700,418,138,36 r90 | 1) & (2)
+700,1307,50,35 r90 | (З)
+700,1350,463,40 r90 | nd 1 screw ( 8) ) and then
+700,1398,179,37 r90 | › in Fig. 3.
+700,2295,84,36 r90 | 3_ (З)
+700,2332,466,46 r270 | nd 2 screws () and then
+814,2890,76,60 r270 | O0
+833,2918,17,20 r270 | on
+880,1349,284,40 r90 | v (8 ) and then
+880,2335,286,42 r90 | s ( ) and then
+881,2326,283,52 r270 | s (D) and then
+882,1351,279,40 r270 | v (8) and then
+943,1504,199,47 r90 | Side Frame (L.)
+1050,2338,114,30 r90 | d then
+1051,1518,90,25 r270 | me (L)
+1099,3052,90,72 r90 | 9 Om
+1128,3069,98,83 r90 | «t G
+1305,416,119,33 r270 | Note :
+1308,417,110,33 r90 | Note 1
+1309,455,290,40 r90 | 1. When the rear
+1310,458,90,31 r90 | 1Wh
+1310,458,238,36 r90 | 1.When the re
+1311,418,107,28 r270 | Note *
+1311,456,90,33 r270 | 1 Wh
+1312,459,237,29 r90 | 1. When the re
+1337,458,263,33 r270 | When the rear t
+1337,498,262,38 r90 | wire of the inp
+1337,537,224,40 r270 | Connect it to
+1338,489,866,52 r90 | wire of the input/output pin lack becomes loose
+1339,505,60,25 r90 | WIL
+1340,506,60,23 r270 | WIE
+1340,535,617,42 r270 | Connect it to the chassis by using a
+1342,542,256,21 r90 | Bonnart t to th
+1343,530,654,48 r90 | Connect it to the chassis by using a le
+1361,492,842,50 r270 | ire of the input/output pin jack becomes loose
+1368,542,747,30 r90 | onnect it to the chassis by using a lead wire
+1400,497,499,36 r90 | • of the input/output pin jaci
+1401,497,500,38 r270 | • of the input/output pin jacl
+1520,1177,15,15 r90 | 9
+1560,959,132,28 r90 | -DSP (2)
+1575,790,84,54 r270 | m) (6
+1680,538,437,40 r90 | assis by using a lead wire
+1681,491,533,45 r270 | Itput pin jack becomes loose.
+1683,537,443,40 r270 | issis by using a lead wire.
+1750,454,465,42 r90 | been removed, the ground
+1750,538,362,36 r90 | by using a lead wire
+1758,869,21,73 r270 | Ю)Đш
+1769,493,445,40 r90 | pin jack becomes loose.
+1772,1032,12,6 r270 | SIA
+1882,1300,65,33 r270 | Fig.
+1957,542,156,30 r270 | lead wire
+1980,456,233,39 r90 | d, the grouno
+1980,539,132,29 r90 | lad wire
+1980,932,110,27 r90 | er Frame
+1981,501,225,27 r270 | comes loose
+2461,1193,14,29 r270 | tæe
+2461,1201,10,84 r90 | ninutzz
+2465,884,4,50 r90 | . --. ....
+2465,991,5,88 r90 | TNT TT

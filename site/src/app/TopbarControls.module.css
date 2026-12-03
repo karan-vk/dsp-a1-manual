@@ -1,0 +1,89 @@
+.chip {
+  position: relative;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: var(--hit);
+  padding: 0 12px;
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--text-2);
+  font-size: var(--fs-small);
+  white-space: nowrap;
+}
+.chip:hover { border-color: var(--text-3); color: var(--text); }
+.chip svg { flex: none; }
+.chipText { display: none; }
+@media (min-width: 1360px) { .chipText { display: inline; } }
+.ok svg { color: var(--ok); }
+.warn svg { color: var(--accent); }
+.danger { color: var(--danger); border-color: var(--danger-line); }
+.muted svg { color: var(--text-4); }
+.on { background: var(--accent-surface); border-color: var(--accent-line); color: var(--accent); font-weight: 500; }
+.dot { position: absolute; top: 6px; right: 6px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent-fill); }
+@media (max-width: 899px) { .chip { padding: 0 10px; } }
+
+.panel { display: flex; flex-direction: column; gap: var(--sp-3); padding: var(--sp-1); }
+.panelHead { display: flex; flex-direction: column; gap: 2px; }
+.panelTitle { font-weight: 600; font-size: var(--fs-body); }
+.panelSub { color: var(--text-3); font-size: var(--fs-small); }
+.note { color: var(--text-2); font-size: var(--fs-small); }
+.facts { display: flex; flex-direction: column; gap: 6px; margin: 0; }
+.facts > div { display: grid; grid-template-columns: 88px 1fr; gap: var(--sp-2); }
+.facts dt { font-family: var(--font-mono); font-size: var(--fs-label); letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--text-4); padding-top: 2px; }
+.facts dd { margin: 0; display: flex; flex-direction: column; gap: 2px; font-size: var(--fs-small); color: var(--text); }
+.factNote { color: var(--text-3); font-size: var(--fs-small); }
+.block { display: flex; flex-direction: column; align-items: flex-start; gap: var(--sp-2); padding-top: var(--sp-3); border-top: var(--hairline) solid var(--line); }
+.block > :global(button) { align-self: stretch; }
+.blockTitle { font-family: var(--font-mono); font-size: var(--fs-label); letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--text-4); }
+.bar { align-self: stretch; height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--accent-fill); transition: width var(--dur) var(--ease); }
+.okLine { display: inline-flex; align-items: center; gap: 6px; color: var(--ok); font-size: var(--fs-small); }
+.err { color: var(--danger); font-size: var(--fs-small); }
+.inlineIcon { vertical-align: -2px; }
+
+.switch {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  width: 100%;
+  min-height: var(--hit);
+  padding: var(--sp-2);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-md);
+  background: none;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+.switch:hover { border-color: var(--line-strong); }
+.switchTrack {
+  flex: none;
+  position: relative;
+  width: 36px;
+  height: 20px;
+  margin-top: 2px;
+  border: var(--hairline) solid var(--control-line);
+  border-radius: 999px;
+  background: var(--surface-2);
+  transition: background var(--dur-fast) var(--ease);
+}
+.switchThumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--text-3);
+  transition: transform var(--dur-fast) var(--ease);
+}
+.switchOn .switchTrack { background: var(--accent-fill); border-color: var(--accent-fill); }
+.switchOn .switchThumb { transform: translateX(16px); background: var(--accent-ink); }
+.switchText { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.switchLabel { font-weight: 500; }
+.wake { display: flex; gap: 6px; align-items: flex-start; color: var(--text-2); font-size: var(--fs-small); }
+.wake svg { flex: none; margin-top: 3px; color: var(--text-4); }
+.wakeOn svg { color: var(--accent); }

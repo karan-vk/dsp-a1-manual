@@ -1,0 +1,48 @@
+# OCR of PDF page 3 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  135 | 220:DSP-A1
+  249 | 55:DSP-A1
+  320 | 217:• TO SERVICE PERSONNEL   680:PERSONNEL   800:SONNEL
+  430 | 217:1. Critical Components Information.   678:ation.
+  471 | 267:Components having special characteristics are r   267:Components having special characteristics are marked and   680:l characteristics are marked anda   800:teristics are marked and   2017:AC LEAKAGE
+  508 | 267:must be replaced with parts having specifications equal to   269:must be replaced with parts having specificatio   680:s having specifications equal to   800:g specifications equal to   1295:WALL   1621:EQÜIPMENT   1622:EQUIPMEN   2017:TESTER OR
+  542 | 264:those originally installed.   1295:OUTLET   1622:UNDER TE   1622:UNDER TEST   2020:EQUIVALENT
+  618 | 212:2. Leakage Current Measurement (For 120V Models Only).   216:2. Leakage Current Measurement (For 120V Model   680:ent (For 120V Models Only).   800:120V Models Only).
+  660 | 267:When service has been completed, it is imperative to verify   267:When service has been completed, it is imperati   680:mpleted, it is imperative to verify   800:it is imperative to verify
+  700 | 264:that all exposed conductive surfaces are properly insulated   265:that all exposed conductive surfaces are proper   680:suriaces are properly insulated   800:es are properly insulated
+  738 | 264:from supply circuits.
+  759 | 1627:INSULATIN   1627:INSULATING
+  806 | 208:• Meter impedance should be equivalent to 1500 o   212:• Meter impedance should be equivalent to 1500 ohm shunted   270:мeter impedance snoula de eqarvalent to rovo ol   680:equivalent to 1500 ohm shunted   800:ent to 1500 ohm shunted   800:enro rove onm snantea   1630:TABLE
+  849 | 264:by 0.15uF.
+  916 | 251:Leakage current must not exceed 0.5mA.   680:xceed 0.5mA.   800:.5mA.
+  986 | 212:• Be sure to test for leakage with the AC plug   212:• Be sure to test for leakage with the AC plug in both   257:Be sure to test for leakage with the AC plug   680:e with the AC plug in both   800:he AC plug in both
+ 1028 | 266:polarities.
+ 1138 | 216:WARNING: CHEMICAL COI   217:WARNING: CHEMICAL CONTENT NOTICE!   680:MICAL CONTENT NOTICE!   799:AL CONTENT NOTICE!
+ 1223 | 216:The solder used in the production of this p   217:The solder used in the production of this product contains LEAD. In addition, other el   680:roduction of this product contains LEAD. In addition, other electrical/electronic and/or   800:on of this product contains LEAD. In addition, other el   1480:addition, other electrical/electronic and/or
+ 1267 | 217:plastic (where applicable) components may also contain traces of chemicals found by   218:plastic (where applicable) components ma)   680:components may also contain traces of chemicals found by the California Health and   800:onents may also contain traces of chemicals found by 1   1480:emicals found by the California Health and
+ 1311 | 217:Welfare Agency (and possibly other entities) to cause cancer and/or birth defects or othe   217:Weltare Agency (and possibly other entities   680:sibly other entities) to cause cancer and/or birth defects or other reproductive harm.   800:her entities) to cause cancer and/or birth defects or othe   1480:rth defects or other reproductive harm.
+ 1399 | 219:DO NOT PLACE SOLDER, ELECTRICAL/   220:DO NOT PLACE SOLDER, ELECTRICAL/ELECTRONIC OR PLASTIC COMPONENTS   680:R, ELECTRICAL/ELECTRONIC OR PLASTIC COMPONENTS IN YOUR MOUTH FOR   800:CTRICAL/ELECTRONIC OR PLASTIC COMPONENTS   1480:C COMPONENTS IN YOUR MOUTH FOR
+ 1443 | 217:ANY REASON WHATSOEVER!   680:EVER!
+ 1536 | 217:Avoid prolonged, unprotected contact between solder and your skin! When soldering, do r   218:Avoid prolonged, unprotected contact betwe   680:ted contact between solder and your skin! When soldering, do not inhale solder fumes or   800:ntact between solder and your skin! When soldering, do r   1480:en soldering, do not inhale solder tumes or
+ 1580 | 217:expose eyes to solder/flux vapor!   680:‹ vapor!   680:‹. vapor!
+ 1670 | 214:If you come in contact with solder or components located inside the enclosure of this p   217:If you come in contact with solder or comp   680:th solder or components located inside the enclosure of this product, wash your hands   800:er or components located inside the enclosure of this p   1480:enclosure of this product, wash your hands
+ 1722 | 217:before handling food.   217:perore nanoning rood.
+ 2012 | 254:REAR PANELS
+ 2132 | 222:v R, T models
+ 2269 | 292:D ZETAL   522:ALOD PMA AND MOMAL VORO 2NU
+ 2286 | 1193:CAUTO   1195:CAUTION   1195:CALT
+ 2317 | 466:PHOND   792:LD   1098:MAIN   1405:CNTОЯ
+ 2380 | 777:THta   1604:A••
+ 2452 | 372:TV/C   375:TVD
+ 2474 | 1698:+
+ 2523 | 790:OUT   800:ƯT   1669:YAMAHA   1672:VAMAHA   1674:УRМАНА   1678:VAMAHA MODВ. NO   1788:DEP-A   1792:DEP-А   1794:MODEL NO   2090:• G
+ 2558 | 1670:10/80/220/2   1672:10120/220/2   1672:10/180/220/8   1674:480 WATTE   1675:ІЮЛРОУЕРО/240 YOLTI   1675:460 WATTS   1676:1000720/2   1676:I50W710/20/80H   1678:COWATTE   1679:Л20/220/240 VOLTI   1794:SOлEOн   1798:JO/БОН   1800:10/00~   1800:ОАОНІ ^   1886:~
+ 2588 | 1674:YAMAHA CC   1674:YAMAHA CORPORATICN   1675:YAMAHA   1765:CORPORATICN
+ 2608 | 785:VON=   1672:MACE IN JAMAH   1675:MAIH   1675:MACH I J   1717:Л М
+ 2636 | 379:MLAY   790:OLT   1701:• VOLTAON   1702:VOLTAON ESLICTOA   1704:YOLT   1708:YOLIA   1708:YOLIAO   1711:POLTA   1971:• 6U1
+ 2656 | 1761:+
+ 2682 | 374:o/t·91   1231:cOUPLI   1232:COUM
+ 2702 | 1235:MAM CH   1235:MAN CH   1238:MAIN CH   1538:RONT
+ 2730 | 785:SER   1347:DUT   1480:PLT   1486:LT
+ 2771 | 790:our   790:cur   791:ourr
+ 2840 | 780:aut   1904:OOW MAX TOUAL   2059:BOOH MAX   2061:BOOW MAX   2063:KOTW MAK
+ 2868 | 1345:OLT

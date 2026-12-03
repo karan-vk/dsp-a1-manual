@@ -1,0 +1,46 @@
+.wrap { display: flex; flex-direction: column; gap: var(--sp-3); min-width: 0; }
+.title { margin: 0; font-size: var(--fs-body); font-weight: 600; color: var(--text); }
+.list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--sp-2); }
+.step, .stop {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: var(--sp-2);
+  align-items: start;
+  padding: var(--sp-2) var(--sp-3);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  font-size: var(--fs-small);
+  line-height: var(--lh-body);
+}
+/* The stop step: full danger outline, heavier weight and a labelled badge (never hue alone). */
+.stop { border: 2px solid var(--danger); background: var(--danger-surface); font-weight: 600; }
+.num {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: var(--hairline) solid var(--line-strong);
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+}
+.stop .num { background: var(--danger); border-color: var(--danger); color: var(--surface); }
+.text { min-width: 0; overflow-wrap: anywhere; color: var(--text); }
+.small { font-size: var(--fs-small); color: var(--text-2); margin: 0; }
+.printed summary { cursor: pointer; min-height: 32px; display: flex; align-items: center; gap: 6px; font-size: var(--fs-small); font-weight: 600; list-style: none; }
+.printed summary::-webkit-details-marker { display: none; }
+.printed summary::before { content: ''; width: 6px; height: 6px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-45deg); transition: transform var(--dur-fast); }
+.printed[open] summary::before { transform: rotate(45deg); }
+.quote {
+  margin: var(--sp-2) 0 0;
+  padding: var(--sp-2) var(--sp-3);
+  border: var(--hairline) dashed var(--line-strong);
+  border-radius: var(--radius-md);
+  color: var(--text-2);
+  font-size: var(--fs-small);
+}
+.quote p { margin: 0 0 var(--sp-2); }
+@media print { .stop { border-color: #000; } }

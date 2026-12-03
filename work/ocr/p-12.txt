@@ -1,0 +1,50 @@
+# OCR of PDF page 12 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  138 | 2153:DSP-A1
+  250 | 2428:DSP-A1
+  440 | 277:• Operation procedure of DIAG menu and SUB-MENU   282:• Operation procedure of DIAG n   680:dure of DIAG menu and SUB-MENU   800:of DIAG menu and SUB-MENU
+  496 | 280:There are No.1 to 11 MENU items and some SUB-MENU items as well.   280:There are No.1 to 11 MENU items and som   680:ENU items and some SUB-MENU items as well.   800:ms and some SUB-MENU items as well.
+  583 | 282:DIAG menu selection
+  632 | 280:Main Unit: PROGRAM +/- (forward/reverse) key   282:Main Unit: PROGRAM +/- (forward/reverse)   680:/- (forward/reverse) key   799:ard/reverse) key
+  679 | 282:Remote Controller: Cursor key 4/V (forward/reverse) or PROGRAM key (direct selection)   283:Remote Controller: Cursor key A/V (forwar   680:or key 4/V (forward/reverse) or PROGRAM key (direct selection)   800:Л/V (forward/reverse) or PROGRAM key (direct selection)   1480:(direct selection)
+  766 | 280:SUB-MENU selection
+  815 | 280:Main Unit: SET MENU +/- (forward/reverse) key   280:Main Unit: SET MENU +/- (forward/reverse)   679:/- (forward/reverse) key   799:ard/reverse) key
+  862 | 282:Remote Controller: Cursor key +/- (forward/   282:Remote Controller: Cursor key +/- (forward/reverse) or PROGRAM key (Press the same No.   680:or key +/- (forward/reverse) or PROGRAM key (Press the same No.)   800:+/- (forward/reverse) or PROGRAM key (Press the same No.   1479:Press the same No.)
+  956 | 276:It is possible to switch the input, select the e   277:It is possible to switch the input, select the external decoder, tape monitor or REC OUT, adjust   680:e input, select the external decoder, tape monitor or REC OUT, adjust the front, center and   800:select the external decoder, tape monitor or REC OUT, adjust   1480:or REC OUT, adjust the front, center and
+  997 | 277:rear levels, control the master volume, muting and turn the power ON and OFF while DIAG is   277:rear levels, control the master volume, mutir   279:roar ova o aontra tha moatarualura msti   680:aster volume, muting and turn the power ON and OFF while DIAG is executed. However,   800:olume, muting and turn the power ON and OFF while DIAG is   1480:OFF while DIAG is executed. However,   1568:hia ie cvatad
+ 1043 | 275:the EFFECT/INPUT MODE key is not useable.   276:the EFFECT/INPUT MODE key is not useal   680:DE key is not useable.   799:is not useable.
+ 1144 | 298:No. DIAG menu   714:SUB-MENU   800:MENU   1310:No. DIAG menu   1480:nenu   1687:SUB-M   1687:SUB-MENU
+ 1195 | 298:1. ANALOG THR.   714:MAIN BYPASS   800:BYPASS   1308:7. MANUAL TEST   1476:. TEST   1688:ALL
+ 1244 | 714:DSP OdB   800:)dB   1687:MAIN L
+ 1294 | 714:DSP FULL BIT   800:FULL BIT   1685:CENTER   1685:CENTE
+ 1344 | 296:2. DSP RAM THR.   712:AC3-→CDSP-SRAM   800:•CDSP-•SRAM   1685:MAIN F
+ 1395 | 712:AC3PLav→CDSP   800:Lav-+CDSP   1688:REAR F
+ 1446 | 712:CDSP DIRECT   800:DIRECT   1687:REAR L
+ 1495 | 711:E. VOL FULL   800:L FULL   1680:FRONTL   1684:FRONT L   1685:FRONT
+ 1545 | 296:3. AC-3 THR.   712:STATUS (Binary)   800:US (Binary)   1685:FRONT R   1685:FRONT
+ 1595 | 296:4. PRO LOGIC   712:CENTER LARGE   800:ER LARGE   1682:LFE
+ 1646 | 712:EFFECT OFF   800:CT OFF   1305:8. PRESET   1679:INHIBIT (Memory initialization inhibited)   1682:INHIBIT
+ 1696 | 296:5. SPEAKERS SET   712:CENTER LARGE   800:ER LARGE   1685:RESER   1685:RESERVED (Memory initialized)
+ 1746 | 712:C:SMLL & B:SWFR   800:_L & B:SWFR   800:-L & B:SWFR   1306:9. AD DATA CHK   1480:\CHK   1679:Initial screen   1680:Initial so
+ 1791 | 709:C.OMIT & P-MAIN   712:C:SMLL & B:MAIN   800:I & P-MAIN   800:-L & B:MAIN   1685:DEN KE   1685:DSN KEV TUM   1685:REC KE   1685:REC KEY THM
+ 1844 | 712:C:NONE & AMT:OFF   800:VE & AMT:OFF   1685:PRD PRV   1685:PRD PF
+ 1895 | 712:C:NONE & AMT:ON   800:VE & AMT:ON   1305:10. STATUS   1682:STATU   1682:STATUS (1): Information communicated
+ 1945 | 709:REAR:L & FRNT:7   800::L & FRNT:7   1682:betweer   1682:between microprocessors
+ 1995 | 712:REAR:S & FRNT:5   800::S & FRNT:5   1682:STATU   1682:STATUS (2): Channel status information
+ 2045 | 709:MAIN:LARGE OdB   800:LARGE OdB   1682:STATU:   1682:STATUS (3): BS information 1
+ 2095 | 706:MAIN:SMALL OdB   800:SMALL OdB   1682:STATUS   1682:STATUS (4): BS information 2
+ 2145 | 709:MAIN:LARGE -10   800:LARGE -10   1682:STATU   1682:STATUS (5): BS information 3
+ 2195 | 709:LFE/BASS:SWFR   800:ASS:SWFR   1679:STATUS (6): BS information 4   1680:STATU
+ 2246 | 706:LFE/BASS:MAIN   800:ASS:MAIN   1679:STATUS   1682:STATUS (7): BS information 5
+ 2295 | 290:6. DISPLAY CHK   704:Initial screen (EFFECT OFF)   705:Initial screen (EFFE   800:screen (EFFECT OFF)   1679:STATUS (8): Decoder information   1680:STATUS
+ 2345 | 709:DISPLAY CHECK   800:AY CHECK   1303:11. VER./EXIT   1480:<IT   1679:MAIN & SUB CPU VERSION   1680:MAIN &
+ 2397 | 1679:EXIT (D   1679:EXIT (DIAG end)
+ 2587 | 271:• Canceling DIAG   317:Canceling DIAG   320:Cancelino DIAC
+ 2642 | 269:There are two ways to cancel DIAG.   680:ancel DIAG.   800:AG.
+ 2689 | 267:1) Turn OFF the power by pressing the "F   269:1) Turn OFF the power by pressing the "POWER¿key of the main unit or the "STANDBY   680:by pressing the "POWE ey of the main unit or the "STANDBY" key of the remote   800:ssing the "POWER'key of the main unit or the "STANDBY   1480:or the "STANDBY" key of the remote
+ 2734 | 327:controller.
+ 2782 | 269:2) Cancel the DIAG function by using the L   327:Cancel the DIAG function by using the DIAG menu No.11, "VER./EXIT". Then DIAG will   680:ction by using the DIAG menu No.11, "VER./EXIT". Then DIAG will end and the normal   800:using the DIAG menu No.11, "VER./EXIT". Then DIAG will   1480:TỊThen DIAG will end and the normal
+ 2826 | 327:state will be restored.
+ 2920 | 268:CAUTION: When canceling this function, ch   269:CAUTION: When canceling this function, check the DIAG menu No.8 PRESET (for memory   680:ing this function, check the DIAG menu No.8 PRESET (for memory initialization inhibit/   800:function, check the DIAG menu No.8 PRESET (for memory   1480:ESET (for memory initialization inhibit/
+ 2968 | 267:reserve). (To keep the user memory, be sure to select "INHIBIT" from the No.8 PRES   269:reserve). (To keep the user memory, be   680:user memory, be sure to select "INHIBIT" from the No.8 PRESET menu to inhibit   800:emory, be sure to select "INHIBIT" from the No.8 PRES   1480:m the No.8 PRESET menu to inhibit
+ 3011 | 264:initialization before canceling the diagnosis function.)   266:initialization before canceling the diagnosis f   680:eling the diagnosis function.)   800:e diagnosis function.)
+ 3294 | 2326:10

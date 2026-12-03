@@ -1,0 +1,146 @@
+.page { container: bench-tools / inline-size; }
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(195px, 236px) minmax(0, 1fr);
+  gap: var(--sp-6);
+  align-items: start;
+}
+.navigation, .panel {
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  min-width: 0;
+}
+.navigation { padding: var(--sp-3); }
+.navGroup + .navGroup { margin-top: var(--sp-4); }
+.navGroup > span {
+  display: block;
+  margin: var(--sp-2) var(--sp-3);
+}
+.navLink {
+  display: flex;
+  align-items: center;
+  min-height: var(--hit);
+  padding: var(--sp-1) var(--sp-3);
+  border: var(--hairline) solid transparent;
+  border-radius: var(--radius-md);
+  color: var(--nav-text);
+}
+.navLink:hover { color: var(--accent); background: var(--surface-2); }
+.navLink[aria-current] {
+  color: var(--accent);
+  background: var(--accent-surface);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+.mobileNav { display: none; }
+.panel { padding: var(--sp-5); }
+.panel h2 { margin: 0; font-size: var(--fs-section); }
+.panelHead { margin-bottom: var(--sp-5); }
+.panelHead p { margin: var(--sp-2) 0 0; color: var(--text-2); max-width: 65ch; }
+.stack { display: grid; min-width: 0; gap: var(--sp-4); }
+.stack > * { min-width: 0; margin-block: 0; }
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--sp-5);
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr));
+  gap: var(--sp-3);
+}
+.field {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: var(--sp-1);
+  color: var(--text-2);
+  font-weight: 500;
+}
+.field input, .field select {
+  width: 100%;
+  min-width: 0;
+  min-height: var(--hit);
+  padding: var(--sp-2) var(--sp-3);
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: var(--fs-ui);
+}
+.field input::placeholder { color: var(--text-4); }
+.result, .formula, .bandPreview {
+  min-width: 0;
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-4);
+  overflow-wrap: anywhere;
+}
+.result { background: var(--signal-surface); border-color: var(--signal-line); }
+.resultDetail, .formula > :not(:first-child) { margin-top: var(--sp-2); }
+.resultDetail { color: var(--text-2); }
+.reading {
+  display: block;
+  color: var(--signal);
+  font: 500 clamp(1.5rem, 3vw, 2.35rem)/var(--lh-snug) var(--font-mono);
+  margin-top: var(--sp-1);
+}
+.formula { background: var(--surface-2); }
+.formula code { display: block; }
+.help { color: var(--text-3); font-size: var(--fs-small); }
+.division { border-top: var(--hairline) solid var(--line); padding-top: var(--sp-5); }
+.subheading { margin: 0; font-size: var(--fs-body); }
+.actions, .chips { display: flex; flex-wrap: wrap; gap: var(--sp-2); align-items: center; }
+.inlineLink { display: inline-flex; align-items: center; min-height: var(--hit); color: var(--signal); }
+.tableBox { overflow-x: auto; border: var(--hairline) solid var(--line); border-radius: var(--radius-md); }
+.table { border-collapse: collapse; width: 100%; font-size: var(--fs-small); text-align: left; }
+.table th, .table td { padding: var(--sp-2) var(--sp-3); vertical-align: middle; }
+.table thead { background: var(--surface-2); white-space: nowrap; }
+.table th { color: var(--text-2); font-weight: 600; }
+.table tbody tr { border-top: var(--hairline) solid var(--row-line); }
+.table [data-market-mismatch] { color: var(--text-4); }
+.check { color: var(--warn-text); }
+.textLink { text-decoration: underline; text-underline-offset: var(--sp-1); }
+.bandPreview {
+  background: var(--bg);
+  display: grid;
+  justify-items: center;
+  padding: var(--sp-2) var(--sp-4);
+}
+.bandPreview canvas { display: block; width: min(100%, 300px); height: auto; }
+.bandFields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 121px), 1fr)); gap: var(--sp-3); }
+.fl { width: min(100%, 400px); }
+.fl svg { max-width: 100%; }
+.keys { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); }
+.bits { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: var(--sp-2); }
+.bit { text-align: center; min-width: 0; }
+.bit button { width: 100%; padding-inline: 0; margin-top: var(--sp-1); }
+.details summary { cursor: pointer; min-height: var(--hit); padding-block: var(--sp-2); font-weight: 600; }
+.bitsGap { margin-top: var(--sp-2); }
+
+@container bench-tools (max-width: 880px) {
+  .workspace { gap: var(--sp-4); }
+  .columns { grid-template-columns: minmax(0, 1fr); gap: var(--sp-4); }
+}
+@container bench-tools (max-width: 700px) {
+  .workspace { display: block; }
+  .navigation { display: none; }
+  .mobileNav { display: block; margin-bottom: var(--sp-4); }
+}
+@media (max-width: 600px) {
+  .page > header > p { display: none; }
+  .panel { padding: var(--sp-4); }
+  .panelHead { margin-bottom: var(--sp-4); }
+  .bits { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ---- generated by scripts/dev/pane-css.py: split-view pane twins of the max-width rules above ---- */
+@container pane (max-width: 368px) {
+  .page > header > p { display: none; }
+  .panel { padding: var(--sp-4); }
+  .panelHead { margin-bottom: var(--sp-4); }
+  .bits { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

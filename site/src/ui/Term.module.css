@@ -1,0 +1,16 @@
+.term {
+  display: inline;
+  padding: 0;
+  border: 0;
+  border-bottom: var(--hairline) dashed var(--text-3);
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: help;
+}
+.term:hover { border-bottom-color: var(--accent-line); color: var(--text); }
+.card { display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-2); }
+.def { color: var(--text-2); font-size: var(--fs-small); }
+.more { display: inline-flex; align-items: center; min-height: 36px; color: var(--signal); font-weight: 500; font-size: var(--fs-small); }
+.more:hover { text-decoration: underline; }
+.expansion { margin-top: calc(-1 * var(--sp-1)); font-family: var(--font-mono); font-size: 12px; color: var(--text-3); }

@@ -1,0 +1,41 @@
+name: Site bug
+description: Something on the site is broken, slow, unreadable or hard to use.
+title: "[Bug] "
+labels: [bug, needs-triage]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Page URL
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Tap …
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: "iPhone 15, Safari / Windows 11, Chrome 140 / Firefox on Linux"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      multiple: true
+      options: [Light theme, Dark theme, Bench mode, Offline (downloaded), Split view]
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or console output

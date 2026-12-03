@@ -1,0 +1,296 @@
+.headActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}
+.total {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  color: var(--text-3);
+}
+.tab {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  padding-top: var(--sp-4);
+  min-width: 0;
+}
+
+/* ---- filter bar ---- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.search {
+  flex: 1 1 300px;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: var(--hit);
+  padding: 0 var(--sp-3);
+  background: var(--surface);
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+}
+.search:focus-within {
+  border-color: var(--accent);
+}
+.search svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  color: var(--text-3);
+}
+.search input {
+  flex: 1;
+  min-width: 0;
+  min-height: calc(var(--hit) - 2px);
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+}
+.select {
+  position: relative;
+  flex: 0 1 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: var(--hit);
+  padding: 0 0 0 var(--sp-3);
+  background: var(--surface);
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  color: var(--text);
+}
+.select:focus-within {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.selectLabel {
+  font-size: var(--fs-small);
+  color: var(--text-3);
+}
+.select select {
+  min-height: calc(var(--hit) - 2px);
+  width: 9.5rem;
+  padding: 0 var(--sp-3) 0 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+.select select option,
+.select select optgroup {
+  background: var(--surface);
+  color: var(--text);
+}
+.toggle {
+  min-height: var(--hit);
+  padding: 0 var(--sp-3);
+  background: transparent;
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  color: var(--text);
+  white-space: nowrap;
+}
+.toggle:hover {
+  background: var(--surface-2);
+}
+.applied {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-surface);
+}
+.applied .selectLabel {
+  color: var(--accent);
+}
+@media (max-width: 600px) {
+  .select {
+    flex: 1 1 calc(50% - var(--sp-2));
+  }
+  .select select {
+    width: auto;
+    flex: 1;
+    min-width: 0;
+  }
+  .toggle {
+    flex: 1 1 auto;
+  }
+}
+
+.catNote {
+  margin: 0;
+  color: var(--text-2);
+  font-size: var(--fs-small);
+}
+.link {
+  color: var(--signal);
+}
+.inlineBtn {
+  border: 0;
+  padding: 0;
+  background: none;
+  color: var(--signal);
+  text-decoration: underline;
+  min-height: var(--hit);
+}
+
+/* ---- layout ---- */
+.layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+  min-width: 0;
+}
+.layoutWide {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 384px);
+  align-items: start;
+}
+.tableCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+.aside {
+  position: sticky;
+  top: calc(var(--topbar-h) + var(--sp-4));
+  max-height: calc(100vh - var(--topbar-h) - var(--sp-6));
+  overflow-y: auto;
+  min-width: 0;
+  overscroll-behavior: contain;
+}
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  padding: var(--sp-5);
+  background: var(--surface);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-lg);
+}
+.aside .card .card {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.cardClose {
+  position: absolute;
+  top: var(--sp-3);
+  right: var(--sp-3);
+  z-index: 1;
+}
+.guideLede {
+  margin: 0;
+  font-size: var(--fs-body);
+}
+.guideList {
+  margin: 0;
+  padding-left: 1.1em;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  color: var(--text-2);
+}
+
+/* ---- marks ---- */
+.marks {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+}
+.mSafety {
+  color: var(--accent);
+  font-weight: 600;
+}
+.mNew {
+  color: var(--text-2);
+}
+.mNa {
+  color: var(--text-3);
+}
+.mCheck {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 0 5px;
+  border: var(--hairline) dashed var(--accent);
+  border-radius: var(--radius-sm);
+  color: var(--accent);
+  line-height: 1.5;
+}
+.dim {
+  color: var(--text-3);
+}
+.legend {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-4);
+  font-size: var(--fs-small);
+  color: var(--text-3);
+}
+.legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ---- generic tables in the other tabs ---- */
+.split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: var(--sp-5);
+  align-items: start;
+}
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+.panelHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+.panelHead h2 {
+  margin: 0;
+  font-size: var(--fs-section);
+  font-weight: 600;
+}
+.p {
+  margin: 0;
+  color: var(--text-2);
+}
+.small {
+  margin: 0;
+  font-size: var(--fs-small);
+  color: var(--text-3);
+}
+
+/* ---- generated by scripts/dev/pane-css.py: split-view pane twins of the max-width rules above ---- */
+@container pane (max-width: 368px) {
+  .select {
+    flex: 1 1 calc(50% - var(--sp-2));
+  }
+  .select select {
+    width: auto;
+    flex: 1;
+    min-width: 0;
+  }
+  .toggle {
+    flex: 1 1 auto;
+  }
+}

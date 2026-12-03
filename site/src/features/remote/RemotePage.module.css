@@ -1,0 +1,2 @@
+.tabs { margin-bottom: var(--sp-5); position: sticky; top: var(--topbar-h); z-index: var(--z-sticky); background: var(--bg); padding-top: var(--sp-1); }
+.panel { min-width: 0; }

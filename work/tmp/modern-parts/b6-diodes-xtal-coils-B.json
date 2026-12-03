@@ -1,0 +1,68 @@
+{
+  "group": "B-bridges",
+  "batch": "b6-diodes-xtal-coils-B",
+  "accessed": "2026-12-03",
+  "_doc": "Modern replacement research for five safety:true bridge rectifiers (DIODE.BRG) from the DSP-A1 parts list. Ratings and package starting points come from data/research/semiconductors.json (legacy Shindengen/Sanken parts, status unverified). Web searches and distributor page fetches were run on 2026-12-03; Mouser datasheet and several distributor pages timed out, so no candidate was confirmed on a fetched page. No candidate meets the safety:true exact-match rule, so all five are recorded as noModernEquivalent with the Yamaha part or a qualified technician as the fallback. Nothing here is a purchase recommendation.",
+  "items": [
+    {
+      "specId": "s0095",
+      "type": "DIODE.BRG",
+      "desc": "RBV1306(UC)",
+      "partNos": ["V2261600"],
+      "plain": "Single-phase bridge rectifier, 600 V repetitive reverse, 13 A with heat sink, 4-pin RBV-package bridge (Sanken). Mains/power-path part at MAIN:D101 (U/C variants).",
+      "safety": true,
+      "safetyNote": "Safety-critical mains rectifier. No exact-spec replacement was verified. Required match: VRRM 600 V, IO 13 A with heat sink, IFSM about 80 A, 4-pin RBV package, identical terminal order (+, -, two AC) and mounting. None of these was confirmed on an in-production part. Do not substitute a generic 600 V bridge in a different package. Use the Yamaha part V2261600 or have a qualified technician source and verify the part.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Searches returned only aggregator listings. Sanken RBV-1306 is shown as obsolete (13 A, 600 V). The RBV package outline and pinout could not be confirmed from a Sanken datasheet. A Sanken RBV-606H appeared in a findchips search but was not checked against this package or pinout, so it is not offered as a candidate. Mouser/DigiKey/RS results for the RBV family were not confirmed."
+    },
+    {
+      "specId": "s0096",
+      "type": "DIODE.BRG",
+      "desc": "D15XB20(RTABG)",
+      "partNos": ["VZ755200"],
+      "plain": "Single-phase bridge rectifier, 200 V, 15 A with heat sink, 4-pin single-in-line (SIL) bridge (Shindengen). Mains part at MAIN:D101 (R/T/A/B/G variants).",
+      "safety": true,
+      "safetyNote": "Safety-critical mains rectifier. Required match: VRRM 200 V, IO 15 A at TC 100 °C with heat sink, IFSM about 200 A, 4-pin SIL package, identical terminal order and mounting. The closest candidate found (Shindengen D15XBN20-7000) differs in suffix (XBN vs XB), and its pinout and full ratings were not confirmed on a datasheet. It is not an exact match. Use the Yamaha part VZ755200 or a qualified technician.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Findchips/TME/Rutronik aggregator listings show Shindengen D15XBN20-7000 and -7001 as 200 V 15 A parts (stock and prices are snapshots, not verified on a distributor page). A distributor page showed a Shindengen 4-pin SIP for a related 800 V part (pins 1-2 anodes, 3-4 cathodes), which is not the same part. D15XB20 itself did not appear on DigiKey or Mouser in the search results. Candidate status: open lead only, pending datasheet and pinout check."
+    },
+    {
+      "specId": "s0097",
+      "type": "DIODE.BRG",
+      "desc": "D3SBA20 4A 200V",
+      "partNos": ["VN011300"],
+      "plain": "Single-phase bridge rectifier, 200 V, 4 A, thin single-in-line 4-pin package (Shindengen). Mains part at MAIN:D102.",
+      "safety": true,
+      "safetyNote": "Safety-critical mains rectifier. Required match: VRRM 200 V, IO 4 A at TC 108 °C with heat sink, IFSM about 80 A, 4-pin SIP package, identical terminal order and mounting. No in-production part was verified against all of these. Use the Yamaha part VN011300 or a qualified technician. Do not substitute the D3SB20 (2.3 A, discontinued per one distributor).",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Search results gave a Shindengen D3SBA20 datasheet (200 V, 4 A, 80 A IFSM per EEWorld parametric data) and a Mouser-hosted datasheet, but its fetch timed out, so the ratings table and terminal order were not confirmed on a current page. No DigiKey or Mouser product page for D3SBA20 was opened. Other 4 A 200 V 4-pin SIL bridges that appeared (Vishay G3SBA20 family) were not checked against this pinout and are not offered."
+    },
+    {
+      "specId": "s0269",
+      "type": "DIODE.BRG",
+      "desc": "S1NB20 1.0A 200V",
+      "partNos": ["VR253700"],
+      "plain": "Single-phase bridge rectifier, 200 V, 1.0 A, 4-pin DIL package with 5 mm pitch (Shindengen). Used in VIDEO board at D101 and D201 (count 2).",
+      "safety": true,
+      "safetyNote": "Safety-relevant power-path rectifier (count 2). Required match: VRRM 200 V, IO 1 A at the stated board condition, 4-pin DIL, 5 mm pitch, identical terminal order and mounting. No in-production DIL S1NB20 was found. The TME Shindengen listing is SMT-only. The S1NB80 DIL is 800 V and was not checked for pinout or current, so it is not proposed. Use the Yamaha part VR253700 or a qualified technician.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Datasheet copies (2000-era) show 200 V 1 A DIL 4-pin, 5 mm pitch, and the S1WB20 SMT sibling is a different package. An aggregator listed S1NB80 as 4-pin DIL on Mouser, but that is a different voltage and was not verified. The S1NB20 part number itself was not found on DigiKey, Mouser, or TME. Sierra IC lists sibling S1YB20 as requires quote."
+    },
+    {
+      "specId": "s0271",
+      "type": "DIODE.BRG",
+      "desc": "RBA-406B 4.0A 60V",
+      "partNos": ["VM705800"],
+      "plain": "Single-phase Schottky bridge rectifier, 60 V, 4 A with heat sink, 4-pin Schottky bridge package (Sanken). Used in VIDEO board at D202.",
+      "safety": true,
+      "safetyNote": "Safety-relevant rectifier. Required match: VRRM 60 V, IO 4 A, IFSM about 40 A, Schottky construction, 4-pin package, identical terminal order and mounting. The part number RBA-406B could not be confirmed. The nearest listing is RBV-406B, which is listed as obsolete and is not confirmed to match the pinout. Use the Yamaha part VM705800 or a qualified technician.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Sanken datasheet file for RBA-406B had garbled text. Aggregators list RBV-406B as 60 V 4 A Schottky, obsolete/discontinued. The RBA vs RBV naming was not resolved, so the Sanken part number needs checking against the board marking before any sourcing. Modern 60 V 4 A 4-pin Schottky bridges (for example, Diodes Inc listings seen on RS) were not checked for pinout and are not offered."
+    }
+  ]
+}

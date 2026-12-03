@@ -1,0 +1,5988 @@
+{
+  "_doc": "Task T19: electrical parts list, part D. Three things from two pages. (1) `rows`: the P.C.B. TONE CONTROL parts table (pdfPage 78 left half, manual page 90), one object per printed row in printed order, following work/tasks/PARTS_SCHEMA.md. `board` is 'TONE CONTROL' exactly as the parts list prints it; the same board is called 'TONE CON' on the PCB drawings (pdfPage 47) and the schematic (pdfPage 59); see `boardInfo.aliases`. Row fields added beyond the schema: `col` (printed column of the page half, 1 = left, 2 = right), `descPrinted` (only where `desc` was normalised: the list's typeface prints µ as a plain 'u', e.g. '0.1uF', 'uPC4570HA'; `desc`/`value` store the real µ as the shared schema asks and `descPrinted` keeps the literal print), `explain` ({text, kind, confidence, basis}: a labelled note that is NOT transcription), `derived` (decoded value/rating for the three capacitors that print only a maker type number). `value`/`rating` are present only where the row prints them (capacitors, resistors, pots; the zener's 5.1V is stored as `value`). No row on this page carries a △ or # mark or a market remark, so `safety`/`notInAssy` are all false and `remarks`/`markets` are absent. Part numbers starting 'Vi' are printed with a lower-case i and are kept that way. Row `src` is the compact array [pdfPage, x, y, w, h] (page pixels of the 300-dpi PNG); other objects use {pdfPage, manualPage, bbox}. (2) `chipResistors`: the table 'CHIP RESISTOR & CHIP METAL FILM RESISTOR' (pdfPage 78 right half, manual page 91). It is a value → part-number lookup, printed in the same three-column frame as the board lists (Schm Ref. | PART NO. | Description) but with the Schm Ref. column empty on every row. Each row: `partNo`, `type` (R.CAR.CHP or R.MTL.CHP as printed), `value` and `rating` as printed, `desc` (value + rating, single-spaced), `ohms` (numeric value, parsed; a convenience, not printed), `col` (printed column), `src`. The table prints no tolerance, so there is no `tolerance` field. `groups` summarises the two resistor families; three blank lines separate them in the print. (3) `carbonResistors`: 'Parts List for Carbon Resistors' (pdfPage 90, manual page 104): Value | 1/4W Type Part No. | 1/6W Type Part No., printed as two column groups (`group` 1 = left, 2 = right). `partNo_quarterW` / `partNo_sixthW` are as printed (small 4-character prefix, space, 4 large digits); `*_compact` joins them into the 8-character order number (derived). A 1/6W cell printed as the mark ※ gives `partNo_sixthW: null` plus `sixthW_printed: '※'`. `ohms` is the parsed numeric value; `sameForBoth` is true when both columns print the same number. `uncertain` + `note` + `expectedByPattern_quarterW` flag the one cell that looks like a misprint in the manual. `sizeFigure` describes the small drawing of the two body sizes. `pageNotes` holds every other piece of printed text on the two pages; `crossRefs` points at related statements on pages owned by other tasks; `stats` has the row counts.",
+  "_task": "T19",
+  "_pages": [
+    78,
+    90
+  ],
+  "pages": {
+    "78": {
+      "manualPage": "90-91",
+      "width": 4963,
+      "height": 3509,
+      "layout": "A3 spread. Left half (manual page 90): P.C.B. TONE CONTROL parts table in two printed columns. Right half (manual page 91): CHIP RESISTOR & CHIP METAL FILM RESISTOR table in two printed columns.",
+      "tables": [
+        {
+          "id": "toneControl-col1",
+          "bbox": [
+            443,
+            424,
+            928,
+            2775
+          ]
+        },
+        {
+          "id": "toneControl-col2",
+          "bbox": [
+            1546,
+            422,
+            926,
+            2775
+          ]
+        },
+        {
+          "id": "chipResistors-col1",
+          "bbox": [
+            2733,
+            420,
+            929,
+            2775
+          ]
+        },
+        {
+          "id": "chipResistors-col2",
+          "bbox": [
+            3835,
+            419,
+            931,
+            2774
+          ]
+        }
+      ]
+    },
+    "90": {
+      "manualPage": 104,
+      "width": 2480,
+      "height": 3509,
+      "layout": "A4 page: one ruled table, two column groups of Value | 1/4W Type Part No. | 1/6W Type Part No.; the size drawing sits in the lower right of the second group.",
+      "tables": [
+        {
+          "id": "carbonResistors",
+          "bbox": [
+            270,
+            446,
+            2043,
+            2763
+          ]
+        }
+      ]
+    }
+  },
+  "rows": [
+    {
+      "board": "TONE CONTROL",
+      "ref": null,
+      "partNo": "VZ802500",
+      "type": "P.C.B.",
+      "desc": "TONE CONTROL",
+      "new": true,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": true,
+      "col": 1,
+      "explain": {
+        "text": "Shaded row: the complete TONE CONTROL circuit-board assembly. The same board is labelled \"TONE CON\" on the PCB drawings and on the schematic.",
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "titles \"P.C.B. TONE CON (1)…(7)\" on pdfPage 47 and \"SCHEMATIC DIAGRAM (TONE CON)\" on pdfPage 59"
+      },
+      "src": [
+        78,
+        400,
+        535,
+        971,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "CB301",
+      "partNo": "VP113500",
+      "type": "CN.BS.PIN",
+      "desc": "10P",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        586,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "CB302",
+      "partNo": "VB858300",
+      "type": "CN.BS.PIN",
+      "desc": "4P",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        636,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "CB501",
+      "partNo": "VQ961300",
+      "type": "CN.BS.PIN",
+      "desc": "10P",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        688,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "CB502",
+      "partNo": "VQ961300",
+      "type": "CN.BS.PIN",
+      "desc": "10P",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        736,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "CB504",
+      "partNo": "VQ961300",
+      "type": "CN.BS.PIN",
+      "desc": "10P",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        786,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "CB505",
+      "partNo": "VQ961300",
+      "type": "CN.BS.PIN",
+      "desc": "10P",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        836,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "CB801",
+      "partNo": "VQ044900",
+      "type": "CN.BS.PIN",
+      "desc": "19P",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        886,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "CB802",
+      "partNo": "VQ963900",
+      "type": "CN.BS.PIN",
+      "desc": "18P",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        936,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "CB803",
+      "partNo": "VQ962100",
+      "type": "CN.BS.PIN",
+      "desc": "18P",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        986,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "CB805",
+      "partNo": "VD004700",
+      "type": "CN.BS.PIN",
+      "desc": "4P",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1036,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C302",
+      "partNo": "VD930900",
+      "type": "C.CE.SMI",
+      "desc": "0.1µF 25V",
+      "value": "0.1µF",
+      "rating": "25V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "0.1uF 25V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1086,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C303",
+      "partNo": "VD930900",
+      "type": "C.CE.SMI",
+      "desc": "0.1µF 25V",
+      "value": "0.1µF",
+      "rating": "25V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "0.1uF 25V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1136,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C305",
+      "partNo": "VD930900",
+      "type": "C.CE.SMI",
+      "desc": "0.1µF 25V",
+      "value": "0.1µF",
+      "rating": "25V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "0.1uF 25V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1186,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C801",
+      "partNo": "UA654470",
+      "type": "C.MYLAR",
+      "desc": "0.047µF 50V",
+      "value": "0.047µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "0.047uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1235,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C802",
+      "partNo": "UA654470",
+      "type": "C.MYLAR",
+      "desc": "0.047µF 50V",
+      "value": "0.047µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "0.047uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1285,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C803",
+      "partNo": "Vi844900",
+      "type": "C.EL",
+      "desc": "1µF 50V",
+      "value": "1µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "1uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1334,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C804",
+      "partNo": "UA654470",
+      "type": "C.MYLAR",
+      "desc": "0.047µF 50V",
+      "value": "0.047µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "0.047uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1386,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C805",
+      "partNo": "UA654470",
+      "type": "C.MYLAR",
+      "desc": "0.047µF 50V",
+      "value": "0.047µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "0.047uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1435,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C806",
+      "partNo": "Vi844900",
+      "type": "C.EL",
+      "desc": "1µF 50V",
+      "value": "1µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "1uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1485,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C807",
+      "partNo": "Vi845100",
+      "type": "C.EL",
+      "desc": "3.3µF 50V",
+      "value": "3.3µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "3.3uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1534,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C808",
+      "partNo": "Vi845600",
+      "type": "C.EL",
+      "desc": "47µF 50V",
+      "value": "47µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "47uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1585,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C809",
+      "partNo": "FU351220",
+      "type": "C.MICA",
+      "desc": "22pF 500V",
+      "value": "22pF",
+      "rating": "500V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1635,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C810",
+      "partNo": "Vi844900",
+      "type": "C.EL",
+      "desc": "1µF 50V",
+      "value": "1µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "1uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1685,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C811",
+      "partNo": "FU351220",
+      "type": "C.MICA",
+      "desc": "22pF 500V",
+      "value": "22pF",
+      "rating": "500V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1734,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C812",
+      "partNo": "Vi844900",
+      "type": "C.EL",
+      "desc": "1µF 50V",
+      "value": "1µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "1uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1784,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C813",
+      "partNo": "Vi845600",
+      "type": "C.EL",
+      "desc": "47µF 50V",
+      "value": "47µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "47uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1834,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C814",
+      "partNo": "Vi845600",
+      "type": "C.EL",
+      "desc": "47µF 50V",
+      "value": "47µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "47uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1885,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C815",
+      "partNo": "FU351220",
+      "type": "C.MICA",
+      "desc": "22pF 500V",
+      "value": "22pF",
+      "rating": "500V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1935,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C816",
+      "partNo": "Vi844900",
+      "type": "C.EL",
+      "desc": "1µF 50V",
+      "value": "1µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "1uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        1984,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C817",
+      "partNo": "VR168300",
+      "type": "C.MYLAR.ML",
+      "desc": "ECQ-V1H104JL3",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "explain": {
+        "text": "The description is a maker type number, not a value. ECQ-V1H104J is a Matsushita (Panasonic) ECQ-V stacked metallised polyester film capacitor: 1H = 50 V DC, 104 = 0.1 µF, J = ±5 %.",
+        "kind": "general",
+        "confidence": "medium"
+      },
+      "derived": {
+        "value": "0.1µF",
+        "rating": "50V",
+        "tolerance": "±5%",
+        "kind": "general",
+        "confidence": "medium",
+        "basis": "decoding of the maker type number ECQ-V1H104J"
+      },
+      "src": [
+        78,
+        443,
+        2035,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C818",
+      "partNo": "UA654220",
+      "type": "C.MYLAR",
+      "desc": "0.022µF 50V",
+      "value": "0.022µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "0.022uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2087,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C819",
+      "partNo": "UA654220",
+      "type": "C.MYLAR",
+      "desc": "0.022µF 50V",
+      "value": "0.022µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "0.022uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2133,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C820",
+      "partNo": "VR168300",
+      "type": "C.MYLAR.ML",
+      "desc": "ECQ-V1H104JL3",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "explain": {
+        "text": "Same part as C817: maker type number ECQ-V1H104J = 0.1 µF, 50 V DC, ±5 % film capacitor.",
+        "kind": "general",
+        "confidence": "medium"
+      },
+      "derived": {
+        "value": "0.1µF",
+        "rating": "50V",
+        "tolerance": "±5%",
+        "kind": "general",
+        "confidence": "medium",
+        "basis": "decoding of the maker type number ECQ-V1H104J"
+      },
+      "src": [
+        78,
+        443,
+        2184,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C821",
+      "partNo": "Vi845900",
+      "type": "C.EL",
+      "desc": "10µF 63V",
+      "value": "10µF",
+      "rating": "63V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "10uF 63V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2232,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C822",
+      "partNo": "VR168300",
+      "type": "C.MYLAR.ML",
+      "desc": "ECQ-V1H104JL3",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "explain": {
+        "text": "Same part as C817: maker type number ECQ-V1H104J = 0.1 µF, 50 V DC, ±5 % film capacitor.",
+        "kind": "general",
+        "confidence": "medium"
+      },
+      "derived": {
+        "value": "0.1µF",
+        "rating": "50V",
+        "tolerance": "±5%",
+        "kind": "general",
+        "confidence": "medium",
+        "basis": "decoding of the maker type number ECQ-V1H104J"
+      },
+      "src": [
+        78,
+        443,
+        2284,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C823",
+      "partNo": "UA654220",
+      "type": "C.MYLAR",
+      "desc": "0.022µF 50V",
+      "value": "0.022µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "0.022uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2334,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C824",
+      "partNo": "Vi845900",
+      "type": "C.EL",
+      "desc": "10µF 63V",
+      "value": "10µF",
+      "rating": "63V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "10uF 63V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2384,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C825",
+      "partNo": "UA652100",
+      "type": "C.MYLAR",
+      "desc": "100pF 50V",
+      "value": "100pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2435,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C826",
+      "partNo": "UA652100",
+      "type": "C.MYLAR",
+      "desc": "100pF 50V",
+      "value": "100pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2485,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C827",
+      "partNo": "Vi845900",
+      "type": "C.EL",
+      "desc": "10µF 63V",
+      "value": "10µF",
+      "rating": "63V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "10uF 63V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2534,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C829",
+      "partNo": "Vi845100",
+      "type": "C.EL",
+      "desc": "3.3µF 50V",
+      "value": "3.3µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "3.3uF 50V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2584,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C830",
+      "partNo": "UA652100",
+      "type": "C.MYLAR",
+      "desc": "100pF 50V",
+      "value": "100pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2635,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C831",
+      "partNo": "Vi845900",
+      "type": "C.EL",
+      "desc": "10µF 63V",
+      "value": "10µF",
+      "rating": "63V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "10uF 63V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2684,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C832",
+      "partNo": "Vi846000",
+      "type": "C.EL",
+      "desc": "22µF 63V",
+      "value": "22µF",
+      "rating": "63V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "22uF 63V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2734,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C833",
+      "partNo": "Vi846000",
+      "type": "C.EL",
+      "desc": "22µF 63V",
+      "value": "22µF",
+      "rating": "63V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "22uF 63V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2785,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C834",
+      "partNo": "Vi845900",
+      "type": "C.EL",
+      "desc": "10µF 63V",
+      "value": "10µF",
+      "rating": "63V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "10uF 63V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2835,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C835",
+      "partNo": "Vi842400",
+      "type": "C.EL",
+      "desc": "33µF 16V",
+      "value": "33µF",
+      "rating": "16V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "33uF 16V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2885,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C836",
+      "partNo": "Vi842400",
+      "type": "C.EL",
+      "desc": "33µF 16V",
+      "value": "33µF",
+      "rating": "16V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "33uF 16V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2934,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C837",
+      "partNo": "FG251220",
+      "type": "C.CE",
+      "desc": "22pF 50V",
+      "value": "22pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        2985,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C838",
+      "partNo": "FG212100",
+      "type": "C.CE",
+      "desc": "100pF 50V",
+      "value": "100pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 1,
+      "src": [
+        78,
+        443,
+        3035,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C839",
+      "partNo": "Vi841800",
+      "type": "C.EL",
+      "desc": "100µF 10V",
+      "value": "100µF",
+      "rating": "10V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "100uF 10V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        3086,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C840",
+      "partNo": "Vi841800",
+      "type": "C.EL",
+      "desc": "100µF 10V",
+      "value": "100µF",
+      "rating": "10V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "100uF 10V",
+      "col": 1,
+      "src": [
+        78,
+        443,
+        3134,
+        928,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C841",
+      "partNo": "FG212100",
+      "type": "C.CE",
+      "desc": "100pF 50V",
+      "value": "100pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        535,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C842",
+      "partNo": "FG251220",
+      "type": "C.CE",
+      "desc": "22pF 50V",
+      "value": "22pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        585,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C843",
+      "partNo": "Vi842900",
+      "type": "C.EL",
+      "desc": "470µF 16V",
+      "value": "470µF",
+      "rating": "16V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "470uF 16V",
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        635,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C844",
+      "partNo": "Vi842900",
+      "type": "C.EL",
+      "desc": "470µF 16V",
+      "value": "470µF",
+      "rating": "16V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "470uF 16V",
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        686,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C845",
+      "partNo": "VF466900",
+      "type": "C.CE.TUBLR",
+      "desc": "470pF 50V",
+      "value": "470pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        736,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C846",
+      "partNo": "VF466900",
+      "type": "C.CE.TUBLR",
+      "desc": "470pF 50V",
+      "value": "470pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        786,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C847",
+      "partNo": "VF467000",
+      "type": "C.CE.TUBLR",
+      "desc": "1000pF 50V",
+      "value": "1000pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        836,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C848",
+      "partNo": "VF467300",
+      "type": "C.CE.TUBLR",
+      "desc": "0.01µF 16V",
+      "value": "0.01µF",
+      "rating": "16V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "0.01uF 16V",
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        886,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C849",
+      "partNo": "VF467300",
+      "type": "C.CE.TUBLR",
+      "desc": "0.01µF 16V",
+      "value": "0.01µF",
+      "rating": "16V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "0.01uF 16V",
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        936,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C850",
+      "partNo": "VF467000",
+      "type": "C.CE.TUBLR",
+      "desc": "1000pF 50V",
+      "value": "1000pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        986,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C851",
+      "partNo": "VF467000",
+      "type": "C.CE.TUBLR",
+      "desc": "1000pF 50V",
+      "value": "1000pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        1035,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C852",
+      "partNo": "VF467300",
+      "type": "C.CE.TUBLR",
+      "desc": "0.01µF 16V",
+      "value": "0.01µF",
+      "rating": "16V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "0.01uF 16V",
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        1086,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C853",
+      "partNo": "Vi845600",
+      "type": "C.EL",
+      "desc": "47µF 50V",
+      "value": "47µF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "47uF 50V",
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        1134,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C854",
+      "partNo": "FU351220",
+      "type": "C.MICA",
+      "desc": "22pF 500V",
+      "value": "22pF",
+      "rating": "500V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        1184,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C855",
+      "partNo": "FG212100",
+      "type": "C.CE",
+      "desc": "100pF 50V",
+      "value": "100pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        1234,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C856",
+      "partNo": "FG212100",
+      "type": "C.CE",
+      "desc": "100pF 50V",
+      "value": "100pF",
+      "rating": "50V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        1284,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C857",
+      "partNo": "Vi842900",
+      "type": "C.EL",
+      "desc": "470µF 16V",
+      "value": "470µF",
+      "rating": "16V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "470uF 16V",
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        1334,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "C858",
+      "partNo": "Vi842900",
+      "type": "C.EL",
+      "desc": "470µF 16V",
+      "value": "470µF",
+      "rating": "16V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "470uF 16V",
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        1384,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "D302",
+      "partNo": "VG437400",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ5.1B 5.1V",
+      "value": "5.1V",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "MTZJ5.1B is the diode type number; 5.1V is its zener (regulating) voltage.",
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": [
+        78,
+        1546,
+        1434,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "D801",
+      "partNo": "VU264100",
+      "type": "DIODE",
+      "desc": "1SR139-400",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        1485,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "D802",
+      "partNo": "VU264100",
+      "type": "DIODE",
+      "desc": "1SR139-400",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        1533,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "IC302",
+      "partNo": "XF494A00",
+      "type": "IC",
+      "desc": "LB1641",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "LB1641 is a DC-motor driver IC. The TONE CON schematic labels this area MOTOR (most likely the motor that turns the volume knob).",
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "labels \"IC302 : LB1641\" and \"MOTOR\" read from the TONE CON schematic, pdfPage 59"
+      },
+      "src": [
+        78,
+        1546,
+        1583,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "IC801",
+      "partNo": "XM356A00",
+      "type": "IC",
+      "desc": "NJM2068LD",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "Dual low-noise op-amp; the schematic legend groups IC801 and IC803 as NJM2068L in the TONE AMP section.",
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "labels \"IC801, 803 : NJM2068L\" and \"TONE AMP\" on the TONE CON schematic, pdfPage 59"
+      },
+      "src": [
+        78,
+        1546,
+        1634,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "IC802",
+      "partNo": "XB247301",
+      "type": "IC",
+      "desc": "µPC4570HA",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "descPrinted": "uPC4570HA",
+      "col": 2,
+      "explain": {
+        "text": "Printed \"uPC4570HA\": the parts-list typeface has no µ. The device is the NEC µPC4570HA dual op-amp.",
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": [
+        78,
+        1546,
+        1683,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "IC803",
+      "partNo": "XM356A00",
+      "type": "IC",
+      "desc": "NJM2068LD",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "Dual low-noise op-amp; the schematic legend groups IC801 and IC803 as NJM2068L in the TONE AMP section.",
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "labels \"IC801, 803 : NJM2068L\" and \"TONE AMP\" on the TONE CON schematic, pdfPage 59"
+      },
+      "src": [
+        78,
+        1546,
+        1732,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "IC804",
+      "partNo": "XP844A00",
+      "type": "IC",
+      "desc": "NJM4556AL",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "NJM4556AL is a dual op-amp with high output current; the schematic labels this stage PHONES AMP (it drives the headphone jack JK802).",
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "labels \"IC804 : NJM4556AL\", \"PHONES AMP\" and \"PHONES\" on the TONE CON schematic, pdfPage 59"
+      },
+      "src": [
+        78,
+        1546,
+        1784,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "JK801",
+      "partNo": "VT034300",
+      "type": "CN.DIN",
+      "desc": "1P",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        1834,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "JK802",
+      "partNo": "VT749200",
+      "type": "JACK.PHONE",
+      "desc": "HLJ5307",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        1885,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "PJ801",
+      "partNo": "VU459400",
+      "type": "JACK.PIN",
+      "desc": "3P",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        1934,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "Q801",
+      "partNo": "VK432900",
+      "type": "TR",
+      "desc": "2SD1915F S,T",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "\"S,T\" after the type number are the transistor's gain-rank letters: either rank is supplied/acceptable.",
+        "kind": "general",
+        "confidence": "medium"
+      },
+      "src": [
+        78,
+        1546,
+        1984,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "Q802",
+      "partNo": "VK432900",
+      "type": "TR",
+      "desc": "2SD1915F S,T",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "\"S,T\" after the type number are the transistor's gain-rank letters: either rank is supplied/acceptable.",
+        "kind": "general",
+        "confidence": "medium"
+      },
+      "src": [
+        78,
+        1546,
+        2033,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "Q803",
+      "partNo": "VK432900",
+      "type": "TR",
+      "desc": "2SD1915F S,T",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "\"S,T\" after the type number are the transistor's gain-rank letters: either rank is supplied/acceptable.",
+        "kind": "general",
+        "confidence": "medium"
+      },
+      "src": [
+        78,
+        1546,
+        2084,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "Q804",
+      "partNo": "VK432900",
+      "type": "TR",
+      "desc": "2SD1915F S,T",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "\"S,T\" after the type number are the transistor's gain-rank letters: either rank is supplied/acceptable.",
+        "kind": "general",
+        "confidence": "medium"
+      },
+      "src": [
+        78,
+        1546,
+        2131,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "R838",
+      "partNo": "HV453330",
+      "type": "R.CAR.FP",
+      "desc": "3.3Ω 1/4W",
+      "value": "3.3Ω",
+      "rating": "1/4W",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "Flame-proof carbon resistors are listed here with their own HV45 numbers (ordinary carbon resistors are not listed per board). The last four digits use the same value code as the carbon-resistor table: 3330 = 3.3 Ω.",
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "value code pattern of the carbon resistor table, pdfPage 90"
+      },
+      "src": [
+        78,
+        1546,
+        2182,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "R839",
+      "partNo": "HV453330",
+      "type": "R.CAR.FP",
+      "desc": "3.3Ω 1/4W",
+      "value": "3.3Ω",
+      "rating": "1/4W",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "Flame-proof carbon resistor; value code 3330 = 3.3 Ω (same code as the carbon-resistor table, pdfPage 90).",
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "value code pattern of the carbon resistor table, pdfPage 90"
+      },
+      "src": [
+        78,
+        1546,
+        2231,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "R852",
+      "partNo": "HV455220",
+      "type": "R.CAR.FP",
+      "desc": "220Ω 1/4W",
+      "value": "220Ω",
+      "rating": "1/4W",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "Flame-proof carbon resistor; value code 5220 = 220 Ω (same code as the carbon-resistor table, pdfPage 90).",
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "value code pattern of the carbon resistor table, pdfPage 90"
+      },
+      "src": [
+        78,
+        1546,
+        2280,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "R859",
+      "partNo": "HV455220",
+      "type": "R.CAR.FP",
+      "desc": "220Ω 1/4W",
+      "value": "220Ω",
+      "rating": "1/4W",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "Flame-proof carbon resistor; value code 5220 = 220 Ω (same code as the carbon-resistor table, pdfPage 90).",
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "value code pattern of the carbon resistor table, pdfPage 90"
+      },
+      "src": [
+        78,
+        1546,
+        2332,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "R860",
+      "partNo": "HV455100",
+      "type": "R.CAR.FP",
+      "desc": "100Ω 1/4W",
+      "value": "100Ω",
+      "rating": "1/4W",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "Flame-proof carbon resistor; value code 5100 = 100 Ω (same code as the carbon-resistor table, pdfPage 90).",
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "value code pattern of the carbon resistor table, pdfPage 90"
+      },
+      "src": [
+        78,
+        1546,
+        2381,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "R861",
+      "partNo": "HV455100",
+      "type": "R.CAR.FP",
+      "desc": "100Ω 1/4W",
+      "value": "100Ω",
+      "rating": "1/4W",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "Flame-proof carbon resistor; value code 5100 = 100 Ω (same code as the carbon-resistor table, pdfPage 90).",
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "value code pattern of the carbon resistor table, pdfPage 90"
+      },
+      "src": [
+        78,
+        1546,
+        2432,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "SW301",
+      "partNo": "VZ630900",
+      "type": "SW.RT.ENC",
+      "desc": "EC16B12202",
+      "new": true,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "SW.RT.ENC = rotary encoder (EC16B is an Alps encoder family). The schematic labels the nearby circuit INPUT SEL., i.e. this is the front-panel input selector knob.",
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "label \"INPUT SEL.\" near SW301 on the TONE CON schematic, pdfPage 59"
+      },
+      "src": [
+        78,
+        1503,
+        2483,
+        969,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "SW801",
+      "partNo": "VD357300",
+      "type": "SW.PUSH",
+      "desc": "SPUN12",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        2533,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "SW803",
+      "partNo": "VT904100",
+      "type": "SW.RT",
+      "desc": "SRRM17",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        2582,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "VR801",
+      "partNo": "VU145100",
+      "type": "VR",
+      "desc": "16KΩ",
+      "value": "16KΩ",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "One of the two tone-control potentiometers (the block diagram labels \"TONE CONTROL VR801,802\"; the schematic labels BASS and TREBLE).",
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "block diagram pdfPage 40 and TONE CON schematic pdfPage 59 (labels read via OCR)"
+      },
+      "src": [
+        78,
+        1546,
+        2631,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "VR802",
+      "partNo": "VU145200",
+      "type": "VR",
+      "desc": "20KΩ",
+      "value": "20KΩ",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "One of the two tone-control potentiometers (the block diagram labels \"TONE CONTROL VR801,802\"; the schematic labels BASS and TREBLE).",
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "block diagram pdfPage 40 and TONE CON schematic pdfPage 59 (labels read via OCR)"
+      },
+      "src": [
+        78,
+        1546,
+        2681,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": "VR803",
+      "partNo": "VU145000",
+      "type": "VR",
+      "desc": "MN30KΩ",
+      "value": "MN30KΩ",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "explain": {
+        "text": "\"MN\" is printed in front of the resistance; MN is the usual marking for a balance-control taper, and the schematic carries a \"BALLANCE\" [sic] label, so this is most likely the BALANCE control.",
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "part description + \"BALLANCE\" label on the TONE CON schematic, pdfPage 59; VR801/VR802 are the tone controls per pdfPage 40"
+      },
+      "src": [
+        78,
+        1546,
+        2731,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": null,
+      "partNo": "VJ828000",
+      "type": "PIN",
+      "desc": "IMSA-6024-03E",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        2782,
+        926,
+        50
+      ]
+    },
+    {
+      "board": "TONE CONTROL",
+      "ref": null,
+      "partNo": "BB071360",
+      "type": "SCR.TERM",
+      "desc": "8.3x13",
+      "new": false,
+      "safety": false,
+      "notInAssy": false,
+      "isAssembly": false,
+      "col": 2,
+      "src": [
+        78,
+        1546,
+        2833,
+        926,
+        50
+      ]
+    }
+  ],
+  "boardInfo": {
+    "board": "TONE CONTROL",
+    "titlePrinted": "P.C.B. TONE CONTROL",
+    "aliases": [
+      "TONE CON"
+    ],
+    "assemblyPartNo": "VZ802500",
+    "assemblyIsNewPart": true,
+    "columns": [
+      "Schm Ref.",
+      "PART NO.",
+      "Description"
+    ],
+    "src": {
+      "pdfPage": 78,
+      "manualPage": 90,
+      "bbox": [
+        1164,
+        330,
+        603,
+        57
+      ]
+    },
+    "seeAlso": [
+      {
+        "what": "PCB drawings titled \"P.C.B. TONE CON (1)\" … \"(7)\": the assembly is drawn as seven small boards",
+        "pdfPage": 47,
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "board titles read from the OCR of pdfPage 47 (page owned by the PCB task)"
+      },
+      {
+        "what": "schematic titled \"SCHEMATIC DIAGRAM (TONE CON)\"",
+        "pdfPage": 59,
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "sheet title read from pdfPage 59 (page owned by the schematic task)"
+      },
+      {
+        "what": "block diagram label \"TONE CONTROL VR801,802\"",
+        "pdfPage": 40,
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "OCR of pdfPage 40"
+      }
+    ],
+    "beginner": "This is the shopping list for the circuit board(s) behind the front-panel tone and listening controls. It carries the BASS and TREBLE knobs and (most likely) the BALANCE knob, the small amplifier chips that do the tone shaping, the headphone amplifier and headphone socket, the input-selector knob, front-panel input sockets (the diagram labels them VIDEO AUX), and the chip that drives a small motor (most likely the one that turns the volume knob). The first, shaded line is the whole board as one spare part; every line under it is one component on that board. The left code (for example C803) is the label printed next to the part on the board and on the circuit diagram; the 8-character PART NO. is what you would order. An asterisk in front of a line means \"New Parts\"; a part that was new for this model. Ordinary small resistors are deliberately missing from this list: their order numbers are in the two resistor tables (chip resistors beside this list, wire-leaded carbon resistors on the last page).",
+    "technician": "P.C.B. TONE CONTROL ass'y VZ802500 (new part), 99 component rows: CB301/302, CB501/502/504/505, CB801–803/805 board connectors; C302–C305 and C801–C858 (no C304, C828 in the list); D302 (MTZJ5.1B), D801/802 (1SR139-400); IC302 LB1641 (motor driver), IC801/803 NJM2068LD and IC802 µPC4570HA (tone amp), IC804 NJM4556AL (phones amp); JK801 CN.DIN 1P, JK802 phone jack HLJ5307, PJ801 3P pin jack; Q801–804 2SD1915F (S,T); R838/839 3.3 Ω, R852/859 220 Ω, R860/861 100 Ω flame-proof carbon 1/4 W; SW301 rotary encoder EC16B12202 (new part), SW801 push SPUN12, SW803 rotary SRRM17; VR801 16 kΩ, VR802 20 kΩ, VR803 MN 30 kΩ; plus PIN IMSA-6024-03E (VJ828000) and SCR.TERM 8.3x13 (BB071360) without references. All other resistors on the board are chip or ordinary carbon types and must be looked up by value in `chipResistors` / `carbonResistors`.",
+    "kind": "derived",
+    "confidence": "medium",
+    "basis": "part descriptions on this page plus section labels (TONE AMP, PHONES AMP, PHONES, MOTOR, INPUT SEL., BASS, TREBLE, BALLANCE, EXTENSION, VIDEO AUX, RECOUT, MUTE) read via OCR from the TONE CON schematic, pdfPage 59; function-to-reference assignments other than those quoted in row `explain` notes were not traced on the schematic"
+  },
+  "chipResistors": {
+    "title": "CHIP RESISTOR & CHIP METAL FILM RESISTOR",
+    "titlePrinted": "■ CHIP RESISTOR & CHIP METAL FILM RESISTOR",
+    "manualPage": 91,
+    "src": {
+      "pdfPage": 78,
+      "manualPage": 91,
+      "bbox": [
+        2749,
+        306,
+        1455,
+        62
+      ]
+    },
+    "columns": [
+      "Schm Ref.",
+      "PART NO.",
+      "Description"
+    ],
+    "columnsNote": "Same frame as the board parts lists. \"Schm Ref.\" is empty on every row (the table is not tied to particular references). \"Description\" holds three things side by side: type abbreviation, resistance, power rating.",
+    "groups": [
+      {
+        "type": "R.CAR.CHP",
+        "meaning": "CHIP RESISTOR",
+        "meaningSrc": {
+          "pdfPage": 62,
+          "manualPage": 74,
+          "bbox": [
+            1324,
+            1182,
+            564,
+            40
+          ]
+        },
+        "rows": 36,
+        "rating": "1/10W",
+        "first": "0Ω",
+        "last": "1MΩ",
+        "partNoPattern": {
+          "text": "RD25 + decade digit + two significant figures + 0 (decade digit 3 = ×0.1 Ω, 4 = ×1 Ω, 5 = ×10 Ω, 6 = ×100 Ω, 7 = ×1 kΩ, 8 = ×10 kΩ, 9 = ×100 kΩ); RD250000 is the 0 Ω jumper. Every printed row fits.",
+          "kind": "derived",
+          "confidence": "high",
+          "basis": "all 36 printed rows checked against the rule"
+        }
+      },
+      {
+        "type": "R.MTL.CHP",
+        "meaning": "CHIP METAL FILM RESISTOR",
+        "meaningSrc": {
+          "pdfPage": 62,
+          "manualPage": 74,
+          "bbox": [
+            1324,
+            1311,
+            780,
+            40
+          ]
+        },
+        "rows": 47,
+        "rating": "1/10W",
+        "first": "47Ω",
+        "last": "1MΩ",
+        "partNoPattern": {
+          "text": "Not value-coded: Vi19xxxx numbers rise by 100 per standard (E24) value step, with two irregular steps as printed (3.3KΩ Vi196100 → 4.7KΩ Vi196600, and 82KΩ Vi199600 → 91KΩ Vi199900); values above 100KΩ use VK58xxxx numbers. Do not compute a number for an unlisted value.",
+          "kind": "derived",
+          "confidence": "medium",
+          "basis": "differences between consecutive printed part numbers"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "partNo": "RD250000",
+        "type": "R.CAR.CHP",
+        "value": "0Ω",
+        "ohms": 0,
+        "rating": "1/10W",
+        "desc": "0Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          533,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD253220",
+        "type": "R.CAR.CHP",
+        "value": "2.2Ω",
+        "ohms": 2.2,
+        "rating": "1/10W",
+        "desc": "2.2Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          585,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD253470",
+        "type": "R.CAR.CHP",
+        "value": "4.7Ω",
+        "ohms": 4.7,
+        "rating": "1/10W",
+        "desc": "4.7Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          634,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD254220",
+        "type": "R.CAR.CHP",
+        "value": "22Ω",
+        "ohms": 22,
+        "rating": "1/10W",
+        "desc": "22Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          684,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD254470",
+        "type": "R.CAR.CHP",
+        "value": "47Ω",
+        "ohms": 47,
+        "rating": "1/10W",
+        "desc": "47Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          733,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD254680",
+        "type": "R.CAR.CHP",
+        "value": "68Ω",
+        "ohms": 68,
+        "rating": "1/10W",
+        "desc": "68Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          783,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD254750",
+        "type": "R.CAR.CHP",
+        "value": "75Ω",
+        "ohms": 75,
+        "rating": "1/10W",
+        "desc": "75Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          833,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD254820",
+        "type": "R.CAR.CHP",
+        "value": "82Ω",
+        "ohms": 82,
+        "rating": "1/10W",
+        "desc": "82Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          882,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD255100",
+        "type": "R.CAR.CHP",
+        "value": "100Ω",
+        "ohms": 100,
+        "rating": "1/10W",
+        "desc": "100Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          933,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD255120",
+        "type": "R.CAR.CHP",
+        "value": "120Ω",
+        "ohms": 120,
+        "rating": "1/10W",
+        "desc": "120Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          982,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD255150",
+        "type": "R.CAR.CHP",
+        "value": "150Ω",
+        "ohms": 150,
+        "rating": "1/10W",
+        "desc": "150Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1033,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD255200",
+        "type": "R.CAR.CHP",
+        "value": "200Ω",
+        "ohms": 200,
+        "rating": "1/10W",
+        "desc": "200Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1083,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD255330",
+        "type": "R.CAR.CHP",
+        "value": "330Ω",
+        "ohms": 330,
+        "rating": "1/10W",
+        "desc": "330Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1134,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD255470",
+        "type": "R.CAR.CHP",
+        "value": "470Ω",
+        "ohms": 470,
+        "rating": "1/10W",
+        "desc": "470Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1184,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD255680",
+        "type": "R.CAR.CHP",
+        "value": "680Ω",
+        "ohms": 680,
+        "rating": "1/10W",
+        "desc": "680Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1234,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD255820",
+        "type": "R.CAR.CHP",
+        "value": "820Ω",
+        "ohms": 820,
+        "rating": "1/10W",
+        "desc": "820Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1283,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD256100",
+        "type": "R.CAR.CHP",
+        "value": "1KΩ",
+        "ohms": 1000,
+        "rating": "1/10W",
+        "desc": "1KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1333,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD256220",
+        "type": "R.CAR.CHP",
+        "value": "2.2KΩ",
+        "ohms": 2200,
+        "rating": "1/10W",
+        "desc": "2.2KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1385,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD256330",
+        "type": "R.CAR.CHP",
+        "value": "3.3KΩ",
+        "ohms": 3300,
+        "rating": "1/10W",
+        "desc": "3.3KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1433,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD256390",
+        "type": "R.CAR.CHP",
+        "value": "3.9KΩ",
+        "ohms": 3900,
+        "rating": "1/10W",
+        "desc": "3.9KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1485,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD256430",
+        "type": "R.CAR.CHP",
+        "value": "4.3KΩ",
+        "ohms": 4300,
+        "rating": "1/10W",
+        "desc": "4.3KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1532,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD256470",
+        "type": "R.CAR.CHP",
+        "value": "4.7KΩ",
+        "ohms": 4700,
+        "rating": "1/10W",
+        "desc": "4.7KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1583,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD256680",
+        "type": "R.CAR.CHP",
+        "value": "6.8KΩ",
+        "ohms": 6800,
+        "rating": "1/10W",
+        "desc": "6.8KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1633,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD256750",
+        "type": "R.CAR.CHP",
+        "value": "7.5KΩ",
+        "ohms": 7500,
+        "rating": "1/10W",
+        "desc": "7.5KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1684,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD256820",
+        "type": "R.CAR.CHP",
+        "value": "8.2KΩ",
+        "ohms": 8200,
+        "rating": "1/10W",
+        "desc": "8.2KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1733,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD256910",
+        "type": "R.CAR.CHP",
+        "value": "9.1KΩ",
+        "ohms": 9100,
+        "rating": "1/10W",
+        "desc": "9.1KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1782,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD257100",
+        "type": "R.CAR.CHP",
+        "value": "10KΩ",
+        "ohms": 10000,
+        "rating": "1/10W",
+        "desc": "10KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1831,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD257180",
+        "type": "R.CAR.CHP",
+        "value": "18KΩ",
+        "ohms": 18000,
+        "rating": "1/10W",
+        "desc": "18KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1882,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD257220",
+        "type": "R.CAR.CHP",
+        "value": "22KΩ",
+        "ohms": 22000,
+        "rating": "1/10W",
+        "desc": "22KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1932,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD257270",
+        "type": "R.CAR.CHP",
+        "value": "27KΩ",
+        "ohms": 27000,
+        "rating": "1/10W",
+        "desc": "27KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          1982,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD257470",
+        "type": "R.CAR.CHP",
+        "value": "47KΩ",
+        "ohms": 47000,
+        "rating": "1/10W",
+        "desc": "47KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2032,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD257680",
+        "type": "R.CAR.CHP",
+        "value": "68KΩ",
+        "ohms": 68000,
+        "rating": "1/10W",
+        "desc": "68KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2080,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD257820",
+        "type": "R.CAR.CHP",
+        "value": "82KΩ",
+        "ohms": 82000,
+        "rating": "1/10W",
+        "desc": "82KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2131,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD258100",
+        "type": "R.CAR.CHP",
+        "value": "100KΩ",
+        "ohms": 100000,
+        "rating": "1/10W",
+        "desc": "100KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2180,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD258220",
+        "type": "R.CAR.CHP",
+        "value": "220KΩ",
+        "ohms": 220000,
+        "rating": "1/10W",
+        "desc": "220KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2230,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "RD259100",
+        "type": "R.CAR.CHP",
+        "value": "1MΩ",
+        "ohms": 1000000,
+        "rating": "1/10W",
+        "desc": "1MΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2281,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi191700",
+        "type": "R.MTL.CHP",
+        "value": "47Ω",
+        "ohms": 47,
+        "rating": "1/10W",
+        "desc": "47Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2481,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi191800",
+        "type": "R.MTL.CHP",
+        "value": "51Ω",
+        "ohms": 51,
+        "rating": "1/10W",
+        "desc": "51Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2532,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi192400",
+        "type": "R.MTL.CHP",
+        "value": "91Ω",
+        "ohms": 91,
+        "rating": "1/10W",
+        "desc": "91Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2581,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi192500",
+        "type": "R.MTL.CHP",
+        "value": "100Ω",
+        "ohms": 100,
+        "rating": "1/10W",
+        "desc": "100Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2631,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi192700",
+        "type": "R.MTL.CHP",
+        "value": "120Ω",
+        "ohms": 120,
+        "rating": "1/10W",
+        "desc": "120Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2682,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi192900",
+        "type": "R.MTL.CHP",
+        "value": "150Ω",
+        "ohms": 150,
+        "rating": "1/10W",
+        "desc": "150Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2731,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi193300",
+        "type": "R.MTL.CHP",
+        "value": "220Ω",
+        "ohms": 220,
+        "rating": "1/10W",
+        "desc": "220Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2781,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi193700",
+        "type": "R.MTL.CHP",
+        "value": "330Ω",
+        "ohms": 330,
+        "rating": "1/10W",
+        "desc": "330Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2831,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi194100",
+        "type": "R.MTL.CHP",
+        "value": "470Ω",
+        "ohms": 470,
+        "rating": "1/10W",
+        "desc": "470Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2880,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi194700",
+        "type": "R.MTL.CHP",
+        "value": "820Ω",
+        "ohms": 820,
+        "rating": "1/10W",
+        "desc": "820Ω 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2930,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi194900",
+        "type": "R.MTL.CHP",
+        "value": "1KΩ",
+        "ohms": 1000,
+        "rating": "1/10W",
+        "desc": "1KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          2981,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi195000",
+        "type": "R.MTL.CHP",
+        "value": "1.1KΩ",
+        "ohms": 1100,
+        "rating": "1/10W",
+        "desc": "1.1KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          3032,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi195100",
+        "type": "R.MTL.CHP",
+        "value": "1.2KΩ",
+        "ohms": 1200,
+        "rating": "1/10W",
+        "desc": "1.2KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          3081,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi195200",
+        "type": "R.MTL.CHP",
+        "value": "1.3KΩ",
+        "ohms": 1300,
+        "rating": "1/10W",
+        "desc": "1.3KΩ 1/10W",
+        "col": 1,
+        "src": [
+          78,
+          2733,
+          3131,
+          929,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi195300",
+        "type": "R.MTL.CHP",
+        "value": "1.5KΩ",
+        "ohms": 1500,
+        "rating": "1/10W",
+        "desc": "1.5KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          533,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi195400",
+        "type": "R.MTL.CHP",
+        "value": "1.6KΩ",
+        "ohms": 1600,
+        "rating": "1/10W",
+        "desc": "1.6KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          583,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi195500",
+        "type": "R.MTL.CHP",
+        "value": "1.8KΩ",
+        "ohms": 1800,
+        "rating": "1/10W",
+        "desc": "1.8KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          632,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi195700",
+        "type": "R.MTL.CHP",
+        "value": "2.2KΩ",
+        "ohms": 2200,
+        "rating": "1/10W",
+        "desc": "2.2KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          684,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi195900",
+        "type": "R.MTL.CHP",
+        "value": "2.7KΩ",
+        "ohms": 2700,
+        "rating": "1/10W",
+        "desc": "2.7KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          732,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi196100",
+        "type": "R.MTL.CHP",
+        "value": "3.3KΩ",
+        "ohms": 3300,
+        "rating": "1/10W",
+        "desc": "3.3KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          782,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi196600",
+        "type": "R.MTL.CHP",
+        "value": "4.7KΩ",
+        "ohms": 4700,
+        "rating": "1/10W",
+        "desc": "4.7KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          832,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi196700",
+        "type": "R.MTL.CHP",
+        "value": "5.1KΩ",
+        "ohms": 5100,
+        "rating": "1/10W",
+        "desc": "5.1KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          882,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi196800",
+        "type": "R.MTL.CHP",
+        "value": "5.6KΩ",
+        "ohms": 5600,
+        "rating": "1/10W",
+        "desc": "5.6KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          931,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi196900",
+        "type": "R.MTL.CHP",
+        "value": "6.2KΩ",
+        "ohms": 6200,
+        "rating": "1/10W",
+        "desc": "6.2KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          981,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi197000",
+        "type": "R.MTL.CHP",
+        "value": "6.8KΩ",
+        "ohms": 6800,
+        "rating": "1/10W",
+        "desc": "6.8KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1031,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi197100",
+        "type": "R.MTL.CHP",
+        "value": "7.5KΩ",
+        "ohms": 7500,
+        "rating": "1/10W",
+        "desc": "7.5KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1081,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi197200",
+        "type": "R.MTL.CHP",
+        "value": "8.2KΩ",
+        "ohms": 8200,
+        "rating": "1/10W",
+        "desc": "8.2KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1131,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi197400",
+        "type": "R.MTL.CHP",
+        "value": "10KΩ",
+        "ohms": 10000,
+        "rating": "1/10W",
+        "desc": "10KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1181,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi197600",
+        "type": "R.MTL.CHP",
+        "value": "12KΩ",
+        "ohms": 12000,
+        "rating": "1/10W",
+        "desc": "12KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1232,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi197700",
+        "type": "R.MTL.CHP",
+        "value": "13KΩ",
+        "ohms": 13000,
+        "rating": "1/10W",
+        "desc": "13KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1281,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi198000",
+        "type": "R.MTL.CHP",
+        "value": "18KΩ",
+        "ohms": 18000,
+        "rating": "1/10W",
+        "desc": "18KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1331,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi198200",
+        "type": "R.MTL.CHP",
+        "value": "22KΩ",
+        "ohms": 22000,
+        "rating": "1/10W",
+        "desc": "22KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1381,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi198400",
+        "type": "R.MTL.CHP",
+        "value": "27KΩ",
+        "ohms": 27000,
+        "rating": "1/10W",
+        "desc": "27KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1430,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi198500",
+        "type": "R.MTL.CHP",
+        "value": "30KΩ",
+        "ohms": 30000,
+        "rating": "1/10W",
+        "desc": "30KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1479,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi198600",
+        "type": "R.MTL.CHP",
+        "value": "33KΩ",
+        "ohms": 33000,
+        "rating": "1/10W",
+        "desc": "33KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1530,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi198800",
+        "type": "R.MTL.CHP",
+        "value": "39KΩ",
+        "ohms": 39000,
+        "rating": "1/10W",
+        "desc": "39KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1579,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi199000",
+        "type": "R.MTL.CHP",
+        "value": "47KΩ",
+        "ohms": 47000,
+        "rating": "1/10W",
+        "desc": "47KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1629,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi199200",
+        "type": "R.MTL.CHP",
+        "value": "56KΩ",
+        "ohms": 56000,
+        "rating": "1/10W",
+        "desc": "56KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1680,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi199600",
+        "type": "R.MTL.CHP",
+        "value": "82KΩ",
+        "ohms": 82000,
+        "rating": "1/10W",
+        "desc": "82KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1729,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi199900",
+        "type": "R.MTL.CHP",
+        "value": "91KΩ",
+        "ohms": 91000,
+        "rating": "1/10W",
+        "desc": "91KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1780,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "Vi200000",
+        "type": "R.MTL.CHP",
+        "value": "100KΩ",
+        "ohms": 100000,
+        "rating": "1/10W",
+        "desc": "100KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1830,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "VK581200",
+        "type": "R.MTL.CHP",
+        "value": "120KΩ",
+        "ohms": 120000,
+        "rating": "1/10W",
+        "desc": "120KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1880,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "VK581600",
+        "type": "R.MTL.CHP",
+        "value": "180KΩ",
+        "ohms": 180000,
+        "rating": "1/10W",
+        "desc": "180KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1930,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "VK582000",
+        "type": "R.MTL.CHP",
+        "value": "270KΩ",
+        "ohms": 270000,
+        "rating": "1/10W",
+        "desc": "270KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          1981,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "VK582200",
+        "type": "R.MTL.CHP",
+        "value": "330KΩ",
+        "ohms": 330000,
+        "rating": "1/10W",
+        "desc": "330KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          2030,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "VK582600",
+        "type": "R.MTL.CHP",
+        "value": "470KΩ",
+        "ohms": 470000,
+        "rating": "1/10W",
+        "desc": "470KΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          2079,
+          931,
+          50
+        ]
+      },
+      {
+        "partNo": "VK583400",
+        "type": "R.MTL.CHP",
+        "value": "1MΩ",
+        "ohms": 1000000,
+        "rating": "1/10W",
+        "desc": "1MΩ 1/10W",
+        "col": 2,
+        "src": [
+          78,
+          3835,
+          2129,
+          931,
+          50
+        ]
+      }
+    ],
+    "notes": [
+      "*New Parts"
+    ],
+    "notesDetail": [
+      {
+        "text": "*New Parts",
+        "plain": "Footer printed under both columns of the table. It explains the * mark used in the parts lists; no row of this table carries the mark.",
+        "src": {
+          "pdfPage": 78,
+          "manualPage": 91,
+          "bbox": [
+            2737,
+            3210,
+            165,
+            31
+          ]
+        }
+      },
+      {
+        "text": "*New Parts",
+        "plain": "Same footer under the second column.",
+        "src": {
+          "pdfPage": 78,
+          "manualPage": 91,
+          "bbox": [
+            3840,
+            3211,
+            162,
+            29
+          ]
+        }
+      },
+      {
+        "text": "Three blank lines separate the R.CAR.CHP block (36 rows) from the R.MTL.CHP block (47 rows, continuing into the second column).",
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "layout of the printed table",
+        "src": {
+          "pdfPage": 78,
+          "manualPage": 91,
+          "bbox": [
+            2733,
+            2330,
+            929,
+            150
+          ]
+        }
+      }
+    ],
+    "explain": {
+      "beginner": "Chip resistors are the tiny black rectangles soldered flat onto the boards. The board-by-board parts lists leave them out, so this table is where you find their order numbers. Read the resistance you need from the circuit diagram, find the same value here, and take the PART NO. on that line. There are two families: ordinary chip resistors (R.CAR.CHP) and more precise metal-film chip resistors (R.MTL.CHP); replace like with like (the circuit diagram, not this table, tells you which kind sits where). All of them are rated 1/10 watt. \"K\" means thousands of ohms and \"M\" millions (4.7KΩ = 4,700 Ω). 0 Ω is a link, a chip used as a wire bridge.",
+      "technician": "83 rows, all 1/10 W: 36 × R.CAR.CHP (RD25xxxx, 0 Ω and 2.2 Ω–1 MΩ, selected values only) and 47 × R.MTL.CHP (Vi19xxxx / Vi200000 / VK58xxxx, 47 Ω–1 MΩ, selected values only). No tolerance, size code or reference designators are printed; the board lists (pdfPages 63–77) contain no chip-resistor rows, so the schematic value is the only key. Only the printed values are listed: a value missing from the table has no part number here, and the table does not say which circuit positions use which family; take that from the schematic.",
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "this table; note on pdfPage 62 \"Chip resistors and chip metal film resistors are listed on page 91.\"; absence of R.CAR.CHP / R.MTL.CHP rows in the OCR of pdfPages 63–77"
+    }
+  },
+  "carbonResistors": {
+    "title": "Parts List for Carbon Resistors",
+    "manualPage": 104,
+    "src": {
+      "pdfPage": 90,
+      "manualPage": 104,
+      "bbox": [
+        641,
+        308,
+        1300,
+        82
+      ]
+    },
+    "columns": [
+      "Value",
+      "1/4W Type Part No.",
+      "1/6W Type Part No."
+    ],
+    "columnsNote": "The three headings are printed twice (two column groups side by side). \"1/4W\" and \"1/6W\" are in bold. Each part number is printed as a small 4-character prefix followed by four large digits.",
+    "rows": [
+      {
+        "value": "1.0 Ω",
+        "ohms": 1,
+        "partNo_quarterW": "HJ35 3100",
+        "partNo_sixthW": "HF85 3100",
+        "partNo_quarterW_compact": "HJ353100",
+        "partNo_sixthW_compact": "HF853100",
+        "sameForBoth": false,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          509,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "1.8 Ω",
+        "ohms": 1.8,
+        "partNo_quarterW": "HJ35 3180",
+        "partNo_sixthW": null,
+        "sixthW_printed": "※",
+        "partNo_quarterW_compact": "HJ353180",
+        "partNo_sixthW_compact": null,
+        "sameForBoth": false,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          559,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "2.2 Ω",
+        "ohms": 2.2,
+        "partNo_quarterW": "HJ35 3220",
+        "partNo_sixthW": "HF85 3220",
+        "partNo_quarterW_compact": "HJ353220",
+        "partNo_sixthW_compact": "HF853220",
+        "sameForBoth": false,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          609,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "3.3 Ω",
+        "ohms": 3.3,
+        "partNo_quarterW": "HJ35 3330",
+        "partNo_sixthW": "HF85 3330",
+        "partNo_quarterW_compact": "HJ353330",
+        "partNo_sixthW_compact": "HF853330",
+        "sameForBoth": false,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          659,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "4.7 Ω",
+        "ohms": 4.7,
+        "partNo_quarterW": "HJ35 3470",
+        "partNo_sixthW": "HF85 3470",
+        "partNo_quarterW_compact": "HJ353470",
+        "partNo_sixthW_compact": "HF853470",
+        "sameForBoth": false,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          709,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "5.6 Ω",
+        "ohms": 5.6,
+        "partNo_quarterW": "HJ35 3560",
+        "partNo_sixthW": "HF85 3560",
+        "partNo_quarterW_compact": "HJ353560",
+        "partNo_sixthW_compact": "HF853560",
+        "sameForBoth": false,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          759,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "10 Ω",
+        "ohms": 10,
+        "partNo_quarterW": "HF45 4100",
+        "partNo_sixthW": "HF45 4100",
+        "partNo_quarterW_compact": "HF454100",
+        "partNo_sixthW_compact": "HF454100",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          809,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "15 Ω",
+        "ohms": 15,
+        "partNo_quarterW": "HJ35 4150",
+        "partNo_sixthW": "HF85 4150",
+        "partNo_quarterW_compact": "HJ354150",
+        "partNo_sixthW_compact": "HF854150",
+        "sameForBoth": false,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          859,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "22 Ω",
+        "ohms": 22,
+        "partNo_quarterW": "HF45 4220",
+        "partNo_sixthW": "HF45 4220",
+        "partNo_quarterW_compact": "HF454220",
+        "partNo_sixthW_compact": "HF454220",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          909,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "27 Ω",
+        "ohms": 27,
+        "partNo_quarterW": "HJ35 4270",
+        "partNo_sixthW": "HF85 4270",
+        "partNo_quarterW_compact": "HJ354270",
+        "partNo_sixthW_compact": "HF854270",
+        "sameForBoth": false,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          959,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "33 Ω",
+        "ohms": 33,
+        "partNo_quarterW": "HF45 4330",
+        "partNo_sixthW": "HF45 4330",
+        "partNo_quarterW_compact": "HF454330",
+        "partNo_sixthW_compact": "HF454330",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1009,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "39 Ω",
+        "ohms": 39,
+        "partNo_quarterW": "HJ35 4470",
+        "partNo_sixthW": "HF85 4390",
+        "partNo_quarterW_compact": "HJ354470",
+        "partNo_sixthW_compact": "HF854390",
+        "sameForBoth": false,
+        "group": 1,
+        "uncertain": true,
+        "note": "The 1/4W cell is clearly printed \"HJ35 4470\", but every other number in the table encodes its value (…4390 would be 39 Ω; 4470 is 47 Ω, and the 1/6W cell of this same row reads HF85 4390). The print is transcribed as-is; it is very probably a misprint for HJ35 4390; confirm with a Yamaha parts source before ordering.",
+        "expectedByPattern_quarterW": "HJ35 4390",
+        "src": [
+          90,
+          274,
+          1059,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "47 Ω",
+        "ohms": 47,
+        "partNo_quarterW": "HF45 4470",
+        "partNo_sixthW": "HF45 4470",
+        "partNo_quarterW_compact": "HF454470",
+        "partNo_sixthW_compact": "HF454470",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1109,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "56 Ω",
+        "ohms": 56,
+        "partNo_quarterW": "HF45 4560",
+        "partNo_sixthW": "HF45 4560",
+        "partNo_quarterW_compact": "HF454560",
+        "partNo_sixthW_compact": "HF454560",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1159,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "68 Ω",
+        "ohms": 68,
+        "partNo_quarterW": "HF45 4680",
+        "partNo_sixthW": "HF45 4680",
+        "partNo_quarterW_compact": "HF454680",
+        "partNo_sixthW_compact": "HF454680",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1209,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "75 Ω",
+        "ohms": 75,
+        "partNo_quarterW": "HF45 4750",
+        "partNo_sixthW": "HF45 4750",
+        "partNo_quarterW_compact": "HF454750",
+        "partNo_sixthW_compact": "HF454750",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1259,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "82 Ω",
+        "ohms": 82,
+        "partNo_quarterW": "HF45 4820",
+        "partNo_sixthW": "HF45 4820",
+        "partNo_quarterW_compact": "HF454820",
+        "partNo_sixthW_compact": "HF454820",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1309,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "91 Ω",
+        "ohms": 91,
+        "partNo_quarterW": "HF45 4910",
+        "partNo_sixthW": "HF45 4910",
+        "partNo_quarterW_compact": "HF454910",
+        "partNo_sixthW_compact": "HF454910",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1359,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "100 Ω",
+        "ohms": 100,
+        "partNo_quarterW": "HF45 5100",
+        "partNo_sixthW": "HF45 5100",
+        "partNo_quarterW_compact": "HF455100",
+        "partNo_sixthW_compact": "HF455100",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1409,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "110 Ω",
+        "ohms": 110,
+        "partNo_quarterW": "HJ35 5110",
+        "partNo_sixthW": "HF85 5110",
+        "partNo_quarterW_compact": "HJ355110",
+        "partNo_sixthW_compact": "HF855110",
+        "sameForBoth": false,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1459,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "120 Ω",
+        "ohms": 120,
+        "partNo_quarterW": "HF45 5120",
+        "partNo_sixthW": "HF45 5120",
+        "partNo_quarterW_compact": "HF455120",
+        "partNo_sixthW_compact": "HF455120",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1509,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "150 Ω",
+        "ohms": 150,
+        "partNo_quarterW": "HF45 5150",
+        "partNo_sixthW": "HF45 5150",
+        "partNo_quarterW_compact": "HF455150",
+        "partNo_sixthW_compact": "HF455150",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1559,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "160 Ω",
+        "ohms": 160,
+        "partNo_quarterW": "HJ35 5160",
+        "partNo_sixthW": null,
+        "sixthW_printed": "※",
+        "partNo_quarterW_compact": "HJ355160",
+        "partNo_sixthW_compact": null,
+        "sameForBoth": false,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1609,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "180 Ω",
+        "ohms": 180,
+        "partNo_quarterW": "HF45 5180",
+        "partNo_sixthW": "HF45 5180",
+        "partNo_quarterW_compact": "HF455180",
+        "partNo_sixthW_compact": "HF455180",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1659,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "200 Ω",
+        "ohms": 200,
+        "partNo_quarterW": "HF45 5200",
+        "partNo_sixthW": "HF45 5200",
+        "partNo_quarterW_compact": "HF455200",
+        "partNo_sixthW_compact": "HF455200",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1709,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "220 Ω",
+        "ohms": 220,
+        "partNo_quarterW": "HF45 5220",
+        "partNo_sixthW": "HF45 5220",
+        "partNo_quarterW_compact": "HF455220",
+        "partNo_sixthW_compact": "HF455220",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1759,
+          1013,
+          48
+        ]
+      },
+      {
+        "value": "270 Ω",
+        "ohms": 270,
+        "partNo_quarterW": "HF45 5270",
+        "partNo_sixthW": "HF45 5270",
+        "partNo_quarterW_compact": "HF455270",
+        "partNo_sixthW_compact": "HF455270",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1808,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "330 Ω",
+        "ohms": 330,
+        "partNo_quarterW": "HF45 5330",
+        "partNo_sixthW": "HF45 5330",
+        "partNo_quarterW_compact": "HF455330",
+        "partNo_sixthW_compact": "HF455330",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1858,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "390 Ω",
+        "ohms": 390,
+        "partNo_quarterW": "HF45 5390",
+        "partNo_sixthW": "HF45 5390",
+        "partNo_quarterW_compact": "HF455390",
+        "partNo_sixthW_compact": "HF455390",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1908,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "430 Ω",
+        "ohms": 430,
+        "partNo_quarterW": "HF45 5430",
+        "partNo_sixthW": "HF45 5430",
+        "partNo_quarterW_compact": "HF455430",
+        "partNo_sixthW_compact": "HF455430",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          1958,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "470 Ω",
+        "ohms": 470,
+        "partNo_quarterW": "HF45 5470",
+        "partNo_sixthW": "HF45 5470",
+        "partNo_quarterW_compact": "HF455470",
+        "partNo_sixthW_compact": "HF455470",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2008,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "510 Ω",
+        "ohms": 510,
+        "partNo_quarterW": "HF45 5510",
+        "partNo_sixthW": "HF45 5510",
+        "partNo_quarterW_compact": "HF455510",
+        "partNo_sixthW_compact": "HF455510",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2058,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "560 Ω",
+        "ohms": 560,
+        "partNo_quarterW": "HF45 5560",
+        "partNo_sixthW": "HF45 5560",
+        "partNo_quarterW_compact": "HF455560",
+        "partNo_sixthW_compact": "HF455560",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2108,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "680 Ω",
+        "ohms": 680,
+        "partNo_quarterW": "HF45 5680",
+        "partNo_sixthW": "HF45 5680",
+        "partNo_quarterW_compact": "HF455680",
+        "partNo_sixthW_compact": "HF455680",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2158,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "820 Ω",
+        "ohms": 820,
+        "partNo_quarterW": "HF45 5820",
+        "partNo_sixthW": "HF45 5820",
+        "partNo_quarterW_compact": "HF455820",
+        "partNo_sixthW_compact": "HF455820",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2208,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "910 Ω",
+        "ohms": 910,
+        "partNo_quarterW": "HF45 5910",
+        "partNo_sixthW": "HF45 5910",
+        "partNo_quarterW_compact": "HF455910",
+        "partNo_sixthW_compact": "HF455910",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2258,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "1.0 kΩ",
+        "ohms": 1000,
+        "partNo_quarterW": "HF45 6100",
+        "partNo_sixthW": "HF45 6100",
+        "partNo_quarterW_compact": "HF456100",
+        "partNo_sixthW_compact": "HF456100",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2308,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "1.2 kΩ",
+        "ohms": 1200,
+        "partNo_quarterW": "HF45 6120",
+        "partNo_sixthW": "HF45 6120",
+        "partNo_quarterW_compact": "HF456120",
+        "partNo_sixthW_compact": "HF456120",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2358,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "1.5 kΩ",
+        "ohms": 1500,
+        "partNo_quarterW": "HF45 6150",
+        "partNo_sixthW": "HF45 6150",
+        "partNo_quarterW_compact": "HF456150",
+        "partNo_sixthW_compact": "HF456150",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2408,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "1.8 kΩ",
+        "ohms": 1800,
+        "partNo_quarterW": "HF45 6180",
+        "partNo_sixthW": "HF45 6180",
+        "partNo_quarterW_compact": "HF456180",
+        "partNo_sixthW_compact": "HF456180",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2458,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "2.0 kΩ",
+        "ohms": 2000,
+        "partNo_quarterW": "HJ35 6200",
+        "partNo_sixthW": "HF85 6200",
+        "partNo_quarterW_compact": "HJ356200",
+        "partNo_sixthW_compact": "HF856200",
+        "sameForBoth": false,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2508,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "2.2 kΩ",
+        "ohms": 2200,
+        "partNo_quarterW": "HF45 6220",
+        "partNo_sixthW": "HF45 6220",
+        "partNo_quarterW_compact": "HF456220",
+        "partNo_sixthW_compact": "HF456220",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2558,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "2.4 kΩ",
+        "ohms": 2400,
+        "partNo_quarterW": "HJ35 6240",
+        "partNo_sixthW": "HF85 6240",
+        "partNo_quarterW_compact": "HJ356240",
+        "partNo_sixthW_compact": "HF856240",
+        "sameForBoth": false,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2608,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "2.7 kΩ",
+        "ohms": 2700,
+        "partNo_quarterW": "HF45 6270",
+        "partNo_sixthW": "HF45 6270",
+        "partNo_quarterW_compact": "HF456270",
+        "partNo_sixthW_compact": "HF456270",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2658,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "3.0 kΩ",
+        "ohms": 3000,
+        "partNo_quarterW": "HF45 6300",
+        "partNo_sixthW": "HF45 6300",
+        "partNo_quarterW_compact": "HF456300",
+        "partNo_sixthW_compact": "HF456300",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2708,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "3.3 kΩ",
+        "ohms": 3300,
+        "partNo_quarterW": "HF45 6330",
+        "partNo_sixthW": "HF45 6330",
+        "partNo_quarterW_compact": "HF456330",
+        "partNo_sixthW_compact": "HF456330",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2758,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "3.6 kΩ",
+        "ohms": 3600,
+        "partNo_quarterW": "HJ35 6360",
+        "partNo_sixthW": "HF85 6360",
+        "partNo_quarterW_compact": "HJ356360",
+        "partNo_sixthW_compact": "HF856360",
+        "sameForBoth": false,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2808,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "3.9 kΩ",
+        "ohms": 3900,
+        "partNo_quarterW": "HF45 6390",
+        "partNo_sixthW": "HF45 6390",
+        "partNo_quarterW_compact": "HF456390",
+        "partNo_sixthW_compact": "HF456390",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2858,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "4.7 kΩ",
+        "ohms": 4700,
+        "partNo_quarterW": "HF45 6470",
+        "partNo_sixthW": "HF45 6470",
+        "partNo_quarterW_compact": "HF456470",
+        "partNo_sixthW_compact": "HF456470",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2908,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "5.1 kΩ",
+        "ohms": 5100,
+        "partNo_quarterW": "HF45 6510",
+        "partNo_sixthW": "HF45 6510",
+        "partNo_quarterW_compact": "HF456510",
+        "partNo_sixthW_compact": "HF456510",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          2958,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "5.6 kΩ",
+        "ohms": 5600,
+        "partNo_quarterW": "HF45 6560",
+        "partNo_sixthW": "HF45 6560",
+        "partNo_quarterW_compact": "HF456560",
+        "partNo_sixthW_compact": "HF456560",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          3008,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "6.8 kΩ",
+        "ohms": 6800,
+        "partNo_quarterW": "HF45 6680",
+        "partNo_sixthW": "HF45 6680",
+        "partNo_quarterW_compact": "HF456680",
+        "partNo_sixthW_compact": "HF456680",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          3058,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "8.2 kΩ",
+        "ohms": 8200,
+        "partNo_quarterW": "HF45 6820",
+        "partNo_sixthW": "HF45 6820",
+        "partNo_quarterW_compact": "HF456820",
+        "partNo_sixthW_compact": "HF456820",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          3108,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "9.1 kΩ",
+        "ohms": 9100,
+        "partNo_quarterW": "HF45 6910",
+        "partNo_sixthW": "HF45 6910",
+        "partNo_quarterW_compact": "HF456910",
+        "partNo_sixthW_compact": "HF456910",
+        "sameForBoth": true,
+        "group": 1,
+        "src": [
+          90,
+          274,
+          3158,
+          1013,
+          49
+        ]
+      },
+      {
+        "value": "10 kΩ",
+        "ohms": 10000,
+        "partNo_quarterW": "HF45 7100",
+        "partNo_sixthW": "HF45 7100",
+        "partNo_quarterW_compact": "HF457100",
+        "partNo_sixthW_compact": "HF457100",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          508,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "11 kΩ",
+        "ohms": 11000,
+        "partNo_quarterW": "HF45 7110",
+        "partNo_sixthW": "HF45 7110",
+        "partNo_quarterW_compact": "HF457110",
+        "partNo_sixthW_compact": "HF457110",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          558,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "12 kΩ",
+        "ohms": 12000,
+        "partNo_quarterW": "HJ35 7120",
+        "partNo_sixthW": "HF85 7120",
+        "partNo_quarterW_compact": "HJ357120",
+        "partNo_sixthW_compact": "HF857120",
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          608,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "13 kΩ",
+        "ohms": 13000,
+        "partNo_quarterW": "HF45 7130",
+        "partNo_sixthW": "HF45 7130",
+        "partNo_quarterW_compact": "HF457130",
+        "partNo_sixthW_compact": "HF457130",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          658,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "15 kΩ",
+        "ohms": 15000,
+        "partNo_quarterW": "HF45 7150",
+        "partNo_sixthW": "HF45 7150",
+        "partNo_quarterW_compact": "HF457150",
+        "partNo_sixthW_compact": "HF457150",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          708,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "18 kΩ",
+        "ohms": 18000,
+        "partNo_quarterW": "HF45 7180",
+        "partNo_sixthW": "HF45 7180",
+        "partNo_quarterW_compact": "HF457180",
+        "partNo_sixthW_compact": "HF457180",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          758,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "22 kΩ",
+        "ohms": 22000,
+        "partNo_quarterW": "HF45 7220",
+        "partNo_sixthW": "HF45 7220",
+        "partNo_quarterW_compact": "HF457220",
+        "partNo_sixthW_compact": "HF457220",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          808,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "24 kΩ",
+        "ohms": 24000,
+        "partNo_quarterW": "HF45 7240",
+        "partNo_sixthW": "HF45 7240",
+        "partNo_quarterW_compact": "HF457240",
+        "partNo_sixthW_compact": "HF457240",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          858,
+          1019,
+          48
+        ]
+      },
+      {
+        "value": "27 kΩ",
+        "ohms": 27000,
+        "partNo_quarterW": "HJ35 7270",
+        "partNo_sixthW": "HF85 7270",
+        "partNo_quarterW_compact": "HJ357270",
+        "partNo_sixthW_compact": "HF857270",
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          907,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "30 kΩ",
+        "ohms": 30000,
+        "partNo_quarterW": "HF45 7300",
+        "partNo_sixthW": "HF45 7300",
+        "partNo_quarterW_compact": "HF457300",
+        "partNo_sixthW_compact": "HF457300",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          957,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "33 kΩ",
+        "ohms": 33000,
+        "partNo_quarterW": "HF45 7330",
+        "partNo_sixthW": "HF45 7330",
+        "partNo_quarterW_compact": "HF457330",
+        "partNo_sixthW_compact": "HF457330",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1007,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "36 kΩ",
+        "ohms": 36000,
+        "partNo_quarterW": "HF45 7360",
+        "partNo_sixthW": "HF45 7360",
+        "partNo_quarterW_compact": "HF457360",
+        "partNo_sixthW_compact": "HF457360",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1057,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "39 kΩ",
+        "ohms": 39000,
+        "partNo_quarterW": "HF45 7390",
+        "partNo_sixthW": "HF45 7390",
+        "partNo_quarterW_compact": "HF457390",
+        "partNo_sixthW_compact": "HF457390",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1107,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "47 kΩ",
+        "ohms": 47000,
+        "partNo_quarterW": "HF45 7470",
+        "partNo_sixthW": "HF45 7470",
+        "partNo_quarterW_compact": "HF457470",
+        "partNo_sixthW_compact": "HF457470",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1157,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "51 kΩ",
+        "ohms": 51000,
+        "partNo_quarterW": "HF45 7510",
+        "partNo_sixthW": "HF45 7510",
+        "partNo_quarterW_compact": "HF457510",
+        "partNo_sixthW_compact": "HF457510",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1207,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "56 kΩ",
+        "ohms": 56000,
+        "partNo_quarterW": "HF45 7560",
+        "partNo_sixthW": "HF45 7560",
+        "partNo_quarterW_compact": "HF457560",
+        "partNo_sixthW_compact": "HF457560",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1257,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "62 kΩ",
+        "ohms": 62000,
+        "partNo_quarterW": "HF45 7620",
+        "partNo_sixthW": "HF45 7620",
+        "partNo_quarterW_compact": "HF457620",
+        "partNo_sixthW_compact": "HF457620",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1307,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "68 kΩ",
+        "ohms": 68000,
+        "partNo_quarterW": "HF45 7680",
+        "partNo_sixthW": "HF45 7680",
+        "partNo_quarterW_compact": "HF457680",
+        "partNo_sixthW_compact": "HF457680",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1357,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "82 kΩ",
+        "ohms": 82000,
+        "partNo_quarterW": "HF45 7820",
+        "partNo_sixthW": "HF45 7820",
+        "partNo_quarterW_compact": "HF457820",
+        "partNo_sixthW_compact": "HF457820",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1407,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "91 kΩ",
+        "ohms": 91000,
+        "partNo_quarterW": "HF45 7910",
+        "partNo_sixthW": "HF45 7910",
+        "partNo_quarterW_compact": "HF457910",
+        "partNo_sixthW_compact": "HF457910",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1457,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "100 kΩ",
+        "ohms": 100000,
+        "partNo_quarterW": "HF45 8100",
+        "partNo_sixthW": "HF45 8100",
+        "partNo_quarterW_compact": "HF458100",
+        "partNo_sixthW_compact": "HF458100",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1507,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "110 kΩ",
+        "ohms": 110000,
+        "partNo_quarterW": "HF45 8110",
+        "partNo_sixthW": "HF45 8110",
+        "partNo_quarterW_compact": "HF458110",
+        "partNo_sixthW_compact": "HF458110",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1557,
+          1019,
+          48
+        ]
+      },
+      {
+        "value": "120 kΩ",
+        "ohms": 120000,
+        "partNo_quarterW": "HF45 8120",
+        "partNo_sixthW": "HF45 8120",
+        "partNo_quarterW_compact": "HF458120",
+        "partNo_sixthW_compact": "HF458120",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1606,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "150 kΩ",
+        "ohms": 150000,
+        "partNo_quarterW": "HF45 8150",
+        "partNo_sixthW": "HF45 8150",
+        "partNo_quarterW_compact": "HF458150",
+        "partNo_sixthW_compact": "HF458150",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1656,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "180 kΩ",
+        "ohms": 180000,
+        "partNo_quarterW": "HF45 8180",
+        "partNo_sixthW": "HF45 8180",
+        "partNo_quarterW_compact": "HF458180",
+        "partNo_sixthW_compact": "HF458180",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1706,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "220 kΩ",
+        "ohms": 220000,
+        "partNo_quarterW": "HJ35 8220",
+        "partNo_sixthW": "HF85 8220",
+        "partNo_quarterW_compact": "HJ358220",
+        "partNo_sixthW_compact": "HF858220",
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1756,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "270 kΩ",
+        "ohms": 270000,
+        "partNo_quarterW": "HF45 8270",
+        "partNo_sixthW": "HF45 8270",
+        "partNo_quarterW_compact": "HF458270",
+        "partNo_sixthW_compact": "HF458270",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1806,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "300 kΩ",
+        "ohms": 300000,
+        "partNo_quarterW": "HF45 8300",
+        "partNo_sixthW": "HF45 8300",
+        "partNo_quarterW_compact": "HF458300",
+        "partNo_sixthW_compact": "HF458300",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1856,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "330 kΩ",
+        "ohms": 330000,
+        "partNo_quarterW": "HF45 8330",
+        "partNo_sixthW": "HF45 8330",
+        "partNo_quarterW_compact": "HF458330",
+        "partNo_sixthW_compact": "HF458330",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1906,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "390 kΩ",
+        "ohms": 390000,
+        "partNo_quarterW": "HJ35 8390",
+        "partNo_sixthW": "HF85 8390",
+        "partNo_quarterW_compact": "HJ358390",
+        "partNo_sixthW_compact": "HF858390",
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          1956,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "470 kΩ",
+        "ohms": 470000,
+        "partNo_quarterW": "HF45 8470",
+        "partNo_sixthW": "HF45 8470",
+        "partNo_quarterW_compact": "HF458470",
+        "partNo_sixthW_compact": "HF458470",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          2006,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "560 kΩ",
+        "ohms": 560000,
+        "partNo_quarterW": "HJ35 8560",
+        "partNo_sixthW": "HF85 8560",
+        "partNo_quarterW_compact": "HJ358560",
+        "partNo_sixthW_compact": "HF858560",
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          2056,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "680 kΩ",
+        "ohms": 680000,
+        "partNo_quarterW": "HJ35 8680",
+        "partNo_sixthW": "HF85 8680",
+        "partNo_quarterW_compact": "HJ358680",
+        "partNo_sixthW_compact": "HF858680",
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          2106,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "820 kΩ",
+        "ohms": 820000,
+        "partNo_quarterW": "HJ35 8820",
+        "partNo_sixthW": "HF85 8820",
+        "partNo_quarterW_compact": "HJ358820",
+        "partNo_sixthW_compact": "HF858820",
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          2156,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "1.0 MΩ",
+        "ohms": 1000000,
+        "partNo_quarterW": "HF45 9100",
+        "partNo_sixthW": "HF45 9100",
+        "partNo_quarterW_compact": "HF459100",
+        "partNo_sixthW_compact": "HF459100",
+        "sameForBoth": true,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          2206,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "1.2 MΩ",
+        "ohms": 1200000,
+        "partNo_quarterW": "HJ35 9120",
+        "partNo_sixthW": null,
+        "sixthW_printed": "※",
+        "partNo_quarterW_compact": "HJ359120",
+        "partNo_sixthW_compact": null,
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          2256,
+          1019,
+          48
+        ]
+      },
+      {
+        "value": "1.5 MΩ",
+        "ohms": 1500000,
+        "partNo_quarterW": "HJ35 9150",
+        "partNo_sixthW": "HF85 9150",
+        "partNo_quarterW_compact": "HJ359150",
+        "partNo_sixthW_compact": "HF859150",
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          2305,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "1.8 MΩ",
+        "ohms": 1800000,
+        "partNo_quarterW": "HJ35 9180",
+        "partNo_sixthW": "HF85 9180",
+        "partNo_quarterW_compact": "HJ359180",
+        "partNo_sixthW_compact": "HF859180",
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          2355,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "2.2 MΩ",
+        "ohms": 2200000,
+        "partNo_quarterW": "HJ35 9220",
+        "partNo_sixthW": "HF85 9220",
+        "partNo_quarterW_compact": "HJ359220",
+        "partNo_sixthW_compact": "HF859220",
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          2405,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "3.3 MΩ",
+        "ohms": 3300000,
+        "partNo_quarterW": "HJ35 9330",
+        "partNo_sixthW": "HF85 9330",
+        "partNo_quarterW_compact": "HJ359330",
+        "partNo_sixthW_compact": "HF859330",
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          2455,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "3.9 MΩ",
+        "ohms": 3900000,
+        "partNo_quarterW": "HJ35 9390",
+        "partNo_sixthW": null,
+        "sixthW_printed": "※",
+        "partNo_quarterW_compact": "HJ359390",
+        "partNo_sixthW_compact": null,
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          2505,
+          1019,
+          49
+        ]
+      },
+      {
+        "value": "4.7 MΩ",
+        "ohms": 4700000,
+        "partNo_quarterW": "HJ35 9470",
+        "partNo_sixthW": "HF85 9470",
+        "partNo_quarterW_compact": "HJ359470",
+        "partNo_sixthW_compact": "HF859470",
+        "sameForBoth": false,
+        "group": 2,
+        "src": [
+          90,
+          1290,
+          2555,
+          1019,
+          49
+        ]
+      }
+    ],
+    "notes": [
+      "※, printed alone in the 1/6W Type Part No. cell for 1.8 Ω, 160 Ω, 1.2 MΩ, 3.9 MΩ. The page prints no legend for this mark.",
+      "1992, printed small under the lower right corner of the table."
+    ],
+    "notesDetail": [
+      {
+        "text": "※",
+        "cells": [
+          "1.8 Ω",
+          "160 Ω",
+          "1.2 MΩ",
+          "3.9 MΩ"
+        ],
+        "plain": "For these four values the 1/6W column shows only the mark ※ instead of a number: the table offers no 1/6W-type part number for them. The page does not explain the mark; \"no part number assigned / not available in this type\" is the conventional meaning.",
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "the mark replaces the part number in exactly four cells and no legend is printed on pdfPage 90",
+        "src": {
+          "pdfPage": 90,
+          "manualPage": 104
+        }
+      },
+      {
+        "text": "1992",
+        "plain": "A bare number under the table, probably the form/issue code of this standard Yamaha page (the same carbon-resistor page is reused across service manuals). Not a part number.",
+        "kind": "derived",
+        "confidence": "low",
+        "basis": "position and typography only",
+        "src": {
+          "pdfPage": 90,
+          "manualPage": 104,
+          "bbox": [
+            2245,
+            3229,
+            68,
+            26
+          ]
+        }
+      },
+      {
+        "text": "HJ35 4470 (1/4W cell of the 39 Ω row)",
+        "plain": "Printed as 4470, which is the code for 47 Ω. By the table's own numbering 39 Ω should be HJ35 4390 (the 1/6W cell of the same row reads HF85 4390). Treat as a probable misprint and verify before ordering.",
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "value code = two significant figures between a decade digit and a trailing 0, obeyed by the other 187 printed part numbers on the page",
+        "src": {
+          "pdfPage": 90,
+          "manualPage": 104,
+          "bbox": [
+            545,
+            1059,
+            373,
+            49
+          ]
+        }
+      },
+      {
+        "text": "Bottom of the second column group: after 4.7 MΩ the remaining lines are blank; the size drawing occupies a merged cell in the two part-number columns.",
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "layout",
+        "src": {
+          "pdfPage": 90,
+          "manualPage": 104,
+          "bbox": [
+            1290,
+            2605,
+            1021,
+            602
+          ]
+        }
+      }
+    ],
+    "partNoPattern": {
+      "text": "Order number = prefix + 4-digit value code. Value code: first digit = decade (3 → ×0.1 Ω, 4 → ×1 Ω, 5 → ×10 Ω, 6 → ×100 Ω, 7 → ×1 kΩ, 8 → ×10 kΩ, 9 → ×100 kΩ), next two digits = significant figures, last digit 0, e.g. 6470 = 47 × 100 Ω = 4.7 kΩ. Prefix: HJ35 = \"1/4W Type\" with 10 mm lead span; HF45 = \"1/4W Type\" in the small body with 5 mm lead span; HF85 = \"1/6W Type\", 5 mm. In the table a value either shows HF45 in both columns (one part serves both sizes) or HJ35 in the 1/4W column with HF85 (or ※) in the 1/6W column.",
+      "prefixes": [
+        {
+          "prefix": "HJ35",
+          "label": "1/4W Type",
+          "dimension": "10mm",
+          "usedIn": "1/4W column",
+          "count": 28
+        },
+        {
+          "prefix": "HF45",
+          "label": "1/4W Type",
+          "dimension": "5mm",
+          "usedIn": "both columns (same number in both)",
+          "count": 68
+        },
+        {
+          "prefix": "HF85",
+          "label": "1/6W Type",
+          "dimension": "5mm",
+          "usedIn": "1/6W column",
+          "count": 24
+        }
+      ],
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "all 96 rows read at 2× and compared with the labels in the size drawing; the only printed number that breaks the value code is the 1/4W cell of 39 Ω"
+    },
+    "sizeFigure": {
+      "bbox": [
+        1562,
+        2705,
+        748,
+        398
+      ],
+      "src": {
+        "pdfPage": 90,
+        "manualPage": 104,
+        "bbox": [
+          1562,
+          2705,
+          748,
+          398
+        ]
+      },
+      "description": "Line drawing in the lower right corner of the table showing the two body sizes of carbon resistor, each drawn as a small banded resistor with its two leads bent down. Left: heading \"1/4W Type\", part-number pattern \"HJ35 ○○○○\", dimension arrow \"10mm\" spanning the two legs. Right: headings \"1/4W Type\" with \"HF45 ○○○○\" and \"1/6W Type\" with \"HF85 ○○○○\" above one smaller drawing, dimension arrow \"5mm\" spanning its legs. ○○○○ stands for the four value digits.",
+      "labels": [
+        "1/4W Type",
+        "HJ35 ○○○○",
+        "10mm",
+        "1/4W Type",
+        "HF45 ○○○○",
+        "1/6W Type",
+        "HF85 ○○○○",
+        "5mm"
+      ],
+      "items": [
+        {
+          "label": "1/4W Type",
+          "partNoPattern": "HJ35 ○○○○",
+          "dimension": "10mm",
+          "bbox": [
+            1640,
+            2815,
+            240,
+            280
+          ]
+        },
+        {
+          "label": "1/4W Type",
+          "partNoPattern": "HF45 ○○○○",
+          "dimension": "5mm",
+          "bbox": [
+            2005,
+            2735,
+            240,
+            85
+          ]
+        },
+        {
+          "label": "1/6W Type",
+          "partNoPattern": "HF85 ○○○○",
+          "dimension": "5mm",
+          "bbox": [
+            2005,
+            2830,
+            240,
+            255
+          ]
+        }
+      ],
+      "plain": "What the little drawing shows: the part-number families and the distance between the bent legs (the formed lead pitch). HJ35 parts are 1/4-watt resistors formed to a 10 mm pitch. HF45 (1/4-watt) and HF85 (1/6-watt) parts are both formed to a 5 mm pitch, so a 5 mm pitch alone does not tell you the wattage. To choose the column you need the original power rating, from the part number of the old resistor, an identifiable part family, or the circuit documentation. If a 5 mm resistor's rating cannot be established, treat it as unresolved rather than guessing.",
+      "interpretation": {
+        "text": "The dimension arrows are drawn between the two bent legs, so 10 mm / 5 mm is the lead span (hole pitch) of the formed resistor rather than the bare body length.",
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "the extension lines of both dimensions line up with the outer edges of the bent leads in the drawing"
+      }
+    },
+    "explain": {
+      "beginner": "Carbon resistors are the small bead-shaped parts with coloured stripes and a wire at each end. There are hundreds of them in the amplifier, so the manual does not list them board by board. Instead this single table gives the order number for each resistance value. Read the value from the circuit diagram (or the colour stripes). Then find the original power rating, 1/4 W or 1/6 W, from the old part's number, its part family or the circuit documentation, and read across in that column. Do not go by size or lead spacing alone: the 1/4-watt HF45 and the 1/6-watt HF85 parts use the same 5 mm lead pitch. Ω = ohms, kΩ = thousands of ohms, MΩ = millions of ohms. If both columns show the same number, that one part is used for both sizes. A ※ means no number is given for that size. Never fit a resistor with a lower watt rating than the original, and where the board list calls for a flame-proof or fusible resistor use exactly that type; those are safety parts and are listed separately.",
+      "technician": "96 values from 1.0 Ω to 4.7 MΩ (54 in the left group to 9.1 kΩ, 42 in the right group from 10 kΩ; not a complete E24 series). 1/4W column: HF45 (5 mm) for 68 values, HJ35 (10 mm) for 28. 1/6W column: HF45 for 68, HF85 for 24, ※ (no number) for 4 (1.8 Ω, 160 Ω, 1.2 MΩ, 3.9 MΩ). Flame-proof (R.CAR.FP, HV45xxxx), fusible, metal-film and metal-oxide resistors are not covered here: they appear in the board lists with their own numbers.",
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "this page; note on pdfPage 62 \"Carbon resistors (1/6W or 1/4W) are not included in the ELECTRICAL PARTS List. For the part Nos. of the carbon resistors refer to the last page.\"; safety sentence is general practice"
+    }
+  },
+  "pageNotes": [
+    {
+      "pdfPage": 78,
+      "text": "DSP-A1",
+      "what": "running header, top right",
+      "src": {
+        "pdfPage": 78,
+        "manualPage": "90-91",
+        "bbox": [
+          4614,
+          122,
+          155,
+          36
+        ]
+      }
+    },
+    {
+      "pdfPage": 78,
+      "text": "P.C.B. TONE CONTROL",
+      "what": "boxed title above the left-half table",
+      "src": {
+        "pdfPage": 78,
+        "manualPage": 90,
+        "bbox": [
+          1164,
+          330,
+          603,
+          57
+        ]
+      }
+    },
+    {
+      "pdfPage": 78,
+      "text": "■ CHIP RESISTOR & CHIP METAL FILM RESISTOR",
+      "what": "heading above the right-half table",
+      "src": {
+        "pdfPage": 78,
+        "manualPage": 91,
+        "bbox": [
+          2749,
+          306,
+          1455,
+          62
+        ]
+      }
+    },
+    {
+      "pdfPage": 78,
+      "text": "Schm Ref.  PART NO.  Description",
+      "what": "column heading, printed at the top of each of the four table columns",
+      "src": {
+        "pdfPage": 78,
+        "manualPage": "90-91",
+        "bbox": [
+          443,
+          424,
+          928,
+          100
+        ]
+      }
+    },
+    {
+      "pdfPage": 78,
+      "text": "*New Parts",
+      "what": "footer under each of the four table columns (legend for the * mark)",
+      "plain": "A line marked * is a part that is new with this model.",
+      "src": {
+        "pdfPage": 78,
+        "manualPage": "90-91",
+        "bbox": [
+          447,
+          3210,
+          3555,
+          36
+        ]
+      },
+      "bboxes": [
+        [
+          447,
+          3216,
+          162,
+          29
+        ],
+        [
+          1546,
+          3213,
+          168,
+          30
+        ],
+        [
+          2737,
+          3210,
+          165,
+          31
+        ],
+        [
+          3840,
+          3211,
+          162,
+          29
+        ]
+      ]
+    },
+    {
+      "pdfPage": 78,
+      "text": "90",
+      "what": "printed page number, left half",
+      "src": {
+        "pdfPage": 78,
+        "manualPage": 90,
+        "bbox": [
+          2502,
+          3281,
+          55,
+          31
+        ]
+      }
+    },
+    {
+      "pdfPage": 78,
+      "text": "91",
+      "what": "printed page number, right half",
+      "src": {
+        "pdfPage": 78,
+        "manualPage": 91,
+        "bbox": [
+          4798,
+          3279,
+          47,
+          34
+        ]
+      }
+    },
+    {
+      "pdfPage": 90,
+      "text": "DSP-A1",
+      "what": "running header, top right; repeated sideways in the black thumb tab on the right edge",
+      "src": {
+        "pdfPage": 90,
+        "manualPage": 104,
+        "bbox": [
+          2140,
+          130,
+          152,
+          35
+        ]
+      },
+      "bboxes": [
+        [
+          2140,
+          130,
+          152,
+          35
+        ],
+        [
+          2400,
+          150,
+          75,
+          225
+        ]
+      ]
+    },
+    {
+      "pdfPage": 90,
+      "text": "Parts List for Carbon Resistors",
+      "what": "page title",
+      "src": {
+        "pdfPage": 90,
+        "manualPage": 104,
+        "bbox": [
+          641,
+          308,
+          1300,
+          82
+        ]
+      }
+    },
+    {
+      "pdfPage": 90,
+      "text": "Value  1/4W Type Part No.  1/6W Type Part No.",
+      "what": "column heading, printed above each of the two column groups",
+      "src": {
+        "pdfPage": 90,
+        "manualPage": 104,
+        "bbox": [
+          270,
+          446,
+          2043,
+          62
+        ]
+      }
+    },
+    {
+      "pdfPage": 90,
+      "text": "1992",
+      "what": "small number under the lower right corner of the table",
+      "src": {
+        "pdfPage": 90,
+        "manualPage": 104,
+        "bbox": [
+          2245,
+          3229,
+          68,
+          26
+        ]
+      }
+    },
+    {
+      "pdfPage": 90,
+      "text": "104",
+      "what": "printed page number",
+      "src": {
+        "pdfPage": 90,
+        "manualPage": 104,
+        "bbox": [
+          2318,
+          3289,
+          73,
+          31
+        ]
+      }
+    }
+  ],
+  "crossRefs": [
+    {
+      "text": "Carbon resistors (1/6W or 1/4W) are not included in the ELECTRICAL PARTS List. For the part Nos. of the carbon resistors refer to the last page.",
+      "plain": "Ordinary carbon resistors are not in the board-by-board lists; their order numbers are in the table on the last page (manual page 104 = `carbonResistors` here).",
+      "pointsTo": "carbonResistors",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1055,
+          440,
+          1215,
+          85
+        ]
+      }
+    },
+    {
+      "text": "Chip resistors and chip metal film resistors are listed on page 91.",
+      "plain": "Chip resistors are not in the board-by-board lists either; look them up by value in the table on manual page 91 (= `chipResistors` here).",
+      "pointsTo": "chipResistors",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1055,
+          540,
+          1010,
+          45
+        ]
+      }
+    },
+    {
+      "text": "R.CAR : CARBON RESISTOR / R.CAR.CHP : CHIP RESISTOR / R.CAR.FP : FLAME PROOF CARBON RESISTOR / R.MTL.CHP : CHIP METAL FILM RESISTOR",
+      "plain": "Abbreviation key for the resistor types that appear on these pages (full key belongs to the task that owns pdfPage 62).",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1324,
+          1141,
+          900,
+          210
+        ]
+      }
+    },
+    {
+      "text": "390 [HF45539] / 330 [HF45533]",
+      "plain": "A model-variant table on the schematic sheet quotes carbon-resistor numbers in brackets with the final 0 dropped; they correspond to HF45 5390 (390 Ω) and HF45 5330 (330 Ω) in this table.",
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "crop of pdfPage 61 around x 7450–8350, y 1100–1520 (page owned by the schematic task)",
+      "src": {
+        "pdfPage": 61,
+        "bbox": [
+          7450,
+          1330,
+          900,
+          60
+        ]
+      }
+    }
+  ],
+  "stats": {
+    "rowsPerPage": {
+      "78": 100
+    },
+    "rowsPerBoard": {
+      "TONE CONTROL": 100
+    },
+    "toneControl": {
+      "rows": 100,
+      "assemblyRows": 1,
+      "partRows": 99,
+      "rowsPerPrintedColumn": {
+        "1": 53,
+        "2": 47
+      },
+      "newPartsMarks": 2,
+      "rowsWithoutRef": 3,
+      "distinctPartNos": 48
+    },
+    "chipResistors": {
+      "rows": 83,
+      "rowsPerType": {
+        "R.CAR.CHP": 36,
+        "R.MTL.CHP": 47
+      },
+      "rowsPerPrintedColumn": {
+        "1": 50,
+        "2": 33
+      }
+    },
+    "carbonResistors": {
+      "rows": 96,
+      "rowsPerColumnGroup": {
+        "1": 54,
+        "2": 42
+      },
+      "quarterW_partNos": 96,
+      "sixthW_partNos": 92,
+      "sixthW_cellsPrintedAsMark": 4,
+      "quarterW_prefixCounts": {
+        "HJ35": 28,
+        "HF45": 68
+      },
+      "sixthW_prefixCounts": {
+        "HF85": 24,
+        "※": 4,
+        "HF45": 68
+      },
+      "valuesWithSameNumberInBothColumns": 68
+    }
+  }
+}

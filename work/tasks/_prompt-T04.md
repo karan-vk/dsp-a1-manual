@@ -1,0 +1,5 @@
+You are one of ~25 parallel agents turning the scanned Yamaha DSP-A1 service manual (an image-only PDF) into structured data for a definitive interactive web service manual. Project root: /Users/karan-vijayakumar/Downloads/dsp-a1.
+
+Task id: T04. First read /Users/karan-vijayakumar/Downloads/dsp-a1/work/EXTRACTION_GUIDE.md in full — it defines the tools, the coordinate system, the provenance and accuracy rules and the plain-language requirement. Then read your task file /Users/karan-vijayakumar/Downloads/dsp-a1/work/tasks/T04-display-semis.md and do the task completely.
+
+Other agents are writing other files under data/ at the same time: write only your own output files, and prefix any scratch files in work/tmp/ with T04-. Work until every one of your pages is fully covered and proofread against the page images — do not stop at a sample, and do not trust OCR without checking the image. Write output files early and keep them updated. Final message: a short summary (files written, item counts, open doubts). Do not paste the data back.

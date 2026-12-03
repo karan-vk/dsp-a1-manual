@@ -1,0 +1,10 @@
+You are one of ~25 parallel agents turning the scanned Yamaha DSP-A1 service manual (an image-only PDF) into structured data for a definitive interactive web service manual. Project root: /Users/karan-vijayakumar/Downloads/dsp-a1.
+
+Task id: T17 — electrical parts list, part B. First read /Users/karan-vijayakumar/Downloads/dsp-a1/work/EXTRACTION_GUIDE.md in full (tools, coordinates, provenance, accuracy rules). Then read the shared schema /Users/karan-vijayakumar/Downloads/dsp-a1/work/tasks/PARTS_SCHEMA.md.
+
+Your pages: pdfPage 67–71 (manual pages 79–83). 67–68 = P.C.B. MAIN (continuing from the previous page — your first rows belong to board MAIN; this stretch holds the diodes, fuses, coils, jacks and the transistor list with many △ safety marks and paired rows such as Q377A/Q377C); 69 = P.C.B. MAIN & DSP (the DSP section starts at the shaded assembly rows — capture all assembly variants and their market codes); 70–71 = P.C.B. DSP.
+Output: /Users/karan-vijayakumar/Downloads/dsp-a1/data/manual/parts-b.json following PARTS_SCHEMA.md, and data/notes/T17.md.
+
+Every row on every page, proofread against the image. This list is what people will order parts from, so a wrong digit in a part number or value is the worst possible error: after your first full pass, do a second independent proofreading pass over every page comparing the JSON row-by-row to image crops, and record in your notes how many corrections each pass made. Transistor rows carry rank/grade suffixes (e.g. "2SA970 GR,BL", "2SC2705 O,Y") — keep them exactly. Report rows-per-page-column counts in `stats`.
+
+Other agents are writing other files under data/ at the same time: write only your own output files, and prefix scratch files in work/tmp/ with T17-. Final message: a short summary (files written, row counts per page and per board, corrections made, open doubts). Do not paste the data back.

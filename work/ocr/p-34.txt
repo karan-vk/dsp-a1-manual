@@ -1,0 +1,60 @@
+# OCR of PDF page 34 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  126 | 2148:DSP-A1
+  244 | 2422:DSP-A1
+  426 | 272:IC5 : YSS249 (P.C.B. DSP)   680:DSP)
+  472 | 277:AC3PLav
+  581 | 309:No.   465:Name   664:T/O   665:I/0   1334:Function
+  629 | 314:53   416:CRC   680:•   748:CRC error detect terminal   749:CRC error detect   800:• error detect terminal
+  680 | 314:54   413:MUTE   748:Auto mute detect   748:Auto mute detect terminal
+  729 | 314:55   416:KARAOKE   748:AC-3 KARAOKE data detect terminal   749:AC-3 KARAOKE
+  780 | 314:56   416:SURENC   748:AC-3 2/0 mode Dolby surround encode input detect terminal   749:AC-3 2/0 mode D   1480:ct terminal
+  829 | 314:57   416:2/0MODE   748:AC-3 2/0 mode ir   748:AC-3 2/0 mode input detect terminal
+  881 | 314:58   413:TESTI21   667:Itp   748:Test terminal (normally unconnected)   748:Test terminal (no
+  932 | 314:59   413:TESTI22   667:Itp   748:Test terminal (no   748:Test terminal (normally unconnected)   800:t terminal (normally unconnected)
+  979 | 314:60   416:VSS   748:Ground terminal   800:und terminal
+ 1030 | 311:61   413:TESTI23   667:Itp   746:Test terminal (no   748:Test terminal (normally unconnected)
+ 1080 | 311:62   413:ЛIC   665:lcs   680:CS   745:Initial clear terminal;   746:Initial clear termir   800:al clear terminal;
+ 1130 | 314:63   416:TESTBRK   667:Itp   746:Test terminal (no   748:Test terminal (normally unconnected)
+ 1180 | 314:64   411:ITESTI24   667:Itp   746:Test terminal (no   748:Test terminal (normally unconnected)
+ 1231 | 311:65   413:ITESTI25   667:Itp   745:Test terminal (normally unconnected)   746:Test terminal (no   800:t terminal (normally unconnected)
+ 1280 | 311:66   411:/CS   667:Its   745:Microprocessor interface chip select input terminal   747:Microprocessor ir
+ 1330 | 311:67   413:SO   667:O*   745:Microprocessor interface data output terminal   747:Microprocessor ir   800:roprocessor interface data output terminal
+ 1381 | 311:68   413:SI   667:Its   745:Microprocessor ir   746:Microprocessor interface data input terminal
+ 1431 | 314:69   416:SCK   667:Its   746:Microprocessor interface clock input terminal   747:Microprocessor ir   800:roprocessor interface clock input terminal
+ 1480 | 311:70   413:TESTI26   667:Itp   745:Test terminal (no   745:Test terminal (normally unconnected)
+ 1531 | 311:71   413:VDD   745:+5V power supply   800:power supply
+ 1580 | 311:72   416:STREAMO   676:•   746:STREAMO detect terminal   747:STREAMO detect   799:REAMO detect terminal
+ 1629 | 311:73   413:STREAM1   745:STREAM1 detect   745:STREAM1 detect terminal
+ 1679 | 311:74   413:STREAM2   745:STREAM2 detect   746:STREAM2 detect terminal   800:REAM2 detect terminal
+ 1730 | 73:}   311:75   413:STREAM3   678:•   745:STREAM3 detect terminal   746:STREAM3 detect   800:REAM3 detect terminal
+ 1780 | 309:76   413:STREAM4   672:•   746:STREAM4 detect terminal   747:STREAM4 detect
+ 1830 | 311:77   413:STREAM5   746:STREAM5 detect   746:STREAM5 detect terminal   800:REAM5 detect terminal
+ 1881 | 309:78   413:STREAM6   746:STREAM6 detect   746:STREAM6 detect terminal   800:REAM6 detect terminal
+ 1931 | 311:79   413:STREAM7   672:•   746:STREAM7 detect   746:STREAM7 detect terminal   800:REAM7 detect terminal
+ 1981 | 311:80   413:VSS   746:Ground terminal   800:und terminal
+ 2032 | 311:81   413:VDD   745:+5V power supply   800:power supply
+ 2081 | 309:82   413:SDIWCK   680:it   743:Word clock input terminal for SDI input signal   746:Word clock input
+ 2130 | 309:83   413:SDIBCK   746:Bit clock input terminal for SDI input signal   746:Bit clock input ter
+ 2180 | 309:84   411:SDIO   745:AC-3 bit stream (   746:АС-3 bit stream (or PCM) data input terminal
+ 2229 | 309:85   413:SDI1   745:AC-3 bit stream (   746:АС-3 bit stream (or PCM) data input terminal
+ 2280 | 309:86   411:TESTI27   665:Itp   744:Test terminal (no   746:Test terminal (normally unconnected)
+ 2331 | 309:87   410:TESTI28   665:Itp   680:p   744:Test terminal (noi   746:Test terminal (normally unconnected)
+ 2381 | 309:88   411:TESTI29   665:Itp   746:Test terminal (no   746:Test terminal (normally unconnected)
+ 2432 | 309:89   411:TESTI30   665:Itp   680:tp   743:Test terminal (normally unconnected)   746:Test terminal (nol
+ 2480 | 309:90   411:VSS   746:Ground terminal   800:und terminal
+ 2532 | 309:91   411:VDD   743:+5V power supply   800:power supply
+ 2582 | 309:92   411:IPORT7   662:Itp   680:tp   744:General purpose   746:General purpose input terminal   800:eral purpose input terminal
+ 2631 | 309:93   411:IPORT6   665:Itp   743:General purpose input terminal   745:General purpose
+ 2681 | 306:94   410:IPORT5   665:Itp   743:General purpose input terminal   745:General purpose   800:eral purpose input terminal
+ 2732 | 309:95   408:IPORT4   665:Itp   680:p   743:General purpose   746:General purpose input terminal
+ 2783 | 309:96   408:IPORT3   665:Itp   680:p   743:General purpose input terminal   744:General purpose   800:eral purpose input terminal
+ 2833 | 309:97   408:IPORT2   665:Itp   743:General purpose input terminal   745:General purpose   800:eral purpose input terminal
+ 2883 | 309:98   408:IPORT1   665:ltp   743:General purpose input terminal   745:General purpose
+ 2933 | 309:99   408:IPORTO   665:Itp   745:General purpose   746:General purpose input terminal
+ 2981 | 301:100   410:VSS   743:Ground terminal   800:und terminal
+ 3043 | 272:Note) Listed below are symbols in the I/O co   272:Note) Listed below are symbols in the I/O column and their meanings.   680:mbols in the I/O column and their meanings.
+ 3116 | 267:Ic: CMOS level input terminal   680:ninal   1083:It: TTL level input terminal   1480:al
+ 3167 | 267:Is: Schmidt trigger input terminal   680:erminal   1083:p: Input terminal with pull-up resistor   1083:Ip: Input terminal with pull-up resistor   1480:Ill-up resistor .
+ 3216 | 269:O: Digital output terminal   1086:O*: Tri-state digital output terminal   1480:ıt terminal
+ 3267 | 269:Al: Analog input terminal   1086:AO: Analog output terminal   1480:nal
+ 3284 | 2326:32

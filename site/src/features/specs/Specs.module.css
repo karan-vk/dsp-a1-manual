@@ -1,0 +1,478 @@
+.page {
+  min-width: 0;
+  gap: var(--sp-5);
+}
+
+.page :is(h3, h4, p, dd) {
+  overflow-wrap: anywhere;
+}
+
+.page :is([id]) {
+  scroll-margin-top: var(--sp-8);
+}
+
+.nav,
+.actions,
+.jump,
+.filterbar,
+.heading,
+.mapToolbar,
+.lineActions,
+.tableButtons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.nav {
+  gap: var(--sp-1);
+  padding: var(--sp-1);
+  background: var(--surface);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.nav a,
+.jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--hit);
+  padding: 0 var(--sp-3);
+  border-radius: var(--radius-md);
+  color: var(--text-2);
+  text-decoration: none;
+}
+
+.nav a:hover,
+.jump a:hover {
+  background: var(--surface-2);
+}
+
+.nav a[aria-current="page"] {
+  color: var(--accent);
+  background: var(--accent-surface);
+  box-shadow: inset 0 0 0 1px var(--accent);
+  font-weight: 600;
+}
+
+.jump {
+  gap: var(--sp-1);
+}
+
+.jump a {
+  font-size: var(--fs-small);
+  background: var(--surface);
+  border: var(--hairline) solid var(--line);
+}
+
+.heading {
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--sp-1) var(--sp-3);
+}
+
+.heading :is(h2, h3, h4, p),
+.twoCol h3 {
+  margin: 0;
+}
+
+.heading h2 { font-size: var(--fs-section); }
+
+.intro,
+.stack,
+.form,
+.menuGroup,
+.parameter,
+.comparison {
+  display: grid;
+  min-width: 0;
+  gap: var(--sp-3);
+}
+
+.intro > div:last-child {
+  max-width: 72ch;
+}
+
+.filterbar {
+  align-items: end;
+  gap: var(--sp-3);
+}
+
+.filterbar label,
+.fullLabel,
+.form label {
+  display: grid;
+  gap: var(--sp-1);
+  min-width: 0;
+  font-size: var(--fs-small);
+  color: var(--text-3);
+}
+
+.page :is(select, input),
+.form input {
+  width: 100%;
+  min-width: 0;
+  min-height: var(--hit);
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--control-line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-ui);
+}
+
+.programPicker { width: min(100%, 370px); }
+
+.twoCol,
+.mapGrid,
+.splitGrid {
+  display: grid;
+  gap: var(--sp-4);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+.mapGrid {
+  grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+}
+
+.splitGrid > .mapGrid { grid-template-columns: minmax(0, 1fr); }
+
+.mapMain,
+.inspector {
+  min-width: 0;
+}
+
+.inspector {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.inspector p,
+.parameter p,
+.caption,
+.comparison p {
+  margin: 0;
+}
+
+.selectionLabel:empty { display: none; }
+
+.mapToolbar {
+  padding-top: var(--sp-2);
+}
+
+.caption,
+.muted {
+  color: var(--text-3);
+  font-size: var(--fs-small);
+}
+
+.caption > p { margin: 0 0 var(--sp-2); }
+
+.specCard {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.specRows,
+.facts,
+.menuValues {
+  margin: 0;
+}
+
+.specRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(115px, .45fr) minmax(185px, auto);
+  align-items: center;
+  padding: var(--sp-1) 0;
+  gap: var(--sp-2);
+  border-top: var(--hairline) solid var(--row-line);
+}
+
+.specRow dt { color: var(--text-2); }
+
+.specRow dd,
+.facts dd,
+.menuValues dd {
+  margin: 0;
+}
+
+.facts > div,
+.menuRow {
+  padding: var(--sp-2) 0;
+  border-bottom: var(--hairline) solid var(--row-line);
+}
+
+.facts dt,
+.menuValues dt {
+  color: var(--text-3);
+  font-size: var(--fs-small);
+}
+
+.facts dd { margin-top: var(--sp-1); }
+
+.plate {
+  padding: var(--sp-3);
+  list-style: none;
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  border-radius: var(--radius-md);
+  border: var(--hairline) solid var(--line-strong);
+  background: var(--surface-2);
+  overflow-wrap: anywhere;
+}
+
+.menuRow {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.menuRow:last-child { border-bottom: 0; }
+
+.menuNumber {
+  display: inline-block;
+  min-width: 2.6ch;
+  margin-inline-end: var(--sp-1);
+  color: var(--accent);
+  font-family: var(--font-mono);
+}
+
+.menuValues {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-4);
+}
+
+.menuValues dd { font-family: var(--font-mono); }
+
+.check summary,
+.disclosure > summary {
+  min-height: var(--hit);
+  padding: var(--sp-2);
+  align-content: center;
+  cursor: pointer;
+}
+
+.check {
+  color: var(--accent);
+  font-size: var(--fs-small);
+}
+
+.check svg {
+  vertical-align: middle;
+}
+
+.check > div {
+  max-width: 68ch;
+  padding: var(--sp-2) var(--sp-3);
+  background: var(--warn-surface);
+  border: var(--hairline) solid var(--warn-line);
+  border-radius: var(--radius-md);
+  color: var(--warn-text);
+}
+
+.disclosure {
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.disclosure > summary { font-weight: 600; }
+
+.disclosure > div { padding: 0 var(--sp-4) var(--sp-4); }
+
+.contents,
+.noticeList {
+  margin: 0;
+  padding-left: var(--sp-5);
+}
+
+.contents li,
+.noticeList li {
+  padding-block: var(--sp-1);
+}
+
+.contents li > * { margin-inline-end: var(--sp-2); }
+
+.contents a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--hit);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--sp-1);
+}
+
+.scrollTable {
+  max-width: 100%;
+  min-width: 0;
+  overflow: auto;
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.table {
+  width: 100%;
+  border-spacing: 0;
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+}
+
+.matrix { white-space: nowrap; }
+
+.matrix th[scope="row"] {
+  text-wrap: wrap;
+  min-width: 140px;
+  max-width: 220px;
+}
+
+.table :is(td, th) {
+  padding: var(--sp-1) var(--sp-2);
+  border-bottom: var(--hairline) solid var(--row-line);
+  vertical-align: middle;
+}
+
+.table thead {
+  background: var(--surface-2);
+  color: var(--text-2);
+}
+
+.table tr[data-selected="true"],
+.table tr[data-different="true"] {
+  background: var(--accent-surface);
+}
+
+.table th small {
+  display: block;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.table button {
+  min-height: var(--hit);
+  padding: var(--sp-1) var(--sp-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font: inherit;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.table button:hover { background: var(--surface-2); }
+
+.tableButtons { flex-wrap: nowrap; }
+
+.tableButtons button {
+  min-width: var(--hit);
+  border-color: var(--control-line);
+}
+
+.tableButtons button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.valueButton {
+  min-width: var(--hit);
+  text-align: left;
+}
+
+.compareTable { table-layout: fixed; overflow-wrap: anywhere; }
+
+.form { padding: var(--sp-4); }
+
+@media (max-width: 920px) {
+  .mapGrid,
+  .splitGrid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .twoCol { grid-template-columns: minmax(0, 1fr); }
+
+  .nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .nav a {
+    padding-inline: var(--sp-2);
+    font-size: var(--fs-small);
+  }
+
+  .filterbar > label { flex: 1 1 100%; }
+
+  .specRow { grid-template-columns: minmax(0, 1fr); gap: 0; }
+
+  .specRow dt { padding-top: var(--sp-2); }
+
+  .table :is(td, th) { padding-inline: var(--sp-1); }
+}
+
+@media print {
+  .nav,
+  .jump,
+  .mapToolbar { display: none; }
+
+  .scrollTable { overflow: visible; }
+
+  .specCard,
+  .menuRow { break-inside: avoid; }
+}
+
+.mapMain {
+  container-type: inline-size;
+}
+
+.mapHeading {
+  font-size: var(--fs-section);
+  margin-block: var(--sp-4) var(--sp-2);
+}
+
+.mapDetail {
+  min-width: 0;
+  scroll-margin-top: var(--sp-8);
+}
+
+.panelSection {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.mapMain .scan { min-height: 0; }
+
+/* ---- generated by scripts/dev/pane-css.py: split-view pane twins of the max-width rules above ---- */
+@container pane (max-width: 688px) {
+  .mapGrid,
+  .splitGrid { grid-template-columns: minmax(0, 1fr); }
+}
+@container pane (max-width: 368px) {
+  .twoCol { grid-template-columns: minmax(0, 1fr); }
+
+  .nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .nav a {
+    padding-inline: var(--sp-2);
+    font-size: var(--fs-small);
+  }
+
+  .filterbar > label { flex: 1 1 100%; }
+
+  .specRow { grid-template-columns: minmax(0, 1fr); gap: 0; }
+
+  .specRow dt { padding-top: var(--sp-2); }
+
+  .table :is(td, th) { padding-inline: var(--sp-1); }
+}

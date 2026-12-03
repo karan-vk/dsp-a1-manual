@@ -1,0 +1,45 @@
+# OCR of PDF page 17 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  140 | 233:DSP-A1
+  256 | 66:DSP-A1
+  440 | 230:3. АC3/DTS THR.
+  492 | 230:Only the signal of the digital system is input. The AC3 or DTS signal is decoded and reproduce   231:Only the signal of the digital system is input. T   680:Il system is input. The AC3 or DTS signal is decoded and reproduced according to the   800:n is input. The AC3 or DTS signal is decoded and reproduce‹   1480:ded and reproduced according to the
+  539 | 225:input source.
+  630 | 230:STATUS:   2468:• ...-_
+  667 | 228:The AC-3 signal in each channel is decoded and output through AC3PLav -> CDSP. The status   230:The AC-3 signal in each channel is decoded ar   680:annel is decoded and output through AC3PLav > CDSP. The status information of the   800:decoded and output through AC3PLav > CDSP. The status   1480:• CDSP. The status information of the
+  713 | 230:AC-3 signal is indicated in binary notation on the lower level of the FL display.   230:AC-3 signal is indicated in binary notation on tl   680:oinary notation on the lower level of the FL display.   800:otation on the lower level of the FL display.
+  808 | 363:3. ACS/DTS THR.   416:НL LID   680:ГНЕ„
+  854 | 361:STATUS:00000001   680:0001
+  996 | 657:ANALOG   680:NALOG   1007:AVD   1565:UR   2213:UR
+ 1015 | 2012:D/A   2218:>0
+ 1031 | 987:АK539   1036:391   1985:AK4324
+ 1058 | 1279:AC3PLav
+ 1095 | 654:OPT(COAX)   680:PT(COAX)   1284:YSS249   1565:C/LFE   2012:D/A   2182:C/LFE
+ 1112 | 1251:(AC-3 operation)   2216:>0
+ 1139 | 1005:DIR2   1743:CDSI   1745:CDS   1745:CDSP   1985:AK4324
+ 1171 | 986:YM3436   1732:YSS2   1732:YSS214   2153:FUFR=0
+ 1190 | 2011:D/A
+ 1219 | 657:RF   756:DEM   1986:AК4324
+ 1254 | 738:PM4007   800:07
+ 1279 | 1277:ỌTS DEC   1279:DTS DEC   1565:LS/RS   2009:D/A   2093:RURRELS/RS
+ 1311 | 1269:DSPI56009   1985:AK4324
+ 1402 | 1742:1M b   1742:1M bit
+ 1430 | 1741:SRAM   1742:SRAI
+ 1552 | 1159:The shaded square means that the element included in it does not operate.   1159:The shaded square means that the element   1480:eans that the element included in it does not operate.
+ 1793 | 445:Otatılo infarmstinn af A02 cinnal   447:Status information of AC3 signal   679:tion of АСЗ signal   680:tian of A00 ciansl   799:AC3 signal   800:t02 ciansl
+ 1884 | 445:bit   563:7   564:7 6   660:543210   680:5432   740:432   780:3 2   800:3210
+ 1942 | 677:000001   800:0001
+ 2002 | 1292:When AC-3 encoded signal is inpu   1480:encoded signal is input: 1
+ 2050 | 1261:- When АC3PLaw CRC error has occurred: 1   1292:When АC3PLaw CRC error has oc   1480:Law CRC error has occurred: 1
+ 2099 | 1261:- When AC#PLaw MUTE error has occurred: 1   1292:When AC#PLaw MUTE error has   1480:Law MUTE error has occurred: 1
+ 2152 | 1261:- When AC-3 KARAOKE signal is input: 1   1292:When AC-3 KARAOKE signal is in   1480:KARAOKE signal is input: 1
+ 2201 | 1261:- When PRO LOGIC encoded AC-3 2/0 signal is input: 1   1292:When PRO LOGIC encoded AC-3   1480:OGIC encoded AC-3 2/0 signal is input: 1
+ 2253 | 1261:- When AC-3 signal of acmod=2/0 is input: 1   1292:When AC-3 signal of acmod=2/0 is   1480:signal of acmod=2/0 is input: 1
+ 2303 | 1261:- Normally: 0   1292:Normally: 0
+ 2541 | 225:As signal identification is executed in normal AC-3 reproduction, the source (DAT, CD-ROM, el   227:As signal identification is executed in normal A   680:‹ecuted in normal AC-3 reproduction, the source (DAT, CD-ROM, etc.) without digital   800:in normal AC-3 reproduction, the source (DAT, CD-ROM, et   1486:(DAT, CD-ROM, etc.) without digital
+ 2584 | 225:data bit of IEC958 cannot be reproduced even   225:data bit of IEC958 cannot be reproduced even when it is AC-3 encoded. On the other hand, as tr   680:e reproduced even when it is AC-3 encoded. On the other hand, as this menu does not   800:duced even when it is AC-3 encoded. On the other hand, as th   1480:he other hand, as this menu does not
+ 2632 | 225:execute such digital data bit identification, these sources can be AC-3 reproduced. (To measu   225:execute such digital data bit identification, the   680:it identification, these sources can be AC-3 reproduced. (To measure characteristics   800:fication, these sources can be AC-3 reproduced. (To measu   1480:oduced. (То measure characteristics
+ 2677 | 225:during AC-3 reproduction, use the AC-3 decoded sine wave.) However, note that with the sour   225:during AC-3 reproduction, use the AC-3 decoc   680:use the AC-3 decoded sine wave.) However, note that with the sources that have not   800:AC-3 decoded sine wave.) However, note that with the sour   1480:e that with the sources that have not
+ 2723 | 225:been AC-3 or DTS encoded, a decode error c   225:been AC-3 or DTS encoded, a decode error occurs and muting is applied. In addition, by disp   235:een AC-S or DIS encoded   680:d, a decode error occurs and muting is applied. In addition, by displaying the status   691:i, a decode error occurs and muting is applied. In addition, by disr   800:code error occurs and muting is applied. In addition, by disp   1480:In addition, by displaying the status
+ 2769 | 220:information indicating the operation of the AC-3 signal on the lower level of the FL display ir   222:information indicating the operation of the AC   680:operation of the AC-3 signal on the lower level of the FL display in binary notation,   800:on of the AC-3 signal on the lower level of the FL display ir   1480:of the FL display in binary notation,
+ 2815 | 227:malfunction of the decoder can be detected.   680:can be detected.   800:detected.
+ 3294 | 141:15

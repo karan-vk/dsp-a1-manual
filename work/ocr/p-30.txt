@@ -1,0 +1,59 @@
+# OCR of PDF page 30 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  132 | 2153:DSP-A1
+  244 | 2425:DSP-A1
+  427 | 621:IC2 : YSS214 (P.C.l   623:IC2 : YSS214 (P.C.B. DSP)   800:214 (P.C.B. DSP)
+  466 | 628:CDSP   680:SP
+  554 | 662:No.   676:10.   795:Name   960:I/0   961:V/C   1447:Function   1480:inction
+  603 | 672:25   803:N.C.   1078:Unconnected
+  654 | 672:26   801:/MUI   958:IS+   959:IS-   1078:Serial data input gate
+  703 | 672:27   793:/MUO   1078:Serial data output mute
+  754 | 670:28   801:MDS   954:IS+   958:Is+   1078:Micro-processor communication mode select   1480:ication mode select
+  804 | 672:29   800:ЛГічх   801:/IRQ   958:OD   959:OL   1075:Interrupt request   1081:nhetrapt redaco.
+  854 | 670:30   788:/TEST   954:Is+   959:IS+   1078:LSI test (normally unconnected)   1480:lected)
+  903 | 670:31   793:XCLK   948:Is/O   951:Is/C   1078:Serial control data shift clock   1480:lock
+  954 | 670:32   793:/CRS   939:Is+/O   940:IS+/   1078:Reset signal for serial control data synchronization   1078:Reset signal for serial control data synchroni   1480:ntrol data synchronization
+ 1004 | 670:33   806:CDI   955:IS+   958:S+   1077:Serial control data input
+ 1052 | 670:34   798:CDO   1078:Serial control data output
+ 1104 | 670:35   811:SI0   953:IS+   1077:Serial data input
+ 1153 | 670:36   811:SI1   955:IS+   1077:Serial data input
+ 1204 | 670:37   811:S12   955:IS+   1077:Serial data input
+ 1254 | 670:38   808:SI3   955:IS+   1075:Serial data input
+ 1302 | 667:39   801:SO0   1075:Serial data output
+ 1351 | 667:40   801:SO1   1075:Serial data output
+ 1402 | 667:41   801:SO2   1075:Serial data output
+ 1451 | 667:42   801:SO3   801:S03   965:•   1075:Serial data output
+ 1502 | 667:43   787:/SYW   800:SYW   963:Is   965:ls   1075:Signal input for system synchronization   1078:ogai nрat ro oуoto ojeromcauon   1479:/nchronization
+ 1552 | 667:44   785:MCLK   800:ACLK   963:Is   1072:Master clock input (256fs)   1480:)
+ 1605 | 667:45   800:N.O.   801:N.C.   965:-   1072:Unconnected   1078:cilvslllselsd
+ 1652 | 665:46   785:.N.C.   796:N.C.   1073:Unconnected
+ 1702 | 667:47   798:N.C.   1073:Unconnected
+ 1752 | 665:48   798:VSS   968:-   1072:Ground
+ 1802 | 650:6t   665:49   798:VSS   1073:Ground
+ 1853 | 665:50   798:N.C.   1073:Unconnected
+ 1904 | 651:LÇ   665:51   795:VDD   963:-   1072:+5V power supply
+ 1953 | 665:52   795:VDD   1070:+5V power supply
+ 2002 | 665:53   798:N.C.   1073:Unconnected
+ 2052 | 665:54   787:SCLK   1073:Clock output (64fs)
+ 2103 | 665:55   680:5   795:DITO   797:OLG   965:•   1073:Digital audio interface data output   1480:a output
+ 2152 | 665:56   680:6   795:DIT1   1073:Digital audio interface data output   1480:a output
+ 2203 | 664:19   665:57   795:DIT2   1073:Digital audio interface data output   1480:a output
+ 2253 | 665:58   782:DBOE   800:BOE   950:Is+   1070:memory data bus output enable   1480:enable
+ 2304 | 664:69   665:59   680:9   795:N.C.   1070:Unconnected
+ 2352 | 662:60   795:/WE   1070:External RAM write enable
+ 2404 | 662:61   795:VOE   1070:External RAM output enable   1073:-лicnąt пny eutedt oilabic   1480:ole   1480:Sır
+ 2453 | 662:62   680:2   795:/CE   1070:External RAM chip enable
+ 2503 | 662:63   663:£9   798:D23   799:8Z0   931:IS+/O   932:)/+S|   932:Is+/O   1070:External RAM data
+ 2553 | 662:64   680:4   798:D22   930:Is+/O   932:)/+S|   1070:External RAM data
+ 2601 | 662:65   680:5   798:D21   931:Is+/O   932:IS+/   1070:External RAM data   1072:Гиал Олidtя
+ 2652 | 662:66   680:6   798:D20   930:Is+/O   931:IS+/   1070:External RAM data
+ 2703 | 662:67   680:7   798:D19   931:Is+/O   932:)/+S|   1070:External RAM data
+ 2753 | 662:68   798:D18   931:Is+/O   935:IS+/(   1067:External RAM data
+ 2803 | 662:69   680:9   798:D17   929:Is+/O   930:İS+/(   1070:External RAM data
+ 2854 | 662:70   790:D16   928:Is+/O   930:Is+/(   1070:External RAM data
+ 2904 | 662:71   680:1   798:D15   929:Is+/O   930:IS+/   1070:External RAM data
+ 2955 | 662:72   680:2   795:D14   919:￾ Is+/C   929:Is+/O   1070:External RAM data
+ 3005 | 662:73   798:D13   928:Is+/O   930:)/+S|   1067:External RAM data
+ 3055 | 661:+1   662:74   680:4   792:N.C.   796:V.C.   1067:Unconnected
+ 3104 | 659:75   661:SL   680:5   790:VSS   963:-   1067:Ground
+ 3154 | 659:76   680:6   790:VSS   958:-   1067:Ground
+ 3292 | 2320:28

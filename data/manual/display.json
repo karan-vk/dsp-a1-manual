@@ -1,0 +1,6346 @@
+{
+  "_doc": "Display data for the fluorescent display tube V901 of the Yamaha DSP-A1, transcribed from the 'DISPLAY DATA (VZ524400)' section (pdfPage 23 lower part = manual page 21, and pdfPage 24 = manual page 22). Shape: `tube` (reference, type, headings), `patternArea` (the outline drawing with the four corner pin numbers), `gridAssignment` (which grid lights which character position / symbol; `grids` has one entry per grid, `icons` lists every legend, `iconsArtwork` adds each legend's approximate bbox and the anode that lights it, `s1Detail` is the separate drawing of segment S1), `segmentDesignation` (the 5×7 dot naming scheme; `matrices[].dots` gives all 35 dot names per row with bboxes), `pinConnection` (all 138 pin positions exactly as tabulated), `pinNotes` (the note under the table, split into its six definitions, verbatim) with `pinNotesLines` (the two printed lines as laid out) and `pinNotesExplained`, `anodeConnection` (both anode tables, every cell), and the `beginner` / `technician` explanations. The manual prints almost no prose on these two pages (headings, table labels and one two-line note), so `text`/verbatim fields are short; every `plain` string is my plain-language explanation of the adjacent item (kind: derived, confidence high, basis: that item) unless a neighbouring field gives a different label. Fields added beyond the task schema: per-pin `type`, `edge`, `row` and `src`; `pinSummary` (pins grouped by function, derived by counting the table); per-anode `dot` {column,row}, `tubePin` (looked up in the PIN CONNECTION table) and `icon16GA` (plain description of the 16GA cell); `tube.partsList` and `drivers` (cross-references to the parts list on pdfPage 74 and the DSP (3) schematic on pdfPage 58; marked kind:derived); `faultGuide` (symptom → likely cause, kind general/derived); `explainProvenance` (the kind/basis/confidence labels for the two prose strings `beginner` and `technician`, which are kept as plain strings per the schema); `doubts`. All bbox/at values are pixels in work/pages/full/p-NN.png (300 dpi). Printed symbols that have no keyboard character: the Dolby double-D logo is written 'DD'; the small outline triangles are written ◁ and ▷; the long dash in empty 16GA cells is written '-'. The manual writes ranges with a tilde (1GA~15GA) and that is kept in the column names. The manual's own spelling 'GRID ASSIGMENT' is kept.",
+  "_task": "T04",
+  "_pages": [
+    23,
+    24
+  ],
+  "tube": {
+    "ref": "V901",
+    "type": "32-BT-04G",
+    "partNumber": "VZ524400",
+    "heading": "DISPLAY DATA (VZ524400)",
+    "subheading": "V901 : 32-BT-04G",
+    "src": {
+      "pdfPage": 23,
+      "manualPage": 21,
+      "bbox": [
+        228,
+        1612,
+        870,
+        142
+      ]
+    },
+    "headingSrc": {
+      "pdfPage": 23,
+      "manualPage": 21,
+      "bbox": [
+        228,
+        1612,
+        870,
+        64
+      ]
+    },
+    "subheadingSrc": {
+      "pdfPage": 23,
+      "manualPage": 21,
+      "bbox": [
+        228,
+        1703,
+        412,
+        50
+      ]
+    },
+    "plain": "V901 is the reference number of the front-panel display tube. 32-BT-04G is the tube maker's type number and VZ524400 is the Yamaha part number you order it by.",
+    "partsList": {
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "Electrical parts list row for V901 on pdfPage 74 (manual page 86), read from the image: '* V901 VZ524400 FL.DSPLY 32-BT-04G' (the asterisk is the list's 'New Parts' mark). It confirms that the number in the heading brackets is the Yamaha part number of the tube.",
+      "ref": "V901",
+      "partNo": "VZ524400",
+      "description": "FL.DSPLY",
+      "remarks": "32-BT-04G",
+      "newPartMark": true,
+      "src": {
+        "pdfPage": 74,
+        "manualPage": 86,
+        "bbox": [
+          1300,
+          2955,
+          950,
+          60
+        ]
+      }
+    },
+    "typeNumberMeaning": {
+      "kind": "general",
+      "confidence": "medium",
+      "text": "The form '32-BT-04G' matches the type-numbering style used by the Japanese VFD maker Futaba, in which the first number is the count of grids ('digits'). That fits this tube: 16 grids in the upper row (1GA–16GA) + 16 in the lower row (1GB–16GB) = 32. The manual itself does not name the maker."
+    }
+  },
+  "patternArea": {
+    "bbox": [
+      770,
+      1740,
+      950,
+      350
+    ],
+    "text": "PATTERN AREA",
+    "description": "Outline drawing of the display tube seen from the front (viewing side): a long rectangle labelled PATTERN AREA (the part of the glass where characters and symbols appear), with a small rounded stub on the left end (the sealed glass exhaust tip). Four short pin stubs are drawn at the corners and numbered in circles: 138 at top left, 70 at top right, 1 at bottom left, 69 at bottom right. A chain line joins the two top pins and another joins the two bottom pins, standing for the rows of pins in between.",
+    "pinMarkers": [
+      {
+        "pin": 138,
+        "corner": "top left",
+        "at": [
+          885,
+          1765
+        ]
+      },
+      {
+        "pin": 70,
+        "corner": "top right",
+        "at": [
+          1655,
+          1765
+        ]
+      },
+      {
+        "pin": 1,
+        "corner": "bottom left",
+        "at": [
+          885,
+          2065
+        ]
+      },
+      {
+        "pin": 69,
+        "corner": "bottom right",
+        "at": [
+          1655,
+          2065
+        ]
+      }
+    ],
+    "pinNumbering": {
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "The four numbered corner pins in the drawing, and the DSP (3) schematic (pdfPage 58) which draws V901 with pins 1…69 left-to-right along one edge and 138…70 left-to-right along the other.",
+      "text": "Looking at the front of the tube with the exhaust tip on the left: pin positions 1 to 69 run left to right along the bottom edge, and 70 to 138 run right to left along the top edge (so 138 is directly above 1, and 70 directly above 69). Positions marked NP in the pin table have no pin fitted, but they still count in the numbering."
+    },
+    "plain": "This sketch only tells you how the pins are numbered. Hold the tube with the display facing you and the little glass nipple on the left: pin 1 is bottom left, pin 69 bottom right, pin 70 top right, pin 138 top left.",
+    "src": {
+      "pdfPage": 23,
+      "manualPage": 21,
+      "bbox": [
+        770,
+        1740,
+        950,
+        350
+      ]
+    }
+  },
+  "gridAssignment": {
+    "heading": "GRID ASSIGMENT",
+    "headingNote": "Spelled 'ASSIGMENT' in the manual (for ASSIGNMENT).",
+    "bbox": [
+      230,
+      2200,
+      1850,
+      690
+    ],
+    "description": "Drawing of the whole display face with every grid labelled. Upper row, left to right: icon block (16GA), then 15 dot-matrix character cells 1GA…15GA, then the right-hand icon block (also 16GA). Lower row: 16 dot-matrix character cells 1GB…16GB directly under the upper cells; 16GB has nothing above it except the icon block. Below the display drawing, a dashed box captioned '(16GA)' shows segment S1 on its own.",
+    "plain": "A 'grid' is the invisible mesh that switches one position of the display on or off. This drawing shows which grid sits over which position: 15 character boxes in the top line, 16 in the bottom line, and one more grid (16GA) that covers all the fixed words and symbols at both ends.",
+    "grids": [
+      {
+        "grid": "1GA",
+        "row": "upper",
+        "covers": "upper row, character position 1 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 133,
+        "bbox": [
+          805,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "2GA",
+        "row": "upper",
+        "covers": "upper row, character position 2 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 132,
+        "bbox": [
+          863,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "3GA",
+        "row": "upper",
+        "covers": "upper row, character position 3 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 131,
+        "bbox": [
+          920,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "4GA",
+        "row": "upper",
+        "covers": "upper row, character position 4 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 130,
+        "bbox": [
+          978,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "5GA",
+        "row": "upper",
+        "covers": "upper row, character position 5 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 123,
+        "bbox": [
+          1035,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "6GA",
+        "row": "upper",
+        "covers": "upper row, character position 6 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 122,
+        "bbox": [
+          1093,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "7GA",
+        "row": "upper",
+        "covers": "upper row, character position 7 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 121,
+        "bbox": [
+          1151,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "8GA",
+        "row": "upper",
+        "covers": "upper row, character position 8 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 120,
+        "bbox": [
+          1208,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "9GA",
+        "row": "upper",
+        "covers": "upper row, character position 9 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 119,
+        "bbox": [
+          1266,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "10GA",
+        "row": "upper",
+        "covers": "upper row, character position 10 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 118,
+        "bbox": [
+          1323,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "11GA",
+        "row": "upper",
+        "covers": "upper row, character position 11 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 117,
+        "bbox": [
+          1381,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "12GA",
+        "row": "upper",
+        "covers": "upper row, character position 12 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 116,
+        "bbox": [
+          1439,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "13GA",
+        "row": "upper",
+        "covers": "upper row, character position 13 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 115,
+        "bbox": [
+          1496,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "14GA",
+        "row": "upper",
+        "covers": "upper row, character position 14 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 114,
+        "bbox": [
+          1554,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "15GA",
+        "row": "upper",
+        "covers": "upper row, character position 15 from the left: one 5×7 dot-matrix character (dots 1-1A … 5-7A)",
+        "tubePin": 113,
+        "bbox": [
+          1611,
+          2292,
+          55,
+          99
+        ]
+      },
+      {
+        "grid": "16GA",
+        "row": "upper / icons",
+        "covers": "all the fixed symbols, in two separate areas that carry the same grid label: (1) the block at the far left of the display: two 'dts' logos, DD DIGITAL, DD PRO LOGIC, DSP, DIGITAL SOURCE, AC-3, DTS, PCM; (2) the block at the far right: the ten input names (TV/DBS, VCR 1, VCR 2, DVD/VCR 3, V-AUX, LD, MD/TAPE 1, TUNER, CD, PHONO) with a ◁ or ▷ pointer beside each, plus SLEEP and TAPE 2 MON. 16GA has no dot-matrix character.",
+        "tubePin": 112,
+        "bbox": [
+          577,
+          2286,
+          1486,
+          211
+        ],
+        "areas": [
+          {
+            "name": "left icon block",
+            "bbox": [
+              577,
+              2292,
+              225,
+              205
+            ]
+          },
+          {
+            "name": "right icon block (L-shaped: full height from x≈1725, upper half only from x≈1669)",
+            "bbox": [
+              1669,
+              2286,
+              394,
+              205
+            ]
+          }
+        ]
+      },
+      {
+        "grid": "1GB",
+        "row": "lower",
+        "covers": "lower row, character position 1 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 32,
+        "bbox": [
+          805,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "2GB",
+        "row": "lower",
+        "covers": "lower row, character position 2 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 33,
+        "bbox": [
+          863,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "3GB",
+        "row": "lower",
+        "covers": "lower row, character position 3 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 34,
+        "bbox": [
+          920,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "4GB",
+        "row": "lower",
+        "covers": "lower row, character position 4 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 35,
+        "bbox": [
+          978,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "5GB",
+        "row": "lower",
+        "covers": "lower row, character position 5 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 36,
+        "bbox": [
+          1035,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "6GB",
+        "row": "lower",
+        "covers": "lower row, character position 6 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 37,
+        "bbox": [
+          1093,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "7GB",
+        "row": "lower",
+        "covers": "lower row, character position 7 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 38,
+        "bbox": [
+          1151,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "8GB",
+        "row": "lower",
+        "covers": "lower row, character position 8 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 39,
+        "bbox": [
+          1208,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "9GB",
+        "row": "lower",
+        "covers": "lower row, character position 9 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 40,
+        "bbox": [
+          1266,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "10GB",
+        "row": "lower",
+        "covers": "lower row, character position 10 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 41,
+        "bbox": [
+          1323,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "11GB",
+        "row": "lower",
+        "covers": "lower row, character position 11 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 42,
+        "bbox": [
+          1381,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "12GB",
+        "row": "lower",
+        "covers": "lower row, character position 12 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 43,
+        "bbox": [
+          1439,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "13GB",
+        "row": "lower",
+        "covers": "lower row, character position 13 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 44,
+        "bbox": [
+          1496,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "14GB",
+        "row": "lower",
+        "covers": "lower row, character position 14 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 45,
+        "bbox": [
+          1554,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "15GB",
+        "row": "lower",
+        "covers": "lower row, character position 15 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B)",
+        "tubePin": 46,
+        "bbox": [
+          1611,
+          2395,
+          55,
+          102
+        ]
+      },
+      {
+        "grid": "16GB",
+        "row": "lower",
+        "covers": "lower row, character position 16 from the left: one 5×7 dot-matrix character (dots 1-1B … 5-7B); this 16th lower position sits under the left edge of the right-hand icon block; the upper row has no character above it",
+        "tubePin": 47,
+        "bbox": [
+          1669,
+          2395,
+          58,
+          102
+        ]
+      }
+    ],
+    "icons": [
+      "dts (left logo)",
+      "dts (right logo)",
+      "DD DIGITAL (Dolby double-D symbol + DIGITAL)",
+      "DD PRO LOGIC (Dolby double-D symbol + PRO LOGIC)",
+      "DSP",
+      "DIGITAL SOURCE",
+      "AC-3",
+      "DTS",
+      "PCM",
+      "TV/DBS",
+      "VCR 1",
+      "VCR 2",
+      "DVD/VCR 3",
+      "V-AUX",
+      "LD",
+      "MD/TAPE 1",
+      "TUNER",
+      "CD",
+      "PHONO",
+      "◁ (×5, one beside each of TV/DBS, VCR 1, VCR 2, DVD/VCR 3, V-AUX)",
+      "▷ (×5, one beside each of LD, MD/TAPE 1, TUNER, CD, PHONO)",
+      "SLEEP",
+      "TAPE 2 MON"
+    ],
+    "iconsArtwork": [
+      {
+        "text": "dts",
+        "which": "left logo",
+        "anode": "P14A",
+        "bbox": [
+          590,
+          2305,
+          78,
+          28
+        ]
+      },
+      {
+        "text": "dts",
+        "which": "right logo",
+        "anode": "P15A",
+        "bbox": [
+          672,
+          2305,
+          78,
+          28
+        ]
+      },
+      {
+        "text": "DD DIGITAL",
+        "anode": "P30A",
+        "bbox": [
+          585,
+          2340,
+          168,
+          28
+        ],
+        "note": "Dolby double-D symbol + DIGITAL, inside a rounded frame"
+      },
+      {
+        "text": "DD PRO LOGIC",
+        "anode": "P31A",
+        "bbox": [
+          585,
+          2377,
+          168,
+          28
+        ],
+        "note": "Dolby double-D symbol + PRO LOGIC, inside a rounded frame"
+      },
+      {
+        "text": "DSP",
+        "anode": "P32A",
+        "bbox": [
+          585,
+          2414,
+          168,
+          29
+        ],
+        "note": "inside a rounded frame"
+      },
+      {
+        "text": "DIGITAL SOURCE",
+        "anode": "P33A",
+        "bbox": [
+          585,
+          2450,
+          168,
+          20
+        ]
+      },
+      {
+        "text": "AC-3",
+        "anode": "P34A",
+        "bbox": [
+          587,
+          2473,
+          48,
+          20
+        ]
+      },
+      {
+        "text": "DTS",
+        "anode": "P29A",
+        "bbox": [
+          652,
+          2473,
+          38,
+          20
+        ]
+      },
+      {
+        "text": "PCM",
+        "anode": "P35A",
+        "bbox": [
+          705,
+          2473,
+          48,
+          20
+        ]
+      },
+      {
+        "text": "TV/DBS",
+        "anode": "P26A (S1)",
+        "bbox": [
+          1755,
+          2297,
+          95,
+          21
+        ]
+      },
+      {
+        "text": "◁",
+        "beside": "TV/DBS",
+        "anode": "P21A",
+        "bbox": [
+          1855,
+          2297,
+          33,
+          21
+        ]
+      },
+      {
+        "text": "▷",
+        "beside": "LD",
+        "anode": "P20A",
+        "bbox": [
+          1902,
+          2297,
+          31,
+          21
+        ]
+      },
+      {
+        "text": "LD",
+        "anode": "P26A (S1)",
+        "bbox": [
+          1940,
+          2297,
+          33,
+          21
+        ]
+      },
+      {
+        "text": "VCR 1",
+        "anode": "P26A (S1)",
+        "bbox": [
+          1775,
+          2330,
+          70,
+          20
+        ]
+      },
+      {
+        "text": "◁",
+        "beside": "VCR 1",
+        "anode": "P22A",
+        "bbox": [
+          1855,
+          2330,
+          33,
+          20
+        ]
+      },
+      {
+        "text": "▷",
+        "beside": "MD/TAPE 1",
+        "anode": "P19A",
+        "bbox": [
+          1902,
+          2330,
+          31,
+          20
+        ]
+      },
+      {
+        "text": "MD/TAPE 1",
+        "anode": "P26A (S1)",
+        "bbox": [
+          1940,
+          2330,
+          115,
+          20
+        ]
+      },
+      {
+        "text": "VCR 2",
+        "anode": "P26A (S1)",
+        "bbox": [
+          1775,
+          2362,
+          70,
+          21
+        ]
+      },
+      {
+        "text": "◁",
+        "beside": "VCR 2",
+        "anode": "P23A",
+        "bbox": [
+          1855,
+          2362,
+          33,
+          21
+        ]
+      },
+      {
+        "text": "▷",
+        "beside": "TUNER",
+        "anode": "P18A",
+        "bbox": [
+          1902,
+          2362,
+          31,
+          21
+        ]
+      },
+      {
+        "text": "TUNER",
+        "anode": "P26A (S1)",
+        "bbox": [
+          1940,
+          2362,
+          85,
+          21
+        ]
+      },
+      {
+        "text": "DVD/VCR 3",
+        "anode": "P26A (S1)",
+        "bbox": [
+          1732,
+          2395,
+          118,
+          21
+        ]
+      },
+      {
+        "text": "◁",
+        "beside": "DVD/VCR 3",
+        "anode": "P24A",
+        "bbox": [
+          1855,
+          2395,
+          33,
+          21
+        ]
+      },
+      {
+        "text": "▷",
+        "beside": "CD",
+        "anode": "P17A",
+        "bbox": [
+          1902,
+          2395,
+          31,
+          21
+        ]
+      },
+      {
+        "text": "CD",
+        "anode": "P26A (S1)",
+        "bbox": [
+          1940,
+          2395,
+          35,
+          21
+        ]
+      },
+      {
+        "text": "V-AUX",
+        "anode": "P26A (S1)",
+        "bbox": [
+          1770,
+          2430,
+          78,
+          20
+        ]
+      },
+      {
+        "text": "◁",
+        "beside": "V-AUX",
+        "anode": "P25A",
+        "bbox": [
+          1855,
+          2430,
+          33,
+          20
+        ]
+      },
+      {
+        "text": "▷",
+        "beside": "PHONO",
+        "anode": "P16A",
+        "bbox": [
+          1902,
+          2430,
+          31,
+          20
+        ]
+      },
+      {
+        "text": "PHONO",
+        "anode": "P26A (S1)",
+        "bbox": [
+          1940,
+          2430,
+          90,
+          20
+        ]
+      },
+      {
+        "text": "SLEEP",
+        "anode": "P28A",
+        "bbox": [
+          1775,
+          2465,
+          73,
+          20
+        ]
+      },
+      {
+        "text": "TAPE 2 MON",
+        "anode": "P27A",
+        "bbox": [
+          1892,
+          2465,
+          156,
+          20
+        ]
+      }
+    ],
+    "iconsArtworkNote": "bbox values for individual legends are approximate (read off 2× crops of the artwork, ±5 px). `anode` is taken from the 16GA column of the ANODE CONNECTION table on pdfPage 24.",
+    "s1Detail": {
+      "bbox": [
+        1365,
+        2572,
+        387,
+        310
+      ],
+      "caption": "(16GA)",
+      "label": "S1",
+      "legends": [
+        "TV/DBS",
+        "VCR 1",
+        "VCR 2",
+        "DVD/VCR 3",
+        "V-AUX",
+        "LD",
+        "MD/TAPE 1",
+        "TUNER",
+        "CD",
+        "PHONO"
+      ],
+      "description": "A dashed box containing the ten input names in two columns (left: TV/DBS, VCR 1, VCR 2, DVD/VCR 3, V-AUX; right: LD, MD/TAPE 1, TUNER, CD, PHONO) with the label 'S1' underneath and the caption '(16GA)' below the box. No pointers, SLEEP or TAPE 2 MON are shown in it.",
+      "meaning": {
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "The S1 drawing contains exactly the ten input names, and the ANODE CONNECTION table gives S1 one anode line (P26A in 16GA) while each ◁/▷ pointer has an anode line of its own (P16A–P25A).",
+        "text": "S1 is a single segment: all ten input names light together from one anode line (P26A, tube pin 102) whenever grid 16GA is scanned. The amplifier shows which input is selected by lighting the small pointer beside that name, not by lighting the name itself. If all ten names are missing but the pointers work, suspect the P26A line; if one pointer is missing, suspect that pointer's own line."
+      },
+      "src": {
+        "pdfPage": 23,
+        "manualPage": 21,
+        "bbox": [
+          1365,
+          2572,
+          387,
+          310
+        ]
+      }
+    },
+    "src": {
+      "pdfPage": 23,
+      "manualPage": 21,
+      "bbox": [
+        230,
+        2200,
+        1850,
+        690
+      ]
+    }
+  },
+  "segmentDesignation": {
+    "heading": "SEGMENT DESIGNATION",
+    "bbox": [
+      230,
+      2670,
+      860,
+      520
+    ],
+    "description": "Two 5-wide × 7-high arrays of small boxes, one per dot of a character cell. Each box is labelled with two numbers and a letter: 'column-row' on the top line and the row letter (A or B) under it, e.g. '1-1' over 'A' (written 1-1A) is the top-left dot, '5-1A' the top-right dot, '1-7A' the bottom-left dot and '5-7A' the bottom-right dot. The left array is captioned (1GA~15GA) and uses the letter A; the right array is captioned (1GB~16GB) and uses the letter B.",
+    "namingRule": "dot name = <column 1–5, counted from the left>-<row 1–7, counted from the top><A for the upper display row | B for the lower display row>",
+    "groups": [
+      "1GA~15GA",
+      "1GB~16GB"
+    ],
+    "captions": [
+      {
+        "text": "(1GA~15GA)",
+        "bbox": [
+          613,
+          3158,
+          132,
+          24
+        ]
+      },
+      {
+        "text": "(1GB~16GB)",
+        "bbox": [
+          902,
+          3158,
+          131,
+          24
+        ]
+      }
+    ],
+    "matrices": [
+      {
+        "group": "1GA~15GA",
+        "letter": "A",
+        "columns": 5,
+        "rows": 7,
+        "bbox": [
+          575,
+          2759,
+          210,
+          383
+        ],
+        "dots": [
+          {
+            "name": "1-1A",
+            "column": 1,
+            "row": 1,
+            "anode": "P1A",
+            "bbox": [
+              575,
+              2759,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-1A",
+            "column": 2,
+            "row": 1,
+            "anode": "P2A",
+            "bbox": [
+              622,
+              2759,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-1A",
+            "column": 3,
+            "row": 1,
+            "anode": "P3A",
+            "bbox": [
+              667,
+              2759,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-1A",
+            "column": 4,
+            "row": 1,
+            "anode": "P4A",
+            "bbox": [
+              712,
+              2759,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-1A",
+            "column": 5,
+            "row": 1,
+            "anode": "P5A",
+            "bbox": [
+              758,
+              2759,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "1-2A",
+            "column": 1,
+            "row": 2,
+            "anode": "P6A",
+            "bbox": [
+              575,
+              2817,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-2A",
+            "column": 2,
+            "row": 2,
+            "anode": "P7A",
+            "bbox": [
+              622,
+              2817,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-2A",
+            "column": 3,
+            "row": 2,
+            "anode": "P8A",
+            "bbox": [
+              667,
+              2817,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-2A",
+            "column": 4,
+            "row": 2,
+            "anode": "P9A",
+            "bbox": [
+              712,
+              2817,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-2A",
+            "column": 5,
+            "row": 2,
+            "anode": "P10A",
+            "bbox": [
+              758,
+              2817,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "1-3A",
+            "column": 1,
+            "row": 3,
+            "anode": "P11A",
+            "bbox": [
+              575,
+              2875,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-3A",
+            "column": 2,
+            "row": 3,
+            "anode": "P12A",
+            "bbox": [
+              622,
+              2875,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-3A",
+            "column": 3,
+            "row": 3,
+            "anode": "P13A",
+            "bbox": [
+              667,
+              2875,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-3A",
+            "column": 4,
+            "row": 3,
+            "anode": "P14A",
+            "bbox": [
+              712,
+              2875,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-3A",
+            "column": 5,
+            "row": 3,
+            "anode": "P15A",
+            "bbox": [
+              758,
+              2875,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "1-4A",
+            "column": 1,
+            "row": 4,
+            "anode": "P16A",
+            "bbox": [
+              575,
+              2933,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-4A",
+            "column": 2,
+            "row": 4,
+            "anode": "P17A",
+            "bbox": [
+              622,
+              2933,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-4A",
+            "column": 3,
+            "row": 4,
+            "anode": "P18A",
+            "bbox": [
+              667,
+              2933,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-4A",
+            "column": 4,
+            "row": 4,
+            "anode": "P19A",
+            "bbox": [
+              712,
+              2933,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-4A",
+            "column": 5,
+            "row": 4,
+            "anode": "P20A",
+            "bbox": [
+              758,
+              2933,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "1-5A",
+            "column": 1,
+            "row": 5,
+            "anode": "P21A",
+            "bbox": [
+              575,
+              2990,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-5A",
+            "column": 2,
+            "row": 5,
+            "anode": "P22A",
+            "bbox": [
+              622,
+              2990,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-5A",
+            "column": 3,
+            "row": 5,
+            "anode": "P23A",
+            "bbox": [
+              667,
+              2990,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-5A",
+            "column": 4,
+            "row": 5,
+            "anode": "P24A",
+            "bbox": [
+              712,
+              2990,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-5A",
+            "column": 5,
+            "row": 5,
+            "anode": "P25A",
+            "bbox": [
+              758,
+              2990,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "1-6A",
+            "column": 1,
+            "row": 6,
+            "anode": "P26A",
+            "bbox": [
+              575,
+              3049,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-6A",
+            "column": 2,
+            "row": 6,
+            "anode": "P27A",
+            "bbox": [
+              622,
+              3049,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-6A",
+            "column": 3,
+            "row": 6,
+            "anode": "P28A",
+            "bbox": [
+              667,
+              3049,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-6A",
+            "column": 4,
+            "row": 6,
+            "anode": "P29A",
+            "bbox": [
+              712,
+              3049,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-6A",
+            "column": 5,
+            "row": 6,
+            "anode": "P30A",
+            "bbox": [
+              758,
+              3049,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "1-7A",
+            "column": 1,
+            "row": 7,
+            "anode": "P31A",
+            "bbox": [
+              575,
+              3106,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-7A",
+            "column": 2,
+            "row": 7,
+            "anode": "P32A",
+            "bbox": [
+              622,
+              3106,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-7A",
+            "column": 3,
+            "row": 7,
+            "anode": "P33A",
+            "bbox": [
+              667,
+              3106,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-7A",
+            "column": 4,
+            "row": 7,
+            "anode": "P34A",
+            "bbox": [
+              712,
+              3106,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-7A",
+            "column": 5,
+            "row": 7,
+            "anode": "P35A",
+            "bbox": [
+              758,
+              3106,
+              27,
+              36
+            ]
+          }
+        ]
+      },
+      {
+        "group": "1GB~16GB",
+        "letter": "B",
+        "columns": 5,
+        "rows": 7,
+        "bbox": [
+          863,
+          2759,
+          210,
+          383
+        ],
+        "dots": [
+          {
+            "name": "1-1B",
+            "column": 1,
+            "row": 1,
+            "anode": "P1B",
+            "bbox": [
+              863,
+              2759,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-1B",
+            "column": 2,
+            "row": 1,
+            "anode": "P2B",
+            "bbox": [
+              910,
+              2759,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-1B",
+            "column": 3,
+            "row": 1,
+            "anode": "P3B",
+            "bbox": [
+              955,
+              2759,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-1B",
+            "column": 4,
+            "row": 1,
+            "anode": "P4B",
+            "bbox": [
+              1000,
+              2759,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-1B",
+            "column": 5,
+            "row": 1,
+            "anode": "P5B",
+            "bbox": [
+              1046,
+              2759,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "1-2B",
+            "column": 1,
+            "row": 2,
+            "anode": "P6B",
+            "bbox": [
+              863,
+              2817,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-2B",
+            "column": 2,
+            "row": 2,
+            "anode": "P7B",
+            "bbox": [
+              910,
+              2817,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-2B",
+            "column": 3,
+            "row": 2,
+            "anode": "P8B",
+            "bbox": [
+              955,
+              2817,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-2B",
+            "column": 4,
+            "row": 2,
+            "anode": "P9B",
+            "bbox": [
+              1000,
+              2817,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-2B",
+            "column": 5,
+            "row": 2,
+            "anode": "P10B",
+            "bbox": [
+              1046,
+              2817,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "1-3B",
+            "column": 1,
+            "row": 3,
+            "anode": "P11B",
+            "bbox": [
+              863,
+              2875,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-3B",
+            "column": 2,
+            "row": 3,
+            "anode": "P12B",
+            "bbox": [
+              910,
+              2875,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-3B",
+            "column": 3,
+            "row": 3,
+            "anode": "P13B",
+            "bbox": [
+              955,
+              2875,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-3B",
+            "column": 4,
+            "row": 3,
+            "anode": "P14B",
+            "bbox": [
+              1000,
+              2875,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-3B",
+            "column": 5,
+            "row": 3,
+            "anode": "P15B",
+            "bbox": [
+              1046,
+              2875,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "1-4B",
+            "column": 1,
+            "row": 4,
+            "anode": "P16B",
+            "bbox": [
+              863,
+              2933,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-4B",
+            "column": 2,
+            "row": 4,
+            "anode": "P17B",
+            "bbox": [
+              910,
+              2933,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-4B",
+            "column": 3,
+            "row": 4,
+            "anode": "P18B",
+            "bbox": [
+              955,
+              2933,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-4B",
+            "column": 4,
+            "row": 4,
+            "anode": "P19B",
+            "bbox": [
+              1000,
+              2933,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-4B",
+            "column": 5,
+            "row": 4,
+            "anode": "P20B",
+            "bbox": [
+              1046,
+              2933,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "1-5B",
+            "column": 1,
+            "row": 5,
+            "anode": "P21B",
+            "bbox": [
+              863,
+              2990,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-5B",
+            "column": 2,
+            "row": 5,
+            "anode": "P22B",
+            "bbox": [
+              910,
+              2990,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-5B",
+            "column": 3,
+            "row": 5,
+            "anode": "P23B",
+            "bbox": [
+              955,
+              2990,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-5B",
+            "column": 4,
+            "row": 5,
+            "anode": "P24B",
+            "bbox": [
+              1000,
+              2990,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-5B",
+            "column": 5,
+            "row": 5,
+            "anode": "P25B",
+            "bbox": [
+              1046,
+              2990,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "1-6B",
+            "column": 1,
+            "row": 6,
+            "anode": "P26B",
+            "bbox": [
+              863,
+              3049,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-6B",
+            "column": 2,
+            "row": 6,
+            "anode": "P27B",
+            "bbox": [
+              910,
+              3049,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-6B",
+            "column": 3,
+            "row": 6,
+            "anode": "P28B",
+            "bbox": [
+              955,
+              3049,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-6B",
+            "column": 4,
+            "row": 6,
+            "anode": "P29B",
+            "bbox": [
+              1000,
+              3049,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-6B",
+            "column": 5,
+            "row": 6,
+            "anode": "P30B",
+            "bbox": [
+              1046,
+              3049,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "1-7B",
+            "column": 1,
+            "row": 7,
+            "anode": "P31B",
+            "bbox": [
+              863,
+              3106,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "2-7B",
+            "column": 2,
+            "row": 7,
+            "anode": "P32B",
+            "bbox": [
+              910,
+              3106,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "3-7B",
+            "column": 3,
+            "row": 7,
+            "anode": "P33B",
+            "bbox": [
+              955,
+              3106,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "4-7B",
+            "column": 4,
+            "row": 7,
+            "anode": "P34B",
+            "bbox": [
+              1000,
+              3106,
+              27,
+              36
+            ]
+          },
+          {
+            "name": "5-7B",
+            "column": 5,
+            "row": 7,
+            "anode": "P35B",
+            "bbox": [
+              1046,
+              3106,
+              27,
+              36
+            ]
+          }
+        ]
+      }
+    ],
+    "anodeRule": {
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "Comparing every row of the two ANODE CONNECTION tables (pdfPage 24) with this drawing.",
+      "text": "Anode line number n = (row − 1) × 5 + column. So P1 is dot 1-1 (top left), P5 is 5-1 (top right), P6 is 1-2, and P35 is 5-7 (bottom right). The dots[].anode values are computed with this rule and agree with all 70 table rows."
+    },
+    "plain": "Every character on the display is drawn from a block of dots, 5 across and 7 down. This drawing gives each dot a name so the wiring tables can refer to it: first the column (1 to 5 from the left), then the row (1 to 7 from the top), then A for the top line of the display or B for the bottom line.",
+    "src": {
+      "pdfPage": 23,
+      "manualPage": 21,
+      "bbox": [
+        230,
+        2670,
+        860,
+        520
+      ]
+    }
+  },
+  "pinConnectionTable": {
+    "heading": "PIN CONNECTION",
+    "columns": [
+      "Pin No.",
+      "Connection"
+    ],
+    "layout": "Seven side-by-side 'Pin No. | Connection' column pairs of 20 rows: pins 1–20, 21–40, 41–60, 61–80, 81–100, 101–120, 121–138 (the last two rows of the seventh pair are empty).",
+    "src": {
+      "pdfPage": 24,
+      "manualPage": 22,
+      "bbox": [
+        333,
+        425,
+        1974,
+        1094
+      ]
+    },
+    "plain": "This table says what each of the 138 pin positions along the two long edges of the tube is connected to inside the glass: a filament end (F1/F2), a grid (…GA / …GB), an anode line (P…A / P…B), or nothing."
+  },
+  "pinConnection": [
+    {
+      "pin": 1,
+      "connection": "F1",
+      "type": "filament",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          519,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 2,
+      "connection": "F1",
+      "type": "filament",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          569,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 3,
+      "connection": "F1",
+      "type": "filament",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          619,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 4,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          669,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 5,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          719,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 6,
+      "connection": "P26B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          769,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 7,
+      "connection": "P27B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          819,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 8,
+      "connection": "P28B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          869,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 9,
+      "connection": "P29B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          919,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 10,
+      "connection": "IC",
+      "type": "internalConnection",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          969,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 11,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          1019,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 12,
+      "connection": "Fd",
+      "type": "undefinedFd",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          1069,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 13,
+      "connection": "Fd",
+      "type": "undefinedFd",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          1119,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 14,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          1169,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 15,
+      "connection": "IC",
+      "type": "internalConnection",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          1219,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 16,
+      "connection": "P30B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          1269,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 17,
+      "connection": "P31B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          1319,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 18,
+      "connection": "P32B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          1369,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 19,
+      "connection": "P33B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          1419,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 20,
+      "connection": "P34B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          333,
+          1469,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 21,
+      "connection": "P35B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          519,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 22,
+      "connection": "P25B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          569,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 23,
+      "connection": "P24B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          619,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 24,
+      "connection": "P23B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          669,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 25,
+      "connection": "P22B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          719,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 26,
+      "connection": "P21B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          769,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 27,
+      "connection": "P20B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          819,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 28,
+      "connection": "P19B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          869,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 29,
+      "connection": "P18B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          919,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 30,
+      "connection": "P17B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          969,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 31,
+      "connection": "P16B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          1019,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 32,
+      "connection": "1GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          1069,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 33,
+      "connection": "2GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          1119,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 34,
+      "connection": "3GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          1169,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 35,
+      "connection": "4GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          1219,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 36,
+      "connection": "5GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          1269,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 37,
+      "connection": "6GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          1319,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 38,
+      "connection": "7GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          1369,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 39,
+      "connection": "8GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          1419,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 40,
+      "connection": "9GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          615,
+          1469,
+          282,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 41,
+      "connection": "10GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          519,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 42,
+      "connection": "11GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          569,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 43,
+      "connection": "12GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          619,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 44,
+      "connection": "13GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          669,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 45,
+      "connection": "14GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          719,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 46,
+      "connection": "15GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          769,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 47,
+      "connection": "16GB",
+      "type": "grid",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          819,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 48,
+      "connection": "P15B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          869,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 49,
+      "connection": "P14B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          919,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 50,
+      "connection": "P13B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          969,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 51,
+      "connection": "P12B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          1019,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 52,
+      "connection": "P11B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          1069,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 53,
+      "connection": "P10B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          1119,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 54,
+      "connection": "P9B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          1169,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 55,
+      "connection": "P8B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          1219,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 56,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          1269,
+          283,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 57,
+      "connection": "P7B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          1319,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 58,
+      "connection": "P6B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          1369,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 59,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          1419,
+          283,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 60,
+      "connection": "P5B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          897,
+          1469,
+          283,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 61,
+      "connection": "P4B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          519,
+          280,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 62,
+      "connection": "P3B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          569,
+          280,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 63,
+      "connection": "P2B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          619,
+          280,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 64,
+      "connection": "P1B",
+      "type": "anode",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          669,
+          280,
+          50
+        ]
+      },
+      "row": "B (lower character row)"
+    },
+    {
+      "pin": 65,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          719,
+          280,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 66,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          769,
+          280,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 67,
+      "connection": "F2",
+      "type": "filament",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          819,
+          280,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 68,
+      "connection": "F2",
+      "type": "filament",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          869,
+          280,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 69,
+      "connection": "F2",
+      "type": "filament",
+      "edge": "lower",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          919,
+          280,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 70,
+      "connection": "F2",
+      "type": "filament",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          969,
+          280,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 71,
+      "connection": "F2",
+      "type": "filament",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          1019,
+          280,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 72,
+      "connection": "F2",
+      "type": "filament",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          1069,
+          280,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 73,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          1119,
+          280,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 74,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          1169,
+          280,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 75,
+      "connection": "P25A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          1219,
+          280,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 76,
+      "connection": "P24A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          1269,
+          280,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 77,
+      "connection": "P23A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          1319,
+          280,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 78,
+      "connection": "P22A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          1369,
+          280,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 79,
+      "connection": "P21A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          1419,
+          280,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 80,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1180,
+          1469,
+          280,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 81,
+      "connection": "P20A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          519,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 82,
+      "connection": "P19A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          569,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 83,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          619,
+          283,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 84,
+      "connection": "P18A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          669,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 85,
+      "connection": "P17A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          719,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 86,
+      "connection": "P16A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          769,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 87,
+      "connection": "P15A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          819,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 88,
+      "connection": "P14A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          869,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 89,
+      "connection": "P13A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          919,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 90,
+      "connection": "P12A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          969,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 91,
+      "connection": "P11A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          1019,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 92,
+      "connection": "P10A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          1069,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 93,
+      "connection": "P9A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          1119,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 94,
+      "connection": "P8A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          1169,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 95,
+      "connection": "P7A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          1219,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 96,
+      "connection": "P6A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          1269,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 97,
+      "connection": "P5A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          1319,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 98,
+      "connection": "P4A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          1369,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 99,
+      "connection": "P3A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          1419,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 100,
+      "connection": "P2A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1460,
+          1469,
+          283,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 101,
+      "connection": "P1A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          519,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 102,
+      "connection": "P26A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          569,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 103,
+      "connection": "P27A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          619,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 104,
+      "connection": "P28A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          669,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 105,
+      "connection": "P29A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          719,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 106,
+      "connection": "P30A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          769,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 107,
+      "connection": "P31A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          819,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 108,
+      "connection": "P32A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          869,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 109,
+      "connection": "P33A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          919,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 110,
+      "connection": "P34A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          969,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 111,
+      "connection": "P35A",
+      "type": "anode",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          1019,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 112,
+      "connection": "16GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          1069,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 113,
+      "connection": "15GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          1119,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 114,
+      "connection": "14GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          1169,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 115,
+      "connection": "13GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          1219,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 116,
+      "connection": "12GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          1269,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 117,
+      "connection": "11GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          1319,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 118,
+      "connection": "10GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          1369,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 119,
+      "connection": "9GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          1419,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 120,
+      "connection": "8GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          1743,
+          1469,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 121,
+      "connection": "7GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          519,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 122,
+      "connection": "6GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          569,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 123,
+      "connection": "5GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          619,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 124,
+      "connection": "IC",
+      "type": "internalConnection",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          669,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 125,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          719,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 126,
+      "connection": "Fd",
+      "type": "undefinedFd",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          769,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 127,
+      "connection": "Fd",
+      "type": "undefinedFd",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          819,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 128,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          869,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 129,
+      "connection": "IC",
+      "type": "internalConnection",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          919,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 130,
+      "connection": "4GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          969,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 131,
+      "connection": "3GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          1019,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 132,
+      "connection": "2GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          1069,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 133,
+      "connection": "1GA",
+      "type": "grid",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          1119,
+          282,
+          50
+        ]
+      },
+      "row": "A (upper character row + icons)"
+    },
+    {
+      "pin": 134,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          1169,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 135,
+      "connection": "NP",
+      "type": "noPin",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          1219,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 136,
+      "connection": "F1",
+      "type": "filament",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          1269,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 137,
+      "connection": "F1",
+      "type": "filament",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          1319,
+          282,
+          50
+        ]
+      }
+    },
+    {
+      "pin": 138,
+      "connection": "F1",
+      "type": "filament",
+      "edge": "upper",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          2025,
+          1369,
+          282,
+          50
+        ]
+      }
+    }
+  ],
+  "pinNotes": [
+    "F1, F2 : Filament",
+    "NP : No Pin",
+    "NC : No Connection",
+    "IC : Internal Connection",
+    "P1A~P35A, P1B~P35B : Datum Line",
+    "1GA~16GA, 1GB~16GB : Grid"
+  ],
+  "pinNotesLines": [
+    "Note : F1, F2 : Filament   NP : No Pin   NC : No Connection   IC : Internal Connection",
+    "P1A~P35A, P1B~P35B : Datum Line   1GA~16GA, 1GB~16GB : Grid"
+  ],
+  "pinNotesSrc": {
+    "pdfPage": 24,
+    "manualPage": 22,
+    "bbox": [
+      325,
+      1545,
+      1420,
+      100
+    ]
+  },
+  "pinNotesExplained": [
+    {
+      "code": "F1, F2",
+      "text": "Filament",
+      "plain": "The two ends of the heater wires that run the length of the tube. F1 is the left end (pins 1, 2, 3 and 136, 137, 138); F2 is the right end (pins 67–72). Several pins are joined to each end to share the current.",
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "Pin positions from the table plus the pin numbering in the PATTERN AREA drawing."
+    },
+    {
+      "code": "NP",
+      "text": "No Pin",
+      "plain": "A numbered position where no pin is fitted. Nothing to solder or measure there.",
+      "kind": "manual"
+    },
+    {
+      "code": "NC",
+      "text": "No Connection",
+      "plain": "A pin that exists but is not connected to anything inside the tube. The note defines this code, but no pin in this table is actually marked NC.",
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "Counting the table: no entry reads NC."
+    },
+    {
+      "code": "IC",
+      "text": "Internal Connection",
+      "plain": "A pin that is connected to something inside the tube for the maker's own purposes. It is not a signal you drive; leave it wired exactly as the original board has it. Pins 10, 15, 124 and 129.",
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "Standard meaning of 'internal connection' on vacuum-tube pin lists; pin numbers from the table."
+    },
+    {
+      "code": "P1A~P35A, P1B~P35B",
+      "text": "Datum Line",
+      "plain": "The anode lines: the 35 wires per row that select which dot (or symbol) lights. 'Datum Line' is the manual's wording; read it as 'data line'. The ANODE CONNECTION tables say what each one lights.",
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "The following ANODE CONNECTION tables list exactly P1A–P35A and P1B–P35B as the anodes."
+    },
+    {
+      "code": "1GA~16GA, 1GB~16GB",
+      "text": "Grid",
+      "plain": "The grid lines: one per character position (and one, 16GA, for the symbols). The GRID ASSIGMENT drawing shows where each one is.",
+      "kind": "manual"
+    },
+    {
+      "code": "Fd",
+      "text": null,
+      "plain": "Used in the table for pins 12, 13, 126 and 127 but NOT explained in the note. Treat these four pins as part of the tube's supply wiring, not as a segment or grid.",
+      "kind": "derived",
+      "confidence": "low",
+      "basis": "The table itself; on the DSP (3) schematic (pdfPage 58) the Fd pins are not taken to a driver output, pins 126/127 are joined together and go to a resistor/capacitor pair (R920 47K, C903 0.1), pins 12/13 are joined together, and −25.0 V is printed beside them, about the same DC level as the filament pins (−25.1 V). What the letter 'd' stands for is not stated anywhere in the manual."
+    }
+  ],
+  "pinSummary": {
+    "kind": "derived",
+    "confidence": "high",
+    "basis": "Counted from the PIN CONNECTION table above.",
+    "positions": 138,
+    "F1": [
+      1,
+      2,
+      3,
+      136,
+      137,
+      138
+    ],
+    "F2": [
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "Fd": [
+      12,
+      13,
+      126,
+      127
+    ],
+    "IC": [
+      10,
+      15,
+      124,
+      129
+    ],
+    "NP": [
+      4,
+      5,
+      11,
+      14,
+      56,
+      59,
+      65,
+      66,
+      73,
+      74,
+      80,
+      83,
+      125,
+      128,
+      134,
+      135
+    ],
+    "NC": [],
+    "gridsA": {
+      "1GA": 133,
+      "2GA": 132,
+      "3GA": 131,
+      "4GA": 130,
+      "5GA": 123,
+      "6GA": 122,
+      "7GA": 121,
+      "8GA": 120,
+      "9GA": 119,
+      "10GA": 118,
+      "11GA": 117,
+      "12GA": 116,
+      "13GA": 115,
+      "14GA": 114,
+      "15GA": 113,
+      "16GA": 112
+    },
+    "gridsB": {
+      "1GB": 32,
+      "2GB": 33,
+      "3GB": 34,
+      "4GB": 35,
+      "5GB": 36,
+      "6GB": 37,
+      "7GB": 38,
+      "8GB": 39,
+      "9GB": 40,
+      "10GB": 41,
+      "11GB": 42,
+      "12GB": 43,
+      "13GB": 44,
+      "14GB": 45,
+      "15GB": 46,
+      "16GB": 47
+    },
+    "anodesA": {
+      "P1A": 101,
+      "P2A": 100,
+      "P3A": 99,
+      "P4A": 98,
+      "P5A": 97,
+      "P6A": 96,
+      "P7A": 95,
+      "P8A": 94,
+      "P9A": 93,
+      "P10A": 92,
+      "P11A": 91,
+      "P12A": 90,
+      "P13A": 89,
+      "P14A": 88,
+      "P15A": 87,
+      "P16A": 86,
+      "P17A": 85,
+      "P18A": 84,
+      "P19A": 82,
+      "P20A": 81,
+      "P21A": 79,
+      "P22A": 78,
+      "P23A": 77,
+      "P24A": 76,
+      "P25A": 75,
+      "P26A": 102,
+      "P27A": 103,
+      "P28A": 104,
+      "P29A": 105,
+      "P30A": 106,
+      "P31A": 107,
+      "P32A": 108,
+      "P33A": 109,
+      "P34A": 110,
+      "P35A": 111
+    },
+    "anodesB": {
+      "P1B": 64,
+      "P2B": 63,
+      "P3B": 62,
+      "P4B": 61,
+      "P5B": 60,
+      "P6B": 58,
+      "P7B": 57,
+      "P8B": 55,
+      "P9B": 54,
+      "P10B": 53,
+      "P11B": 52,
+      "P12B": 51,
+      "P13B": 50,
+      "P14B": 49,
+      "P15B": 48,
+      "P16B": 31,
+      "P17B": 30,
+      "P18B": 29,
+      "P19B": 28,
+      "P20B": 27,
+      "P21B": 26,
+      "P22B": 25,
+      "P23B": 24,
+      "P24B": 23,
+      "P25B": 22,
+      "P26B": 6,
+      "P27B": 7,
+      "P28B": 8,
+      "P29B": 9,
+      "P30B": 16,
+      "P31B": 17,
+      "P32B": 18,
+      "P33B": 19,
+      "P34B": 20,
+      "P35B": 21
+    },
+    "counts": {
+      "filament": 12,
+      "grid": 32,
+      "anode": 70,
+      "noPin": 16,
+      "internalConnection": 4,
+      "Fd": 4
+    },
+    "fittedPins": 122,
+    "layoutRemark": "Everything for the lower row (grids 1GB–16GB, anodes P1B–P35B) is on the bottom edge (pins 6–64); everything for the upper row (grids 1GA–16GA, anodes P1A–P35A) is on the top edge (pins 75–133). The filament ends are at the four corners."
+  },
+  "anodeConnectionHeading": {
+    "heading": "ANODE CONNECTION",
+    "src": {
+      "pdfPage": 24,
+      "manualPage": 22,
+      "bbox": [
+        269,
+        1780,
+        410,
+        45
+      ]
+    }
+  },
+  "anodeConnection": [
+    {
+      "table": "P1A–P35A (upper row): columns 1GA~15GA and 16GA",
+      "columns": [
+        "1GA~15GA",
+        "16GA"
+      ],
+      "layout": "Printed as four side-by-side blocks of ten rows (P1A–P10A, P11A–P20A, P21A–P30A, P31A–P35A + five empty rows). Each block has its own header row with a diagonal-slashed corner cell, then '1GA~15GA' and '16GA'.",
+      "howToRead": "Row = one anode line of the tube. Column '1GA~15GA' = which dot of the 5×7 matrix that line lights in every one of the 15 upper character positions (dot name = column-row + A, see segmentDesignation). Column '16GA' = which fixed symbol the same line lights when grid 16GA is selected; '-' means the line has no symbol in 16GA.",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          271,
+          1841,
+          2022,
+          547
+        ]
+      },
+      "rows": [
+        {
+          "anode": "P1A",
+          "cells": {
+            "1GA~15GA": "1-1A",
+            "16GA": "-"
+          },
+          "dot": {
+            "column": 1,
+            "row": 1
+          },
+          "tubePin": 101,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              271,
+              1888,
+              508,
+              50
+            ]
+          },
+          "icon16GA": null
+        },
+        {
+          "anode": "P2A",
+          "cells": {
+            "1GA~15GA": "2-1A",
+            "16GA": "-"
+          },
+          "dot": {
+            "column": 2,
+            "row": 1
+          },
+          "tubePin": 100,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              271,
+              1938,
+              508,
+              50
+            ]
+          },
+          "icon16GA": null
+        },
+        {
+          "anode": "P3A",
+          "cells": {
+            "1GA~15GA": "3-1A",
+            "16GA": "-"
+          },
+          "dot": {
+            "column": 3,
+            "row": 1
+          },
+          "tubePin": 99,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              271,
+              1988,
+              508,
+              50
+            ]
+          },
+          "icon16GA": null
+        },
+        {
+          "anode": "P4A",
+          "cells": {
+            "1GA~15GA": "4-1A",
+            "16GA": "-"
+          },
+          "dot": {
+            "column": 4,
+            "row": 1
+          },
+          "tubePin": 98,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              271,
+              2038,
+              508,
+              50
+            ]
+          },
+          "icon16GA": null
+        },
+        {
+          "anode": "P5A",
+          "cells": {
+            "1GA~15GA": "5-1A",
+            "16GA": "-"
+          },
+          "dot": {
+            "column": 5,
+            "row": 1
+          },
+          "tubePin": 97,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              271,
+              2088,
+              508,
+              50
+            ]
+          },
+          "icon16GA": null
+        },
+        {
+          "anode": "P6A",
+          "cells": {
+            "1GA~15GA": "1-2A",
+            "16GA": "-"
+          },
+          "dot": {
+            "column": 1,
+            "row": 2
+          },
+          "tubePin": 96,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              271,
+              2138,
+              508,
+              50
+            ]
+          },
+          "icon16GA": null
+        },
+        {
+          "anode": "P7A",
+          "cells": {
+            "1GA~15GA": "2-2A",
+            "16GA": "-"
+          },
+          "dot": {
+            "column": 2,
+            "row": 2
+          },
+          "tubePin": 95,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              271,
+              2188,
+              508,
+              50
+            ]
+          },
+          "icon16GA": null
+        },
+        {
+          "anode": "P8A",
+          "cells": {
+            "1GA~15GA": "3-2A",
+            "16GA": "-"
+          },
+          "dot": {
+            "column": 3,
+            "row": 2
+          },
+          "tubePin": 94,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              271,
+              2238,
+              508,
+              50
+            ]
+          },
+          "icon16GA": null
+        },
+        {
+          "anode": "P9A",
+          "cells": {
+            "1GA~15GA": "4-2A",
+            "16GA": "-"
+          },
+          "dot": {
+            "column": 4,
+            "row": 2
+          },
+          "tubePin": 93,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              271,
+              2288,
+              508,
+              50
+            ]
+          },
+          "icon16GA": null
+        },
+        {
+          "anode": "P10A",
+          "cells": {
+            "1GA~15GA": "5-2A",
+            "16GA": "-"
+          },
+          "dot": {
+            "column": 5,
+            "row": 2
+          },
+          "tubePin": 92,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              271,
+              2338,
+              508,
+              50
+            ]
+          },
+          "icon16GA": null
+        },
+        {
+          "anode": "P11A",
+          "cells": {
+            "1GA~15GA": "1-3A",
+            "16GA": "-"
+          },
+          "dot": {
+            "column": 1,
+            "row": 3
+          },
+          "tubePin": 91,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              779,
+              1888,
+              503,
+              50
+            ]
+          },
+          "icon16GA": null
+        },
+        {
+          "anode": "P12A",
+          "cells": {
+            "1GA~15GA": "2-3A",
+            "16GA": "-"
+          },
+          "dot": {
+            "column": 2,
+            "row": 3
+          },
+          "tubePin": 90,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              779,
+              1938,
+              503,
+              50
+            ]
+          },
+          "icon16GA": null
+        },
+        {
+          "anode": "P13A",
+          "cells": {
+            "1GA~15GA": "3-3A",
+            "16GA": "-"
+          },
+          "dot": {
+            "column": 3,
+            "row": 3
+          },
+          "tubePin": 89,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              779,
+              1988,
+              503,
+              50
+            ]
+          },
+          "icon16GA": null
+        },
+        {
+          "anode": "P14A",
+          "cells": {
+            "1GA~15GA": "4-3A",
+            "16GA": "dts (left)"
+          },
+          "dot": {
+            "column": 4,
+            "row": 3
+          },
+          "tubePin": 88,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              779,
+              2038,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "left-hand 'dts' logo in the icon block at the left end of the display"
+        },
+        {
+          "anode": "P15A",
+          "cells": {
+            "1GA~15GA": "5-3A",
+            "16GA": "dts (right)"
+          },
+          "dot": {
+            "column": 5,
+            "row": 3
+          },
+          "tubePin": 87,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              779,
+              2088,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "right-hand 'dts' logo in the icon block at the left end of the display"
+        },
+        {
+          "anode": "P16A",
+          "cells": {
+            "1GA~15GA": "1-4A",
+            "16GA": "▷ (PHONO)"
+          },
+          "dot": {
+            "column": 1,
+            "row": 4
+          },
+          "tubePin": 86,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              779,
+              2138,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "pointer ▷ beside the input name PHONO",
+          "note": "Printed as a small outline triangle followed by the input name in brackets; the triangle is the pointer that lights beside that input name."
+        },
+        {
+          "anode": "P17A",
+          "cells": {
+            "1GA~15GA": "2-4A",
+            "16GA": "▷ (CD)"
+          },
+          "dot": {
+            "column": 2,
+            "row": 4
+          },
+          "tubePin": 85,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              779,
+              2188,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "pointer ▷ beside the input name CD",
+          "note": "Printed as a small outline triangle followed by the input name in brackets; the triangle is the pointer that lights beside that input name."
+        },
+        {
+          "anode": "P18A",
+          "cells": {
+            "1GA~15GA": "3-4A",
+            "16GA": "▷ (TUNER)"
+          },
+          "dot": {
+            "column": 3,
+            "row": 4
+          },
+          "tubePin": 84,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              779,
+              2238,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "pointer ▷ beside the input name TUNER",
+          "note": "Printed as a small outline triangle followed by the input name in brackets; the triangle is the pointer that lights beside that input name."
+        },
+        {
+          "anode": "P19A",
+          "cells": {
+            "1GA~15GA": "4-4A",
+            "16GA": "▷ (MD/TAPE1)"
+          },
+          "dot": {
+            "column": 4,
+            "row": 4
+          },
+          "tubePin": 82,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              779,
+              2288,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "pointer ▷ beside the input name MD/TAPE 1",
+          "note": "Printed as a small outline triangle followed by the input name in brackets; the triangle is the pointer that lights beside that input name."
+        },
+        {
+          "anode": "P20A",
+          "cells": {
+            "1GA~15GA": "5-4A",
+            "16GA": "▷ (LD)"
+          },
+          "dot": {
+            "column": 5,
+            "row": 4
+          },
+          "tubePin": 81,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              779,
+              2338,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "pointer ▷ beside the input name LD",
+          "note": "Printed as a small outline triangle followed by the input name in brackets; the triangle is the pointer that lights beside that input name."
+        },
+        {
+          "anode": "P21A",
+          "cells": {
+            "1GA~15GA": "1-5A",
+            "16GA": "◁ (TV/DBS)"
+          },
+          "dot": {
+            "column": 1,
+            "row": 5
+          },
+          "tubePin": 79,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1282,
+              1888,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "pointer ◁ beside the input name TV/DBS",
+          "note": "Printed as a small outline triangle followed by the input name in brackets; the triangle is the pointer that lights beside that input name."
+        },
+        {
+          "anode": "P22A",
+          "cells": {
+            "1GA~15GA": "2-5A",
+            "16GA": "◁ (VCR 1)"
+          },
+          "dot": {
+            "column": 2,
+            "row": 5
+          },
+          "tubePin": 78,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1282,
+              1938,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "pointer ◁ beside the input name VCR 1",
+          "note": "Printed as a small outline triangle followed by the input name in brackets; the triangle is the pointer that lights beside that input name."
+        },
+        {
+          "anode": "P23A",
+          "cells": {
+            "1GA~15GA": "3-5A",
+            "16GA": "◁ (VCR 2)"
+          },
+          "dot": {
+            "column": 3,
+            "row": 5
+          },
+          "tubePin": 77,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1282,
+              1988,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "pointer ◁ beside the input name VCR 2",
+          "note": "Printed as a small outline triangle followed by the input name in brackets; the triangle is the pointer that lights beside that input name."
+        },
+        {
+          "anode": "P24A",
+          "cells": {
+            "1GA~15GA": "4-5A",
+            "16GA": "◁ (DVD/VCR3)"
+          },
+          "dot": {
+            "column": 4,
+            "row": 5
+          },
+          "tubePin": 76,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1282,
+              2038,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "pointer ◁ beside the input name DVD/VCR 3",
+          "note": "Printed as a small outline triangle followed by the input name in brackets; the triangle is the pointer that lights beside that input name."
+        },
+        {
+          "anode": "P25A",
+          "cells": {
+            "1GA~15GA": "5-5A",
+            "16GA": "◁ (V-AUX)"
+          },
+          "dot": {
+            "column": 5,
+            "row": 5
+          },
+          "tubePin": 75,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1282,
+              2088,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "pointer ◁ beside the input name V-AUX",
+          "note": "Printed as a small outline triangle followed by the input name in brackets; the triangle is the pointer that lights beside that input name."
+        },
+        {
+          "anode": "P26A",
+          "cells": {
+            "1GA~15GA": "1-6A",
+            "16GA": "S1"
+          },
+          "dot": {
+            "column": 1,
+            "row": 6
+          },
+          "tubePin": 102,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1282,
+              2138,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "segment S1: all ten input names at once (TV/DBS, VCR 1, VCR 2, DVD/VCR 3, V-AUX, LD, MD/TAPE 1, TUNER, CD, PHONO); see gridAssignment.s1Detail"
+        },
+        {
+          "anode": "P27A",
+          "cells": {
+            "1GA~15GA": "2-6A",
+            "16GA": "TAPE 2 MON"
+          },
+          "dot": {
+            "column": 2,
+            "row": 6
+          },
+          "tubePin": 103,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1282,
+              2188,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "indicator TAPE 2 MON (tape 2 monitor)"
+        },
+        {
+          "anode": "P28A",
+          "cells": {
+            "1GA~15GA": "3-6A",
+            "16GA": "SLEEP"
+          },
+          "dot": {
+            "column": 3,
+            "row": 6
+          },
+          "tubePin": 104,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1282,
+              2238,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "indicator SLEEP (sleep timer)"
+        },
+        {
+          "anode": "P29A",
+          "cells": {
+            "1GA~15GA": "4-6A",
+            "16GA": "DTS"
+          },
+          "dot": {
+            "column": 4,
+            "row": 6
+          },
+          "tubePin": 105,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1282,
+              2288,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "the word DTS in the bottom line 'AC-3 DTS PCM' of the left icon block"
+        },
+        {
+          "anode": "P30A",
+          "cells": {
+            "1GA~15GA": "5-6A",
+            "16GA": "DD DIGITAL"
+          },
+          "dot": {
+            "column": 5,
+            "row": 6
+          },
+          "tubePin": 106,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1282,
+              2338,
+              503,
+              50
+            ]
+          },
+          "icon16GA": "Dolby double-D symbol followed by DIGITAL (Dolby Digital logo)",
+          "note": "The 16GA cell is printed as the Dolby double-D symbol followed by the word DIGITAL; the symbol is written here as 'DD'."
+        },
+        {
+          "anode": "P31A",
+          "cells": {
+            "1GA~15GA": "1-7A",
+            "16GA": "DD PRO LOGIC"
+          },
+          "dot": {
+            "column": 1,
+            "row": 7
+          },
+          "tubePin": 107,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1785,
+              1888,
+              508,
+              50
+            ]
+          },
+          "icon16GA": "Dolby double-D symbol followed by PRO LOGIC (Dolby Pro Logic logo)",
+          "note": "The 16GA cell is printed as the Dolby double-D symbol followed by PRO LOGIC; the symbol is written here as 'DD'."
+        },
+        {
+          "anode": "P32A",
+          "cells": {
+            "1GA~15GA": "2-7A",
+            "16GA": "DSP"
+          },
+          "dot": {
+            "column": 2,
+            "row": 7
+          },
+          "tubePin": 108,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1785,
+              1938,
+              508,
+              50
+            ]
+          },
+          "icon16GA": "indicator DSP"
+        },
+        {
+          "anode": "P33A",
+          "cells": {
+            "1GA~15GA": "3-7A",
+            "16GA": "DIGITAL SOURCE"
+          },
+          "dot": {
+            "column": 3,
+            "row": 7
+          },
+          "tubePin": 109,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1785,
+              1988,
+              508,
+              50
+            ]
+          },
+          "icon16GA": "indicator DIGITAL SOURCE"
+        },
+        {
+          "anode": "P34A",
+          "cells": {
+            "1GA~15GA": "4-7A",
+            "16GA": "AC-3"
+          },
+          "dot": {
+            "column": 4,
+            "row": 7
+          },
+          "tubePin": 110,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1785,
+              2038,
+              508,
+              50
+            ]
+          },
+          "icon16GA": "the word AC-3 in the bottom line 'AC-3 DTS PCM'"
+        },
+        {
+          "anode": "P35A",
+          "cells": {
+            "1GA~15GA": "5-7A",
+            "16GA": "PCM"
+          },
+          "dot": {
+            "column": 5,
+            "row": 7
+          },
+          "tubePin": 111,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1785,
+              2088,
+              508,
+              50
+            ]
+          },
+          "icon16GA": "the word PCM in the bottom line 'AC-3 DTS PCM'"
+        }
+      ]
+    },
+    {
+      "table": "P1B–P35B (lower row): column 1GB~16GB",
+      "columns": [
+        "1GB~16GB"
+      ],
+      "layout": "Printed as four side-by-side blocks of ten rows (P1B–P10B, P11B–P20B, P21B–P30B, P31B–P35B + five empty rows), each with a header '1GB~16GB'.",
+      "howToRead": "Row = one anode line. '1GB~16GB' = the dot it lights in every one of the 16 lower character positions (dot name = column-row + B).",
+      "src": {
+        "pdfPage": 24,
+        "manualPage": 22,
+        "bbox": [
+          270,
+          2432,
+          1219,
+          550
+        ]
+      },
+      "rows": [
+        {
+          "anode": "P1B",
+          "cells": {
+            "1GB~16GB": "1-1B"
+          },
+          "dot": {
+            "column": 1,
+            "row": 1
+          },
+          "tubePin": 64,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              270,
+              2479,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P2B",
+          "cells": {
+            "1GB~16GB": "2-1B"
+          },
+          "dot": {
+            "column": 2,
+            "row": 1
+          },
+          "tubePin": 63,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              270,
+              2529,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P3B",
+          "cells": {
+            "1GB~16GB": "3-1B"
+          },
+          "dot": {
+            "column": 3,
+            "row": 1
+          },
+          "tubePin": 62,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              270,
+              2580,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P4B",
+          "cells": {
+            "1GB~16GB": "4-1B"
+          },
+          "dot": {
+            "column": 4,
+            "row": 1
+          },
+          "tubePin": 61,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              270,
+              2630,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P5B",
+          "cells": {
+            "1GB~16GB": "5-1B"
+          },
+          "dot": {
+            "column": 5,
+            "row": 1
+          },
+          "tubePin": 60,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              270,
+              2680,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P6B",
+          "cells": {
+            "1GB~16GB": "1-2B"
+          },
+          "dot": {
+            "column": 1,
+            "row": 2
+          },
+          "tubePin": 58,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              270,
+              2730,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P7B",
+          "cells": {
+            "1GB~16GB": "2-2B"
+          },
+          "dot": {
+            "column": 2,
+            "row": 2
+          },
+          "tubePin": 57,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              270,
+              2781,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P8B",
+          "cells": {
+            "1GB~16GB": "3-2B"
+          },
+          "dot": {
+            "column": 3,
+            "row": 2
+          },
+          "tubePin": 55,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              270,
+              2831,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P9B",
+          "cells": {
+            "1GB~16GB": "4-2B"
+          },
+          "dot": {
+            "column": 4,
+            "row": 2
+          },
+          "tubePin": 54,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              270,
+              2881,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P10B",
+          "cells": {
+            "1GB~16GB": "5-2B"
+          },
+          "dot": {
+            "column": 5,
+            "row": 2
+          },
+          "tubePin": 53,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              270,
+              2932,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P11B",
+          "cells": {
+            "1GB~16GB": "1-3B"
+          },
+          "dot": {
+            "column": 1,
+            "row": 3
+          },
+          "tubePin": 52,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              577,
+              2479,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P12B",
+          "cells": {
+            "1GB~16GB": "2-3B"
+          },
+          "dot": {
+            "column": 2,
+            "row": 3
+          },
+          "tubePin": 51,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              577,
+              2529,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P13B",
+          "cells": {
+            "1GB~16GB": "3-3B"
+          },
+          "dot": {
+            "column": 3,
+            "row": 3
+          },
+          "tubePin": 50,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              577,
+              2580,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P14B",
+          "cells": {
+            "1GB~16GB": "4-3B"
+          },
+          "dot": {
+            "column": 4,
+            "row": 3
+          },
+          "tubePin": 49,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              577,
+              2630,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P15B",
+          "cells": {
+            "1GB~16GB": "5-3B"
+          },
+          "dot": {
+            "column": 5,
+            "row": 3
+          },
+          "tubePin": 48,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              577,
+              2680,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P16B",
+          "cells": {
+            "1GB~16GB": "1-4B"
+          },
+          "dot": {
+            "column": 1,
+            "row": 4
+          },
+          "tubePin": 31,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              577,
+              2730,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P17B",
+          "cells": {
+            "1GB~16GB": "2-4B"
+          },
+          "dot": {
+            "column": 2,
+            "row": 4
+          },
+          "tubePin": 30,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              577,
+              2781,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P18B",
+          "cells": {
+            "1GB~16GB": "3-4B"
+          },
+          "dot": {
+            "column": 3,
+            "row": 4
+          },
+          "tubePin": 29,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              577,
+              2831,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P19B",
+          "cells": {
+            "1GB~16GB": "4-4B"
+          },
+          "dot": {
+            "column": 4,
+            "row": 4
+          },
+          "tubePin": 28,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              577,
+              2881,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P20B",
+          "cells": {
+            "1GB~16GB": "5-4B"
+          },
+          "dot": {
+            "column": 5,
+            "row": 4
+          },
+          "tubePin": 27,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              577,
+              2932,
+              307,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P21B",
+          "cells": {
+            "1GB~16GB": "1-5B"
+          },
+          "dot": {
+            "column": 1,
+            "row": 5
+          },
+          "tubePin": 26,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              884,
+              2479,
+              304,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P22B",
+          "cells": {
+            "1GB~16GB": "2-5B"
+          },
+          "dot": {
+            "column": 2,
+            "row": 5
+          },
+          "tubePin": 25,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              884,
+              2529,
+              304,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P23B",
+          "cells": {
+            "1GB~16GB": "3-5B"
+          },
+          "dot": {
+            "column": 3,
+            "row": 5
+          },
+          "tubePin": 24,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              884,
+              2580,
+              304,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P24B",
+          "cells": {
+            "1GB~16GB": "4-5B"
+          },
+          "dot": {
+            "column": 4,
+            "row": 5
+          },
+          "tubePin": 23,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              884,
+              2630,
+              304,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P25B",
+          "cells": {
+            "1GB~16GB": "5-5B"
+          },
+          "dot": {
+            "column": 5,
+            "row": 5
+          },
+          "tubePin": 22,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              884,
+              2680,
+              304,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P26B",
+          "cells": {
+            "1GB~16GB": "1-6B"
+          },
+          "dot": {
+            "column": 1,
+            "row": 6
+          },
+          "tubePin": 6,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              884,
+              2730,
+              304,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P27B",
+          "cells": {
+            "1GB~16GB": "2-6B"
+          },
+          "dot": {
+            "column": 2,
+            "row": 6
+          },
+          "tubePin": 7,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              884,
+              2781,
+              304,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P28B",
+          "cells": {
+            "1GB~16GB": "3-6B"
+          },
+          "dot": {
+            "column": 3,
+            "row": 6
+          },
+          "tubePin": 8,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              884,
+              2831,
+              304,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P29B",
+          "cells": {
+            "1GB~16GB": "4-6B"
+          },
+          "dot": {
+            "column": 4,
+            "row": 6
+          },
+          "tubePin": 9,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              884,
+              2881,
+              304,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P30B",
+          "cells": {
+            "1GB~16GB": "5-6B"
+          },
+          "dot": {
+            "column": 5,
+            "row": 6
+          },
+          "tubePin": 16,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              884,
+              2932,
+              304,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P31B",
+          "cells": {
+            "1GB~16GB": "1-7B"
+          },
+          "dot": {
+            "column": 1,
+            "row": 7
+          },
+          "tubePin": 17,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1188,
+              2479,
+              301,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P32B",
+          "cells": {
+            "1GB~16GB": "2-7B"
+          },
+          "dot": {
+            "column": 2,
+            "row": 7
+          },
+          "tubePin": 18,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1188,
+              2529,
+              301,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P33B",
+          "cells": {
+            "1GB~16GB": "3-7B"
+          },
+          "dot": {
+            "column": 3,
+            "row": 7
+          },
+          "tubePin": 19,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1188,
+              2580,
+              301,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P34B",
+          "cells": {
+            "1GB~16GB": "4-7B"
+          },
+          "dot": {
+            "column": 4,
+            "row": 7
+          },
+          "tubePin": 20,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1188,
+              2630,
+              301,
+              50
+            ]
+          }
+        },
+        {
+          "anode": "P35B",
+          "cells": {
+            "1GB~16GB": "5-7B"
+          },
+          "dot": {
+            "column": 5,
+            "row": 7
+          },
+          "tubePin": 21,
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              1188,
+              2680,
+              301,
+              50
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "drivers": {
+    "kind": "derived",
+    "confidence": "medium",
+    "basis": "DSP (3) schematic, pdfPage 58 (printed E-70/J-68): the net names at V901's pins and at the two 'FL DRIVER' ICs were read from image crops and matched by name; individual traces were not followed. Block diagram pdfPage 40 ('FL DISPLAY V901' ← 'FL DRIVER IC901,902' ← 'MAIN CPU IC1'). Parts list pdfPage 74: IC901, IC902 = XR188A00, 'LC75710NE FLD'.",
+    "ics": [
+      {
+        "ref": "IC902",
+        "type": "LC75710NE",
+        "schematicLabel": "FL DRIVER … A",
+        "drives": "upper row: anodes P1A–P35A and grids 1GA–16GA",
+        "anodePins": "IC pin n = PnA for n = 1…35",
+        "gridPins": "IC pins 39…54 = 16GA…1GA (pin 39 = 16GA, pin 54 = 1GA; grid k is on pin 55 − k)",
+        "otherPins": [
+          {
+            "pin": 55,
+            "name": "VP",
+            "printedVoltage": "-31.4"
+          },
+          {
+            "pin": 56,
+            "name": "DG",
+            "printedVoltage": "0"
+          },
+          {
+            "pin": 57,
+            "name": "DG",
+            "printedVoltage": "0"
+          },
+          {
+            "pin": 59,
+            "name": "OSCI",
+            "printedVoltage": "2.6"
+          },
+          {
+            "pin": 60,
+            "name": "+5D",
+            "printedVoltage": "5.1"
+          },
+          {
+            "pin": 61,
+            "name": "/FLR",
+            "printedVoltage": "4.8"
+          },
+          {
+            "pin": 62,
+            "name": "CELA",
+            "printedVoltage": "0"
+          },
+          {
+            "pin": 63,
+            "name": "SCK",
+            "printedVoltage": "0.1"
+          },
+          {
+            "pin": 64,
+            "name": "SDT",
+            "printedVoltage": "0.1"
+          }
+        ],
+        "src": {
+          "pdfPage": 58,
+          "manualPage": 70,
+          "bbox": [
+            2930,
+            730,
+            840,
+            700
+          ]
+        }
+      },
+      {
+        "ref": "IC901",
+        "type": "LC75710NE",
+        "schematicLabel": "FL DRIVER … B",
+        "drives": "lower row: anodes P1B–P35B and grids 1GB–16GB",
+        "anodePins": "IC pin n = PnB for n = 1…35",
+        "gridPins": "IC pins 39…54 = 16GB…1GB (pin 39 = 16GB, pin 54 = 1GB; grid k is on pin 55 − k)",
+        "otherPins": [
+          {
+            "pin": 55,
+            "name": "VP",
+            "printedVoltage": "-31.4"
+          },
+          {
+            "pin": 56,
+            "name": "DG",
+            "printedVoltage": "0"
+          },
+          {
+            "pin": 57,
+            "name": "DG",
+            "printedVoltage": "0"
+          },
+          {
+            "pin": 58,
+            "name": "OSCO",
+            "printedVoltage": "2.6"
+          },
+          {
+            "pin": 59,
+            "name": "OSCI",
+            "printedVoltage": "2.6"
+          },
+          {
+            "pin": 60,
+            "name": "+5D",
+            "printedVoltage": "5.1"
+          },
+          {
+            "pin": 61,
+            "name": "/FLR",
+            "printedVoltage": "4.8"
+          },
+          {
+            "pin": 62,
+            "name": "CELB",
+            "printedVoltage": "0"
+          },
+          {
+            "pin": 63,
+            "name": "SCK",
+            "printedVoltage": "0.1"
+          },
+          {
+            "pin": 64,
+            "name": "SDT",
+            "printedVoltage": "0.1"
+          }
+        ],
+        "src": {
+          "pdfPage": 58,
+          "manualPage": 70,
+          "bbox": [
+            2200,
+            3020,
+            800,
+            700
+          ]
+        }
+      }
+    ],
+    "printedVoltagesAtTube": {
+      "note": "DC values printed beside V901's pins on the schematic (volts, as printed; the conditions are those of the schematic's own voltage note, which belongs to the schematic task). A '~' is printed instead of a number on many anode pins.",
+      "F1": "-25.1",
+      "F2": "-25.1",
+      "Fd": "-25.0",
+      "gridsA": "-30.0 (16GA -30.2)",
+      "gridsB": "-29.9"
+    },
+    "src": {
+      "pdfPage": 58,
+      "manualPage": 70,
+      "bbox": [
+        1900,
+        700,
+        2700,
+        3000
+      ]
+    }
+  },
+  "beginner": "The window on the front of the amplifier that shows the input name, the volume and the sound-programme text is a vacuum fluorescent display (VFD). Yamaha calls it the 'FL display' or 'FL tube', reference V901. It is a flat, sealed glass tube with the air pumped out, and it works like a very small, cool-running radio valve. Three things inside it make a dot glow. (1) The filament: a few hair-thin wires stretched along the front of the glass and heated just enough to give off electrons. They should be almost invisible; at most a very dull red in a dark room. (2) The grids: a fine metal mesh over each character position. When the electronics switch a grid 'on', electrons can pass through at that position; when it is held 'off' (negative), they are blocked. (3) The anodes: the dots and symbols themselves, coated with a phosphor that glows blue-green when electrons hit it. An anode only attracts electrons while it is switched 'on'. So a dot lights only when its grid AND its anode are on at the same instant. To save wires, the same 35 anode lines are shared by every character in a row, and the amplifier lights the characters one position at a time, scanning along the row many times a second, far too fast to see, so the picture looks steady. This trick is called multiplexing. This tube has two rows. The top row has 15 character positions (grids 1GA to 15GA), each a block of 5 × 7 dots, plus one more grid, 16GA, which covers all the fixed words and symbols at both ends of the display (the dts and Dolby logos, DSP, DIGITAL SOURCE, AC-3 / DTS / PCM, the ten input names with their pointers, SLEEP and TAPE 2 MON). The bottom row has 16 character positions (1GB to 16GB). Two identical driver chips do the switching, one for each row. How faults show up: if the whole display is dark while the amplifier otherwise works, the tube is not getting its filament supply or its negative supply, or (rarely) the tube itself has failed. If the whole display is dim or patchy, the tube is usually just worn, the phosphor fades after many thousands of hours, or the filament voltage is low. If one character position is dead from top to bottom, one grid line is open: a cracked solder joint on that one tube pin, or one driver output. If the same dot is missing in every character along a row (it looks like a thin dark line through the text), one anode line is open, again one pin or one driver output. If a whole row is wrong while the other row is fine, look at that row's driver chip. The tables in this section tell you exactly which tube pin belongs to each grid and each dot. Safety: the display schematic prints about −31.4 V on the tube's VP supply (relative to circuit common), with the filament separately biased; that number on its own is no reason to treat the board as safe to touch. The same chassis carries mains voltage and the power-amplifier supplies, about +47.7 V / −47.6 V at the main, centre and rear output stages and about +27.2 V / −27.3 V at the front-effect stages (idle readings printed on schematics pdfPage 61 and 60), with large capacitors that stay charged after switch-off. Do not probe the display board with the amplifier powered unless you know how to work safely on live mains equipment. The glass nipple on the end of the tube is where it was sealed; do not knock or bend it, or the tube is ruined.",
+  "technician": "V901 = 32-BT-04G (Yamaha part VZ524400), a two-row dot-matrix VFD with 138 pin positions on two edges: 1–69 along the lower edge left→right, 70–138 along the upper edge right→left (front view, exhaust tip at left); 16 positions are NP (no pin fitted), leaving 122 real pins. Electrodes: 32 grids (1GA–16GA upper, 1GB–16GB lower) and 2 × 35 anode lines (P1A–P35A, P1B–P35B). All B-row electrodes are on the lower edge (pins 6–64), all A-row electrodes on the upper edge (pins 75–133). Within a row every anode line is common to all character grids: Pn = dot (column, row) with n = (row − 1) × 5 + column, i.e. P1 = top-left dot 1-1, P35 = bottom-right dot 5-7 of the 5 × 7 matrix. Grid 16GA re-uses P14A–P35A for 22 fixed symbols (P14A/P15A dts logos, P16A–P20A ▷ pointers PHONO/CD/TUNER/MD-TAPE1/LD, P21A–P25A ◁ pointers TV-DBS/VCR1/VCR2/DVD-VCR3/V-AUX, P26A = S1 = all ten input names, P27A TAPE 2 MON, P28A SLEEP, P29A DTS, P30A Dolby Digital logo, P31A Dolby Pro Logic logo, P32A DSP, P33A DIGITAL SOURCE, P34A AC-3, P35A PCM); P1A–P13A have nothing in 16GA. Segment count: A row 15 × 35 + 22 = 547, B row 16 × 35 = 560. Filament: F1 = pins 1, 2, 3, 136, 137, 138 (left end), F2 = pins 67–72 (right end). Pins 12, 13, 126, 127 are 'Fd' (not defined in the manual); pins 10, 15, 124, 129 are IC (internal connection). Drive (from the DSP (3) schematic, pdfPage 58; derived): two LC75710NE dot-matrix FL controller/drivers (64-pin QFP, part XR188A00), IC902 marked 'A' for the upper row and IC901 marked 'B' for the lower row. On each, pin n (1–35) = anode Pn and pins 39–54 = grids 16→1, so each IC scans 16 grids × 35 anodes (1/16-duty multiplex per row, the two rows independent). Schematic DC readings: VP (pin 55) −31.4 V, grid outputs about −30 V, +5D 5.1 V, OSCI/OSCO 2.6 V, /FLR 4.8 V; filament pins F1/F2 −25.1 V and Fd −25.0 V, i.e. the filament sits about 5–6 V above the −30 V off level to give cut-off bias. The two drivers share SCK/SDT and /FLR and have separate chip enables CELA (IC902) and CELB (IC901); IC901 shows both OSCO and OSCI, IC902 only OSCI. Fault isolation: one dead character column → that grid's tube pin / driver pin 55 − k; the same dot missing across a whole row → that Pn line (tube pin from pinSummary, driver pin n); one whole row dead with VP and +5D present → that row's LC75710NE or its CE line; both rows dark → filament supply, −30 V supply, /FLR, or the tube.",
+  "explainProvenance": {
+    "beginner": {
+      "kind": "general",
+      "confidence": "high",
+      "basis": "General operating principle of vacuum fluorescent displays, applied to the grid/anode layout printed on pdfPages 23–24. The fault patterns follow directly from the multiplex wiring in the PIN and ANODE CONNECTION tables; the statement that there are two driver chips, one per row, is derived from the DSP (3) schematic (pdfPage 58). Supply-voltage figures are the DC values printed on that schematic."
+    },
+    "technician": {
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "Everything about the tube's electrodes and pins is taken directly from pdfPages 23–24 (high confidence). The driver ICs, their pin mapping and the voltages come from net names and printed DC values read on the DSP (3) schematic, pdfPage 58, and the parts list, pdfPage 74; traces were matched by net name, not followed line by line. The segment counts and the '1/16 duty' statement are arithmetic/inference from the 16 grid outputs per driver, not printed in the manual."
+    }
+  },
+  "faultGuide": [
+    {
+      "symptom": "Display completely dark; amplifier otherwise works (relays click, sound present)",
+      "likely": [
+        "filament supply missing (F1/F2)",
+        "negative display supply (about −30 V, VP) missing",
+        "drivers held in reset (/FLR) or no data from the main CPU",
+        "tube failed (lost vacuum or open filament), least likely"
+      ],
+      "check": "With the precautions for live work: DC on VP of IC901/IC902 (schematic prints −31.4 V), DC on the filament pins (−25.1 V printed), +5D on the drivers.",
+      "kind": "general",
+      "confidence": "medium"
+    },
+    {
+      "symptom": "Whole display evenly dim, or dimmer towards one end",
+      "likely": [
+        "aged tube (phosphor wear), common on a set of this age",
+        "low filament voltage or poor joint on F1/F2 pins (several pins are paralleled at each end: 1, 2, 3, 136, 137, 138 and 67–72)"
+      ],
+      "kind": "general",
+      "confidence": "medium"
+    },
+    {
+      "symptom": "One character position dark from top to bottom (upper or lower row)",
+      "likely": [
+        "open grid line: solder joint at that grid's tube pin (see gridAssignment.grids[].tubePin)",
+        "that grid output of the row's driver IC"
+      ],
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "Each character position has its own grid pin (PIN CONNECTION table)."
+    },
+    {
+      "symptom": "The same dot missing in every character of one row (a thin dark stripe along the row)",
+      "likely": [
+        "open anode line Pn for that dot: solder joint at its tube pin (anodeConnection rows[].tubePin)",
+        "that anode output of the row's driver IC"
+      ],
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "Each anode line is shared by all character positions of its row (ANODE CONNECTION tables)."
+    },
+    {
+      "symptom": "A fixed symbol never lights AND one dot is missing all along the upper row",
+      "likely": [
+        "the shared anode line: symbols in 16GA use the same lines P14A–P35A as the upper-row dots (e.g. SLEEP and dot 3-6A are both P28A)"
+      ],
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "16GA column of the ANODE CONNECTION table."
+    },
+    {
+      "symptom": "All symbols at both ends missing but upper-row text is fine",
+      "likely": [
+        "grid 16GA open (tube pin 112) or its driver output"
+      ],
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "16GA is the only grid over the symbol areas; pin 112 from the PIN CONNECTION table."
+    },
+    {
+      "symptom": "All ten input names missing but the pointers still move",
+      "likely": [
+        "anode line P26A (segment S1, tube pin 102) open"
+      ],
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "S1 drawing and ANODE CONNECTION table."
+    },
+    {
+      "symptom": "One whole row dead or garbled, the other row normal",
+      "likely": [
+        "that row's driver: IC902 (upper, 'A') or IC901 (lower, 'B'), or its chip-enable line CELA / CELB"
+      ],
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "DSP (3) schematic, pdfPage 58."
+    },
+    {
+      "symptom": "Faint 'ghost' glow on dots that should be off",
+      "likely": [
+        "wrong cut-off bias between the filament and the off level of the grids/anodes (filament DC level or −30 V supply drifted)",
+        "leaky driver output"
+      ],
+      "kind": "general",
+      "confidence": "low"
+    }
+  ],
+  "doubts": [
+    {
+      "item": "Fd",
+      "note": "The PIN CONNECTION table uses 'Fd' for pins 12, 13, 126, 127 but the note under the table does not define it. Transcribed exactly; meaning not asserted."
+    },
+    {
+      "item": "NC",
+      "note": "The note defines 'NC : No Connection' but no pin in the table is marked NC."
+    },
+    {
+      "item": "Datum Line",
+      "note": "Manual wording for the anode lines P1A–P35A / P1B–P35B; kept verbatim in pinNotes, explained as 'data (anode) line' in pinNotesExplained."
+    },
+    {
+      "item": "icon bboxes",
+      "note": "Positions of individual legends inside the GRID ASSIGMENT artwork are approximate (±5 px); the artwork is small, coarse print."
+    },
+    {
+      "item": "driver mapping",
+      "note": "IC901/IC902 pin mapping is read from net labels on the schematic (pdfPage 58), which is outside this task's pages; the schematic task's data should be treated as the authority if it differs."
+    }
+  ]
+}

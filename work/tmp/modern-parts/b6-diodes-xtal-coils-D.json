@@ -1,0 +1,251 @@
+{
+  "group": "D-crystals-optical",
+  "_doc": "Modern equivalent research for batch b6 group D: HC-49 through-hole crystals (DSP and VIDEO boards) and optical receiver/TOSLINK-type modules. Original parts list gives no load capacitance for any crystal; every crystal fitNotes says so. Links marked linkVerified true were opened on the distributor page in this pass (accessed 2026-12-03); prices/stock are only those seen on that page.",
+  "batch": "b6-diodes-xtal-coils-D",
+  "accessed": "2026-12-03",
+  "items": [
+    {
+      "specId": "s0236",
+      "type": "RSNR.CRYS",
+      "desc": "10.0MHz",
+      "partNos": ["VM651900"],
+      "plain": "10.000 MHz quartz crystal resonator, through-hole HC-49 can (DSP:XL2)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "ECS Inc.",
+          "mpn": "ECS-100-20-4X-DU",
+          "series": "ECS-100 HC-49/US",
+          "specs": "10 MHz, ±30 ppm (stability ±100 ppm), 20 pF load, 60 Ω ESR, HC-49/US through-hole",
+          "why": "Same frequency, through-hole HC-49 can, in production with stock",
+          "fitNotes": "Original load capacitance unknown from parts list: check the original footprint / board before ordering. 20 pF is only a guess for a DSP clock. ESR 60 Ω is high; check the oscillator circuit's start-up margin.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/ecs-inc/ECS-100-20-4X-DU/2781928",
+              "linkVerified": true,
+              "price": "0.85",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "277 in stock (CAD site)",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Load capacitance not known; use the board-level check before ordering. Abracon AB-10.000MHZ-B2 exists but is 18 pF, so not chosen."
+    },
+    {
+      "specId": "s0237",
+      "type": "RSNR.CRYS",
+      "desc": "12.288MHz",
+      "partNos": ["Vi552000"],
+      "plain": "12.288 MHz quartz crystal resonator, through-hole HC-49 can (DSP:XL3)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Fox Electronics",
+          "mpn": "FC4STCBMF12.288",
+          "series": "FC4S HC-49/US",
+          "specs": "12.288 MHz, ±30 ppm (stability ±50 ppm), 20 pF load, 60 Ω ESR, HC-49/US through-hole, 3.60 mm seated height",
+          "why": "Same frequency, through-hole HC-49 can, low profile, in production with stock",
+          "fitNotes": "Original load capacitance unknown from parts list: check the original footprint / board before ordering. Lead pitch for HC-49 is 4.88 mm; confirm against the board. Low 3.6 mm height is useful if the can must sit flat.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com.mx/en/products/detail/fox-electronics/FC4STCBMF12-288/2075022",
+              "linkVerified": true,
+              "price": "0.65",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "1,228 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Other HC-49 candidates seen in search (Abracon ABL-12.288MHZ-B2, Würth/IQD 830003286B, TXC 9B-12.288MAAJ-B) were not opened, so they are not listed. Load capacitance unknown."
+    },
+    {
+      "specId": "s0238",
+      "type": "RSNR.CRYS",
+      "desc": "18.432MHz",
+      "partNos": ["VT928600"],
+      "plain": "18.432 MHz quartz crystal resonator, through-hole HC-49 can (DSP:XL4)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "ECS Inc.",
+          "mpn": "ECS-184-20-1X",
+          "series": "ECS-184 HC-49/U",
+          "specs": "18.432 MHz, ±30 ppm (stability ±50 ppm), 20 pF load, 20 Ω ESR, HC-49/U through-hole",
+          "why": "Same frequency, through-hole HC-49 can, low ESR, in production with stock",
+          "fitNotes": "Original load capacitance unknown from parts list: check the original footprint / board before ordering. ECS-184-18-4X (18 pF) also exists if the board needs 18 pF. Do not use ECS-184-18-5PX-TR (SMD).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/ecs-inc/ECS-184-20-1X/827528",
+              "linkVerified": true,
+              "price": "0.97",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "983 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Load capacitance unknown. The 18 pF variant is a different part; choose after board check."
+    },
+    {
+      "specId": "s0318",
+      "type": "RSNR.CRYS",
+      "desc": "14.3181MHz",
+      "partNos": ["VD980900"],
+      "plain": "14.31818 MHz quartz crystal resonator (NTSC colour subcarrier x4), through-hole HC-49 can (VIDEO:XL1)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "ECS Inc.",
+          "mpn": "ECS-143-20-4X",
+          "series": "ECS-143 HC-49/US",
+          "specs": "14.31818 MHz, ±30 ppm (stability ±50 ppm), 20 pF load, 40 Ω ESR, HC-49/US through-hole",
+          "why": "Exact 14.31818 MHz (4 x 3.579545 MHz NTSC subcarrier), through-hole HC-49 can, in production with large stock",
+          "fitNotes": "Original load capacitance unknown from parts list: check the original footprint / board before ordering. Yamaha label says 14.3181 MHz (truncated); the exact NTSC frequency is 14.31818 MHz, which is what this part is. Accepting 14.3181 vs 14.31818 only with this note: a 0.00008 MHz (5.6 ppm) difference is inside tolerance, but a colour-decoder reference should be exact.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/ecs-inc/ECS-143-20-4X/827572",
+              "linkVerified": true,
+              "price": "0.65",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "10,890 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "Abracon",
+          "mpn": "AB-14.31818MHZ-B2",
+          "series": "AB HC-49/U",
+          "specs": "14.31818 MHz, ±20 ppm (stability ±100 ppm), 18 pF load, 25 Ω ESR, HC-49/U through-hole, 13.46 mm height",
+          "why": "Exact 14.31818 MHz, tighter tolerance and lower ESR than rank 1, through-hole",
+          "fitNotes": "Original load capacitance unknown. 18 pF vs 20 pF is a real difference for the oscillator: check the board before choosing. Lead time listed as 10 weeks by maker.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/abracon-llc/AB-14-31818MHZ-B2/675199",
+              "linkVerified": true,
+              "price": "1.44",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "647 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Pair with s0319: 14.31818 MHz is 4 x NTSC subcarrier, 17.734475 MHz is 4 x PAL subcarrier (4 x 4.43361875 MHz). Likely the same VIDEO:XL1 footprint is populated with one or the other (NTSC/PAL select, or a regional variant); the two Yamaha numbers VD980900 and VV949900 are different, so they are probably alternate builds. Confirm with the board or the service-manual variant list."
+    },
+    {
+      "specId": "s0319",
+      "type": "RSNR.CRYS",
+      "desc": "17.734475MHz",
+      "partNos": ["VV949900"],
+      "plain": "17.734475 MHz quartz crystal resonator (PAL colour subcarrier x4), through-hole HC-49 can (VIDEO:XL1)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "notes": "No in-production exact 17.734475 MHz HC-49 part confirmed in this pass. TXC 9B-17.734475MBBK-B (DigiKey 887-2042-ND, 20 pF, 30 Ω, ±50 ppm, through-hole, 299 in stock) was opened but DigiKey marks it Obsolete (will not be restocked), so it is not recommended. Würth/IQD 830003298B is 17.73447 MHz (5 Hz off, not exact), 30 pF, ±20 ppm, not opened, so not listed. Needs a follow-up search for a current 17.734475 MHz part or a board-level decision on NTSC/PAL. Load capacitance unknown."
+    },
+    {
+      "specId": "s0154",
+      "type": "L.DTCT",
+      "desc": "1P TORX178A",
+      "partNos": ["VT620100"],
+      "plain": "Fibre-optic (TOSLINK-style) digital audio receiver module, 5 pieces (DSP:CB1/CB2/CB4/CB5/CB6). Exact TORX178A datasheet not found; closest found is Toshiba TORX178S (EIAJ CP-1201 digital audio receiver, fixed pins 4 and 5 soldered to PCB, do not tie output to supply or ground).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "CLIFF Electronic Components",
+          "mpn": "FCR684215R",
+          "series": "Optical jack receiver ORJ-10",
+          "specs": "Fibre-optic receiver for digital audio, 16 Mbps, 2.7 V to 5.5 V supply, 10 mA, min receive power -24 dBm; connector type and pin layout not stated on the DigiKey page",
+          "why": "Active, in stock digital-audio optical receiver; the only receiver found with a DigiKey listing and stock",
+          "fitNotes": "Connector (TOSLINK vs other jack), pin count and footprint NOT confirmed: the datasheet was not readable in this pass. Must check it against the TORX178A footprint and optical connector before ordering. Original supply/output logic of TORX178A is also not confirmed.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/cliff-electronic-components-ltd/FCR684215R/25672013",
+              "linkVerified": true,
+              "price": "5.66",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "89 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "low"
+        },
+        {
+          "rank": 2,
+          "maker": "Toshiba",
+          "mpn": "TORX1951A(F)",
+          "series": "TOSLINK general-purpose optical receiving module",
+          "specs": "TOSLINK receiver, JIS F05 connector, up to 6 Mb/s NRZ, 4.75 V to 5.25 V, -40 to 85 °C, through-hole; page comments say 'Renewal products'",
+          "why": "Same maker family as TORX178 (TOSLINK receivers, same supply class), in the Toshiba product catalogue",
+          "fitNotes": "Maker page only; no distributor link verified, so not a direct buy link. Data rate is 6 Mb/s (audio fine), but pin-out and footprint are not confirmed against TORX178A. Production status not stated on the maker page.",
+          "links": [
+            {
+              "distributor": "Toshiba (maker product page)",
+              "url": "https://toshiba.semicon-storage.com/us/semiconductor/product/optoelectronics/detail.TORX1951A(F).html",
+              "linkVerified": true,
+              "price": null,
+              "currency": null,
+              "qty": null,
+              "stock": null,
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Identity of TORX178A not confirmed: the 'TORX178S' datasheet copy was dated 2001 and the search found no TORX178 (no suffix) or 'TORX178A' datasheet. '1P' not decoded from sources; possibly a one-piece / one-port packaging code, unconfirmed. Toshiba lists TORX178S as the closest; TOTX178 is the transmitter (not a replacement). Status of TORX178A in production: unverified. Board-level check of connector, pitch and pin count needed before ordering 5 pieces."
+    },
+    {
+      "specId": "s0234",
+      "type": "L.DTCT",
+      "desc": "SPS-424-1",
+      "partNos": ["VR023400"],
+      "plain": "Unidentified optical/photo detector (DSP:U901). Marking SPS-424-1 could not be matched to any manufacturer part in searches.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "notes": "Searches for 'SPS-424-1' (optical receiver, Sony/Yamaha marking, TOSLINK) returned nothing matching. Only an onsemi 'SPS424' aggregator listing (no datasheet) and an Optoway SPS-9380VW-1RG (different part, SMPTE 297 receiver) appeared; neither is confirmed as the original. Identification needs the device's physical marking/package, the U901 position on the DSP board, or the Yamaha parts catalogue. Do not order a substitute until identified."
+    }
+  ]
+}

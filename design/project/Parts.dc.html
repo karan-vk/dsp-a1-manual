@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DSP-A1 Service Manual — Parts</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0;background:#0D0F11}
+a{color:inherit;text-decoration:none}a:hover{color:#FFB224}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #0D0F11; color: #ECEAE4; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 14px; line-height: 1.5">
+
+<nav aria-label="Sections" style="flex: 1 1 232px; max-width: 100%; box-sizing: border-box; padding: 24px 16px; border-right: 1px solid #262B31; display: flex; flex-direction: column; gap: 24px">
+<a href="Main.dc.html" style="display: flex; flex-direction: column; gap: 2px; padding: 0 8px">
+<span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em">DSP-A1</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #A9AFB6">Service manual · rebuilt</span>
+</a>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Diagnose</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Bench</a>
+<a href="Troubleshoot.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Troubleshooter</a>
+<a href="Troubleshoot.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Protection messages</a>
+<a href="Diag.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">DIAG mode</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Understand</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">How it works</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Signal flow</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Glossary</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Reference</span>
+<a href="Schematic.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Schematics</a>
+<a href="Schematic.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Circuit boards</a>
+<a href="Parts.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">IC pinouts</a>
+<a href="Parts.dc.html" style="padding: 8px; border-radius: 6px; background: #1A1E22; color: #FFB224; font-weight: 500">Parts</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Specifications</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Remote control</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Procedures</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Safety first</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Disassembly</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Adjustments</a>
+<a href="Refurbish.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Refurbish</a>
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+<div style="display: flex; flex-direction: column; gap: 20px; padding: 32px 32px 56px; max-width: 1240px; width: 100%; box-sizing: border-box">
+
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #A9AFB6"><a href="Main.dc.html">Bench</a> / Parts</span>
+<h1 style="margin: 0; font-size: 28px; line-height: 1.2; font-weight: 600; letter-spacing: -0.01em">Parts</h1>
+</div>
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #A9AFB6">[N] of [TOTAL] parts shown</span>
+<button style="min-height: 44px; padding: 0 14px; background: transparent; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">Export CSV</button>
+</div>
+</div>
+
+<div role="group" aria-label="Filters" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<label style="flex: 1 1 220px; display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; background: #14171A; border: 1px solid #262B31; border-radius: 8px">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#A9AFB6" stroke-width="1.5"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
+<input type="search" placeholder="Ref, part number or value" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: 0; color: #ECEAE4; font: inherit">
+</label>
+<button style="min-height: 44px; padding: 0 14px; background: #14171A; border: 1px solid #FFB224; border-radius: 8px; color: #FFB224">Board: MAIN ▾</button>
+<button style="min-height: 44px; padding: 0 14px; background: #14171A; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">Type: Capacitors ▾</button>
+<button style="min-height: 44px; padding: 0 14px; background: #14171A; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4; font-family: 'IBM Plex Mono', monospace">My unit: U ▾</button>
+<button aria-pressed="false" style="min-height: 44px; padding: 0 14px; background: transparent; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">△ Safety-critical</button>
+<button aria-pressed="false" style="min-height: 44px; padding: 0 14px; background: transparent; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">★ New part</button>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+
+<div style="flex: 3 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="overflow-x: auto; border: 1px solid #262B31; border-radius: 10px">
+<table style="width: 100%; min-width: 560px; border-collapse: collapse; font-family: 'IBM Plex Mono', monospace; font-size: 13px">
+<thead>
+<tr style="background: #14171A; color: #A9AFB6">
+<th scope="col" style="text-align: left; padding: 10px 12px; font-weight: 500; border-bottom: 1px solid #262B31">Ref ↑</th>
+<th scope="col" style="text-align: left; padding: 10px 12px; font-weight: 500; border-bottom: 1px solid #262B31">Board</th>
+<th scope="col" style="text-align: left; padding: 10px 12px; font-weight: 500; border-bottom: 1px solid #262B31">Part no.</th>
+<th scope="col" style="text-align: left; padding: 10px 12px; font-weight: 500; border-bottom: 1px solid #262B31">Type</th>
+<th scope="col" style="text-align: right; padding: 10px 12px; font-weight: 500; border-bottom: 1px solid #262B31">Value</th>
+<th scope="col" style="text-align: right; padding: 10px 12px; font-weight: 500; border-bottom: 1px solid #262B31">Rating</th>
+<th scope="col" style="text-align: left; padding: 10px 12px; font-weight: 500; border-bottom: 1px solid #262B31">Markets</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C320</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">MAIN</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">UT452470</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C.PP</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">470 pF</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">100 V</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">all</td></tr>
+<tr><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C322</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">MAIN</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">VH622100</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C.EL</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">10 µF</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">50 V</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">all</td></tr>
+<tr><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C324</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">MAIN</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">UT452100</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C.PP</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">100 pF</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">100 V</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">all</td></tr>
+<tr><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C327</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">MAIN</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">VH622100</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C.EL</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">10 µF</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">50 V</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">all</td></tr>
+<tr><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C329</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">MAIN</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">UT452100</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C.PP</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">100 pF</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">100 V</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">all</td></tr>
+<tr aria-selected="true" style="background: #2A1F08; color: #FFB224"><td style="padding: 9px 12px; border-top: 1px solid #FFB224; border-bottom: 1px solid #FFB224; font-weight: 500">C380</td><td style="padding: 9px 12px; border-top: 1px solid #FFB224; border-bottom: 1px solid #FFB224">MAIN</td><td style="padding: 9px 12px; border-top: 1px solid #FFB224; border-bottom: 1px solid #FFB224">VH622200</td><td style="padding: 9px 12px; border-top: 1px solid #FFB224; border-bottom: 1px solid #FFB224">C.EL</td><td style="padding: 9px 12px; border-top: 1px solid #FFB224; border-bottom: 1px solid #FFB224; text-align: right">22 µF</td><td style="padding: 9px 12px; border-top: 1px solid #FFB224; border-bottom: 1px solid #FFB224; text-align: right">50 V</td><td style="padding: 9px 12px; border-top: 1px solid #FFB224; border-bottom: 1px solid #FFB224">all</td></tr>
+<tr><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C381</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">MAIN</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">FU452100</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C.MICA</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">100 pF</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">500 V</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">all</td></tr>
+<tr><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C383</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">MAIN</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">VR325300</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227">C.MYLAR</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">0.047 µF</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; text-align: right">100 V</td><td style="padding: 9px 12px; border-bottom: 1px solid #1E2227; color: #A9AFB6">all</td></tr>
+<tr><td style="padding: 9px 12px">C387</td><td style="padding: 9px 12px; color: #A9AFB6">MAIN</td><td style="padding: 9px 12px">FU451150</td><td style="padding: 9px 12px">C.MICA</td><td style="padding: 9px 12px; text-align: right">15 pF</td><td style="padding: 9px 12px; text-align: right">500 V</td><td style="padding: 9px 12px; color: #A9AFB6">all</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 0; font-size: 13px; color: #A9AFB6">Type codes are the manual's own: <span style="font-family: 'IBM Plex Mono', monospace; color: #C9CDD2">C.EL</span> electrolytic · <span style="font-family: 'IBM Plex Mono', monospace; color: #C9CDD2">C.PP</span> polypropylene film · <span style="font-family: 'IBM Plex Mono', monospace; color: #C9CDD2">C.MICA</span> mica · <span style="font-family: 'IBM Plex Mono', monospace; color: #C9CDD2">C.MYLAR</span> mylar film.</p>
+</div>
+
+<aside aria-label="Selected part" style="flex: 2 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+
+<div style="display: flex; flex-direction: column; gap: 14px; padding: 20px; background: #14171A; border: 1px solid #262B31; border-radius: 12px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">MAIN P.C.B.</span>
+<h2 style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 24px; font-weight: 500; color: #FFB224">C380</h2>
+</div>
+<button aria-label="Close details" style="width: 44px; height: 44px; background: transparent; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">×</button>
+</div>
+<p style="margin: 0; font-size: 16px">Electrolytic capacitor, 22 µF, 50 V.</p>
+<p style="margin: 0; color: #C9CDD2">Electrolytic capacitors dry out with age. In an amplifier this old, this is the kind of part a refurbishment replaces.</p>
+<span style="align-self: flex-start; font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px dashed #5CCFE6; border-radius: 999px; color: #5CCFE6">general practice</span>
+<dl style="margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 16px; padding: 12px 0; border-top: 1px solid #262B31; border-bottom: 1px solid #262B31">
+<dt style="color: #A9AFB6">Yamaha part no.</dt><dd style="margin: 0; font-family: 'IBM Plex Mono', monospace">VH622200</dd>
+<dt style="color: #A9AFB6">Modern equivalent</dt><dd style="margin: 0; font-family: 'IBM Plex Mono', monospace">[SERIES · PART NO.] <span style="font-size: 12px; padding: 0 6px; border: 1px dotted #C9CDD2; border-radius: 999px; color: #C9CDD2">external ↗</span></dd>
+<dt style="color: #A9AFB6">Typical price</dt><dd style="margin: 0; font-family: 'IBM Plex Mono', monospace">[PRICE]</dd>
+</dl>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 14px; font-weight: 600">Where it is</h3>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<a href="Schematic.dc.html" style="display: flex; flex-direction: column; gap: 6px"><span role="img" aria-label="Schematic thumbnail placeholder" style="height: 84px; border: 1px dashed #343A42; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #8A929B">schematic MAIN</span><span style="font-size: 13px; color: #5CCFE6">Show on schematic →</span></a>
+<a href="Schematic.dc.html" style="display: flex; flex-direction: column; gap: 6px"><span role="img" aria-label="Board thumbnail placeholder" style="height: 84px; border: 1px dashed #343A42; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #8A929B">MAIN P.C.B.</span><span style="font-size: 13px; color: #5CCFE6">Show on board →</span></a>
+</div>
+</div>
+<a href="Refurbish.dc.html" style="display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 14px; border: 1px solid #343A42; border-radius: 8px">Add to refurbish shopping list</a>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 16px; background: #14171A; border: 1px solid #262B31; border-radius: 12px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px">
+<h3 style="margin: 0; font-size: 14px; font-weight: 600">Source</h3>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px solid #A9AFB6; border-radius: 999px">manual p.78</span>
+</div>
+<div role="img" aria-label="Original manual page 78 with the row for C380 highlighted" style="position: relative; height: 200px; background: #1A1E22; border: 1px solid #343A42; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A9AFB6; overflow: hidden">
+<span>original page 78 (PDF 66)</span>
+<span aria-hidden="true" style="position: absolute; left: 52%; right: 6%; top: 22%; height: 14px; border: 2px solid #FFB224; background: rgba(255, 178, 36, 0.14); border-radius: 3px"></span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center">
+<button aria-label="Previous page" style="width: 44px; height: 44px; background: transparent; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">‹</button>
+<button aria-label="Next page" style="width: 44px; height: 44px; background: transparent; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">›</button>
+<a href="Main.dc.html" style="flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 12px; border: 1px solid #343A42; border-radius: 8px">Open the full page</a>
+</div>
+</div>
+
+</aside>
+</div>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

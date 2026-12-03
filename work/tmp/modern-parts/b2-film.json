@@ -1,0 +1,692 @@
+[
+ {
+  "specId": "s0022",
+  "type": "C.MICA",
+  "desc": "22pF 500V",
+  "partNos": [
+   "FU351220"
+  ],
+  "count": 8,
+  "safety": false,
+  "refs": [
+   "FUNCTION:C142",
+   "FUNCTION:C144",
+   "FUNCTION:C148",
+   "FUNCTION:C150",
+   "TONE CONTROL:C809",
+   "TONE CONTROL:C811",
+   "TONE CONTROL:C815",
+   "TONE CONTROL:C854"
+  ],
+  "refsTotal": 8
+ },
+ {
+  "specId": "s0025",
+  "type": "C.MYLAR",
+  "desc": "100pF 50V",
+  "partNos": [
+   "UA652100"
+  ],
+  "count": 13,
+  "safety": false,
+  "refs": [
+   "FUNCTION:C194",
+   "FUNCTION:C209",
+   "FUNCTION:C210",
+   "FUNCTION:C211",
+   "FUNCTION:C248",
+   "FUNCTION:C249",
+   "FUNCTION:C270",
+   "FUNCTION:C271",
+   "VIDEO:C301",
+   "VIDEO:C307",
+   "TONE CONTROL:C825",
+   "TONE CONTROL:C826"
+  ],
+  "refsTotal": 13
+ },
+ {
+  "specId": "s0027",
+  "type": "C.MICA",
+  "desc": "10pF 500V",
+  "partNos": [
+   "FU451100"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "FUNCTION:C212",
+   "FUNCTION:C217",
+   "FUNCTION:C260",
+   "FUNCTION:C261"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0028",
+  "type": "C.MYLAR",
+  "desc": "0.039µF 50V",
+  "partNos": [
+   "UA654390"
+  ],
+  "count": 5,
+  "safety": false,
+  "refs": [
+   "FUNCTION:C218",
+   "FUNCTION:C220",
+   "FUNCTION:C223",
+   "DSP:C425",
+   "DSP:C429"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0029",
+  "type": "C.MYLAR",
+  "desc": "0.033µF 50V",
+  "partNos": [
+   "UA654330"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "FUNCTION:C219",
+   "FUNCTION:C221",
+   "FUNCTION:C222"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0030",
+  "type": "C.MYLAR",
+  "desc": "5600pF 50V",
+  "partNos": [
+   "UA653560"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "FUNCTION:C232",
+   "FUNCTION:C234",
+   "FUNCTION:C237"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0031",
+  "type": "C.MYLAR.ML",
+  "desc": "ECQ-V1H104JL3",
+  "partNos": [
+   "VR168300"
+  ],
+  "count": 9,
+  "safety": false,
+  "refs": [
+   "FUNCTION:C233",
+   "FUNCTION:C235",
+   "FUNCTION:C236",
+   "DSP:C901",
+   "VIDEO:C201",
+   "VIDEO:C224",
+   "TONE CONTROL:C817",
+   "TONE CONTROL:C820",
+   "TONE CONTROL:C822"
+  ],
+  "refsTotal": 9
+ },
+ {
+  "specId": "s0062",
+  "type": "C.POLY",
+  "desc": "0.1µF 100V",
+  "partNos": [
+   "Vi862200"
+  ],
+  "count": 8,
+  "safety": false,
+  "refs": [
+   "MAIN:C101",
+   "MAIN:C102",
+   "MAIN:C103",
+   "MAIN:C104",
+   "MAIN:C105",
+   "MAIN:C106",
+   "VIDEO:C204",
+   "VIDEO:C205"
+  ],
+  "refsTotal": 8
+ },
+ {
+  "specId": "s0070",
+  "type": "C.PP",
+  "desc": "100pF 100V",
+  "partNos": [
+   "UT452100"
+  ],
+  "count": 17,
+  "safety": false,
+  "refs": [
+   "MAIN:C305",
+   "MAIN:C306",
+   "MAIN:C324",
+   "MAIN:C325",
+   "MAIN:C326",
+   "MAIN:C329",
+   "MAIN:C330",
+   "MAIN:C335",
+   "MAIN:C336",
+   "MAIN:C362",
+   "MAIN:C364",
+   "MAIN:C365"
+  ],
+  "refsTotal": 17
+ },
+ {
+  "specId": "s0071",
+  "type": "C.PP",
+  "desc": "470pF 100V",
+  "partNos": [
+   "UT452470"
+  ],
+  "count": 8,
+  "safety": false,
+  "refs": [
+   "MAIN:C309",
+   "MAIN:C310",
+   "MAIN:C313",
+   "MAIN:C314",
+   "MAIN:C316",
+   "MAIN:C318",
+   "MAIN:C320",
+   "MAIN:C462"
+  ],
+  "refsTotal": 8
+ },
+ {
+  "specId": "s0074",
+  "type": "C.MICA",
+  "desc": "15pF 500V",
+  "partNos": [
+   "FU451150"
+  ],
+  "count": 5,
+  "safety": false,
+  "refs": [
+   "MAIN:C341",
+   "MAIN:C342",
+   "MAIN:C379",
+   "MAIN:C387",
+   "MAIN:C390"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0076",
+  "type": "C.MICA",
+  "desc": "100pF 500V",
+  "partNos": [
+   "FU452100"
+  ],
+  "count": 10,
+  "safety": false,
+  "refs": [
+   "MAIN:C345",
+   "MAIN:C346",
+   "MAIN:C347",
+   "MAIN:C348",
+   "MAIN:C381",
+   "MAIN:C382",
+   "MAIN:C393",
+   "MAIN:C394",
+   "MAIN:C395",
+   "MAIN:C396"
+  ],
+  "refsTotal": 10
+ },
+ {
+  "specId": "s0077",
+  "type": "C.MYLAR",
+  "desc": "0.047µF 100V",
+  "partNos": [
+   "VR325300"
+  ],
+  "count": 5,
+  "safety": false,
+  "refs": [
+   "MAIN:C349",
+   "MAIN:C350",
+   "MAIN:C383",
+   "MAIN:C401",
+   "MAIN:C406"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0079",
+  "type": "C.PP",
+  "desc": "0.01µF 100V",
+  "partNos": [
+   "UT454100"
+  ],
+  "count": 13,
+  "safety": false,
+  "refs": [
+   "MAIN:C355",
+   "MAIN:C356",
+   "MAIN:C357",
+   "MAIN:C358",
+   "MAIN:C399",
+   "MAIN:C405",
+   "MAIN:C551",
+   "MAIN:C552",
+   "MAIN:C555",
+   "MAIN:C557",
+   "MAIN:C558",
+   "MAIN:C561"
+  ],
+  "refsTotal": 13
+ },
+ {
+  "specId": "s0083",
+  "type": "C.MYLAR",
+  "desc": "0.047µF 50V",
+  "partNos": [
+   "UA654470"
+  ],
+  "count": 6,
+  "safety": false,
+  "refs": [
+   "MAIN:C409",
+   "MAIN:C410",
+   "TONE CONTROL:C801",
+   "TONE CONTROL:C802",
+   "TONE CONTROL:C804",
+   "TONE CONTROL:C805"
+  ],
+  "refsTotal": 6
+ },
+ {
+  "specId": "s0084",
+  "type": "C.MYLAR.ML",
+  "desc": "0.01µF 50V",
+  "partNos": [
+   "VE324800"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "MAIN:C495",
+   "MAIN:C497",
+   "MAIN:C499"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0085",
+  "type": "C.MYLAR.ML",
+  "desc": "0.15µF 50V",
+  "partNos": [
+   "VE326200"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "MAIN:C496",
+   "MAIN:C498",
+   "MAIN:C500"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0087",
+  "type": "C.MYLAR",
+  "desc": "0.022µF 50V",
+  "partNos": [
+   "UA654220"
+  ],
+  "count": 10,
+  "safety": false,
+  "refs": [
+   "MAIN:C553",
+   "MAIN:C554",
+   "MAIN:C556",
+   "MAIN:C559",
+   "MAIN:C560",
+   "VIDEO:C324",
+   "VIDEO:C327",
+   "TONE CONTROL:C818",
+   "TONE CONTROL:C819",
+   "TONE CONTROL:C823"
+  ],
+  "refsTotal": 10
+ },
+ {
+  "specId": "s0088",
+  "type": "C.MYLAR",
+  "desc": "0.022µF 50V(UC)",
+  "partNos": [
+   "UA654220"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "MAIN:C563",
+   "MAIN:C564"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0090",
+  "type": "C.PP",
+  "desc": "220pF 100V(ABG)",
+  "partNos": [
+   "UT452220",
+   "VD339900"
+  ],
+  "count": 5,
+  "safety": false,
+  "refs": [
+   "MAIN:C565",
+   "MAIN:C566",
+   "MAIN:C567",
+   "MAIN:C568",
+   "MAIN:C569"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0091",
+  "type": "C.MYLAR",
+  "desc": "470pF 50V(ABG)",
+  "partNos": [
+   "UA652470"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "MAIN:C571",
+   "MAIN:C572"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0092",
+  "type": "C.PP",
+  "desc": "1000pF 100V(UCRT)",
+  "partNos": [
+   "UT453100"
+  ],
+  "count": 5,
+  "safety": false,
+  "refs": [
+   "MAIN:C573",
+   "MAIN:C574",
+   "MAIN:C575",
+   "MAIN:C576",
+   "MAIN:C577"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0093",
+  "type": "C.PP",
+  "desc": "1200pF 100V(ABG)",
+  "partNos": [
+   "UT453120"
+  ],
+  "count": 5,
+  "safety": false,
+  "refs": [
+   "MAIN:C573",
+   "MAIN:C574",
+   "MAIN:C575",
+   "MAIN:C576",
+   "MAIN:C577"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0167",
+  "type": "C.MYLAR.ML",
+  "desc": "ECQ-V1H474JL3",
+  "partNos": [
+   "VR169200"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "DSP:C39",
+   "DSP:C46"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0168",
+  "type": "C.MYLAR",
+  "desc": "4700pF 50V",
+  "partNos": [
+   "UA653470"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:C55"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0174",
+  "type": "C.MYLAR",
+  "desc": "2200pF 50V",
+  "partNos": [
+   "UA653220"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "DSP:C111",
+   "DSP:C113"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0175",
+  "type": "C.MYLAR",
+  "desc": "150pF 50V",
+  "partNos": [
+   "UA652150"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "DSP:C147",
+   "DSP:C148",
+   "DSP:C151",
+   "DSP:C152"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0176",
+  "type": "C.MYLAR",
+  "desc": "1200pF 50V",
+  "partNos": [
+   "UA653120"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "DSP:C154",
+   "DSP:C158",
+   "DSP:C164"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0177",
+  "type": "C.MYLAR",
+  "desc": "270pF 50V",
+  "partNos": [
+   "UA652270"
+  ],
+  "count": 6,
+  "safety": false,
+  "refs": [
+   "DSP:C155",
+   "DSP:C156",
+   "DSP:C157",
+   "DSP:C159",
+   "DSP:C163",
+   "DSP:C165"
+  ],
+  "refsTotal": 6
+ },
+ {
+  "specId": "s0178",
+  "type": "C.MYLAR",
+  "desc": "680pF 50V",
+  "partNos": [
+   "UA652680"
+  ],
+  "count": 5,
+  "safety": false,
+  "refs": [
+   "DSP:C160",
+   "DSP:C166",
+   "DSP:C170",
+   "DSP:C172",
+   "DSP:C176"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0179",
+  "type": "C.MYLAR",
+  "desc": "220pF 50V",
+  "partNos": [
+   "UA652220"
+  ],
+  "count": 10,
+  "safety": false,
+  "refs": [
+   "DSP:C161",
+   "DSP:C162",
+   "DSP:C167",
+   "DSP:C168",
+   "DSP:C169",
+   "DSP:C171",
+   "DSP:C173",
+   "DSP:C174",
+   "DSP:C175",
+   "DSP:C177"
+  ],
+  "refsTotal": 10
+ },
+ {
+  "specId": "s0183",
+  "type": "C.MICA",
+  "desc": "33pF 500V",
+  "partNos": [
+   "FU451330"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "DSP:C237",
+   "DSP:C238"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0190",
+  "type": "C.MYLAR",
+  "desc": "0.011µF 50V",
+  "partNos": [
+   "UA654110"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "DSP:C426",
+   "DSP:C430"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0193",
+  "type": "C.MYLAR",
+  "desc": "1000pF 50V",
+  "partNos": [
+   "UA653100"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "DSP:C433",
+   "DSP:C434",
+   "VIDEO:C316",
+   "VIDEO:C323"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0260",
+  "type": "C.MYLAR",
+  "desc": "0.01µF 100V",
+  "partNos": [
+   "VR324600"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:C103"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0262",
+  "type": "C.PP",
+  "desc": "0.027µF 100V",
+  "partNos": [
+   "UT454270"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "VIDEO:C202",
+   "VIDEO:C203"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0266",
+  "type": "C.MYLAR",
+  "desc": "470pF 50V",
+  "partNos": [
+   "UA652470"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "VIDEO:C303",
+   "VIDEO:C309"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0267",
+  "type": "C.MYLAR",
+  "desc": "100pF 100V",
+  "partNos": [
+   "VR325000"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "VIDEO:C310",
+   "VIDEO:C315",
+   "VIDEO:C317",
+   "VIDEO:C322"
+  ],
+  "refsTotal": 4
+ }
+]

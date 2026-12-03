@@ -1,0 +1,3784 @@
+{
+  "_doc": "The semiconductor outline chart 'PIN CONNECTION DIAGRAM／半導体外形図' printed on the right half of pdfPage 53 (the left half of the sheet is PRINTED CIRCUIT BOARD VIDEO (7)(8)(9), covered by another task). The sheet's printed page number is 'E-64/J-62' (English manual page 64, Japanese page 62), recorded as manualPage \"64\". Shape: `title`, then `groups` = ICs / Transistors / Diodes exactly as the chart divides them; each group has `cells`, one per outline drawing, in reading order (left to right, top to bottom). Per cell: `types` = every type number printed in the cell, exactly as printed, including the rank letters in brackets; `bbox` = the cell's ruled box on the page (px, 300 dpi, from the detected rule lines); `package` = my identification of the outline (derived; the chart prints no package names; see `packageProvenance`); `pinCount`; `pinout` = the lead identification exactly as drawn, in words; `pins` = the leads/pins that the drawing actually labels, with `label` as printed and `position` describing where that lead is in the drawing: EXCEPT cells ic-02 and ic-03 (NJM79M05FA/15FA, NJM78M15FA), where the chart is wrong: there `pins` / `pinout` give the manufacturer's physical front-view order and numbering (kind external, see plainProvenance), and the printed drawing is kept in `pinsAsPrinted` / `pinoutAsPrinted` with a `discrepancy` object citing both sources. IMPORTANT: `pins[].n` is a printed pin number only where `numbersPrinted` is true (regulators, SIP/DIP/SOP/QFP ICs). For transistors and diodes the chart prints letters/words, not numbers, and `n` is merely the order in which `pinout` lists the leads. Fields added beyond the task schema: `id`; `numbersPrinted`; `printedText` (legend strings printed beside a drawing); `plain` (beginner how-to-find-the-pins text, kind general/derived); `typeDetails` (per type: `base` type without rank, `ranks`, and for transistors `polarity` from the JIS/ROHM type-number prefix, labelled once per group in `polarityProvenance`, and for ICs and diodes `whatItIs`, each labelled kind general or derived with confidence (null where I could not identify the part with confidence); these are NOT printed in the chart, and the IC-data section and parts list remain the authority on what a part does); `viewNote` / `standardOrder` (general-knowledge cross-check of lead order where the perspective sketch is ambiguous); `indexMark` (how pin 1 is marked in a DIP/SOP drawing), `plainProvenance`, `numberingNote`, `caution`, `uncertain`, `uncertainItem`; group-level `heading`, `headingSrc`, `bbox`, `howToRead`; top-level `rankLetters`, `beginner`, `technician`, `doubts`. Characters: µ is written for the micro sign in µPC… / µPD… exactly as the chart prints it; the minus sign of bridge rectifiers is written −.",
+  "_task": "T04",
+  "_pages": [
+    53
+  ],
+  "title": {
+    "text": "PIN CONNECTION DIAGRAM／半導体外形図",
+    "translation": {
+      "kind": "general",
+      "confidence": "high",
+      "text": "The Japanese half of the title, 半導体外形図, means 'semiconductor outline drawings'."
+    },
+    "printedPage": "E-64/J-62",
+    "src": {
+      "pdfPage": 53,
+      "manualPage": "64",
+      "bbox": [
+        2700,
+        298,
+        1350,
+        86
+      ]
+    }
+  },
+  "beginner": {
+    "kind": "general",
+    "confidence": "high",
+    "text": "Semiconductors, that is transistors, diodes and integrated circuits (ICs, 'chips'), only work if every leg goes to the right place, and nothing on the part itself tells you which leg is which. This chart is the key. Each box shows a sketch of one body shape, the type numbers used in this amplifier that come in that shape, and how its legs are identified: by number for ICs (you only need to find pin 1, the rest follow in order), by letter for transistors (B = base, C = collector, E = emitter; for the one FET, S = source, G = gate, D = drain), and by Anode / Cathode or + / − / ~ for diodes and bridge rectifiers. Use it when you measure a part in the circuit, when you compare a suspect part with the schematic, and above all before you solder in a replacement. A few entries in this chart look wrong or are ambiguous (see `doubts`), so for anything in the power supply or output stage double-check against the board markings and the part's data sheet."
+  },
+  "technician": {
+    "kind": "derived",
+    "confidence": "high",
+    "basis": "Summary of the chart as transcribed below.",
+    "text": "26 IC outlines (TO-126/TO-220F regulators with function legends, SIP8/9/10, DIP8–DIP64, SOP8–SOP32, QFP44/64/80/100/128; QFPs drawn top view, pin 1 at the bottom-left index, anticlockwise), 9 transistor outlines (two TO-92 families drawn with opposite outer-lead labels: ROHM-style group B-C-E as drawn, Toshiba group E-C-B as drawn; SOT-23 class with C on the single-lead side; 2SK246 S-G-D; small power E-C-B; TO-220 full-pack, TO-3P and TO-3P(L) B-C-E from the front) and 5 diode outlines (axial and SOD-323-class with banded cathode, SOT-23 varicap, DIP and SIP bridges). Rank suffixes in brackets are hFE (or IDSS) classes. Known anomalies (checked against the NJR/Nisshinbo data sheets): NJM79M05FA/15FA drawn lead positions mirrored (use 1 COMMON, 2 IN, 3 OUT from the left, front view); NJM78M15FA pin numbers 1 and 3 swapped (data sheet 1 IN, 2 GND, 3 OUT from the left); '2SC1145' is almost certainly 2SA1145; DTA143ES listed under the SMD outline; UDZS vs UDZ spelling."
+  },
+  "rankLetters": {
+    "kind": "general",
+    "confidence": "high",
+    "text": "The letters in brackets after a transistor type, (Q, R), (GR, BL), (O, Y), (S, T), (J, K) and so on, are the maker's gain classes ('hFE rank'; for the FET 2SK246 the letter is its drain-current class). Each maker uses its own letters. The chart lists the classes Yamaha accepts for that type; the parts list shows the same letters. A replacement should carry one of the listed letters, and transistors working as a matched pair should have the same letter."
+  },
+  "groups": [
+    {
+      "category": "ICs",
+      "heading": "● ICs",
+      "headingSrc": {
+        "pdfPage": 53,
+        "manualPage": "64",
+        "bbox": [
+          2700,
+          438,
+          110,
+          40
+        ]
+      },
+      "bbox": [
+        2706,
+        490,
+        2018,
+        1560
+      ],
+      "howToRead": {
+        "kind": "general",
+        "confidence": "high",
+        "text": "ICs are identified by pin number. Every package has a pin-1 mark (a notch or dimple at one end, a dot, or a cut-off corner) and the pins are counted from there anticlockwise as you look down on the top of the chip. The drawings print only the first and last number of each row or side. The four voltage regulators at the top left are the exception: they have three or four legs and the chart prints what each leg does."
+      },
+      "cells": [
+        {
+          "id": "ic-01",
+          "types": [
+            "AN78N05"
+          ],
+          "bbox": [
+            2708,
+            492,
+            286,
+            315
+          ],
+          "package": "3-lead moulded power package with one mounting hole (TO-126 style)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "medium",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 3,
+          "pinout": "Drawn upright, front (moulded, marked) face toward the viewer, leads pointing down. Leads numbered 1, 2, 3 from left to right. Legend printed beside the drawing: 1:INPUT, 2:COMMON, 3:OUTPUT.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "INPUT",
+              "position": "left lead"
+            },
+            {
+              "n": 2,
+              "label": "COMMON",
+              "position": "centre lead"
+            },
+            {
+              "n": 3,
+              "label": "OUTPUT",
+              "position": "right lead"
+            }
+          ],
+          "printedText": [
+            "1:INPUT",
+            "2:COMMON",
+            "3:OUTPUT"
+          ],
+          "plain": "Hold the part with its front face toward you and the legs pointing down. Left leg = input (the unregulated voltage goes in), middle leg = common (ground), right leg = output (the regulated +5 V comes out). A voltage regulator fitted or probed the wrong way round is destroyed at switch-on and can take other parts with it. Before soldering, check the lead order against the legend printed on the circuit board and the regulator's own data sheet.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "AN78N05",
+              "base": "AN78N05",
+              "whatItIs": {
+                "text": "Three-terminal voltage regulator with a fixed +5 V output.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              2708,
+              492,
+              286,
+              315
+            ]
+          }
+        },
+        {
+          "id": "ic-02",
+          "types": [
+            "NJM79M05FA",
+            "NJM79M15FA"
+          ],
+          "bbox": [
+            2994,
+            492,
+            302,
+            315
+          ],
+          "package": "TO-220F (fully moulded TO-220 with mounting hole), 3 leads",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 3,
+          "pinout": "Physical lead order (manufacturer's data, NJR NJM79M00FA TO-220F front view): marked face toward you, leads pointing down, left to right 1 COMMON, 2 INPUT, 3 OUTPUT. The service chart's drawing numbers the leads 3, 2, 1 from the left, which mirrors this; see pinoutAsPrinted and discrepancy.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "COMMON",
+              "position": "left lead (front view, leads down)"
+            },
+            {
+              "n": 2,
+              "label": "INPUT",
+              "position": "centre lead"
+            },
+            {
+              "n": 3,
+              "label": "OUTPUT",
+              "position": "right lead (front view, leads down)"
+            }
+          ],
+          "printedText": [
+            "1:COMMON",
+            "2:INPUT",
+            "3:OUTPUT"
+          ],
+          "plain": "These are NEGATIVE regulators (−5 V and −15 V). Hold the part with its printed face toward you and the legs pointing down. From the left: common (ground), input, output. This is the maker's order. The manual's little drawing shows the legs the other way round (output on the left, common on the right); do not wire or probe from the drawing. A voltage regulator fitted or probed the wrong way round is destroyed at switch-on and can take other parts with it. Before soldering, check the lead order against the legend printed on the circuit board and the regulator's own data sheet.",
+          "plainProvenance": {
+            "kind": "external",
+            "confidence": "high",
+            "url": "https://media.digikey.com/pdf/Data%20Sheets/NJR%20PDFs/NJM79M00%20Series.pdf#page=1",
+            "basis": "New Japan Radio NJM79M00 data sheet, TO-220F package outline (local copy work/tmp/T22b-datasheets/njm79m.pdf, page 1): 1 COMMON, 2 IN, 3 OUT, numbered 1-2-3 from the left. Functions agree with the VIDEO schematic (pdfPage 60: IC202 NJM79M15FA, IC204 NJM79M05FA, IN on the −18.7 V / −9.8 V side)."
+          },
+          "typeDetails": [
+            {
+              "type": "NJM79M05FA",
+              "base": "NJM79M05FA",
+              "whatItIs": {
+                "text": "Three-terminal negative voltage regulator with a fixed −5 V output.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "NJM79M15FA",
+              "base": "NJM79M15FA",
+              "whatItIs": {
+                "text": "Three-terminal negative voltage regulator with a fixed −15 V output.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            }
+          ],
+          "pinoutAsPrinted": "Drawn upright with the thick moulded body in front of the tab (i.e. seen from the front), leads pointing down. Leads numbered 3, 2, 1 from left to right (pin 1 is the RIGHT-hand lead in the drawing). Legend printed beside the drawing: 1:COMMON, 2:INPUT, 3:OUTPUT.",
+          "pinsAsPrinted": [
+            {
+              "n": 1,
+              "label": "COMMON",
+              "position": "right lead as drawn"
+            },
+            {
+              "n": 2,
+              "label": "INPUT",
+              "position": "centre lead"
+            },
+            {
+              "n": 3,
+              "label": "OUTPUT",
+              "position": "left lead as drawn"
+            }
+          ],
+          "uncertain": true,
+          "discrepancy": {
+            "kind": "external",
+            "confidence": "high",
+            "url": "https://media.digikey.com/pdf/Data%20Sheets/NJR%20PDFs/NJM79M00%20Series.pdf#page=1",
+            "printed": "Leads drawn 3-2-1 from the left with 1 COMMON, 2 INPUT, 3 OUTPUT: physically OUTPUT - INPUT - COMMON from the left (front view).",
+            "manufacturer": "NJR NJM79M00FA (TO-220F) front view, leads down: 1 COMMON, 2 INPUT, 3 OUTPUT from the left.",
+            "text": "The service chart's drawing is the mirror image of the manufacturer's physical lead order. The pin numbers and functions in the legend agree with the data sheet; the drawn positions do not. Use the data-sheet order: front view, leads down, left to right COMMON, INPUT, OUTPUT.",
+            "src": {
+              "pdfPage": 53,
+              "manualPage": "64",
+              "bbox": [
+                2994,
+                492,
+                302,
+                315
+              ]
+            },
+            "alsoSee": "https://pccomponents.com/datasheets/NJRC-79M05A.pdf#page=1"
+          },
+          "caution": {
+            "kind": "external",
+            "confidence": "high",
+            "url": "https://media.digikey.com/pdf/Data%20Sheets/NJR%20PDFs/NJM79M00%20Series.pdf#page=1",
+            "text": "The manual's drawing for NJM79M05FA / NJM79M15FA shows the leads mirrored. Wire and probe from the maker's order: printed face toward you, leads down, left to right 1 COMMON, 2 INPUT, 3 OUTPUT. Check against the board and the data sheet before fitting."
+          },
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              2994,
+              492,
+              302,
+              315
+            ]
+          }
+        },
+        {
+          "id": "ic-03",
+          "types": [
+            "NJM78M15FA"
+          ],
+          "bbox": [
+            3296,
+            492,
+            292,
+            315
+          ],
+          "package": "TO-220F (fully moulded TO-220 with mounting hole), 3 leads",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 3,
+          "pinout": "Physical lead order (manufacturer's data, Nisshinbo/NJR NJM78M00FA TO-220F front view): marked face toward you, leads pointing down, left to right 1 INPUT, 2 COMMON (GND), 3 OUTPUT. The service chart draws the same physical order but numbers the leads 3-2-1 from the left, so its pin numbers 1 and 3 are interchanged; see pinoutAsPrinted and discrepancy.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "INPUT",
+              "position": "left lead (front view, leads down)"
+            },
+            {
+              "n": 2,
+              "label": "COMMON",
+              "position": "centre lead"
+            },
+            {
+              "n": 3,
+              "label": "OUTPUT",
+              "position": "right lead (front view, leads down)"
+            }
+          ],
+          "printedText": [
+            "1: OUTPUT",
+            "2: COMMON",
+            "3: INPUT"
+          ],
+          "plain": "Positive +15 V regulator. With the printed face toward you and legs down, from the left: input, common (ground), output. In the maker's data that is pin 1, pin 2, pin 3. The manual's chart calls the left leg pin 3 and the right leg pin 1, so do not go by its pin numbers; go by position or function. A voltage regulator fitted or probed the wrong way round is destroyed at switch-on and can take other parts with it. Before soldering, check the lead order against the legend printed on the circuit board and the regulator's own data sheet.",
+          "plainProvenance": {
+            "kind": "external",
+            "confidence": "high",
+            "url": "https://www.nisshinbo-microdevices.co.jp/en/pdf/datasheet/NJM78M00_E.pdf#page=1",
+            "basis": "Nisshinbo (NJR) NJM78M00 data sheet, NJM78M00FA package (local copy work/tmp/T22b-datasheets/njm78m.pdf, page 1): 1 IN, 2 GND, 3 OUT. Functions agree with the VIDEO schematic (pdfPage 60: IC201 NJM78M15FA, IN on the 18.1 V side, OUT 14.7 V)."
+          },
+          "typeDetails": [
+            {
+              "type": "NJM78M15FA",
+              "base": "NJM78M15FA",
+              "whatItIs": {
+                "text": "Three-terminal voltage regulator with a fixed +15 V output.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            }
+          ],
+          "pinoutAsPrinted": "Drawn upright with the thick moulded body in front of the tab (seen from the front), leads pointing down. Leads numbered 3, 2, 1 from left to right (pin 1 is the RIGHT-hand lead in the drawing). Legend printed beside the drawing: 1: OUTPUT, 2: COMMON, 3: INPUT.",
+          "pinsAsPrinted": [
+            {
+              "n": 1,
+              "label": "OUTPUT",
+              "position": "right lead as drawn"
+            },
+            {
+              "n": 2,
+              "label": "COMMON",
+              "position": "centre lead"
+            },
+            {
+              "n": 3,
+              "label": "INPUT",
+              "position": "left lead as drawn"
+            }
+          ],
+          "discrepancy": {
+            "kind": "external",
+            "confidence": "high",
+            "url": "https://www.nisshinbo-microdevices.co.jp/en/pdf/datasheet/NJM78M00_E.pdf#page=1",
+            "printed": "1 OUTPUT, 2 COMMON, 3 INPUT, leads drawn 3-2-1 from the left: physically INPUT - COMMON - OUTPUT from the left (front view).",
+            "manufacturer": "NJM78M00FA (TO-220F): 1 IN, 2 GND, 3 OUT, numbered 1-2-3 from the left.",
+            "text": "The physical order in the chart agrees with the data sheet, but its pin numbers 1 and 3 are swapped. Where a pin number is used for testing or fitting, use the data-sheet numbering: pin 1 INPUT (left), pin 2 COMMON, pin 3 OUTPUT (right).",
+            "src": {
+              "pdfPage": 53,
+              "manualPage": "64",
+              "bbox": [
+                3296,
+                492,
+                292,
+                315
+              ]
+            }
+          },
+          "caution": {
+            "kind": "external",
+            "confidence": "high",
+            "url": "https://www.nisshinbo-microdevices.co.jp/en/pdf/datasheet/NJM78M00_E.pdf#page=1",
+            "text": "The manual numbers the NJM78M15FA leads 1 OUTPUT / 3 INPUT; the maker numbers them 1 INPUT / 3 OUTPUT. The physical positions agree (input left, output right, front view). Go by position or function, not by the manual's pin number."
+          },
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3296,
+              492,
+              292,
+              315
+            ]
+          }
+        },
+        {
+          "id": "ic-04",
+          "types": [
+            "PQ05RF1"
+          ],
+          "bbox": [
+            3588,
+            492,
+            294,
+            315
+          ],
+          "package": "TO-220 full-mould type with 4 leads",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 4,
+          "pinout": "Drawn upright with the moulded body in front of the tab (seen from the front), four leads pointing down. The left-most lead is marked 1 and the right-most 4. Legend printed beside the drawing: 1: VIN, 2: VO, 3: GND, 4: VC.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "VIN",
+              "position": "left-most lead"
+            },
+            {
+              "n": 2,
+              "label": "VO",
+              "position": "second from left (number not printed on the drawing)"
+            },
+            {
+              "n": 3,
+              "label": "GND",
+              "position": "third from left (number not printed on the drawing)"
+            },
+            {
+              "n": 4,
+              "label": "VC",
+              "position": "right-most lead"
+            }
+          ],
+          "printedText": [
+            "1: VIN",
+            "2: VO",
+            "3: GND",
+            "4: VC"
+          ],
+          "plain": "A 5 V regulator with four legs. With the body toward you and legs down, from the left: 1 = VIN (voltage in), 2 = VO (5 V out), 3 = GND (ground), 4 = VC (control: the amplifier's logic uses this leg to switch the 5 V output on and off). A voltage regulator fitted or probed the wrong way round is destroyed at switch-on and can take other parts with it. Before soldering, check the lead order against the legend printed on the circuit board and the regulator's own data sheet.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "PQ05RF1",
+              "base": "PQ05RF1",
+              "whatItIs": {
+                "text": "5 V low-dropout voltage regulator with an extra on/off control pin (VC).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3588,
+              492,
+              294,
+              315
+            ]
+          }
+        },
+        {
+          "id": "ic-05",
+          "types": [
+            "NJM2068L-D",
+            "NJM4556AL"
+          ],
+          "bbox": [
+            3882,
+            492,
+            295,
+            315
+          ],
+          "package": "8-pin SIP (single in-line package: one row of 8 leads)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 8,
+          "pinout": "Perspective view of the front face, leads pointing down. A round index mark is drawn on the front face at the left-hand end. The left-most lead is marked 1 and the right-most 8.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "left end (beside the index mark)"
+            },
+            {
+              "n": 8,
+              "label": "8",
+              "position": "right end"
+            }
+          ],
+          "plain": "A chip with a single row of 8 legs. Hold it with the printed face toward you, legs down; the small mark on the body is at the left end. Pin 1 is the left-most leg and the pins count along to 8 at the right.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "NJM2068L-D",
+              "base": "NJM2068L-D",
+              "whatItIs": {
+                "text": "Dual low-noise operational amplifier (two audio op-amps in one package).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "NJM4556AL",
+              "base": "NJM4556AL",
+              "whatItIs": {
+                "text": "Dual operational amplifier able to deliver a higher output current than usual.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3882,
+              492,
+              295,
+              315
+            ]
+          }
+        },
+        {
+          "id": "ic-06",
+          "types": [
+            "µPC4570HA"
+          ],
+          "bbox": [
+            4177,
+            492,
+            259,
+            315
+          ],
+          "package": "9-pin slim SIP (one row of 9 leads)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 9,
+          "pinout": "Perspective view of the front face, leads pointing down; the top-left corner of the body is drawn chamfered (cut off). The left-most lead is marked 1 and the right-most 9.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "left end (chamfered end)"
+            },
+            {
+              "n": 9,
+              "label": "9",
+              "position": "right end"
+            }
+          ],
+          "plain": "A chip with a single row of 9 legs. Hold it with the printed face toward you, legs down, cut-off corner at the left. Pin 1 is the left-most leg; count to 9 at the right.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "µPC4570HA",
+              "base": "µPC4570HA",
+              "whatItIs": {
+                "text": "Dual low-noise operational amplifier.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              4177,
+              492,
+              259,
+              315
+            ]
+          }
+        },
+        {
+          "id": "ic-07",
+          "types": [
+            "LB1641"
+          ],
+          "bbox": [
+            4436,
+            492,
+            286,
+            315
+          ],
+          "package": "10-pin SIP (one row of 10 leads)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 10,
+          "pinout": "Perspective view of the front face, leads pointing down; a notch is drawn in the left-hand end of the body. The left-most lead is marked 1 and the right-most 10.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "left end (notched end)"
+            },
+            {
+              "n": 10,
+              "label": "10",
+              "position": "right end"
+            }
+          ],
+          "plain": "A chip with a single row of 10 legs. Hold it with the printed face toward you, legs down, notch at the left. Pin 1 is the left-most leg; count to 10 at the right.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "LB1641",
+              "base": "LB1641",
+              "whatItIs": {
+                "text": "Motor driver IC: runs a small DC motor forwards or backwards (the kind of part used for a motor-driven volume control).",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              4436,
+              492,
+              286,
+              315
+            ]
+          }
+        },
+        {
+          "id": "ic-08",
+          "types": [
+            "MC14576CP",
+            "MC14577CP"
+          ],
+          "bbox": [
+            2708,
+            807,
+            287,
+            283
+          ],
+          "package": "8-pin DIP (dual in-line package)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 8,
+          "pinout": "Perspective view from above and in front. Index: a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1. Corner pins numbered in the drawing: 1 (near row, left end), 4 (near row, right end), 8 (far row, left end). Pins therefore run 1…4 left to right along the near row and 5…8 right to left along the far row (anticlockwise seen from above).",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 4,
+              "label": "4",
+              "position": "near row, right end"
+            },
+            {
+              "n": 8,
+              "label": "8",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "Find the pin-1 mark at one end of the chip (a half-moon notch in the end of the body, usually with a small dot beside pin 1). Hold the chip with that end on the left and the legs pointing down. Pin 1 is the first leg of the row nearest you, at the marked end. Count along the near row to pin 4, then come back along the far row from pin 5 to pin 8, so the highest-numbered pin is directly behind pin 1.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "MC14576CP",
+              "base": "MC14576CP",
+              "whatItIs": {
+                "text": "Dual video amplifier.",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            },
+            {
+              "type": "MC14577CP",
+              "base": "MC14577CP",
+              "whatItIs": {
+                "text": "Dual video amplifier.",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            }
+          ],
+          "indexMark": "a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              2708,
+              807,
+              287,
+              283
+            ]
+          }
+        },
+        {
+          "id": "ic-09",
+          "types": [
+            "TC74HCU04AP"
+          ],
+          "bbox": [
+            2995,
+            807,
+            302,
+            283
+          ],
+          "package": "14-pin DIP",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 14,
+          "pinout": "Perspective view from above and in front. Index: a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1. Corner pins numbered in the drawing: 1 (near row, left end), 7 (near row, right end), 14 (far row, left end). Pins therefore run 1…7 left to right along the near row and 8…14 right to left along the far row (anticlockwise seen from above).",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 7,
+              "label": "7",
+              "position": "near row, right end"
+            },
+            {
+              "n": 14,
+              "label": "14",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "Find the pin-1 mark at one end of the chip (a half-moon notch in the end of the body, usually with a small dot beside pin 1). Hold the chip with that end on the left and the legs pointing down. Pin 1 is the first leg of the row nearest you, at the marked end. Count along the near row to pin 7, then come back along the far row from pin 8 to pin 14, so the highest-numbered pin is directly behind pin 1.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "TC74HCU04AP",
+              "base": "TC74HCU04AP",
+              "whatItIs": {
+                "text": "Six unbuffered inverters (high-speed CMOS logic).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            }
+          ],
+          "indexMark": "a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              2995,
+              807,
+              302,
+              283
+            ]
+          }
+        },
+        {
+          "id": "ic-10",
+          "types": [
+            "LC7824",
+            "µPD4051BC",
+            "µPD4053BC"
+          ],
+          "bbox": [
+            3297,
+            807,
+            307,
+            283
+          ],
+          "package": "16-pin DIP",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 16,
+          "pinout": "Perspective view from above and in front. Index: a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1. Corner pins numbered in the drawing: 1 (near row, left end), 8 (near row, right end), 16 (far row, left end). Pins therefore run 1…8 left to right along the near row and 9…16 right to left along the far row (anticlockwise seen from above).",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 8,
+              "label": "8",
+              "position": "near row, right end"
+            },
+            {
+              "n": 16,
+              "label": "16",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "Find the pin-1 mark at one end of the chip (a half-moon notch in the end of the body, usually with a small dot beside pin 1). Hold the chip with that end on the left and the legs pointing down. Pin 1 is the first leg of the row nearest you, at the marked end. Count along the near row to pin 8, then come back along the far row from pin 9 to pin 16, so the highest-numbered pin is directly behind pin 1.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "LC7824",
+              "base": "LC7824",
+              "whatItIs": {
+                "text": "Not identified with certainty. On the VIDEO schematic it is IC8: its pins sit at plain logic levels (0 V or 4.9 V) and several of them run to the A/B/C select inputs of the 4051-type video switches (IC4, IC5, IC9), so it behaves as an output port that the main microcomputer sets with serial data and that tells the switch ICs which input to pass. The CPU pin list (pdfPage 26) names it on a chip-enable line together with LC75710NE and LC7535.",
+                "kind": "derived",
+                "confidence": "medium",
+                "basis": "Schematic diagram (VIDEO), pdfPage 60 (printed E-72/J-70), IC8 read from the image; parts list pdfPage 76 'IC8 XK313A00 IC LC7824'; pdfPage 26 'CE: LC7824/LC75710NE/LC7535'.",
+                "src": {
+                  "pdfPage": 60,
+                  "manualPage": "72",
+                  "bbox": [
+                    3138,
+                    3941,
+                    240,
+                    64
+                  ]
+                }
+              }
+            },
+            {
+              "type": "µPD4051BC",
+              "base": "µPD4051BC",
+              "whatItIs": {
+                "text": "8-channel analogue multiplexer (an electronic 8-way switch, CMOS 4051 type).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "µPD4053BC",
+              "base": "µPD4053BC",
+              "whatItIs": {
+                "text": "Three separate 2-way analogue switches (CMOS 4053 type).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            }
+          ],
+          "indexMark": "a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3297,
+              807,
+              307,
+              283
+            ]
+          }
+        },
+        {
+          "id": "ic-11",
+          "types": [
+            "M35013-076SP"
+          ],
+          "bbox": [
+            3604,
+            807,
+            327,
+            283
+          ],
+          "package": "20-pin DIP (shrink type, closer lead spacing)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "medium",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 20,
+          "pinout": "Perspective view from above and in front. Index: a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1. Corner pins numbered in the drawing: 1 (near row, left end), 10 (near row, right end), 20 (far row, left end). Pins therefore run 1…10 left to right along the near row and 11…20 right to left along the far row (anticlockwise seen from above).",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 10,
+              "label": "10",
+              "position": "near row, right end"
+            },
+            {
+              "n": 20,
+              "label": "20",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "Find the pin-1 mark at one end of the chip (a half-moon notch in the end of the body, usually with a small dot beside pin 1). Hold the chip with that end on the left and the legs pointing down. Pin 1 is the first leg of the row nearest you, at the marked end. Count along the near row to pin 10, then come back along the far row from pin 11 to pin 20, so the highest-numbered pin is directly behind pin 1.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "M35013-076SP",
+              "base": "M35013-076SP",
+              "whatItIs": {
+                "text": "Probably the on-screen-display (OSD) character generator; '-076' is a factory ROM code.",
+                "kind": "general",
+                "confidence": "low"
+              }
+            }
+          ],
+          "indexMark": "a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3604,
+              807,
+              327,
+              283
+            ]
+          }
+        },
+        {
+          "id": "ic-12",
+          "types": [
+            "LC7535"
+          ],
+          "bbox": [
+            3931,
+            807,
+            351,
+            283
+          ],
+          "package": "22-pin DIP",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "medium",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 22,
+          "pinout": "Perspective view from above and in front. Index: a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1. Corner pins numbered in the drawing: 1 (near row, left end), 11 (near row, right end), 22 (far row, left end). Pins therefore run 1…11 left to right along the near row and 12…22 right to left along the far row (anticlockwise seen from above).",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 11,
+              "label": "11",
+              "position": "near row, right end"
+            },
+            {
+              "n": 22,
+              "label": "22",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "Find the pin-1 mark at one end of the chip (a half-moon notch in the end of the body, usually with a small dot beside pin 1). Hold the chip with that end on the left and the legs pointing down. Pin 1 is the first leg of the row nearest you, at the marked end. Count along the near row to pin 11, then come back along the far row from pin 12 to pin 22, so the highest-numbered pin is directly behind pin 1.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "LC7535",
+              "base": "LC7535",
+              "whatItIs": {
+                "text": "Electronic volume control (a stepped attenuator set by serial data).",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            }
+          ],
+          "indexMark": "a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3931,
+              807,
+              351,
+              283
+            ]
+          }
+        },
+        {
+          "id": "ic-13",
+          "types": [
+            "TC9162AN",
+            "TC9273N-004"
+          ],
+          "bbox": [
+            4282,
+            807,
+            440,
+            283
+          ],
+          "package": "28-pin DIP (shrink type, closer lead spacing)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "medium",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 28,
+          "pinout": "Perspective view from above and in front. Index: a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1. Corner pins numbered in the drawing: 1 (near row, left end), 14 (near row, right end), 28 (far row, left end). Pins therefore run 1…14 left to right along the near row and 15…28 right to left along the far row (anticlockwise seen from above).",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 14,
+              "label": "14",
+              "position": "near row, right end"
+            },
+            {
+              "n": 28,
+              "label": "28",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "Find the pin-1 mark at one end of the chip (a half-moon notch in the end of the body, usually with a small dot beside pin 1). Hold the chip with that end on the left and the legs pointing down. Pin 1 is the first leg of the row nearest you, at the marked end. Count along the near row to pin 14, then come back along the far row from pin 15 to pin 28, so the highest-numbered pin is directly behind pin 1.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "TC9162AN",
+              "base": "TC9162AN",
+              "whatItIs": {
+                "text": "Analogue switch array used as an audio signal selector.",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            },
+            {
+              "type": "TC9273N-004",
+              "base": "TC9273N-004",
+              "whatItIs": {
+                "text": "Analogue switch array used as an audio signal selector.",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            }
+          ],
+          "indexMark": "a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              4282,
+              807,
+              440,
+              283
+            ]
+          }
+        },
+        {
+          "id": "ic-14",
+          "types": [
+            "LC78211",
+            "LC78213"
+          ],
+          "bbox": [
+            2708,
+            1090,
+            357,
+            415
+          ],
+          "package": "30-pin DIP (shrink type, closer lead spacing)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "medium",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 30,
+          "pinout": "Perspective view from above and in front. Index: a half-round notch drawn in the left-hand end of the body. Corner pins numbered in the drawing: 1 (near row, left end), 15 (near row, right end), 30 (far row, left end). Pins therefore run 1…15 left to right along the near row and 16…30 right to left along the far row (anticlockwise seen from above).",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 15,
+              "label": "15",
+              "position": "near row, right end"
+            },
+            {
+              "n": 30,
+              "label": "30",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "Find the pin-1 mark at one end of the chip (a half-moon notch in the end of the body). Hold the chip with that end on the left and the legs pointing down. Pin 1 is the first leg of the row nearest you, at the marked end. Count along the near row to pin 15, then come back along the far row from pin 16 to pin 30, so the highest-numbered pin is directly behind pin 1.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "LC78211",
+              "base": "LC78211",
+              "whatItIs": {
+                "text": "Analogue function switch (audio signal selector set by serial data).",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            },
+            {
+              "type": "LC78213",
+              "base": "LC78213",
+              "whatItIs": {
+                "text": "Analogue function switch (audio signal selector set by serial data).",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            }
+          ],
+          "indexMark": "a half-round notch drawn in the left-hand end of the body",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              2708,
+              1090,
+              357,
+              415
+            ]
+          }
+        },
+        {
+          "id": "ic-15",
+          "types": [
+            "HD6473257P10"
+          ],
+          "bbox": [
+            3065,
+            1090,
+            480,
+            415
+          ],
+          "package": "64-pin shrink DIP",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 64,
+          "pinout": "Perspective view from above and in front. Index: a round dimple drawn on the top of the body near pin 1 (no end notch is drawn). Corner pins numbered in the drawing: 1 (near row, left end), 32 (near row, right end), 64 (far row, left end). Pins therefore run 1…32 left to right along the near row and 33…64 right to left along the far row (anticlockwise seen from above).",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 32,
+              "label": "32",
+              "position": "near row, right end"
+            },
+            {
+              "n": 64,
+              "label": "64",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "Find the pin-1 mark at one end of the chip (a round dimple in the top surface near one corner). Hold the chip with that end on the left and the legs pointing down. Pin 1 is the first leg of the row nearest you, at the marked end. Count along the near row to pin 32, then come back along the far row from pin 33 to pin 64, so the highest-numbered pin is directly behind pin 1.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "HD6473257P10",
+              "base": "HD6473257P10",
+              "whatItIs": {
+                "text": "Hitachi H8-family single-chip microcomputer (one-time-programmable type).",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            }
+          ],
+          "indexMark": "a round dimple drawn on the top of the body near pin 1 (no end notch is drawn)",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3065,
+              1090,
+              480,
+              415
+            ]
+          }
+        },
+        {
+          "id": "ic-16",
+          "types": [
+            "AK5391-VS",
+            "UM61256FS-15Q"
+          ],
+          "bbox": [
+            3545,
+            1090,
+            386,
+            321
+          ],
+          "package": "28-pin SOP (small-outline surface-mount package)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 28,
+          "pinout": "Perspective view from above and in front. Index: a half-round notch drawn in the left-hand end of the body. Corner pins numbered in the drawing: 1 (near row, left end), 14 (near row, right end), 15 (far row, right end), 28 (far row, left end). Pins run anticlockwise seen from above.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 14,
+              "label": "14",
+              "position": "near row, right end"
+            },
+            {
+              "n": 15,
+              "label": "15",
+              "position": "far row, right end"
+            },
+            {
+              "n": 28,
+              "label": "28",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "This is a small surface-mount chip with legs on its two long sides. Find the pin-1 mark (a half-moon notch in the end of the body) and hold the chip with the marked end on the left, looking down on the top. Pin 1 is the first leg of the near row at that end. Count along the near row to pin 14, then come back along the far row from pin 15 to pin 28.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "AK5391-VS",
+              "base": "AK5391-VS",
+              "whatItIs": {
+                "text": "Analogue-to-digital converter: the block diagram labels AK5391 'AD' (IC9, 15, 16).",
+                "kind": "derived",
+                "confidence": "high",
+                "basis": "Block diagram, pdfPage 40 (printed E-38/J-36 – E-39/J-37), read from the image.",
+                "src": {
+                  "pdfPage": 40,
+                  "manualPage": "38-39",
+                  "bbox": [
+                    1856,
+                    1087,
+                    112,
+                    92
+                  ]
+                }
+              }
+            },
+            {
+              "type": "UM61256FS-15Q",
+              "base": "UM61256FS-15Q",
+              "whatItIs": {
+                "text": "32 K × 8 static RAM (memory), 15 ns.",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            }
+          ],
+          "indexMark": "a half-round notch drawn in the left-hand end of the body",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3545,
+              1090,
+              386,
+              321
+            ]
+          }
+        },
+        {
+          "id": "ic-17",
+          "types": [
+            "LC75710NE"
+          ],
+          "bbox": [
+            3931,
+            1090,
+            351,
+            410
+          ],
+          "package": "64-pin QFP (quad flat package), 16 leads per side",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 64,
+          "pinout": "Flat top view with the index dot in the bottom-left corner. Numbers printed at the ends of each side: bottom 1–16 (left to right), right 17–32 (bottom to top), top 33–48 (right to left), left 49–64 (top to bottom), i.e. anticlockwise from the dot.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "bottom side, left end (beside the index dot)"
+            },
+            {
+              "n": 16,
+              "label": "16",
+              "position": "bottom side, right end"
+            },
+            {
+              "n": 17,
+              "label": "17",
+              "position": "right side, bottom end"
+            },
+            {
+              "n": 32,
+              "label": "32",
+              "position": "right side, top end"
+            },
+            {
+              "n": 33,
+              "label": "33",
+              "position": "top side, right end"
+            },
+            {
+              "n": 48,
+              "label": "48",
+              "position": "top side, left end"
+            },
+            {
+              "n": 49,
+              "label": "49",
+              "position": "left side, top end"
+            },
+            {
+              "n": 64,
+              "label": "64",
+              "position": "left side, bottom end"
+            }
+          ],
+          "plain": "This is a flat chip with legs on all four sides, drawn as seen from above (the printed side). The small dot in one corner marks pin 1. With the dot at the bottom left, pin 1 is the left-most leg on the bottom edge; count anticlockwise: along the bottom to pin 16, up the right-hand side from 17 to 32, back along the top from 33 to 48, and down the left-hand side from 49 to 64.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "LC75710NE",
+              "base": "LC75710NE",
+              "whatItIs": {
+                "text": "Driver for the fluorescent display: the block diagram shows 'FL DRIVER IC901,902' feeding 'FL DISPLAY V901', and the DSP (3) schematic (pdfPage 58) labels IC901, 902 as LC75710NE. See data/manual/display.json.",
+                "kind": "derived",
+                "confidence": "high",
+                "basis": "Block diagram, pdfPage 40 (printed E-38/J-36 – E-39/J-37), read from the image.",
+                "src": {
+                  "pdfPage": 40,
+                  "manualPage": "38-39",
+                  "bbox": [
+                    2948,
+                    563,
+                    134,
+                    68
+                  ]
+                }
+              }
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3931,
+              1090,
+              351,
+              410
+            ]
+          }
+        },
+        {
+          "id": "ic-18",
+          "types": [
+            "PM4007A",
+            "YSS249"
+          ],
+          "bbox": [
+            4282,
+            1090,
+            440,
+            408
+          ],
+          "package": "100-pin rectangular QFP, 30 leads on the long sides and 20 on the short sides",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 100,
+          "pinout": "Flat top view with the index dot in the bottom-left corner. Numbers printed at the ends of each side: bottom 1–30 (left to right), right 31–50 (bottom to top), top 51–80 (right to left), left 81–100 (top to bottom), i.e. anticlockwise from the dot.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "bottom side, left end (beside the index dot)"
+            },
+            {
+              "n": 30,
+              "label": "30",
+              "position": "bottom side, right end"
+            },
+            {
+              "n": 31,
+              "label": "31",
+              "position": "right side, bottom end"
+            },
+            {
+              "n": 50,
+              "label": "50",
+              "position": "right side, top end"
+            },
+            {
+              "n": 51,
+              "label": "51",
+              "position": "top side, right end"
+            },
+            {
+              "n": 80,
+              "label": "80",
+              "position": "top side, left end"
+            },
+            {
+              "n": 81,
+              "label": "81",
+              "position": "left side, top end"
+            },
+            {
+              "n": 100,
+              "label": "100",
+              "position": "left side, bottom end"
+            }
+          ],
+          "plain": "This is a flat chip with legs on all four sides, drawn as seen from above (the printed side). The small dot in one corner marks pin 1. With the dot at the bottom left, pin 1 is the left-most leg on the bottom edge; count anticlockwise: along the bottom to pin 30, up the right-hand side from 31 to 50, back along the top from 51 to 80, and down the left-hand side from 81 to 100.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "note": "Two large circles are drawn on the top of the body (mould marks); the small circle in the bottom-left corner is the pin-1 index.",
+          "typeDetails": [
+            {
+              "type": "PM4007A",
+              "base": "PM4007A",
+              "whatItIs": {
+                "text": "Demodulator for the LD (laser-disc AC-3 RF) input: the block diagram labels PM4007 'DE-MODULATOR' (IC6).",
+                "kind": "derived",
+                "confidence": "high",
+                "basis": "Block diagram, pdfPage 40 (printed E-38/J-36 – E-39/J-37), read from the image.",
+                "src": {
+                  "pdfPage": 40,
+                  "manualPage": "38-39",
+                  "bbox": [
+                    1171,
+                    566,
+                    149,
+                    117
+                  ]
+                }
+              }
+            },
+            {
+              "type": "YSS249",
+              "base": "YSS249",
+              "whatItIs": {
+                "text": "Dolby Digital / Pro Logic decoder: the block diagram labels YSS249 'DOLBY DIGITAL/ PRO LOGIC DECODER' (IC5).",
+                "kind": "derived",
+                "confidence": "high",
+                "basis": "Block diagram, pdfPage 40 (printed E-38/J-36 – E-39/J-37), read from the image.",
+                "src": {
+                  "pdfPage": 40,
+                  "manualPage": "38-39",
+                  "bbox": [
+                    2048,
+                    582,
+                    170,
+                    186
+                  ]
+                }
+              }
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              4282,
+              1090,
+              440,
+              408
+            ]
+          }
+        },
+        {
+          "id": "ic-19",
+          "types": [
+            "NJM2068MD-T1",
+            "NJM2904M-T1",
+            "NJM2904G-T1",
+            "µPC4570G2"
+          ],
+          "bbox": [
+            2708,
+            1505,
+            357,
+            253
+          ],
+          "package": "8-pin SOP (surface-mount)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 8,
+          "pinout": "Perspective view from above and in front. Index: no end notch is drawn; a bevel line is drawn along the near long edge of the top, i.e. the edge on the pin-1 side. Corner pins numbered in the drawing: 1 (near row, left end), 4 (near row, right end), 5 (far row, right end), 8 (far row, left end). Pins run anticlockwise seen from above.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 4,
+              "label": "4",
+              "position": "near row, right end"
+            },
+            {
+              "n": 5,
+              "label": "5",
+              "position": "far row, right end"
+            },
+            {
+              "n": 8,
+              "label": "8",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "This is a small surface-mount chip with legs on its two long sides. Find the pin-1 mark (on this small package a sloping (bevelled) edge along the pin-1 side, and often a dot by pin 1) and hold the chip with the marked end on the left, looking down on the top. Pin 1 is the first leg of the near row at that end. Count along the near row to pin 4, then come back along the far row from pin 5 to pin 8.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "note": "The suffixes -T1 are tape-and-reel packing codes, not part of the electrical type.",
+          "typeDetails": [
+            {
+              "type": "NJM2068MD-T1",
+              "base": "NJM2068MD-T1",
+              "whatItIs": {
+                "text": "Dual low-noise operational amplifier, surface-mount version.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "NJM2904M-T1",
+              "base": "NJM2904M-T1",
+              "whatItIs": {
+                "text": "Dual operational amplifier (2904 type), surface-mount.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "NJM2904G-T1",
+              "base": "NJM2904G-T1",
+              "whatItIs": {
+                "text": "Dual operational amplifier (2904 type), surface-mount.",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            },
+            {
+              "type": "µPC4570G2",
+              "base": "µPC4570G2",
+              "whatItIs": {
+                "text": "Dual low-noise operational amplifier, surface-mount version.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            }
+          ],
+          "indexMark": "no end notch is drawn; a bevel line is drawn along the near long edge of the top, i.e. the edge on the pin-1 side",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              2708,
+              1505,
+              357,
+              253
+            ]
+          }
+        },
+        {
+          "id": "ic-20",
+          "types": [
+            "TC74HC00AF",
+            "TC74HC02AF-TP1",
+            "TC74HCU04AF-TP1",
+            "µPC4574G2"
+          ],
+          "bbox": [
+            3065,
+            1505,
+            480,
+            253
+          ],
+          "package": "14-pin SOP (surface-mount)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 14,
+          "pinout": "Perspective view from above and in front. Index: a half-round notch drawn in the left-hand end of the body. Corner pins numbered in the drawing: 1 (near row, left end), 7 (near row, right end), 8 (far row, right end), 14 (far row, left end). Pins run anticlockwise seen from above.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 7,
+              "label": "7",
+              "position": "near row, right end"
+            },
+            {
+              "n": 8,
+              "label": "8",
+              "position": "far row, right end"
+            },
+            {
+              "n": 14,
+              "label": "14",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "This is a small surface-mount chip with legs on its two long sides. Find the pin-1 mark (a half-moon notch in the end of the body) and hold the chip with the marked end on the left, looking down on the top. Pin 1 is the first leg of the near row at that end. Count along the near row to pin 7, then come back along the far row from pin 8 to pin 14.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "note": "The suffixes -TP1 are tape-and-reel packing codes.",
+          "typeDetails": [
+            {
+              "type": "TC74HC00AF",
+              "base": "TC74HC00AF",
+              "whatItIs": {
+                "text": "Four 2-input NAND gates (high-speed CMOS logic).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "TC74HC02AF-TP1",
+              "base": "TC74HC02AF-TP1",
+              "whatItIs": {
+                "text": "Four 2-input NOR gates (high-speed CMOS logic).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "TC74HCU04AF-TP1",
+              "base": "TC74HCU04AF-TP1",
+              "whatItIs": {
+                "text": "Six unbuffered inverters (high-speed CMOS logic), surface-mount.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "µPC4574G2",
+              "base": "µPC4574G2",
+              "whatItIs": {
+                "text": "Quad low-noise operational amplifier (four op-amps), surface-mount.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            }
+          ],
+          "indexMark": "a half-round notch drawn in the left-hand end of the body",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3065,
+              1505,
+              480,
+              253
+            ]
+          }
+        },
+        {
+          "id": "ic-21",
+          "types": [
+            "M5M51008BFP-55",
+            "MSM27C131ZB"
+          ],
+          "bbox": [
+            3545,
+            1411,
+            386,
+            310
+          ],
+          "package": "32-pin SOP (surface-mount)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 32,
+          "pinout": "Perspective view from above and in front. Index: a half-round notch drawn in the left-hand end of the body. Corner pins numbered in the drawing: 1 (near row, left end), 16 (near row, right end), 17 (far row, right end), 32 (far row, left end). Pins run anticlockwise seen from above.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 16,
+              "label": "16",
+              "position": "near row, right end"
+            },
+            {
+              "n": 17,
+              "label": "17",
+              "position": "far row, right end"
+            },
+            {
+              "n": 32,
+              "label": "32",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "This is a small surface-mount chip with legs on its two long sides. Find the pin-1 mark (a half-moon notch in the end of the body) and hold the chip with the marked end on the left, looking down on the top. Pin 1 is the first leg of the near row at that end. Count along the near row to pin 16, then come back along the far row from pin 17 to pin 32.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "M5M51008BFP-55",
+              "base": "M5M51008BFP-55",
+              "whatItIs": {
+                "text": "1-megabit (128 K × 8) static RAM, 55 ns.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "MSM27C131ZB",
+              "base": "MSM27C131ZB",
+              "whatItIs": {
+                "text": "Probably a programmed read-only memory (the '27C' type number is the usual EPROM/OTP-ROM family name).",
+                "kind": "general",
+                "confidence": "low"
+              }
+            }
+          ],
+          "indexMark": "a half-round notch drawn in the left-hand end of the body",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3545,
+              1411,
+              386,
+              310
+            ]
+          }
+        },
+        {
+          "id": "ic-22",
+          "types": [
+            "HD64F3337YF16"
+          ],
+          "bbox": [
+            3931,
+            1500,
+            351,
+            545
+          ],
+          "package": "80-pin QFP, 20 leads per side",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 80,
+          "pinout": "Flat top view with the index dot in the bottom-left corner. Numbers printed at the ends of each side: bottom 1–20 (left to right), right 21–40 (bottom to top), top 41–60 (right to left), left 61–80 (top to bottom), i.e. anticlockwise from the dot.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "bottom side, left end (beside the index dot)"
+            },
+            {
+              "n": 20,
+              "label": "20",
+              "position": "bottom side, right end"
+            },
+            {
+              "n": 21,
+              "label": "21",
+              "position": "right side, bottom end"
+            },
+            {
+              "n": 40,
+              "label": "40",
+              "position": "right side, top end"
+            },
+            {
+              "n": 41,
+              "label": "41",
+              "position": "top side, right end"
+            },
+            {
+              "n": 60,
+              "label": "60",
+              "position": "top side, left end"
+            },
+            {
+              "n": 61,
+              "label": "61",
+              "position": "left side, top end"
+            },
+            {
+              "n": 80,
+              "label": "80",
+              "position": "left side, bottom end"
+            }
+          ],
+          "plain": "This is a flat chip with legs on all four sides, drawn as seen from above (the printed side). The small dot in one corner marks pin 1. With the dot at the bottom left, pin 1 is the left-most leg on the bottom edge; count anticlockwise: along the bottom to pin 20, up the right-hand side from 21 to 40, back along the top from 41 to 60, and down the left-hand side from 61 to 80.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "note": "Two large circles are drawn on the top of the body (mould marks); the small circle in the bottom-left corner is the pin-1 index.",
+          "typeDetails": [
+            {
+              "type": "HD64F3337YF16",
+              "base": "HD64F3337YF16",
+              "whatItIs": {
+                "text": "Hitachi H8-family single-chip microcomputer with built-in flash memory.",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3931,
+              1500,
+              351,
+              545
+            ]
+          }
+        },
+        {
+          "id": "ic-23",
+          "types": [
+            "YSS214"
+          ],
+          "bbox": [
+            4282,
+            1498,
+            440,
+            547
+          ],
+          "package": "128-pin QFP, 32 leads per side",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 128,
+          "pinout": "Flat top view with the index dot in the bottom-left corner. Numbers printed at the ends of each side: bottom 1–32 (left to right), right 33–64 (bottom to top), top 65–96 (right to left), left 97–128 (top to bottom), i.e. anticlockwise from the dot.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "bottom side, left end (beside the index dot)"
+            },
+            {
+              "n": 32,
+              "label": "32",
+              "position": "bottom side, right end"
+            },
+            {
+              "n": 33,
+              "label": "33",
+              "position": "right side, bottom end"
+            },
+            {
+              "n": 64,
+              "label": "64",
+              "position": "right side, top end"
+            },
+            {
+              "n": 65,
+              "label": "65",
+              "position": "top side, right end"
+            },
+            {
+              "n": 96,
+              "label": "96",
+              "position": "top side, left end"
+            },
+            {
+              "n": 97,
+              "label": "97",
+              "position": "left side, top end"
+            },
+            {
+              "n": 128,
+              "label": "128",
+              "position": "left side, bottom end"
+            }
+          ],
+          "plain": "This is a flat chip with legs on all four sides, drawn as seen from above (the printed side). The small dot in one corner marks pin 1. With the dot at the bottom left, pin 1 is the left-most leg on the bottom edge; count anticlockwise: along the bottom to pin 32, up the right-hand side from 33 to 64, back along the top from 65 to 96, and down the left-hand side from 97 to 128.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "note": "The bottom-left corner of the body is drawn chamfered, with the pin-1 index dot beside it.",
+          "typeDetails": [
+            {
+              "type": "YSS214",
+              "base": "YSS214",
+              "whatItIs": {
+                "text": "Digital signal processor for the sound-field programmes: the block diagram labels YSS214 'DSP' (IC2).",
+                "kind": "derived",
+                "confidence": "high",
+                "basis": "Block diagram, pdfPage 40 (printed E-38/J-36 – E-39/J-37), read from the image.",
+                "src": {
+                  "pdfPage": 40,
+                  "manualPage": "38-39",
+                  "bbox": [
+                    2523,
+                    595,
+                    113,
+                    140
+                  ]
+                }
+              }
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              4282,
+              1498,
+              440,
+              547
+            ]
+          }
+        },
+        {
+          "id": "ic-24",
+          "types": [
+            "TC4052BF",
+            "TC74HC151AF",
+            "TC74HC153AF",
+            "TC74HC157AF"
+          ],
+          "bbox": [
+            2708,
+            1758,
+            357,
+            290
+          ],
+          "package": "16-pin SOP (surface-mount)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 16,
+          "pinout": "Perspective view from above and in front. Index: a half-round notch drawn in the left-hand end of the body. Corner pins numbered in the drawing: 1 (near row, left end), 8 (near row, right end), 9 (far row, right end), 16 (far row, left end). Pins run anticlockwise seen from above.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 8,
+              "label": "8",
+              "position": "near row, right end"
+            },
+            {
+              "n": 9,
+              "label": "9",
+              "position": "far row, right end"
+            },
+            {
+              "n": 16,
+              "label": "16",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "This is a small surface-mount chip with legs on its two long sides. Find the pin-1 mark (a half-moon notch in the end of the body) and hold the chip with the marked end on the left, looking down on the top. Pin 1 is the first leg of the near row at that end. Count along the near row to pin 8, then come back along the far row from pin 9 to pin 16.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "TC4052BF",
+              "base": "TC4052BF",
+              "whatItIs": {
+                "text": "Dual 4-channel analogue multiplexer (two electronic 4-way switches, CMOS 4052 type).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "TC74HC151AF",
+              "base": "TC74HC151AF",
+              "whatItIs": {
+                "text": "8-input data selector (digital multiplexer).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "TC74HC153AF",
+              "base": "TC74HC153AF",
+              "whatItIs": {
+                "text": "Dual 4-input data selector (digital multiplexer).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "TC74HC157AF",
+              "base": "TC74HC157AF",
+              "whatItIs": {
+                "text": "Quad 2-input data selector (digital multiplexer).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            }
+          ],
+          "indexMark": "a half-round notch drawn in the left-hand end of the body",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              2708,
+              1758,
+              357,
+              290
+            ]
+          }
+        },
+        {
+          "id": "ic-25",
+          "types": [
+            "AK4324-VF"
+          ],
+          "bbox": [
+            3065,
+            1758,
+            480,
+            290
+          ],
+          "package": "24-pin SOP (narrow-pitch surface-mount)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 24,
+          "pinout": "Perspective view from above and in front. Index: a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1. Corner pins numbered in the drawing: 1 (near row, left end), 12 (near row, right end), 13 (far row, right end), 24 (far row, left end). Pins run anticlockwise seen from above.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "near row, left end (the index-mark end)"
+            },
+            {
+              "n": 12,
+              "label": "12",
+              "position": "near row, right end"
+            },
+            {
+              "n": 13,
+              "label": "13",
+              "position": "far row, right end"
+            },
+            {
+              "n": 24,
+              "label": "24",
+              "position": "far row, left end (directly behind pin 1)"
+            }
+          ],
+          "plain": "This is a small surface-mount chip with legs on its two long sides. Find the pin-1 mark (a half-moon notch in the end of the body, usually with a small dot beside pin 1) and hold the chip with the marked end on the left, looking down on the top. Pin 1 is the first leg of the near row at that end. Count along the near row to pin 12, then come back along the far row from pin 13 to pin 24.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "AK4324-VF",
+              "base": "AK4324-VF",
+              "whatItIs": {
+                "text": "Digital-to-analogue converter: the block diagram labels AK4324 'DAC' (IC10).",
+                "kind": "derived",
+                "confidence": "high",
+                "basis": "Block diagram, pdfPage 40 (printed E-38/J-36 – E-39/J-37), read from the image.",
+                "src": {
+                  "pdfPage": 40,
+                  "manualPage": "38-39",
+                  "bbox": [
+                    2191,
+                    1331,
+                    99,
+                    88
+                  ]
+                }
+              }
+            }
+          ],
+          "indexMark": "a half-round notch drawn in the left-hand end of the body and a small dot on the top beside pin 1",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3065,
+              1758,
+              480,
+              290
+            ]
+          }
+        },
+        {
+          "id": "ic-26",
+          "types": [
+            "YM3436DK"
+          ],
+          "bbox": [
+            3545,
+            1721,
+            386,
+            325
+          ],
+          "package": "44-pin QFP, 11 leads per side",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 44,
+          "pinout": "Flat top view with the index dot in the bottom-left corner. Numbers printed at the ends of each side: bottom 1–11 (left to right), right 12–22 (bottom to top), top 23–33 (right to left), left 34–44 (top to bottom), i.e. anticlockwise from the dot.",
+          "numbersPrinted": true,
+          "pins": [
+            {
+              "n": 1,
+              "label": "1",
+              "position": "bottom side, left end (beside the index dot)"
+            },
+            {
+              "n": 11,
+              "label": "11",
+              "position": "bottom side, right end"
+            },
+            {
+              "n": 12,
+              "label": "12",
+              "position": "right side, bottom end"
+            },
+            {
+              "n": 22,
+              "label": "22",
+              "position": "right side, top end"
+            },
+            {
+              "n": 23,
+              "label": "23",
+              "position": "top side, right end"
+            },
+            {
+              "n": 33,
+              "label": "33",
+              "position": "top side, left end"
+            },
+            {
+              "n": 34,
+              "label": "34",
+              "position": "left side, top end"
+            },
+            {
+              "n": 44,
+              "label": "44",
+              "position": "left side, bottom end"
+            }
+          ],
+          "plain": "This is a flat chip with legs on all four sides, drawn as seen from above (the printed side). The small dot in one corner marks pin 1. With the dot at the bottom left, pin 1 is the left-most leg on the bottom edge; count anticlockwise: along the bottom to pin 11, up the right-hand side from 12 to 22, back along the top from 23 to 33, and down the left-hand side from 34 to 44.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "note": "The bottom-left corner of the body is drawn chamfered, with the pin-1 index dot beside it.",
+          "typeDetails": [
+            {
+              "type": "YM3436DK",
+              "base": "YM3436DK",
+              "whatItIs": {
+                "text": "Digital audio interface receiver ('DIR'): the block diagram labels YM3436 'DIR' (IC8), and the self-diagnosis text on pdfPage 23 writes 'DIR(YM3436)'.",
+                "kind": "derived",
+                "confidence": "high",
+                "basis": "Block diagram, pdfPage 40 (printed E-38/J-36 – E-39/J-37), read from the image.",
+                "src": {
+                  "pdfPage": 40,
+                  "manualPage": "38-39",
+                  "bbox": [
+                    1673,
+                    555,
+                    130,
+                    101
+                  ]
+                }
+              }
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3545,
+              1721,
+              386,
+              325
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "category": "Transistors",
+      "heading": "● Transistors",
+      "headingSrc": {
+        "pdfPage": 53,
+        "manualPage": "64",
+        "bbox": [
+          2700,
+          2093,
+          251,
+          42
+        ]
+      },
+      "bbox": [
+        2707,
+        2153,
+        1517,
+        662
+      ],
+      "polarityProvenance": {
+        "kind": "general",
+        "confidence": "high",
+        "basis": "typeDetails[].polarity is not printed in the chart. It follows from the Japanese (JIS) type-number prefix (2SA/2SB = PNP, 2SC/2SD = NPN, 2SK = N-channel FET) and from ROHM's naming of resistor-equipped transistors (DTA = PNP, DTC = NPN). For the probable misprint '2SC1145' the polarity shown is that of the type as printed (NPN); the 2SA1145 actually in the parts list is PNP."
+      },
+      "howToRead": {
+        "kind": "general",
+        "confidence": "high",
+        "text": "Transistor legs are named by letter: B = base (the control input), C = collector, E = emitter. The one field-effect transistor uses S = source, G = gate, D = drain. Type numbers beginning 2SA or 2SB are PNP types, 2SC or 2SD are NPN types, 2SK is an N-channel FET; DTA… / DTC… are PNP / NPN transistors with bias resistors built in (so they do not test like a plain transistor on a multimeter). The upright drawings of the larger packages show the front (printed) face with the legs pointing down."
+      },
+      "cells": [
+        {
+          "id": "tr-01",
+          "types": [
+            "2SA933S (Q, R)",
+            "2SC1740S (R, S)",
+            "2SC2603 (E, F)",
+            "2SD1915F (S, T)",
+            "DTC114ES",
+            "DTC143XS",
+            "DTC144ES"
+          ],
+          "bbox": [
+            2709,
+            2155,
+            381,
+            324
+          ],
+          "package": "small leaded plastic transistor, three leads in a row (TO-92 class; ROHM calls its version SPT)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "medium",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 3,
+          "pinout": "Drawn lying on its side, body at the upper right, the three parallel leads running down to the lower left. The lead ends are labelled, from the upper (farther) lead to the lower (nearer) lead: B, C, E, collector in the middle.",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "B",
+              "position": "upper / farther lead as drawn"
+            },
+            {
+              "n": 2,
+              "label": "C",
+              "position": "middle lead"
+            },
+            {
+              "n": 3,
+              "label": "E",
+              "position": "lower / nearer lead as drawn"
+            }
+          ],
+          "plain": "Small three-legged transistors. As drawn, the middle leg is the collector (C); the base (B) and emitter (E) are the two outer legs. For most parts in this family, when you look at the flat printed face with the legs pointing down, the order from the left is E – C – B. If in doubt, a multimeter on diode test will show two junctions meeting at the base leg.",
+          "plainProvenance": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "The E-C-B order quoted is the makers' usual order for these families, not something the chart states; see viewNote / standardOrder."
+          },
+          "typeDetails": [
+            {
+              "type": "2SA933S (Q, R)",
+              "base": "2SA933S",
+              "ranks": [
+                "Q",
+                "R"
+              ],
+              "polarity": "PNP"
+            },
+            {
+              "type": "2SC1740S (R, S)",
+              "base": "2SC1740S",
+              "ranks": [
+                "R",
+                "S"
+              ],
+              "polarity": "NPN"
+            },
+            {
+              "type": "2SC2603 (E, F)",
+              "base": "2SC2603",
+              "ranks": [
+                "E",
+                "F"
+              ],
+              "polarity": "NPN"
+            },
+            {
+              "type": "2SD1915F (S, T)",
+              "base": "2SD1915F",
+              "ranks": [
+                "S",
+                "T"
+              ],
+              "polarity": "NPN"
+            },
+            {
+              "type": "DTC114ES",
+              "base": "DTC114ES",
+              "polarity": "NPN with built-in bias resistors (ROHM 'digital transistor')"
+            },
+            {
+              "type": "DTC143XS",
+              "base": "DTC143XS",
+              "polarity": "NPN with built-in bias resistors (ROHM 'digital transistor')"
+            },
+            {
+              "type": "DTC144ES",
+              "base": "DTC144ES",
+              "polarity": "NPN with built-in bias resistors (ROHM 'digital transistor')"
+            }
+          ],
+          "viewNote": {
+            "kind": "general",
+            "confidence": "medium",
+            "text": "The sketch is a perspective drawing and does not state which face of the body (the flat printed face or the rounded back) is uppermost, so the left/right order when you hold the part cannot be taken from the drawing with certainty. The drawn order B-C-E agrees with the makers' usual order for these types (emitter, collector, base from the left when you face the flat printed side with the leads down) if the sketch shows the part with its rounded back uppermost."
+          },
+          "standardOrder": {
+            "kind": "general",
+            "confidence": "medium",
+            "text": "E – C – B, left to right, facing the flat (printed) side with the leads pointing down. Well established for the ROHM types 2SA933S, 2SC1740S and DTC114ES / DTC143XS / DTC144ES (where E = GND, C = OUT, B = IN); assumed, not checked, for 2SC2603 and 2SD1915F."
+          },
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              2709,
+              2155,
+              381,
+              324
+            ]
+          }
+        },
+        {
+          "id": "tr-02",
+          "types": [
+            "2SA1037K (Q, R, S)",
+            "2SC2412K (Q, R, S)",
+            "2SC3326 (A, B)",
+            "DTA143ES",
+            "DTA144EK"
+          ],
+          "bbox": [
+            3090,
+            2155,
+            389,
+            324
+          ],
+          "package": "3-lead surface-mount mini-mould package (SOT-23 / SC-59 class)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 3,
+          "pinout": "Drawn from above at an angle: a small rectangular body with one lead on the far side, labelled C, and two leads on the near side, labelled B (left / nearer the viewer) and E (right).",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "C",
+              "position": "the single lead, on its own side of the body"
+            },
+            {
+              "n": 2,
+              "label": "B",
+              "position": "left lead of the pair (viewed from above with the pair toward you)"
+            },
+            {
+              "n": 3,
+              "label": "E",
+              "position": "right lead of the pair"
+            }
+          ],
+          "plain": "Tiny surface-mount transistors with three solder tabs. The tab that is alone on one side is the collector (C). Turn the part so the two-tab side faces you, looking down on the top: left tab = base (B), right tab = emitter (E).",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "note": "The chart lists DTA143ES in this surface-mount cell. In ROHM's type numbering the final 'S' normally means the leaded SPT package (like DTC114ES / DTC143XS / DTC144ES in the first cell) and 'K' the surface-mount one (general knowledge, confidence medium); the parts list (pdfPage 77, Q4 'TR.DGT DTA143ES') puts it on a board whose neighbouring transistors are leaded types. So the real DTA143ES is probably the leaded outline of the first cell, not this one; check the part on the board.",
+          "typeDetails": [
+            {
+              "type": "2SA1037K (Q, R, S)",
+              "base": "2SA1037K",
+              "ranks": [
+                "Q",
+                "R",
+                "S"
+              ],
+              "polarity": "PNP"
+            },
+            {
+              "type": "2SC2412K (Q, R, S)",
+              "base": "2SC2412K",
+              "ranks": [
+                "Q",
+                "R",
+                "S"
+              ],
+              "polarity": "NPN"
+            },
+            {
+              "type": "2SC3326 (A, B)",
+              "base": "2SC3326",
+              "ranks": [
+                "A",
+                "B"
+              ],
+              "polarity": "NPN"
+            },
+            {
+              "type": "DTA143ES",
+              "base": "DTA143ES",
+              "polarity": "PNP with built-in bias resistors (ROHM 'digital transistor')"
+            },
+            {
+              "type": "DTA144EK",
+              "base": "DTA144EK",
+              "polarity": "PNP with built-in bias resistors (ROHM 'digital transistor')"
+            }
+          ],
+          "uncertain": true,
+          "uncertainItem": "DTA143ES, printed in this cell, but probably belongs with the leaded outline (see note).",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3090,
+              2155,
+              389,
+              324
+            ]
+          }
+        },
+        {
+          "id": "tr-03",
+          "types": [
+            "2SA970 (GR, BL)",
+            "2SA1015 (Y)",
+            "2SC535 (A, B, C)",
+            "2SC1145 (O, Y)",
+            "2SC1815 (Y)",
+            "2SC2240 (GR, BL)",
+            "2SC2705 (O, Y)",
+            "2SC2878 (A, B)"
+          ],
+          "bbox": [
+            3479,
+            2155,
+            472,
+            324
+          ],
+          "package": "small leaded plastic transistor, three leads in a row (TO-92 / TO-92MOD class)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 3,
+          "pinout": "Drawn lying on its side, body at the upper right, the three parallel leads running down to the lower left. The lead ends are labelled, from the upper (farther) lead to the lower (nearer) lead: E, C, B, collector in the middle. (Note: the outer labels are the other way round from the first cell.)",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "E",
+              "position": "upper / farther lead as drawn"
+            },
+            {
+              "n": 2,
+              "label": "C",
+              "position": "middle lead"
+            },
+            {
+              "n": 3,
+              "label": "B",
+              "position": "lower / nearer lead as drawn"
+            }
+          ],
+          "plain": "Small three-legged transistors, mostly Toshiba types. The middle leg is the collector (C). Looking at the flat printed face with the legs pointing down, the order from the left is E – C – B (emitter, collector, base).",
+          "plainProvenance": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "The E-C-B order quoted is the makers' usual order for these families; the chart's sketch agrees with it if it is drawn flat-face-up (see viewNote / standardOrder)."
+          },
+          "note": "'2SC1145 (O, Y)' is what the chart prints, but the parts list has no 2SC1145: it lists '2SA1145 O,Y' (for example Q327 and Q328 on pdfPage 68), which is the PNP partner of the 2SC2705 printed two lines below. The chart entry is therefore almost certainly a misprint for 2SA1145 (derived, confidence medium-high). Transcribed as printed.",
+          "typeDetails": [
+            {
+              "type": "2SA970 (GR, BL)",
+              "base": "2SA970",
+              "ranks": [
+                "GR",
+                "BL"
+              ],
+              "polarity": "PNP"
+            },
+            {
+              "type": "2SA1015 (Y)",
+              "base": "2SA1015",
+              "ranks": [
+                "Y"
+              ],
+              "polarity": "PNP"
+            },
+            {
+              "type": "2SC535 (A, B, C)",
+              "base": "2SC535",
+              "ranks": [
+                "A",
+                "B",
+                "C"
+              ],
+              "polarity": "NPN"
+            },
+            {
+              "type": "2SC1145 (O, Y)",
+              "base": "2SC1145",
+              "ranks": [
+                "O",
+                "Y"
+              ],
+              "polarity": "NPN"
+            },
+            {
+              "type": "2SC1815 (Y)",
+              "base": "2SC1815",
+              "ranks": [
+                "Y"
+              ],
+              "polarity": "NPN"
+            },
+            {
+              "type": "2SC2240 (GR, BL)",
+              "base": "2SC2240",
+              "ranks": [
+                "GR",
+                "BL"
+              ],
+              "polarity": "NPN"
+            },
+            {
+              "type": "2SC2705 (O, Y)",
+              "base": "2SC2705",
+              "ranks": [
+                "O",
+                "Y"
+              ],
+              "polarity": "NPN"
+            },
+            {
+              "type": "2SC2878 (A, B)",
+              "base": "2SC2878",
+              "ranks": [
+                "A",
+                "B"
+              ],
+              "polarity": "NPN"
+            }
+          ],
+          "uncertain": true,
+          "uncertainItem": "2SC1145 (O, Y): legible, but very probably a misprint for 2SA1145 (O, Y).",
+          "viewNote": {
+            "kind": "general",
+            "confidence": "medium",
+            "text": "The sketch is a perspective drawing and does not state which face of the body (the flat printed face or the rounded back) is uppermost, so the left/right order when you hold the part cannot be taken from the drawing with certainty. The drawn order E-C-B agrees with Toshiba's usual order (emitter, collector, base from the left when you face the flat printed side with the leads down) if the sketch shows the part with its flat face uppermost."
+          },
+          "standardOrder": {
+            "kind": "general",
+            "confidence": "medium",
+            "text": "E – C – B, left to right, facing the flat (printed) side with the leads pointing down. Well established for 2SA970, 2SA1015, 2SC1815, 2SC2240, 2SC2705 (and 2SA1145) and 2SC2878; assumed for 2SC535."
+          },
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3479,
+              2155,
+              472,
+              324
+            ]
+          }
+        },
+        {
+          "id": "tr-04",
+          "types": [
+            "2SK246 (Y)"
+          ],
+          "bbox": [
+            3951,
+            2155,
+            271,
+            324
+          ],
+          "package": "small leaded plastic package, three leads in a row (TO-92)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 3,
+          "pinout": "Drawn standing upright, leads pointing down, with what appears to be the flat face toward the viewer (left-front) and the rounded side to the right. Leads labelled from left to right: S, G, D.",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "S",
+              "position": "left lead as drawn"
+            },
+            {
+              "n": 2,
+              "label": "G",
+              "position": "middle lead"
+            },
+            {
+              "n": 3,
+              "label": "D",
+              "position": "right lead as drawn"
+            }
+          ],
+          "plain": "This is a field-effect transistor (FET), so its legs are called source (S), gate (G) and drain (D) instead of emitter, base and collector. As drawn, with the legs down: left = source, middle = gate, right = drain.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "2SK246 (Y)",
+              "base": "2SK246",
+              "ranks": [
+                "Y"
+              ],
+              "polarity": "N-channel FET"
+            }
+          ],
+          "viewNote": {
+            "kind": "general",
+            "confidence": "low",
+            "text": "Which face is toward the viewer is judged from the shading of a very small sketch; treat the left/right sense as probable, not certain, and confirm with the part's data sheet."
+          },
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3951,
+              2155,
+              271,
+              324
+            ]
+          }
+        },
+        {
+          "id": "tr-05",
+          "types": [
+            "2SA1708 (S, T)",
+            "2SC4488 (S, T)"
+          ],
+          "bbox": [
+            2709,
+            2479,
+            245,
+            334
+          ],
+          "package": "small moulded power transistor without a mounting hole, flat body with a stepped top edge, 3 leads",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "low",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 3,
+          "pinout": "Drawn upright, broad front face toward the viewer, leads pointing down. Leads labelled from left to right: E, C, B.",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "E",
+              "position": "left lead"
+            },
+            {
+              "n": 2,
+              "label": "C",
+              "position": "centre lead"
+            },
+            {
+              "n": 3,
+              "label": "B",
+              "position": "right lead"
+            }
+          ],
+          "plain": "Medium-size transistors with a flat body. Front face toward you, legs down: left = emitter, middle = collector, right = base.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "2SA1708 (S, T)",
+              "base": "2SA1708",
+              "ranks": [
+                "S",
+                "T"
+              ],
+              "polarity": "PNP"
+            },
+            {
+              "type": "2SC4488 (S, T)",
+              "base": "2SC4488",
+              "ranks": [
+                "S",
+                "T"
+              ],
+              "polarity": "NPN"
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              2709,
+              2479,
+              245,
+              334
+            ]
+          }
+        },
+        {
+          "id": "tr-06",
+          "types": [
+            "2SC1846 (S)"
+          ],
+          "bbox": [
+            2954,
+            2479,
+            246,
+            334
+          ],
+          "package": "TO-126 style moulded power transistor with one mounting hole, 3 leads",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "medium",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 3,
+          "pinout": "Drawn upright, front face (with the mounting hole) toward the viewer, leads pointing down. Leads labelled from left to right: E, C, B.",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "E",
+              "position": "left lead"
+            },
+            {
+              "n": 2,
+              "label": "C",
+              "position": "centre lead"
+            },
+            {
+              "n": 3,
+              "label": "B",
+              "position": "right lead"
+            }
+          ],
+          "plain": "A small power transistor with a screw hole. Front face toward you, legs down: left = emitter, middle = collector, right = base.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "2SC1846 (S)",
+              "base": "2SC1846",
+              "ranks": [
+                "S"
+              ],
+              "polarity": "NPN"
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              2954,
+              2479,
+              246,
+              334
+            ]
+          }
+        },
+        {
+          "id": "tr-07",
+          "types": [
+            "2SA1837",
+            "2SB1375",
+            "2SC4793",
+            "2SD2396 (J, K)"
+          ],
+          "bbox": [
+            3200,
+            2479,
+            344,
+            334
+          ],
+          "package": "TO-220 fully-moulded (insulated) power transistor with mounting hole, 3 leads",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 3,
+          "pinout": "Drawn upright with the thick moulded body in front of the tab (seen from the front), leads pointing down. Leads labelled from left to right: B, C, E.",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "B",
+              "position": "left lead"
+            },
+            {
+              "n": 2,
+              "label": "C",
+              "position": "centre lead"
+            },
+            {
+              "n": 3,
+              "label": "E",
+              "position": "right lead"
+            }
+          ],
+          "plain": "Driver-size power transistors with a screw hole in the tab. Body toward you, legs down: left = base, middle = collector, right = emitter.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "2SA1837",
+              "base": "2SA1837",
+              "polarity": "PNP"
+            },
+            {
+              "type": "2SB1375",
+              "base": "2SB1375",
+              "polarity": "PNP"
+            },
+            {
+              "type": "2SC4793",
+              "base": "2SC4793",
+              "polarity": "NPN"
+            },
+            {
+              "type": "2SD2396 (J, K)",
+              "base": "2SD2396",
+              "ranks": [
+                "J",
+                "K"
+              ],
+              "polarity": "NPN"
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3200,
+              2479,
+              344,
+              334
+            ]
+          }
+        },
+        {
+          "id": "tr-08",
+          "types": [
+            "2SA1694 (O, P, Y)",
+            "2SC4467 (O, P, Y)"
+          ],
+          "bbox": [
+            3544,
+            2479,
+            309,
+            334
+          ],
+          "package": "TO-3P class large power transistor with mounting hole, 3 leads",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 3,
+          "pinout": "Drawn upright, front face toward the viewer, leads pointing down. Leads labelled from left to right: B, C, E.",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "B",
+              "position": "left lead"
+            },
+            {
+              "n": 2,
+              "label": "C",
+              "position": "centre lead"
+            },
+            {
+              "n": 3,
+              "label": "E",
+              "position": "right lead"
+            }
+          ],
+          "plain": "Large output-stage transistors that bolt to the heatsink. Front (printed) face toward you, legs down: left = base, middle = collector, right = emitter. The metal back of this kind of package is normally connected to the collector, which is why an insulating washer is used against the heatsink.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "2SA1694 (O, P, Y)",
+              "base": "2SA1694",
+              "ranks": [
+                "O",
+                "P",
+                "Y"
+              ],
+              "polarity": "PNP"
+            },
+            {
+              "type": "2SC4467 (O, P, Y)",
+              "base": "2SC4467",
+              "ranks": [
+                "O",
+                "P",
+                "Y"
+              ],
+              "polarity": "NPN"
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3544,
+              2479,
+              309,
+              334
+            ]
+          }
+        },
+        {
+          "id": "tr-09",
+          "types": [
+            "2SA1943 (O, R)",
+            "2SC5200 (O, R)"
+          ],
+          "bbox": [
+            3853,
+            2479,
+            369,
+            334
+          ],
+          "package": "TO-3P(L) class extra-large power transistor with mounting hole and side notches, 3 leads",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 3,
+          "pinout": "Drawn upright, front face toward the viewer, leads pointing down. Leads labelled from left to right: B, C, E.",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "B",
+              "position": "left lead"
+            },
+            {
+              "n": 2,
+              "label": "C",
+              "position": "centre lead"
+            },
+            {
+              "n": 3,
+              "label": "E",
+              "position": "right lead"
+            }
+          ],
+          "plain": "The biggest output transistors in the amplifier. Front (printed) face toward you, legs down: left = base, middle = collector, right = emitter. They sit on the power-amplifier supply rails (the schematic prints about +47.7 V / −47.6 V on the main, centre and rear output stages at idle): never touch or probe them with the amplifier plugged in unless you are trained to work on live equipment, and remember the big supply capacitors stay charged after switch-off.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "2SA1943 (O, R)",
+              "base": "2SA1943",
+              "ranks": [
+                "O",
+                "R"
+              ],
+              "polarity": "PNP"
+            },
+            {
+              "type": "2SC5200 (O, R)",
+              "base": "2SC5200",
+              "ranks": [
+                "O",
+                "R"
+              ],
+              "polarity": "NPN"
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3853,
+              2479,
+              369,
+              334
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "category": "Diodes",
+      "heading": "● Diodes",
+      "headingSrc": {
+        "pdfPage": 53,
+        "manualPage": "64",
+        "bbox": [
+          2709,
+          2867,
+          163,
+          31
+        ]
+      },
+      "bbox": [
+        2711,
+        2912,
+        1646,
+        322
+      ],
+      "howToRead": {
+        "kind": "general",
+        "confidence": "high",
+        "text": "A diode has an anode and a cathode; current flows from anode to cathode. The band on the body marks the cathode. Bridge rectifiers contain four diodes and have four legs: two AC inputs marked ~, and the DC outputs marked + and −."
+      },
+      "cells": [
+        {
+          "id": "di-01",
+          "types": [
+            "1SR139-400",
+            "1SS133",
+            "1SS270A",
+            "AK04",
+            "MA185",
+            "MTZJ2.0B",
+            "MTZJ5.1B",
+            "MTZJ6.8B",
+            "MTZJ11.0B",
+            "MTZJ12.0C",
+            "MTZJ15.0B",
+            "MTZJ27.0B",
+            "MTZJ30.0D",
+            "RB441Q-40"
+          ],
+          "bbox": [
+            2713,
+            2914,
+            440,
+            318
+          ],
+          "package": "axial-lead diode (cylindrical body with a wire lead at each end)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 2,
+          "pinout": "A cylindrical body with a black band near one end and a wire lead out of each end. The lead at the banded end is labelled Cathode; the lead at the plain end is labelled Anode. Two small diode symbols are drawn beside it (an ordinary diode and a Zener diode), lined up the same way as the body.",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "Anode",
+              "position": "lead at the plain end"
+            },
+            {
+              "n": 2,
+              "label": "Cathode",
+              "position": "lead at the end with the band"
+            }
+          ],
+          "printedText": [
+            "Anode",
+            "Cathode"
+          ],
+          "plain": "A diode lets current flow one way only: in at the anode, out at the cathode. The painted band on the body always marks the cathode end. Fit a replacement with its band the same way round as the old one (the board is usually printed with a matching band).",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "note": "The type numbers are printed in two columns inside the one cell: 1SR139-400, 1SS133, 1SS270A, AK04, MA185 on the left; the eight MTZJ Zener types and RB441Q-40 on the right. One drawing serves them all.",
+          "typeDetails": [
+            {
+              "type": "1SR139-400",
+              "base": "1SR139-400",
+              "whatItIs": {
+                "text": "Rectifier diode (400 V class).",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            },
+            {
+              "type": "1SS133",
+              "base": "1SS133",
+              "whatItIs": {
+                "text": "Small-signal switching diode.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "1SS270A",
+              "base": "1SS270A",
+              "whatItIs": {
+                "text": "Small-signal switching diode.",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            },
+            {
+              "type": "AK04",
+              "base": "AK04",
+              "whatItIs": {
+                "text": "Schottky barrier diode (low forward voltage).",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            },
+            {
+              "type": "MA185",
+              "base": "MA185",
+              "whatItIs": {
+                "text": "Small-signal diode.",
+                "kind": "general",
+                "confidence": "low"
+              }
+            },
+            {
+              "type": "MTZJ2.0B",
+              "base": "MTZJ2.0B",
+              "whatItIs": {
+                "text": "Zener diode, about 2 V (the number in the type name is the Zener voltage; the letter after it is the maker's tolerance band).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "MTZJ5.1B",
+              "base": "MTZJ5.1B",
+              "whatItIs": {
+                "text": "Zener diode, about 5.1 V (the number in the type name is the Zener voltage; the letter after it is the maker's tolerance band).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "MTZJ6.8B",
+              "base": "MTZJ6.8B",
+              "whatItIs": {
+                "text": "Zener diode, about 6.8 V (the number in the type name is the Zener voltage; the letter after it is the maker's tolerance band).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "MTZJ11.0B",
+              "base": "MTZJ11.0B",
+              "whatItIs": {
+                "text": "Zener diode, about 11 V (the number in the type name is the Zener voltage; the letter after it is the maker's tolerance band).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "MTZJ12.0C",
+              "base": "MTZJ12.0C",
+              "whatItIs": {
+                "text": "Zener diode, about 12 V (the number in the type name is the Zener voltage; the letter after it is the maker's tolerance band).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "MTZJ15.0B",
+              "base": "MTZJ15.0B",
+              "whatItIs": {
+                "text": "Zener diode, about 15 V (the number in the type name is the Zener voltage; the letter after it is the maker's tolerance band).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "MTZJ27.0B",
+              "base": "MTZJ27.0B",
+              "whatItIs": {
+                "text": "Zener diode, about 27 V (the number in the type name is the Zener voltage; the letter after it is the maker's tolerance band).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "MTZJ30.0D",
+              "base": "MTZJ30.0D",
+              "whatItIs": {
+                "text": "Zener diode, about 30 V (the number in the type name is the Zener voltage; the letter after it is the maker's tolerance band).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "RB441Q-40",
+              "base": "RB441Q-40",
+              "whatItIs": {
+                "text": "Schottky barrier diode (40 V class).",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              2713,
+              2914,
+              440,
+              318
+            ]
+          }
+        },
+        {
+          "id": "di-02",
+          "types": [
+            "1SS355",
+            "UDZ4.7BTE-17",
+            "UDZS5.1BTE-17",
+            "UDZS6.8BTE-17"
+          ],
+          "bbox": [
+            3153,
+            2914,
+            362,
+            318
+          ],
+          "package": "2-terminal surface-mount mini-mould diode (SOD-323 class)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "medium",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 2,
+          "pinout": "A small rectangular body with a black band across one end, drawn with a lead out of each end. The lead at the banded end is labelled Cathode; the lead at the plain end is labelled Anode.",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "Anode",
+              "position": "terminal at the plain end"
+            },
+            {
+              "n": 2,
+              "label": "Cathode",
+              "position": "terminal at the end with the band"
+            }
+          ],
+          "printedText": [
+            "Anode",
+            "Cathode"
+          ],
+          "plain": "Tiny surface-mount diodes. As with the larger ones, the band (a printed line on the top) marks the cathode end.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "note": "The chart prints 'UDZS5.1BTE-17' and 'UDZS6.8BTE-17' (with an S) but 'UDZ4.7BTE-17' (without). The parts list prints all three without the S: 'UDZ 6.8BTE-17 6.8V', 'UDZ 4.7BTE-17 4.7V', 'UDZ 5.1BTE-17 5.1V' (pdfPage 64, D2, D3, D101). Transcribed as printed here. 'TE-17' is a tape-and-reel packing code.",
+          "typeDetails": [
+            {
+              "type": "1SS355",
+              "base": "1SS355",
+              "whatItIs": {
+                "text": "Surface-mount small-signal switching diode.",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "UDZ4.7BTE-17",
+              "base": "UDZ4.7BTE-17",
+              "whatItIs": {
+                "text": "Zener diode, about 4.7 V (the number in the type name is the Zener voltage; the letter after it is the maker's tolerance band).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "UDZS5.1BTE-17",
+              "base": "UDZS5.1BTE-17",
+              "whatItIs": {
+                "text": "Zener diode, about 5.1 V (the number in the type name is the Zener voltage; the letter after it is the maker's tolerance band).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            },
+            {
+              "type": "UDZS6.8BTE-17",
+              "base": "UDZS6.8BTE-17",
+              "whatItIs": {
+                "text": "Zener diode, about 6.8 V (the number in the type name is the Zener voltage; the letter after it is the maker's tolerance band).",
+                "kind": "general",
+                "confidence": "high"
+              }
+            }
+          ],
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3153,
+              2914,
+              362,
+              318
+            ]
+          }
+        },
+        {
+          "id": "di-03",
+          "types": [
+            "KV1851-TL"
+          ],
+          "bbox": [
+            3515,
+            2914,
+            210,
+            318
+          ],
+          "package": "3-lead surface-mount mini-mould package (SOT-23 class)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 3,
+          "pinout": "Flat top view of a 3-lead mini-mould body: one lead at the top centre, two leads at the bottom (left and right). Inside the outline a variable-capacitance diode symbol is drawn on a line from the top lead to the bottom-LEFT lead: the capacitor/bar (cathode) end is toward the top lead and the triangle's base (anode) end toward the bottom-left lead. Nothing is drawn to the bottom-right lead. No lead names or numbers are printed.",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "cathode (by the drawn symbol)",
+              "position": "single lead, top centre"
+            },
+            {
+              "n": 2,
+              "label": "anode (by the drawn symbol)",
+              "position": "bottom-left lead"
+            },
+            {
+              "n": 3,
+              "label": "no connection drawn",
+              "position": "bottom-right lead"
+            }
+          ],
+          "plain": "A special diode used as a voltage-controlled capacitor (for tuning a clock oscillator, for example). It is in the same tiny three-tab package as the surface-mount transistors, but only two of the tabs are used.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "note": "The anode/cathode assignment is read from the direction of the small symbol drawn inside the outline (derived, confidence medium); the chart prints no words for this cell. '-TL' is a tape-and-reel packing code.",
+          "typeDetails": [
+            {
+              "type": "KV1851-TL",
+              "base": "KV1851-TL",
+              "whatItIs": {
+                "text": "Variable-capacitance diode (varicap): the chart itself draws the varicap symbol inside the package outline.",
+                "kind": "derived",
+                "confidence": "high",
+                "basis": "The symbol printed in this cell."
+              }
+            }
+          ],
+          "uncertain": true,
+          "uncertainItem": "Lead functions are inferred from a small drawn symbol, not printed as text.",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3515,
+              2914,
+              210,
+              318
+            ]
+          }
+        },
+        {
+          "id": "di-04",
+          "types": [
+            "S1NB20"
+          ],
+          "bbox": [
+            3725,
+            2914,
+            288,
+            318
+          ],
+          "package": "4-pin DIP bridge rectifier",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 4,
+          "pinout": "A low rectangular block with a bevelled end, standing on four short pins (two per long side), seen from above and in front. '+' and '−' are marked on the top face. Three pins are visible and labelled: '~' on the pin at the left (bevelled) end, '+' on the near front pin, '−' on the pin at the right end. The fourth pin is hidden behind the body and not labelled.",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "~",
+              "position": "visible pin at the left (bevelled) end"
+            },
+            {
+              "n": 2,
+              "label": "+",
+              "position": "near front pin, below the '+' mark on the top"
+            },
+            {
+              "n": 3,
+              "label": "−",
+              "position": "pin at the right end, below the '−' mark on the top"
+            },
+            {
+              "n": 4,
+              "label": "(not shown; by elimination the second '~')",
+              "position": "hidden pin"
+            }
+          ],
+          "printedText": [
+            "+",
+            "−",
+            "~",
+            "+",
+            "−"
+          ],
+          "plain": "A bridge rectifier turns AC from a transformer winding into DC. It has four legs: two marked '~' take the AC in (either way round), '+' is the positive DC output and '−' the negative DC output. The same marks are moulded on the top of the real part; use those.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "note": "The identity of the hidden fourth pin (the second AC input) is by elimination (a bridge has two '~' pins), not printed.",
+          "typeDetails": [
+            {
+              "type": "S1NB20",
+              "base": "S1NB20",
+              "whatItIs": {
+                "text": "Bridge rectifier: four rectifier diodes in one package (about 1 A, 200 V class).",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            }
+          ],
+          "numberingNote": "The n values here are just the order in which the pins are described; the chart prints no pin numbers for this part.",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              3725,
+              2914,
+              288,
+              318
+            ]
+          }
+        },
+        {
+          "id": "di-05",
+          "types": [
+            "D3SBA20",
+            "D15XB20",
+            "RBA-406B"
+          ],
+          "bbox": [
+            4013,
+            2914,
+            342,
+            318
+          ],
+          "package": "4-lead single-in-line bridge rectifier (flat body with a mounting hole)",
+          "packageProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Shape and lead count of the outline drawing, plus general knowledge of the listed type numbers. The chart prints no package names."
+          },
+          "pinCount": 4,
+          "pinout": "A flat upright body with a hole near the top and one top corner cut off (at the left as drawn), four leads in a row pointing down. Leads labelled from left to right: +, ~, ~, −.",
+          "numbersPrinted": false,
+          "pins": [
+            {
+              "n": 1,
+              "label": "+",
+              "position": "left lead (cut-corner end)"
+            },
+            {
+              "n": 2,
+              "label": "~",
+              "position": "second lead"
+            },
+            {
+              "n": 3,
+              "label": "~",
+              "position": "third lead"
+            },
+            {
+              "n": 4,
+              "label": "−",
+              "position": "right lead"
+            }
+          ],
+          "printedText": [
+            "+",
+            "~",
+            "~",
+            "−"
+          ],
+          "plain": "The larger bridge rectifiers for the power supplies. Front face toward you, legs down, cut-off corner at the left: '+' (positive DC out), then the two '~' legs (AC in from the transformer), then '−' (negative DC out). These sit directly on the main supply: discharge the reservoir capacitors and unplug the amplifier before touching them.",
+          "plainProvenance": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "Restates the cell's drawing (see `pinout`) in everyday words; any safety remark is general practice."
+          },
+          "typeDetails": [
+            {
+              "type": "D3SBA20",
+              "base": "D3SBA20",
+              "whatItIs": {
+                "text": "Bridge rectifier: four rectifier diodes in one package (about 4 A, 200 V class).",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            },
+            {
+              "type": "D15XB20",
+              "base": "D15XB20",
+              "whatItIs": {
+                "text": "Bridge rectifier: four rectifier diodes in one package (about 15 A, 200 V class).",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            },
+            {
+              "type": "RBA-406B",
+              "base": "RBA-406B",
+              "whatItIs": {
+                "text": "Bridge rectifier: four rectifier diodes in one package.",
+                "kind": "general",
+                "confidence": "medium"
+              }
+            }
+          ],
+          "numberingNote": "The n values are the left-to-right order as drawn; the chart prints no pin numbers for this part.",
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              4013,
+              2914,
+              342,
+              318
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "doubts": [
+    {
+      "cell": "ic-02",
+      "item": "NJM79M05FA / NJM79M15FA lead positions mirrored",
+      "severity": "safety-relevant",
+      "note": "Legend '1:COMMON 2:INPUT 3:OUTPUT' with leads drawn 3-2-1 from the left gives OUTPUT-INPUT-COMMON from the left, the mirror image of the NJR NJM79M00FA data sheet (COMMON-INPUT-OUTPUT, 1-2-3 from the left). `pins` holds the data-sheet order; the drawing is kept in pinsAsPrinted / pinoutAsPrinted."
+    },
+    {
+      "cell": "ic-03",
+      "item": "NJM78M15FA pin numbers 1 and 3 interchanged",
+      "severity": "safety-relevant",
+      "note": "Legend '1: OUTPUT 2: COMMON 3: INPUT' with leads drawn 3-2-1: physical order correct (INPUT-COMMON-OUTPUT from the left), but the NJM78M00FA data sheet numbers them 1 IN, 2 GND, 3 OUT. `pins` holds the data-sheet numbering; the print is kept in pinsAsPrinted / pinoutAsPrinted."
+    },
+    {
+      "cell": "tr-03",
+      "item": "2SC1145 (O, Y)",
+      "severity": "probable misprint",
+      "note": "Clearly printed '2SC1145', but the parts list has only '2SA1145 O,Y' (checked in the image of pdfPage 68, Q327/Q328; OCR finds 2SA1145 on pdfPages 67–68 and 2SC1145 nowhere). Almost certainly 2SA1145 (PNP)."
+    },
+    {
+      "cell": "tr-02",
+      "item": "DTA143ES under the surface-mount outline",
+      "severity": "probable misplacement",
+      "note": "ROHM 'ES' types are normally leaded (SPT); the parts list calls it 'TR.DGT DTA143ES' (pdfPage 77, Q4). It probably belongs with the leaded outline of tr-01."
+    },
+    {
+      "cell": "tr-01, tr-03",
+      "item": "viewing side of the two TO-92 sketches",
+      "severity": "ambiguity",
+      "note": "The two small-transistor sketches label the outer leads in opposite orders (B-C-E and E-C-B). The labels themselves are clearly legible; what the sketches do not make certain is which face of the body is uppermost. Both agree with the makers' usual E-C-B (flat face toward you, leads down) if the first is drawn round-side-up and the second flat-side-up. Collector is the centre lead in both."
+    },
+    {
+      "cell": "tr-04",
+      "item": "2SK246 view",
+      "severity": "ambiguity",
+      "note": "S-G-D left to right as drawn; the facing side is judged from a tiny sketch."
+    },
+    {
+      "cell": "di-02",
+      "item": "UDZS5.1BTE-17 / UDZS6.8BTE-17",
+      "severity": "spelling difference",
+      "note": "Chart prints UDZS…, parts list (pdfPage 64) prints UDZ ….  Transcribed as printed."
+    },
+    {
+      "cell": "di-03",
+      "item": "KV1851-TL lead functions",
+      "severity": "inferred",
+      "note": "No words printed; anode/cathode read from the direction of the drawn varicap symbol."
+    },
+    {
+      "cell": "ic-01",
+      "item": "AN78N05 package name",
+      "severity": "minor",
+      "note": "The outline (rectangular moulded body, one hole, 3 leads) is identified as TO-126 style from the sketch only."
+    },
+    {
+      "cell": "all",
+      "item": "whatItIs / polarity / package",
+      "severity": "provenance",
+      "note": "These fields are general knowledge or derived from other pages, not printed in the chart; each carries its own kind/confidence."
+    }
+  ]
+}

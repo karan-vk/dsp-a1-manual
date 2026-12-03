@@ -1,0 +1,1801 @@
+{
+  "_doc": "Front matter of the Yamaha DSP-A1 service manual: cover data, the contents list mapped to PDF pages, the IMPORTANT NOTICE on the cover, the TO SERVICE PERSONNEL page (critical components, leakage-current test, chemical content notice), the market-code legend and the cabinet finishes. Conventions: `text` is always the manual's wording verbatim (including its own spelling slips, marked in `sic`); `plain` is my plain-language rewrite of that same text (kind 'derived' from the text beside it, confidence high; nothing is added); `beginner`, `why`, `safetyNote` and `explain` are explanations that are NOT printed in the manual and carry their own `kind` ('general' or 'derived') and `confidence` in a sibling object named `<field>Src` (e.g. `beginnerSrc`). Coordinates are pixels in work/pages/full/p-NN.png; bbox = [x, y, w, h], at = [cx, cy]. Fields added beyond the task schema: `product.cover` (every other string printed on the cover), `coverFigures` (the front-panel and remote-control drawings on the cover, with each labelled control), `contents[].printedPages` / `note` / `discrepancy`, `importantNotice[].n`/`kind`, `toServicePersonnel[].bullets`, `leakageTest.test` (structured limits), `markets[].summary` (per-market mains, consumption, video system and outlets gathered from the specification page) and `finishes[]` objects.",
+  "_task": "T01",
+  "_pages": [
+    2,
+    3,
+    4
+  ],
+  "product": {
+    "model": "DSP-A1",
+    "type": "DSP/AV AMPLIFIER",
+    "maker": "YAMAHA CORPORATION",
+    "makerAddress": "P.O.Box1, Hamamatsu, Japan",
+    "documentTitle": "SERVICE MANUAL",
+    "manualCode": "100611",
+    "printed": "3K-626 [two small symbols] Printed in Japan '98.2",
+    "printedNote": "The line at the bottom right of the cover reads '3K-626', then two small symbols (a square mark and a circled mark, probably paper/recycling marks; not legible as text), then \"Printed in Japan '98.2\", i.e. printed in Japan in February 1998. '100611' is printed in a box at the bottom left.",
+    "src": {
+      "pdfPage": 2,
+      "manualPage": "cover",
+      "bbox": [
+        1040,
+        300,
+        1280,
+        520
+      ]
+    },
+    "cover": [
+      {
+        "what": "edge tab",
+        "text": "DSP-A1",
+        "src": {
+          "pdfPage": 2,
+          "manualPage": "cover",
+          "bbox": [
+            2395,
+            95,
+            85,
+            330
+          ]
+        }
+      },
+      {
+        "what": "product type",
+        "text": "DSP/AV AMPLIFIER",
+        "src": {
+          "pdfPage": 2,
+          "manualPage": "cover",
+          "bbox": [
+            1310,
+            310,
+            990,
+            100
+          ]
+        }
+      },
+      {
+        "what": "model",
+        "text": "DSP-A1",
+        "src": {
+          "pdfPage": 2,
+          "manualPage": "cover",
+          "bbox": [
+            1140,
+            440,
+            1160,
+            230
+          ]
+        }
+      },
+      {
+        "what": "document title",
+        "text": "SERVICE MANUAL",
+        "src": {
+          "pdfPage": 2,
+          "manualPage": "cover",
+          "bbox": [
+            1370,
+            720,
+            930,
+            95
+          ]
+        }
+      },
+      {
+        "what": "manual code (boxed)",
+        "text": "100611",
+        "src": {
+          "pdfPage": 2,
+          "manualPage": "cover",
+          "bbox": [
+            265,
+            3190,
+            180,
+            55
+          ]
+        }
+      },
+      {
+        "what": "maker logo and address",
+        "text": "YAMAHA / YAMAHA CORPORATION / P.O.Box1,Hamamatsu,Japan",
+        "src": {
+          "pdfPage": 2,
+          "manualPage": "cover",
+          "bbox": [
+            1850,
+            3115,
+            460,
+            195
+          ]
+        }
+      },
+      {
+        "what": "print line",
+        "text": "3K-626 [symbols] Printed in Japan '98.2",
+        "src": {
+          "pdfPage": 2,
+          "manualPage": "cover",
+          "bbox": [
+            1725,
+            3303,
+            585,
+            55
+          ]
+        }
+      }
+    ],
+    "beginner": "The DSP-A1 is a home-cinema amplifier: one heavy box that selects between your audio and video sources, decodes surround sound (Dolby Digital, DTS, Dolby Pro Logic and Yamaha's own 'CINEMA DSP' sound fields) and contains seven power amplifiers to drive the speakers. This document is the factory service manual that Yamaha issued to its repair shops in February 1998.",
+    "beginnerSrc": {
+      "kind": "derived",
+      "basis": "cover drawing (logos CINEMA DSP 7ch, DOLBY DIGITAL, dts), specification page (seven amplifier channels: main ×2, center, rear ×2, front ×2), print line '98.2",
+      "confidence": "high"
+    }
+  },
+  "coverFigures": [
+    {
+      "id": "front-panel",
+      "title": "Front panel drawing (no caption printed)",
+      "bbox": [
+        815,
+        880,
+        1485,
+        660
+      ],
+      "description": "Line drawing of the front of the amplifier. Upper half: STANDBY/ON button, the wide display window, a TAPE 2 MON button, the INPUT SELECTOR knob and the VOLUME knob. Lower half (normally hidden behind a hinged door): the SET MENU, NEXT, PROGRAM, EFFECT and INPUT MODE buttons, PHONES jack, BASS EXTENSION switch, BASS / TREBLE / BALANCE knobs, the REC OUT selector and the VIDEO AUX input jacks.",
+      "features": [
+        {
+          "label": "YAMAHA NATURAL SOUND AV AMPLIFIER DSP-A1",
+          "at": [
+            1030,
+            925
+          ],
+          "type": "legend",
+          "what": "Maker and model name printed along the top of the front panel.",
+          "beginner": "The name plate: maker (Yamaha) and model (DSP-A1).",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "CINEMA DSP 7ch / DOLBY DIGITAL / dts",
+          "at": [
+            1600,
+            925
+          ],
+          "type": "legend",
+          "what": "Three format logos: CINEMA DSP 7ch, the Dolby double-D DIGITAL mark and dts.",
+          "beginner": "Badges saying which surround-sound systems the amplifier can decode: Yamaha's own 7-channel CINEMA DSP, Dolby Digital and DTS.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "STANDBY/ON",
+          "at": [
+            934,
+            1092
+          ],
+          "type": "button",
+          "what": "Power button (standby / on).",
+          "beginner": "The power button. In standby the amplifier is not fully off: parts of it stay powered so the remote control can wake it.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "(remote sensor window)",
+          "at": [
+            1052,
+            1118
+          ],
+          "type": "window",
+          "what": "Dotted square at the left end of the display window; not labelled on the drawing.",
+          "beginner": "The dotted square is drawn where the remote-control receiver sits behind the display window (derived: it is not labelled).",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          },
+          "uncertain": true,
+          "note": "Lettering too small in the 300-dpi 1-bit scan to be fully certain."
+        },
+        {
+          "label": "Display: MOVIE THEATER 1 / DGTL Spectacle",
+          "at": [
+            1370,
+            1092
+          ],
+          "type": "display",
+          "what": "Fluorescent display shown with the sample text 'MOVIE THEATER 1' / 'DGTL Spectacle'. Left legends: dts, [DD DIGITAL], [DD PRO LOGIC], [DSP], and a small 'DIGITAL SOURCE  AC-3  DTS  PCM' line. Right legends: TV/DBS ◄ ► LD, VCR 1 ◄ ► MD/TAPE 1, VCR 2 ◄ ► TUNER, DVD/VCR 3 ◄ ► CD, V-AUX ◄ ► PHONO, SLEEP, TAPE 2 MON.",
+          "beginner": "The glowing display. Besides the two text lines it has small fixed words that light up to show which decoder is working (Dolby Digital, Pro Logic, DTS, DSP), what kind of digital signal is coming in, and which input is selected.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "TAPE 2 MON / EXT. DECODER",
+          "at": [
+            1785,
+            1090
+          ],
+          "type": "button",
+          "what": "Button below-right of the display, legend 'TAPE 2 MON' with '/EXT. DECODER' under it.",
+          "beginner": "Switches listening over to the TAPE 2 jacks or to the six-channel EXTERNAL DECODER INPUT jacks on the back.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "INPUT SELECTOR",
+          "at": [
+            1915,
+            1085
+          ],
+          "type": "knob",
+          "what": "Large rotary knob labelled INPUT SELECTOR.",
+          "beginner": "Turn it to choose which connected source (CD, LD, VCR ...) you hear and see.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "VOLUME",
+          "at": [
+            2138,
+            1085
+          ],
+          "type": "knob",
+          "what": "Large rotary knob labelled VOLUME with a scale printed round it: 60, 40, 28, 20, 16, 12, 8, 4, 2, 0 and '–dB' at the bottom.",
+          "beginner": "The main loudness control. The numbers are decibels below full volume: 0 is loudest, bigger numbers are quieter.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "– SET MENU +",
+          "at": [
+            1257,
+            1235
+          ],
+          "type": "buttons",
+          "what": "Two buttons under the legend '–  SET MENU  +' (behind the front door).",
+          "beginner": "Step through and change the SET MENU settings (the table on manual page 5).",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "NEXT",
+          "at": [
+            1372,
+            1235
+          ],
+          "type": "button",
+          "what": "Button under the legend 'NEXT'.",
+          "beginner": "Moves to the next item while you are in the SET MENU.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "◁ PROGRAM ▷",
+          "at": [
+            1495,
+            1235
+          ],
+          "type": "buttons",
+          "what": "Two buttons under the legend '◁ PROGRAM ▷'.",
+          "beginner": "Step backwards or forwards through the sound-field (DSP) programs.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "EFFECT",
+          "at": [
+            1598,
+            1235
+          ],
+          "type": "button",
+          "what": "Button under the legend 'EFFECT'.",
+          "beginner": "Turns the surround/DSP effect on or off.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "INPUT MODE",
+          "at": [
+            1668,
+            1235
+          ],
+          "type": "button",
+          "what": "Button under the legend 'INPUT MODE'.",
+          "beginner": "Chooses how the amplifier picks the signal for inputs that have digital jacks (automatic, or forced).",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "PHONES",
+          "at": [
+            1109,
+            1320
+          ],
+          "type": "jack",
+          "what": "Headphone jack.",
+          "beginner": "Plug headphones in here.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "BASS EXTENSION  ON / OFF",
+          "at": [
+            1193,
+            1320
+          ],
+          "type": "switch",
+          "what": "Push switch labelled BASS EXTENSION with ON (pushed in) / OFF (out) symbols.",
+          "beginner": "Adds a lift to the lowest notes of the main left/right speakers (the specifications give +6 dB at 70 Hz).",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "BASS",
+          "at": [
+            1287,
+            1320
+          ],
+          "type": "knob",
+          "what": "Rotary tone control, scale 5 – 0 – 5.",
+          "beginner": "Turns the low notes of the main speakers up or down.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "TREBLE",
+          "at": [
+            1390,
+            1320
+          ],
+          "type": "knob",
+          "what": "Rotary tone control, scale 5 – 0 – 5.",
+          "beginner": "Turns the high notes of the main speakers up or down.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "BALANCE",
+          "at": [
+            1497,
+            1320
+          ],
+          "type": "knob",
+          "what": "Rotary balance control, scale L 5 – 0 – 5 R.",
+          "beginner": "Shifts the sound towards the left or the right main speaker.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        },
+        {
+          "label": "REC OUT",
+          "at": [
+            1630,
+            1320
+          ],
+          "type": "selector",
+          "what": "Rotary selector labelled REC OUT. Legible position names round it: SOURCE (top), LD, TV/DBS, VCR 1, VCR 2, DVD/VCR 3, VIDEO AUX on the left and CD, MD/TAPE 1 on the right. The tiny lettering is only partly legible in the scan, so the list may be incomplete.",
+          "beginner": "Chooses which source is sent to the recording outputs, independently of what you are listening to. SOURCE means 'record whatever is selected'.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          },
+          "uncertain": true,
+          "note": "Lettering too small in the 300-dpi 1-bit scan to be fully certain."
+        },
+        {
+          "label": "VIDEO AUX: S VIDEO / VIDEO / L AUDIO R",
+          "at": [
+            1837,
+            1320
+          ],
+          "type": "jacks",
+          "what": "Front-panel auxiliary input: one S-video socket, one composite video jack and a left/right audio pair.",
+          "beginner": "A convenient front input for a camcorder or games console: picture (S-video or ordinary video) and stereo sound.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium",
+            "basis": "control names printed on the drawing plus ordinary AV-amplifier practice; the service manual itself does not describe the user controls"
+          }
+        }
+      ],
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          815,
+          880,
+          1485,
+          660
+        ]
+      }
+    },
+    {
+      "id": "remote-control",
+      "title": "Remote control transmitter drawing (no caption printed)",
+      "bbox": [
+        385,
+        890,
+        300,
+        1075
+      ],
+      "description": "Line drawing of the handset, partly cut off at the bottom of the frame. The full remote-control section is on manual pages 99–103 (pdf pages 85–89).",
+      "features": [
+        {
+          "label": "YAMAHA REMOTE CONTROL TRANSMITTER",
+          "at": [
+            445,
+            955
+          ],
+          "what": "Legend on the remote-control handset."
+        },
+        {
+          "label": "TRANSMIT (indicator window at the top)",
+          "at": [
+            578,
+            940
+          ],
+          "what": "Small window at the top of the handset with a word above it that reads as TRANSMIT (tiny lettering, partly legible)."
+        },
+        {
+          "label": "MD/TAPE 1, CD, TUNER, VCR 1, LD, TV/DBS, VCR 2, DVD/VCR 3, V-AUX, TAPE 2 MON (/EXT. DEC.), PHONO",
+          "at": [
+            578,
+            1250
+          ],
+          "what": "Column of input-selection keys, top to bottom as listed."
+        },
+        {
+          "label": "EFFECT",
+          "at": [
+            578,
+            1482
+          ],
+          "what": "Key under the input keys."
+        },
+        {
+          "label": "OPERATION CONTROL",
+          "at": [
+            578,
+            1585
+          ],
+          "what": "Round four-way pad labelled OPERATION CONTROL (play / skip / stop-pause style symbols)."
+        },
+        {
+          "label": "MASTER VOLUME / MUTE",
+          "at": [
+            578,
+            1753
+          ],
+          "what": "Round pad labelled MASTER VOLUME with down (∨) and up (∧) halves and a MUTE key in the centre."
+        },
+        {
+          "label": "SYSTEM POWER ON / STANDBY",
+          "at": [
+            512,
+            1745
+          ],
+          "what": "Two keys labelled SYSTEM POWER ON (upper) and STANDBY (lower)."
+        },
+        {
+          "label": "TV / VCR",
+          "at": [
+            447,
+            1740
+          ],
+          "what": "Two keys labelled TV (upper) and VCR (lower)."
+        }
+      ],
+      "note": "Key legends are tiny; the names were read from the drawing and agree with the input names on the front-panel display legend.",
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          385,
+          890,
+          300,
+          1075
+        ]
+      }
+    }
+  ],
+  "contents": [
+    {
+      "title": "TO SERVICE PERSONNEL",
+      "manualPages": "1",
+      "pdfPages": [
+        3
+      ],
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          262,
+          2562,
+          965,
+          48
+        ]
+      }
+    },
+    {
+      "title": "REAR PANELS",
+      "manualPages": "1~2",
+      "pdfPages": [
+        3,
+        4
+      ],
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          262,
+          2614,
+          965,
+          48
+        ]
+      }
+    },
+    {
+      "title": "SPECIFICATIONS",
+      "manualPages": "3~5",
+      "pdfPages": [
+        5,
+        6,
+        7
+      ],
+      "note": "Manual page 3 = specification table, page 4 = sideways DSP parameter table, page 5 = SET MENU table and dimension drawings.",
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          262,
+          2664,
+          965,
+          48
+        ]
+      }
+    },
+    {
+      "title": "INTERNAL VIEW",
+      "manualPages": "6",
+      "pdfPages": [
+        8
+      ],
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          262,
+          2714,
+          965,
+          48
+        ]
+      }
+    },
+    {
+      "title": "DISASSEMBLY PROCEDURES",
+      "manualPages": "6~7",
+      "pdfPages": [
+        8,
+        9
+      ],
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          262,
+          2764,
+          965,
+          48
+        ]
+      }
+    },
+    {
+      "title": "ADJUSTMENTS",
+      "manualPages": "8",
+      "pdfPages": [
+        10
+      ],
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          262,
+          2815,
+          965,
+          48
+        ]
+      }
+    },
+    {
+      "title": "SELF DIAGNOSIS FUNCTION",
+      "manualPages": "9~21",
+      "pdfPages": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          262,
+          2865,
+          965,
+          48
+        ]
+      }
+    },
+    {
+      "title": "DISPLAY DATA",
+      "manualPages": "21~22",
+      "pdfPages": [
+        23,
+        24
+      ],
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          262,
+          2915,
+          965,
+          48
+        ]
+      }
+    },
+    {
+      "title": "IC DATA",
+      "manualPages": "23~37",
+      "pdfPages": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          1335,
+          2562,
+          970,
+          48
+        ]
+      }
+    },
+    {
+      "title": "BLOCK DIAGRAM",
+      "manualPages": "38~41",
+      "pdfPages": [
+        40,
+        41
+      ],
+      "note": "Two A3 spreads, each carrying two printed page numbers.",
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          1335,
+          2614,
+          970,
+          48
+        ]
+      }
+    },
+    {
+      "title": "PRINTED CIRCUIT BOARD",
+      "manualPages": "42~64",
+      "pdfPages": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "note": "Twelve A3 spreads (two printed page numbers each); the last spread, pdf page 53, is manual pages 64–65 and also holds the pin connection diagram.",
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          1335,
+          2664,
+          970,
+          48
+        ]
+      }
+    },
+    {
+      "title": "PIN CONNECTION DIAGRAM",
+      "manualPages": "65",
+      "pdfPages": [
+        53
+      ],
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          1335,
+          2714,
+          970,
+          48
+        ]
+      }
+    },
+    {
+      "title": "SCHEMATIC DIAGRAM",
+      "manualPages": "66~73",
+      "pdfPages": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          1335,
+          2764,
+          970,
+          48
+        ]
+      }
+    },
+    {
+      "title": "PARTS LIST",
+      "manualPages": "78~98",
+      "pdfPages": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "discrepancy": true,
+      "note": "Printed as '78~98' on the cover, but the parts list really starts on manual page 74 (pdf page 62, headed 'PARTS LIST / ELECTRICAL PARTS LIST', printed page number 74). The cover entry looks like a misprint for 74~98. pdfPages here follow the real extent: electrical parts list pdf 62–78 (manual 74–91), exploded views pdf 79–80 (manual 92–94), mechanical parts list pdf 81–84 (manual 95–98).",
+      "noteSrc": {
+        "kind": "derived",
+        "basis": "printed page number '74' and the heading on pdf page 62, compared with the cover's contents entry",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          1335,
+          2815,
+          970,
+          48
+        ]
+      }
+    },
+    {
+      "title": "REMOTE CONTROL TRANSMITTER",
+      "manualPages": "99~103",
+      "pdfPages": [
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          1335,
+          2865,
+          970,
+          48
+        ]
+      }
+    }
+  ],
+  "contentsNotListed": [
+    {
+      "title": "Parts List for Carbon Resistors",
+      "manualPages": "104",
+      "pdfPages": [
+        90
+      ],
+      "note": "Present in the manual (pdf page 90) but not listed in the cover's contents.",
+      "noteSrc": {
+        "kind": "derived",
+        "basis": "pdf page 90 heading and printed page number 104",
+        "confidence": "high"
+      }
+    },
+    {
+      "title": "Back cover",
+      "manualPages": null,
+      "pdfPages": [
+        91
+      ]
+    },
+    {
+      "title": "HiFi Engine cover sheet (not part of the Yamaha manual)",
+      "manualPages": null,
+      "pdfPages": [
+        1
+      ]
+    }
+  ],
+  "contentsSrc": {
+    "pdfPage": 2,
+    "manualPage": "cover",
+    "bbox": [
+      262,
+      2440,
+      2045,
+      525
+    ]
+  },
+  "importantNotice": [
+    {
+      "n": 1,
+      "heading": null,
+      "kind": "statement",
+      "text": "This manual has been provided for the use of authorized YAMAHA Retailers and their service personnel. It has been assumed that basic service procedures inherent to the industry, and more specifically YAMAHA Products, are already known and understood by the users, and have therefore not been restated.",
+      "plain": "This manual was written for Yamaha dealers and their trained repair staff. It assumes you already know normal repair-shop practice and how Yamaha products are built, so it does not explain the basics.",
+      "beginner": "Take this seriously if you are new: the manual tells you WHAT to check and adjust, not HOW to work safely inside mains-powered equipment. This site adds those basics, but they are our additions, not Yamaha's.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          822,
+          1632,
+          1440,
+          112
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "heading": "WARNING",
+      "kind": "warning",
+      "text": "Failure to follow appropriate service and safety procedures when servicing this product may result in personal injury, destruction of expensive components, and failure of the product to perform as specified. For these reasons, we advise all YAMAHA product owners that any service required should be performed by an authorized YAMAHA Retailer or the appointed service representative.",
+      "plain": "If you service this amplifier without following proper repair and safety procedures you can hurt yourself, destroy expensive parts, and leave the amplifier working worse than it should. Yamaha therefore advises owners to have all repairs done by an authorised Yamaha dealer or its appointed service agent.",
+      "beginner": "This is a mains-powered amplifier. Inside are parts connected directly to the wall socket, power-amplifier supply rails and large storage capacitors that hold a dangerous amount of energy and stay charged after the plug is pulled. A slip of a probe can injure you or destroy the output stage in an instant. (For scale only: the schematics print about +47.7 V / −47.6 V on the main, centre and rear output stages and about +27.2 V / −27.3 V on the front-effect stages at idle. These are schematic operating points, not maximum values.)",
+      "beginnerSrc": {
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "general amplifier safety; the rail readings are the idle values printed on the MAIN schematic (pdfPage 61) and VIDEO (5) schematic (pdfPage 60), measured to circuit ground; the warning on page 2 itself gives no voltages"
+      },
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          822,
+          1757,
+          1440,
+          140
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "heading": "IMPORTANT",
+      "kind": "important",
+      "sic": "'principle-agent' is the manual's own spelling (principal-agent is meant).",
+      "text": "The presentation or sale of this manual to any individual or firm does not constitute authorization, certification or recognition of any applicable technical capabilities, or establish a principle-agent relationship of any form.",
+      "plain": "Owning or buying this manual does not make you an authorised or certified Yamaha repairer, and it does not make you Yamaha's agent in any way.",
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          822,
+          1911,
+          1440,
+          106
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "heading": null,
+      "kind": "statement",
+      "text": "The data provided is believed to be accurate and applicable to the unit(s) indicated on the cover. The research, engineering, and service departments of YAMAHA are continually striving to improve YAMAHA products. Modifications are, therefore, inevitable and specifications are subject to change without notice or obligation to retrofit. Should any discrepancy appear to exist, please contact the distributor's Service Division.",
+      "plain": "Yamaha believes the information is correct for the model named on the cover. Because Yamaha keeps improving its products, the design and the specifications can change without notice, and Yamaha is not obliged to update older units. If something in the manual does not match the amplifier in front of you, ask the distributor's service department.",
+      "beginner": "Expect small differences between this manual and a real unit: a later production run can have changed parts. But what is fitted is not automatically right either: it could be an earlier wrong replacement, even at a safety-marked position. When the unit and the manual disagree, write down the part that is fitted, the model and any revision marks, and settle the difference from Yamaha service information or the distributor's service department (as the manual says) before choosing a replacement.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "the manual's own instruction on page 2 (contact the distributor's Service Division if a discrepancy appears) plus general repair practice"
+      },
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          822,
+          2027,
+          1440,
+          142
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "heading": "WARNING",
+      "kind": "warning",
+      "sic": "'buss' is the manual's spelling of 'bus'.",
+      "text": "Static discharges can destroy expensive components. Discharge any static electricity your body may have accumulated by grounding yourself to the ground buss in the unit (heavy gauge black wires connect to this buss).",
+      "plain": "Static electricity from your body can destroy expensive parts. Before touching anything inside, discharge yourself by touching the amplifier's ground bus, the common ground point that the thick black wires connect to.",
+      "beginner": "The digital chips in this amplifier (signal processors, memories, converters) can be killed by a static spark too small for you to feel. Touching the amplifier's ground before you touch a board brings you to the same voltage as the circuit, so no spark can jump. A grounded wrist strap does the same job continuously. Only do this with the mains plug pulled out.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          822,
+          2184,
+          1440,
+          106
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "heading": "IMPORTANT",
+      "kind": "important",
+      "text": "Turn the unit OFF during disassembly and part replacement. Recheck all work before you apply power to the unit.",
+      "plain": "Switch the amplifier off before you take it apart or change a part. Check all your work again before you switch it back on.",
+      "safetyNote": "'Off' at the front button is only standby on this amplifier. Pull the mains plug, and give the large power-supply capacitors time to discharge (and confirm with a meter) before touching the boards.",
+      "safetyNoteSrc": {
+        "kind": "general",
+        "confidence": "high",
+        "basis": "the front button is marked STANDBY/ON on the cover drawing; capacitor discharge is general practice"
+      },
+      "src": {
+        "pdfPage": 2,
+        "manualPage": "cover",
+        "bbox": [
+          819,
+          2292,
+          1442,
+          72
+        ]
+      }
+    }
+  ],
+  "importantNoticeSrc": {
+    "pdfPage": 2,
+    "manualPage": "cover",
+    "bbox": [
+      795,
+      1535,
+      1510,
+      850
+    ]
+  },
+  "toServicePersonnel": [
+    {
+      "n": 1,
+      "title": "Critical Components Information",
+      "text": "1. Critical Components Information. Components having special characteristics are marked and must be replaced with parts having specifications equal to those originally installed.",
+      "plain": "Some parts are specially marked in this manual because their exact properties matter for safety. When you replace one of these, the new part must have the same specifications as the original.",
+      "beginner": "Certain parts, such as fuses, fusible (safety) resistors, mains capacitors, the power transformer and similar, are chosen so that the amplifier fails safely instead of catching fire or putting mains voltage on the case. Yamaha flags them in the schematic and parts list. Never fit a 'near enough' substitute for a flagged part. Fit the listed Yamaha part, or a replacement verified to meet every safety-critical specification of the original, not just its nominal rating: for a fuse also its time characteristic, breaking capacity and size; for a resistor its fusible or flame-proof type and wattage; for a capacitor its voltage and safety class; plus any safety approvals. Keep to the part listed for your board and market version.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high",
+        "basis": "general practice for safety-critical components; see the note at the head of the parts list (manual page 74) for the manual's own marking"
+      },
+      "src": {
+        "pdfPage": 3,
+        "manualPage": "1",
+        "bbox": [
+          212,
+          409,
+          960,
+          166
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "title": "Leakage Current Measurement (For 120V Models Only)",
+      "text": "2. Leakage Current Measurement (For 120V Models Only). When service has been completed, it is imperative to verify that all exposed conductive surfaces are properly insulated from supply circuits.",
+      "bullets": [
+        {
+          "text": "Meter impedance should be equivalent to 1500 ohm shunted by 0.15µF.",
+          "plain": "Use a leakage tester whose input looks like a 1500 Ω resistor in parallel with a 0.15 µF capacitor.",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              208,
+              785,
+              965,
+              85
+            ]
+          }
+        },
+        {
+          "text": "Leakage current must not exceed 0.5mA.",
+          "plain": "The leakage current must be 0.5 mA or less.",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              208,
+              892,
+              700,
+              50
+            ]
+          }
+        },
+        {
+          "text": "Be sure to test for leakage with the AC plug in both polarities.",
+          "plain": "Do the test with the supply connected both ways round (both polarities). On a service bench this is done with a leakage tester or test set-up that reverses the polarity for you; never force, file down or modify a polarized plug to turn it round.",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              208,
+              962,
+              905,
+              90
+            ]
+          }
+        }
+      ],
+      "plain": "After a repair (on the 120 V models) you must prove that no metal part a user can touch is connected to the mains. Do this by measuring the leakage current as described below.",
+      "see": "leakageTest",
+      "src": {
+        "pdfPage": 3,
+        "manualPage": "1",
+        "bbox": [
+          208,
+          593,
+          965,
+          460
+        ]
+      }
+    }
+  ],
+  "toServicePersonnelSrc": {
+    "pdfPage": 3,
+    "manualPage": "1",
+    "bbox": [
+      208,
+      290,
+      2040,
+      765
+    ]
+  },
+  "leakageTest": {
+    "title": "Leakage Current Measurement (For 120V Models Only)",
+    "appliesTo": "For 120V Models Only (as printed). On the specification page the 120 V models are U (U.S.A.) and C (Canada); the multi-voltage R and T models can also be set to 120 V.",
+    "appliesToSrc": {
+      "kind": "derived",
+      "basis": "heading on manual page 1 + Power Supply lines on manual page 3",
+      "confidence": "high"
+    },
+    "text": "When service has been completed, it is imperative to verify that all exposed conductive surfaces are properly insulated from supply circuits. ● Meter impedance should be equivalent to 1500 ohm shunted by 0.15µF. ● Leakage current must not exceed 0.5mA. ● Be sure to test for leakage with the AC plug in both polarities.",
+    "steps": [
+      {
+        "n": 1,
+        "plain": "Finish the repair and put the amplifier completely back together (all covers and screws fitted).",
+        "kind": "derived",
+        "basis": "'When service has been completed'",
+        "confidence": "high"
+      },
+      {
+        "n": 2,
+        "plain": "Stand the amplifier on an insulating (non-conducting) table, so the only path to earth is through your tester.",
+        "kind": "derived",
+        "basis": "figure: EQUIPMENT UNDER TEST drawn on an INSULATING TABLE",
+        "confidence": "high"
+      },
+      {
+        "n": 3,
+        "plain": "Plug the amplifier into the wall outlet and switch it on.",
+        "kind": "derived",
+        "basis": "figure: plug drawn between WALL OUTLET and EQUIPMENT UNDER TEST",
+        "confidence": "high"
+      },
+      {
+        "n": 4,
+        "plain": "Connect an AC leakage tester (or an equivalent meter network of 1500 Ω in parallel with 0.15 µF) between earth ground and each exposed metal part of the amplifier in turn, the cabinet, screws, jack shells, speaker terminals.",
+        "kind": "derived",
+        "basis": "figure: AC LEAKAGE TESTER OR EQUIVALENT with one lead to an earth symbol and one arrow to the equipment; text 'all exposed conductive surfaces'; bullet 1",
+        "confidence": "high"
+      },
+      {
+        "n": 5,
+        "plain": "Read the leakage current. It must not be more than 0.5 mA on any exposed metal part.",
+        "kind": "manual"
+      },
+      {
+        "n": 6,
+        "plain": "Repeat the measurements with the supply polarity reversed. Do this with the polarity-reversing switch of an approved leakage tester or a purpose-built bench test arrangement, on a qualified service bench. Do not pull the plug and turn it round in a wall outlet, and never force, file down or modify a polarized plug (the Canadian model's plug has a wide blade that must go in the wide slot). Both polarities must pass.",
+        "kind": "derived",
+        "basis": "Printed requirement: 'test for leakage with the AC plug in both polarities' (page 3). How to reverse polarity safely is added: the owner's manual's Canadian-model notice requires the wide blade in the wide slot, and the mechanical parts list (pdfPage 82, ref 16) gives one power cord VU122900 for U and C.",
+        "confidence": "high",
+        "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=6"
+      },
+      {
+        "n": 7,
+        "plain": "If any reading is above 0.5 mA, do not return the amplifier to use: find and fix the insulation fault first.",
+        "kind": "general",
+        "confidence": "high"
+      }
+    ],
+    "limits": [
+      {
+        "what": "leakage current (maximum)",
+        "value": "0.5mA",
+        "plainValue": "0.5 mA",
+        "src": {
+          "pdfPage": 3,
+          "manualPage": "1",
+          "bbox": [
+            208,
+            892,
+            700,
+            50
+          ]
+        }
+      },
+      {
+        "what": "meter impedance",
+        "value": "1500 ohm shunted by 0.15µF",
+        "plainValue": "1500 Ω in parallel with 0.15 µF",
+        "src": {
+          "pdfPage": 3,
+          "manualPage": "1",
+          "bbox": [
+            208,
+            785,
+            965,
+            85
+          ]
+        }
+      },
+      {
+        "what": "plug polarity",
+        "value": "test with the AC plug in both polarities",
+        "src": {
+          "pdfPage": 3,
+          "manualPage": "1",
+          "bbox": [
+            208,
+            962,
+            905,
+            90
+          ]
+        }
+      }
+    ],
+    "test": {
+      "maxLeakage_mA": 0.5,
+      "meterResistance_ohm": 1500,
+      "meterShuntCapacitance_uF": 0.15,
+      "bothPlugPolarities": true
+    },
+    "figure": {
+      "bbox": [
+        1285,
+        448,
+        965,
+        372
+      ],
+      "labels": [
+        {
+          "text": "WALL OUTLET",
+          "at": [
+            1360,
+            508
+          ]
+        },
+        {
+          "text": "EQUIPMENT UNDER TEST",
+          "at": [
+            1728,
+            506
+          ]
+        },
+        {
+          "text": "AC LEAKAGE TESTER OR EQUIVALENT",
+          "at": [
+            2125,
+            490
+          ]
+        },
+        {
+          "text": "INSULATING TABLE",
+          "at": [
+            1725,
+            760
+          ]
+        }
+      ],
+      "description": "Block sketch, left to right: a WALL OUTLET (two-slot socket); a mains plug and lead going to a box marked EQUIPMENT UNDER TEST, which sits on a slab marked INSULATING TABLE; and a box marked AC LEAKAGE TESTER OR EQUIVALENT. The tester has two connections: an arrow pointing at the equipment under test (its probe, touched to exposed metal) and a lead down to an earth-ground symbol."
+    },
+    "beginner": "Mains electricity must never reach the metal a person can touch. After a repair a pinched wire, a missing insulating washer or a solder splash can create a hidden path from the mains side to the case. The leakage tester measures the tiny current that would flow through a person standing on the ground and touching the amplifier; the 1500 Ω / 0.15 µF network imitates the human body. For this post-service test on the 120 V models, Yamaha's limit is 0.5 mA: that is the most the tester may read with that network, in both supply polarities. It is a pass/fail limit for this test, not a promise that such a current is harmless to touch; anything above it means an insulation fault to find and fix. The test is done in both polarities because a fault may only show when the live conductor is on one particular side. Reverse the polarity with the tester or bench set-up, never by forcing or modifying the plug; the Canadian model has a polarized plug.",
+    "beginnerSrc": {
+      "kind": "general",
+      "confidence": "high"
+    },
+    "technician": "Post-repair hot leakage check, 120 V models: EUT on insulating surface, powered from the line; leakage tester (1.5 kΩ // 0.15 µF network) from earth ground to every exposed conductive part; limit 0.5 mA (maximum measured value for this test, not a general safe-touch threshold); repeat in the reverse supply polarity using the tester's or bench supply's polarity-reversal facility. Do not reverse, force or modify the polarized (C model) plug.",
+    "safetyNote": "This test is done with the amplifier live, on a qualified service bench with an approved leakage tester or test arrangement. Touch only the insulated probe. The manual prints the procedure for the 120 V models only; for other markets follow the local electrical-safety test requirement.",
+    "safetyNoteSrc": {
+      "kind": "general",
+      "confidence": "high"
+    },
+    "src": {
+      "pdfPage": 3,
+      "manualPage": "1",
+      "bbox": [
+        208,
+        593,
+        2042,
+        460
+      ]
+    }
+  },
+  "chemicalNotice": {
+    "heading": "WARNING: CHEMICAL CONTENT NOTICE!",
+    "text": "The solder used in the production of this product contains LEAD. In addition, other electrical/electronic and/or plastic (where applicable) components may also contain traces of chemicals found by the California Health and Welfare Agency (and possibly other entities) to cause cancer and/or birth defects or other reproductive harm.\n\nDO NOT PLACE SOLDER, ELECTRICAL/ELECTRONIC OR PLASTIC COMPONENTS IN YOUR MOUTH FOR ANY REASON WHATSOEVER!\n\nAvoid prolonged, unprotected contact between solder and your skin! When soldering, do not inhale solder fumes or expose eyes to solder/flux vapor!\n\nIf you come in contact with solder or components located inside the enclosure of this product, wash your hands before handling food.",
+    "paragraphs": [
+      {
+        "text": "The solder used in the production of this product contains LEAD. In addition, other electrical/electronic and/or plastic (where applicable) components may also contain traces of chemicals found by the California Health and Welfare Agency (and possibly other entities) to cause cancer and/or birth defects or other reproductive harm.",
+        "plain": "The solder in this amplifier contains lead. Other electrical, electronic and plastic parts may also contain traces of chemicals that the California Health and Welfare Agency (and possibly other bodies) has found to cause cancer, birth defects or other reproductive harm.",
+        "src": {
+          "pdfPage": 3,
+          "manualPage": "1",
+          "bbox": [
+            212,
+            1196,
+            2050,
+            142
+          ]
+        }
+      },
+      {
+        "text": "DO NOT PLACE SOLDER, ELECTRICAL/ELECTRONIC OR PLASTIC COMPONENTS IN YOUR MOUTH FOR ANY REASON WHATSOEVER!",
+        "plain": "Never put solder or any electrical, electronic or plastic part in your mouth, for example, do not hold solder or screws between your lips or teeth.",
+        "src": {
+          "pdfPage": 3,
+          "manualPage": "1",
+          "bbox": [
+            212,
+            1366,
+            2050,
+            98
+          ]
+        }
+      },
+      {
+        "text": "Avoid prolonged, unprotected contact between solder and your skin! When soldering, do not inhale solder fumes or expose eyes to solder/flux vapor!",
+        "plain": "Do not handle solder with bare hands for long periods. When soldering, do not breathe the fumes and keep the solder and flux vapour away from your eyes.",
+        "src": {
+          "pdfPage": 3,
+          "manualPage": "1",
+          "bbox": [
+            212,
+            1505,
+            2050,
+            100
+          ]
+        }
+      },
+      {
+        "text": "If you come in contact with solder or components located inside the enclosure of this product, wash your hands before handling food.",
+        "plain": "After touching solder or any part inside the amplifier, wash your hands before you touch food.",
+        "src": {
+          "pdfPage": 3,
+          "manualPage": "1",
+          "bbox": [
+            212,
+            1642,
+            2050,
+            100
+          ]
+        }
+      }
+    ],
+    "plain": "The solder in this 1998 amplifier is leaded, and some parts may contain other harmful chemicals. Keep solder and parts out of your mouth, avoid long skin contact with solder, do not breathe soldering fumes or let them reach your eyes, and wash your hands after working inside the amplifier before you eat.",
+    "beginner": "Lead is a poison that builds up in the body. The practical rules: work in a ventilated place or use a fume extractor, do not eat, drink or smoke at the bench, and wash your hands when you finish. If you repair with modern lead-free solder, be aware it needs a hotter iron and does not always mix well with the old leaded joints.",
+    "beginnerSrc": {
+      "kind": "general",
+      "confidence": "high"
+    },
+    "src": {
+      "pdfPage": 3,
+      "manualPage": "1",
+      "bbox": [
+        212,
+        1098,
+        2050,
+        645
+      ]
+    }
+  },
+  "markets": [
+    {
+      "code": "U",
+      "name": "U. S. A model",
+      "asPrinted": "U ....... U. S. A model",
+      "region": "U.S.A.",
+      "summary": {
+        "powerSupply": "AC 120V, 60Hz",
+        "powerConsumption": "500W",
+        "videoSignalType": "NTSC",
+        "acOutlets": "2 switched (120W max. total) + 1 unswitched (180W max. total)",
+        "src": {
+          "pdfPage": 5,
+          "manualPage": "3",
+          "bbox": [
+            1285,
+            890,
+            965,
+            1250
+          ]
+        },
+        "note": "Gathered from the Power Supply, Power Consumption, Video Signal Type and AC Outlets lines of the specification page; see specs.json for each line."
+      },
+      "rearPanelDrawing": {
+        "pdfPage": 4,
+        "manualPage": "2",
+        "bbox": [
+          345,
+          487,
+          838,
+          735
+        ]
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1290,
+          2588,
+          380,
+          40
+        ]
+      }
+    },
+    {
+      "code": "C",
+      "name": "Canadian model",
+      "asPrinted": "C ....... Canadian model",
+      "region": "Canada",
+      "summary": {
+        "powerSupply": "AC 120V, 60Hz",
+        "powerConsumption": "500W, 650VA",
+        "videoSignalType": "NTSC",
+        "acOutlets": "2 switched (100W max. total) + 1 unswitched (180W max. total)",
+        "src": {
+          "pdfPage": 5,
+          "manualPage": "3",
+          "bbox": [
+            1285,
+            890,
+            965,
+            1250
+          ]
+        },
+        "note": "Gathered from the Power Supply, Power Consumption, Video Signal Type and AC Outlets lines of the specification page; see specs.json for each line."
+      },
+      "rearPanelDrawing": {
+        "pdfPage": 4,
+        "manualPage": "2",
+        "bbox": [
+          345,
+          1397,
+          838,
+          735
+        ]
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1290,
+          2630,
+          400,
+          40
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "British model",
+      "asPrinted": "B ....... British model",
+      "region": "Britain",
+      "summary": {
+        "powerSupply": "AC 230V, 50Hz",
+        "powerConsumption": "500W",
+        "videoSignalType": "PAL",
+        "acOutlets": "1 switched (100W max. total)",
+        "src": {
+          "pdfPage": 5,
+          "manualPage": "3",
+          "bbox": [
+            1285,
+            890,
+            965,
+            1250
+          ]
+        },
+        "note": "Gathered from the Power Supply, Power Consumption, Video Signal Type and AC Outlets lines of the specification page; see specs.json for each line."
+      },
+      "rearPanelDrawing": {
+        "pdfPage": 4,
+        "manualPage": "2",
+        "bbox": [
+          1425,
+          487,
+          815,
+          735
+        ]
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1290,
+          2670,
+          370,
+          40
+        ]
+      }
+    },
+    {
+      "code": "A",
+      "name": "Australian model",
+      "asPrinted": "A ....... Australian model",
+      "region": "Australia",
+      "summary": {
+        "powerSupply": "AC 240V, 50Hz",
+        "powerConsumption": "500W",
+        "videoSignalType": "PAL",
+        "acOutlets": "1 switched (100W max. total)",
+        "src": {
+          "pdfPage": 5,
+          "manualPage": "3",
+          "bbox": [
+            1285,
+            890,
+            965,
+            1250
+          ]
+        },
+        "note": "Gathered from the Power Supply, Power Consumption, Video Signal Type and AC Outlets lines of the specification page; see specs.json for each line."
+      },
+      "rearPanelDrawing": {
+        "pdfPage": 4,
+        "manualPage": "2",
+        "bbox": [
+          333,
+          2320,
+          840,
+          750
+        ]
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1290,
+          2712,
+          420,
+          40
+        ]
+      }
+    },
+    {
+      "code": "G",
+      "name": "European model",
+      "asPrinted": "G ....... European model",
+      "region": "Europe",
+      "summary": {
+        "powerSupply": "AC 230V, 50Hz",
+        "powerConsumption": "500W",
+        "videoSignalType": "PAL",
+        "acOutlets": "1 switched (100W max. total)",
+        "src": {
+          "pdfPage": 5,
+          "manualPage": "3",
+          "bbox": [
+            1285,
+            890,
+            965,
+            1250
+          ]
+        },
+        "note": "Gathered from the Power Supply, Power Consumption, Video Signal Type and AC Outlets lines of the specification page; see specs.json for each line."
+      },
+      "rearPanelDrawing": {
+        "pdfPage": 4,
+        "manualPage": "2",
+        "bbox": [
+          1405,
+          1400,
+          835,
+          735
+        ]
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1815,
+          2588,
+          410,
+          40
+        ]
+      }
+    },
+    {
+      "code": "R",
+      "name": "General model",
+      "asPrinted": "R ....... General model",
+      "region": "General (other export markets)",
+      "summary": {
+        "powerSupply": "AC 110/120/220/240V 60/50Hz",
+        "powerConsumption": "500W",
+        "videoSignalType": "NTSC/PAL",
+        "acOutlets": "2 switched (100W max. total) + 1 unswitched (200W max. total)",
+        "src": {
+          "pdfPage": 5,
+          "manualPage": "3",
+          "bbox": [
+            1285,
+            890,
+            965,
+            1250
+          ]
+        },
+        "note": "Gathered from the Power Supply, Power Consumption, Video Signal Type and AC Outlets lines of the specification page; see specs.json for each line."
+      },
+      "rearPanelDrawing": {
+        "pdfPage": 3,
+        "manualPage": "1",
+        "bbox": [
+          222,
+          2195,
+          1990,
+          845
+        ]
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1815,
+          2630,
+          390,
+          40
+        ]
+      }
+    },
+    {
+      "code": "T",
+      "name": "China model",
+      "asPrinted": "T ....... China model",
+      "region": "China",
+      "summary": {
+        "powerSupply": "AC 110/120/220/240V 60/50Hz",
+        "powerConsumption": "500W",
+        "videoSignalType": "NTSC/PAL",
+        "acOutlets": "2 switched (100W max. total) + 1 unswitched (200W max. total)",
+        "src": {
+          "pdfPage": 5,
+          "manualPage": "3",
+          "bbox": [
+            1285,
+            890,
+            965,
+            1250
+          ]
+        },
+        "note": "Gathered from the Power Supply, Power Consumption, Video Signal Type and AC Outlets lines of the specification page; see specs.json for each line."
+      },
+      "rearPanelDrawing": {
+        "pdfPage": 3,
+        "manualPage": "1",
+        "bbox": [
+          222,
+          2195,
+          1990,
+          845
+        ]
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1815,
+          2670,
+          360,
+          40
+        ]
+      }
+    }
+  ],
+  "marketsNote": "The legend is printed once, at the bottom of the specification page (manual page 3), in bold italics. 'J' (Japan) is not in this legend. The spelling 'U. S. A model' is the manual's.",
+  "marketsSrc": {
+    "pdfPage": 5,
+    "manualPage": "3",
+    "bbox": [
+      1285,
+      2585,
+      940,
+      170
+    ]
+  },
+  "finishes": [
+    {
+      "name": "Black",
+      "asPrinted": [
+        "Black Panel model (specification page)",
+        "Black model (dimension drawing)"
+      ],
+      "size": "435 x 191 x 473mm (17-1/8\" x 7-9/16\" x 18-5/8\")",
+      "weight": "23.0kg (50 lbs. 11 oz)",
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          2185,
+          965,
+          85
+        ]
+      }
+    },
+    {
+      "name": "Titanium",
+      "asPrinted": [
+        "Titanium & Gold Panel models (specification page)",
+        "Titanium model & Gold model (dimension drawing)"
+      ],
+      "size": "473 x 191.5 x 473mm (18-5/8\" x 7-9/16\" x 18-5/8\")",
+      "weight": "25.0kg (55 lbs. 1 oz)",
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          2262,
+          965,
+          90
+        ]
+      }
+    },
+    {
+      "name": "Gold",
+      "asPrinted": [
+        "Titanium & Gold Panel models (specification page)",
+        "Titanium model & Gold model (dimension drawing)"
+      ],
+      "size": "473 x 191.5 x 473mm (18-5/8\" x 7-9/16\" x 18-5/8\")",
+      "weight": "25.0kg (55 lbs. 1 oz)",
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          2262,
+          965,
+          90
+        ]
+      }
+    }
+  ],
+  "finishesNote": "The manual names three front-panel finishes: Black, Titanium and Gold. The titanium and gold versions are 38 mm wider (473 mm against 435 mm), 0.5 mm taller and 2 kg heavier; their dimension drawing shows an extra panel on each side of the cabinet. These pages do not say which markets received which finish, the parts lists (electrical: manual pages 74–91, mechanical: 95–98) are the place to look for finish- and market-specific parts.",
+  "finishesNoteSrc": {
+    "kind": "derived",
+    "basis": "Dimensions and Weight lines on manual page 3; dimension drawings on manual page 5",
+    "confidence": "high"
+  }
+}

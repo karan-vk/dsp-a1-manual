@@ -1,0 +1,1090 @@
+{
+  "_doc": "Modern buyable replacement candidates for the DSP-A1 resistor batch b4 (32 specs: flame-proof carbon, metal-oxide, fusible, metal-plate, wirewound), plus a generic guide for ordinary 1/4 W carbon film and 1/10 W chip resistors. Safety-critical specs (flame-proof, fusible, metal oxide, wirewound) are marked. Only links opened in this session are linkVerified=true. Families with no verified value-specific page have no links and noModernEquivalent=false; treat them as leads, not orders.",
+  "batch": "b4-resistors",
+  "accessed": "2026-12-03",
+  "items": [
+    {
+      "specId": "s0048",
+      "type": "R.CAR.FP",
+      "desc": "180Ω 1/4W",
+      "partNos": [
+        "HV455180"
+      ],
+      "plain": "180 Ω 1/4 W flame-proof carbon resistor",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0049",
+      "type": "R.CAR.FP",
+      "desc": "150Ω 1/4W",
+      "partNos": [
+        "HV455150"
+      ],
+      "plain": "150 Ω 1/4 W flame-proof carbon resistor",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0050",
+      "type": "R.CAR.FP",
+      "desc": "1.5KΩ 1/4W",
+      "partNos": [
+        "HV456150"
+      ],
+      "plain": "1.5 kΩ 1/4 W flame-proof carbon resistor",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0051",
+      "type": "R.CAR.FP",
+      "desc": "4.7Ω 1/4W",
+      "partNos": [
+        "HV453470"
+      ],
+      "plain": "4.7 Ω 1/4 W flame-proof carbon resistor (23 positions)",
+      "safety": true,
+      "safetyNote": "Flame-proof class matched to a coated carbon-film family (Stackpole CFM14, flame-retardant coating). Not confirmed on the distributor page: maximum working voltage, overload/pulse behaviour and lead spacing. Before fitting in this safety position, check the Stackpole datasheet or have a qualified technician confirm. If in doubt keep the Yamaha part.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0052",
+      "type": "R.CAR.FP",
+      "desc": "3.3Ω 1/4W",
+      "partNos": [
+        "HV453330"
+      ],
+      "plain": "3.3 Ω 1/4 W flame-proof carbon resistor",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0124",
+      "type": "R.CAR.FP",
+      "desc": "4.7KΩ 1/4W",
+      "partNos": [
+        "HV456470"
+      ],
+      "plain": "4.7 kΩ 1/4 W flame-proof carbon resistor",
+      "safety": true,
+      "safetyNote": "Flame-proof class matched to a coated carbon-film family (Stackpole CFM14, flame-retardant coating). Not confirmed on the distributor page: maximum working voltage, overload/pulse behaviour and lead spacing. Before fitting in this safety position, check the Stackpole datasheet or have a qualified technician confirm. If in doubt keep the Yamaha part.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0126",
+      "type": "R.CAR.FP",
+      "desc": "8.2KΩ 1/4W",
+      "partNos": [
+        "HV456820"
+      ],
+      "plain": "8.2 kΩ 1/4 W flame-proof carbon resistor",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0127",
+      "type": "R.CAR.FP",
+      "desc": "100Ω 1/4W",
+      "partNos": [
+        "HV455100"
+      ],
+      "plain": "100 Ω 1/4 W flame-proof carbon resistor",
+      "safety": true,
+      "safetyNote": "Flame-proof class matched to a coated carbon-film family (Stackpole CFM14, flame-retardant coating). Not confirmed on the distributor page: maximum working voltage, overload/pulse behaviour and lead spacing. Before fitting in this safety position, check the Stackpole datasheet or have a qualified technician confirm. If in doubt keep the Yamaha part.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": "CFM14JT100R",
+          "series": "CFM14",
+          "specs": "1/4 W, ±5%, carbon film, axial, flame-retardant coating, 'safety' listing; max working voltage not printed on the page",
+          "why": "exact class (coated carbon film, flame-retardant) and power; value page verified",
+          "fitNotes": "Yamaha lead spacing unknown; check on board",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CFM14JT100R/1742057",
+              "linkVerified": true,
+              "price": "0.10",
+              "currency": "USD",
+              "qty": 1,
+              "stock": 14622,
+              "note": "20 weeks manufacturer lead time; stock as seen on page",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Value-specific page verified for this value. Other values in the CFM14 family not checked."
+    },
+    {
+      "specId": "s0128",
+      "type": "R.CAR.FP",
+      "desc": "2.2Ω 1/4W",
+      "partNos": [
+        "HV453220"
+      ],
+      "plain": "2.2 Ω 1/4 W flame-proof carbon resistor",
+      "safety": true,
+      "safetyNote": "Flame-proof class matched to a coated carbon-film family (Stackpole CFM14, flame-retardant coating). Not confirmed on the distributor page: maximum working voltage, overload/pulse behaviour and lead spacing. Before fitting in this safety position, check the Stackpole datasheet or have a qualified technician confirm. If in doubt keep the Yamaha part.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0130",
+      "type": "R.CAR.FP",
+      "desc": "3.3KΩ 1/4W",
+      "partNos": [
+        "HV456330"
+      ],
+      "plain": "3.3 kΩ 1/4 W flame-proof carbon resistor",
+      "safety": true,
+      "safetyNote": "Flame-proof class matched to a coated carbon-film family (Stackpole CFM14, flame-retardant coating). Not confirmed on the distributor page: maximum working voltage, overload/pulse behaviour and lead spacing. Before fitting in this safety position, check the Stackpole datasheet or have a qualified technician confirm. If in doubt keep the Yamaha part.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0132",
+      "type": "R.CAR.FP",
+      "desc": "220Ω 1/4W",
+      "partNos": [
+        "HV455220"
+      ],
+      "plain": "220 Ω 1/4 W flame-proof carbon resistor",
+      "safety": true,
+      "safetyNote": "Flame-proof class matched to a coated carbon-film family (Stackpole CFM14, flame-retardant coating). Not confirmed on the distributor page: maximum working voltage, overload/pulse behaviour and lead spacing. Before fitting in this safety position, check the Stackpole datasheet or have a qualified technician confirm. If in doubt keep the Yamaha part.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": "CFM14JT220R",
+          "series": "CFM14",
+          "specs": "1/4 W, ±5%, carbon film, axial, flame-retardant coating, 'safety' listing; max working voltage not printed on the page",
+          "why": "exact class (coated carbon film, flame-retardant) and power; value page verified",
+          "fitNotes": "Yamaha lead spacing unknown; check on board",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/stackpole-electronics-inc/CFM14JT220R/1742139",
+              "linkVerified": true,
+              "price": "0.16",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": 58312,
+              "note": "20 weeks manufacturer lead time; stock as seen on page",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Value-specific page verified for this value. Other values in the CFM14 family not checked."
+    },
+    {
+      "specId": "s0134",
+      "type": "R.CAR.FP",
+      "desc": "15KΩ 1/4W",
+      "partNos": [
+        "HV457150"
+      ],
+      "plain": "15 kΩ 1/4 W flame-proof carbon resistor",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0135",
+      "type": "R.CAR.FP",
+      "desc": "680Ω 1/4W",
+      "partNos": [
+        "HV455680"
+      ],
+      "plain": "680 Ω 1/4 W flame-proof carbon resistor",
+      "safety": true,
+      "safetyNote": "Flame-proof class matched to a coated carbon-film family (Stackpole CFM14, flame-retardant coating). Not confirmed on the distributor page: maximum working voltage, overload/pulse behaviour and lead spacing. Before fitting in this safety position, check the Stackpole datasheet or have a qualified technician confirm. If in doubt keep the Yamaha part.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0138",
+      "type": "R.CAR.FP",
+      "desc": "47Ω 1/4W",
+      "partNos": [
+        "HV454470"
+      ],
+      "plain": "47 Ω 1/4 W flame-proof carbon resistor",
+      "safety": true,
+      "safetyNote": "Flame-proof class matched to a coated carbon-film family (Stackpole CFM14, flame-retardant coating). Not confirmed on the distributor page: maximum working voltage, overload/pulse behaviour and lead spacing. Before fitting in this safety position, check the Stackpole datasheet or have a qualified technician confirm. If in doubt keep the Yamaha part.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0143",
+      "type": "R.CAR.FP",
+      "desc": "10Ω 1/4W",
+      "partNos": [
+        "HV454100"
+      ],
+      "plain": "10 Ω 1/4 W flame-proof carbon resistor",
+      "safety": true,
+      "safetyNote": "Flame-proof class matched to a coated carbon-film family (Stackpole CFM14, flame-retardant coating). Not confirmed on the distributor page: maximum working voltage, overload/pulse behaviour and lead spacing. Before fitting in this safety position, check the Stackpole datasheet or have a qualified technician confirm. If in doubt keep the Yamaha part.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0231",
+      "type": "R.CAR.FP",
+      "desc": "1Ω 1/4W",
+      "partNos": [
+        "HV453100"
+      ],
+      "plain": "1 Ω 1/4 W flame-proof carbon resistor",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0309",
+      "type": "R.CAR.FP",
+      "desc": "2.7KΩ 1/4W",
+      "partNos": [
+        "HV456270"
+      ],
+      "plain": "2.7 kΩ 1/4 W flame-proof carbon resistor",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "CFM14",
+          "specs": "1/4 W carbon film, axial, flame-retardant coating, Stackpole 'safety' listing (family per DigiKey); value-specific order number not found in this batch",
+          "why": "same construction class as the flame-proof carbon resistor (coated carbon film) and same 1/4 W power; family covers the value range",
+          "fitNotes": "Yamaha lead spacing is not decoded in the manual (HV4x part prefix); check the board before ordering",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No value-specific page found in this batch for this value; family only."
+    },
+    {
+      "specId": "s0125",
+      "type": "R.MTL.OXD",
+      "desc": "10Ω 1W",
+      "partNos": [
+        "HL314100"
+      ],
+      "plain": "10 Ω 1 W metal oxide film resistor",
+      "safety": true,
+      "safetyNote": "Metal-oxide class matched to flame-proof metal oxide film families (Stackpole RSMF, TE ROX). Value-specific orders not verified. Check the datasheet for 1 W power, voltage and pulse rating before fitting; if in doubt keep the Yamaha part or have a technician confirm.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "RSMF1JT",
+          "specs": "1 W, ±5%, metal oxide film, axial, flame-proof, 'safety' (family per DigiKey; 1 kΩ and 0.22 Ω values seen)",
+          "why": "same class (metal oxide film, flame-proof) and power; value-specific page not found in this batch",
+          "fitNotes": "axial, body larger than a 1/4 W; check clearance on board",
+          "links": [],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "TE Connectivity (Neohm ROX)",
+          "mpn": null,
+          "series": "ROX1S",
+          "specs": "1 W, ±5%, metal oxide film, axial, flame-proof, pulse-withstanding, safety (1 kΩ verified on DigiKey)",
+          "why": "alternative maker of the same class at 1 W",
+          "fitNotes": "axial; check board",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Family-level only; the value-specific page was not found in this batch."
+    },
+    {
+      "specId": "s0129",
+      "type": "R.MTL.OXD",
+      "desc": "33Ω 1W",
+      "partNos": [
+        "HL314330"
+      ],
+      "plain": "33 Ω 1 W metal oxide film resistor",
+      "safety": true,
+      "safetyNote": "Metal-oxide class matched to flame-proof metal oxide film families (Stackpole RSMF, TE ROX). Value-specific orders not verified. Check the datasheet for 1 W power, voltage and pulse rating before fitting; if in doubt keep the Yamaha part or have a technician confirm.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "RSMF1JT",
+          "specs": "1 W, ±5%, metal oxide film, axial, flame-proof, 'safety' (family per DigiKey; 1 kΩ and 0.22 Ω values seen)",
+          "why": "same class (metal oxide film, flame-proof) and power; value-specific page not found in this batch",
+          "fitNotes": "axial, body larger than a 1/4 W; check clearance on board",
+          "links": [],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "TE Connectivity (Neohm ROX)",
+          "mpn": null,
+          "series": "ROX1S",
+          "specs": "1 W, ±5%, metal oxide film, axial, flame-proof, pulse-withstanding, safety (1 kΩ verified on DigiKey)",
+          "why": "alternative maker of the same class at 1 W",
+          "fitNotes": "axial; check board",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Family-level only; the value-specific page was not found in this batch."
+    },
+    {
+      "specId": "s0144",
+      "type": "R.MTL.OXD",
+      "desc": "220Ω 1W",
+      "partNos": [
+        "HL315220"
+      ],
+      "plain": "220 Ω 1 W metal oxide film resistor (2 positions)",
+      "safety": true,
+      "safetyNote": "Metal-oxide class matched to flame-proof metal oxide film families (Stackpole RSMF, TE ROX). Value-specific orders not verified. Check the datasheet for 1 W power, voltage and pulse rating before fitting; if in doubt keep the Yamaha part or have a technician confirm.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "RSMF1JT",
+          "specs": "1 W, ±5%, metal oxide film, axial, flame-proof, 'safety' (family per DigiKey; 1 kΩ and 0.22 Ω values seen)",
+          "why": "same class (metal oxide film, flame-proof) and power; value-specific page not found in this batch",
+          "fitNotes": "axial, body larger than a 1/4 W; check clearance on board",
+          "links": [],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "TE Connectivity (Neohm ROX)",
+          "mpn": null,
+          "series": "ROX1S",
+          "specs": "1 W, ±5%, metal oxide film, axial, flame-proof, pulse-withstanding, safety (1 kΩ verified on DigiKey)",
+          "why": "alternative maker of the same class at 1 W",
+          "fitNotes": "axial; check board",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Family-level only; the value-specific page was not found in this batch."
+    },
+    {
+      "specId": "s0307",
+      "type": "R.MTL.OXD",
+      "desc": "56Ω 1W",
+      "partNos": [
+        "HL314560"
+      ],
+      "plain": "56 Ω 1 W metal oxide film resistor",
+      "safety": true,
+      "safetyNote": "Metal-oxide class matched to flame-proof metal oxide film families (Stackpole RSMF, TE ROX). Value-specific orders not verified. Check the datasheet for 1 W power, voltage and pulse rating before fitting; if in doubt keep the Yamaha part or have a technician confirm.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": null,
+          "series": "RSMF1JT",
+          "specs": "1 W, ±5%, metal oxide film, axial, flame-proof, 'safety' (family per DigiKey; 1 kΩ and 0.22 Ω values seen)",
+          "why": "same class (metal oxide film, flame-proof) and power; value-specific page not found in this batch",
+          "fitNotes": "axial, body larger than a 1/4 W; check clearance on board",
+          "links": [],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "TE Connectivity (Neohm ROX)",
+          "mpn": null,
+          "series": "ROX1S",
+          "specs": "1 W, ±5%, metal oxide film, axial, flame-proof, pulse-withstanding, safety (1 kΩ verified on DigiKey)",
+          "why": "alternative maker of the same class at 1 W",
+          "fitNotes": "axial; check board",
+          "links": [],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Family-level only; the value-specific page was not found in this batch."
+    },
+    {
+      "specId": "s0308",
+      "type": "R.MTL.OXD",
+      "desc": "27Ω 2W",
+      "partNos": [
+        "HL324270"
+      ],
+      "plain": "27 Ω 2 W metal oxide film resistor",
+      "safety": true,
+      "safetyNote": "Metal-oxide class matched to flame-proof metal oxide film families (Stackpole RSMF, TE ROX). Value-specific orders not verified. Check the datasheet for 1 W power, voltage and pulse rating before fitting; if in doubt keep the Yamaha part or have a technician confirm.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Stackpole",
+          "mpn": "RSMF2JT27R0",
+          "series": "RSMF2",
+          "specs": "27 Ω, ±5%, 2 W, metal oxide film, axial, flame-proof, 'safety' listing; max working voltage not printed on DigiKey (third-party snippets give 350 V, not verified on DigiKey page)",
+          "why": "exact value, power and class (flame-proof metal oxide film)",
+          "fitNotes": "axial, larger than 1/4 W; check clearance on board",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.de/en/products/detail/stackpole-electronics-inc/RSMF2JT27R0/1694930",
+              "linkVerified": true,
+              "price": "0.16",
+              "currency": "EUR",
+              "qty": 1,
+              "note": "page shows conflicting stock (0 in stock vs 2,500 estimated); check before ordering",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Exact value, power and class match; voltage rating and overload behaviour to be confirmed on datasheet."
+    },
+    {
+      "specId": "s0133",
+      "type": "R.FUS",
+      "desc": "150Ω 1/4W",
+      "partNos": [
+        "VK188000"
+      ],
+      "plain": "150 Ω 1/4 W fusible resistor (5)",
+      "safety": true,
+      "safetyNote": "Fusible class is safety-critical. No verified distributor page for this exact value and fusing behaviour was found. The only candidate family is KOA RF (1/4 W fusing, 250 V listed on a Mouser search snippet, not opened). Do not substitute an ordinary or flame-proof resistor. Order only an exact fusible match confirmed on its datasheet (value, 1/4 W, voltage, fusing time), or refit the Yamaha part. Have a qualified technician approve the choice.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "KOA Speer",
+          "mpn": null,
+          "series": "RF (fusing, flame-retardant coated, 1/4 W)",
+          "specs": "per Mouser listing seen in search (not opened): 1/4 W, 5%, 250 V, flame-retardant coating UL94 V-0, quick fusing under overload; metal film. Value-specific MPN for this position not verified",
+          "why": "only fusible 1/4 W family found in this batch that is a fusing resistor by design; still needs value and fusing-curve check",
+          "fitNotes": "axial; check lead spacing on board",
+          "links": [
+            {
+              "distributor": "Mouser",
+              "url": "https://www.mouser.co.il/c/passive-components/resistors/?series=RF",
+              "linkVerified": false,
+              "note": "Mouser product pages blocked to automated fetch; URL is a series listing seen in search, not opened",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No verified value-specific fusible part in this batch. Fusible class must match exactly; do not use an ordinary resistor."
+    },
+    {
+      "specId": "s0136",
+      "type": "R.FUS",
+      "desc": "3.3KΩ 1/4W",
+      "partNos": [
+        "VK189500"
+      ],
+      "plain": "3.3 kΩ 1/4 W fusible resistor (5)",
+      "safety": true,
+      "safetyNote": "Fusible class is safety-critical. No verified distributor page for this exact value and fusing behaviour was found. The only candidate family is KOA RF (1/4 W fusing, 250 V listed on a Mouser search snippet, not opened). Do not substitute an ordinary or flame-proof resistor. Order only an exact fusible match confirmed on its datasheet (value, 1/4 W, voltage, fusing time), or refit the Yamaha part. Have a qualified technician approve the choice.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "KOA Speer",
+          "mpn": null,
+          "series": "RF (fusing, flame-retardant coated, 1/4 W)",
+          "specs": "per Mouser listing seen in search (not opened): 1/4 W, 5%, 250 V, flame-retardant coating UL94 V-0, quick fusing under overload; metal film. Value-specific MPN for this position not verified",
+          "why": "only fusible 1/4 W family found in this batch that is a fusing resistor by design; still needs value and fusing-curve check",
+          "fitNotes": "axial; check lead spacing on board",
+          "links": [
+            {
+              "distributor": "Mouser",
+              "url": "https://www.mouser.co.il/c/passive-components/resistors/?series=RF",
+              "linkVerified": false,
+              "note": "Mouser product pages blocked to automated fetch; URL is a series listing seen in search, not opened",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No verified value-specific fusible part in this batch. Fusible class must match exactly; do not use an ordinary resistor."
+    },
+    {
+      "specId": "s0137",
+      "type": "R.FUS",
+      "desc": "560Ω 1/4W",
+      "partNos": [
+        "VK188700"
+      ],
+      "plain": "560 Ω 1/4 W fusible resistor (5)",
+      "safety": true,
+      "safetyNote": "Fusible class is safety-critical. No verified distributor page for this exact value and fusing behaviour was found. The only candidate family is KOA RF (1/4 W fusing, 250 V listed on a Mouser search snippet, not opened). Do not substitute an ordinary or flame-proof resistor. Order only an exact fusible match confirmed on its datasheet (value, 1/4 W, voltage, fusing time), or refit the Yamaha part. Have a qualified technician approve the choice.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "KOA Speer",
+          "mpn": null,
+          "series": "RF (fusing, flame-retardant coated, 1/4 W)",
+          "specs": "per Mouser listing seen in search (not opened): 1/4 W, 5%, 250 V, flame-retardant coating UL94 V-0, quick fusing under overload; metal film. Value-specific MPN for this position not verified",
+          "why": "only fusible 1/4 W family found in this batch that is a fusing resistor by design; still needs value and fusing-curve check",
+          "fitNotes": "axial; check lead spacing on board",
+          "links": [
+            {
+              "distributor": "Mouser",
+              "url": "https://www.mouser.co.il/c/passive-components/resistors/?series=RF",
+              "linkVerified": false,
+              "note": "Mouser product pages blocked to automated fetch; URL is a series listing seen in search, not opened",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No verified value-specific fusible part in this batch. Fusible class must match exactly; do not use an ordinary resistor."
+    },
+    {
+      "specId": "s0139",
+      "type": "R.FUS",
+      "desc": "1.2KΩ 1/4W",
+      "partNos": [
+        "VK189100"
+      ],
+      "plain": "1.2 kΩ 1/4 W fusible resistor (5)",
+      "safety": true,
+      "safetyNote": "Fusible class is safety-critical. No verified distributor page for this exact value and fusing behaviour was found. The only candidate family is KOA RF (1/4 W fusing, 250 V listed on a Mouser search snippet, not opened). Do not substitute an ordinary or flame-proof resistor. Order only an exact fusible match confirmed on its datasheet (value, 1/4 W, voltage, fusing time), or refit the Yamaha part. Have a qualified technician approve the choice.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "KOA Speer",
+          "mpn": null,
+          "series": "RF (fusing, flame-retardant coated, 1/4 W)",
+          "specs": "per Mouser listing seen in search (not opened): 1/4 W, 5%, 250 V, flame-retardant coating UL94 V-0, quick fusing under overload; metal film. Value-specific MPN for this position not verified",
+          "why": "only fusible 1/4 W family found in this batch that is a fusing resistor by design; still needs value and fusing-curve check",
+          "fitNotes": "axial; check lead spacing on board",
+          "links": [
+            {
+              "distributor": "Mouser",
+              "url": "https://www.mouser.co.il/c/passive-components/resistors/?series=RF",
+              "linkVerified": false,
+              "note": "Mouser product pages blocked to automated fetch; URL is a series listing seen in search, not opened",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No verified value-specific fusible part in this batch. Fusible class must match exactly; do not use an ordinary resistor."
+    },
+    {
+      "specId": "s0140",
+      "type": "R.FUS",
+      "desc": "330Ω 1/4W",
+      "partNos": [
+        "VK188400"
+      ],
+      "plain": "330 Ω 1/4 W fusible resistor (7)",
+      "safety": true,
+      "safetyNote": "Fusible class is safety-critical. No verified distributor page for this exact value and fusing behaviour was found. The only candidate family is KOA RF (1/4 W fusing, 250 V listed on a Mouser search snippet, not opened). Do not substitute an ordinary or flame-proof resistor. Order only an exact fusible match confirmed on its datasheet (value, 1/4 W, voltage, fusing time), or refit the Yamaha part. Have a qualified technician approve the choice.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "KOA Speer",
+          "mpn": null,
+          "series": "RF (fusing, flame-retardant coated, 1/4 W)",
+          "specs": "per Mouser listing seen in search (not opened): 1/4 W, 5%, 250 V, flame-retardant coating UL94 V-0, quick fusing under overload; metal film. Value-specific MPN for this position not verified",
+          "why": "only fusible 1/4 W family found in this batch that is a fusing resistor by design; still needs value and fusing-curve check",
+          "fitNotes": "axial; check lead spacing on board",
+          "links": [
+            {
+              "distributor": "Mouser",
+              "url": "https://www.mouser.co.il/c/passive-components/resistors/?series=RF",
+              "linkVerified": false,
+              "note": "Mouser product pages blocked to automated fetch; URL is a series listing seen in search, not opened",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No verified value-specific fusible part in this batch. Fusible class must match exactly; do not use an ordinary resistor."
+    },
+    {
+      "specId": "s0141",
+      "type": "R.FUS",
+      "desc": "4.7Ω 1/4W",
+      "partNos": [
+        "VE009700"
+      ],
+      "plain": "4.7 Ω 1/4 W fusible resistor (6)",
+      "safety": true,
+      "safetyNote": "Fusible class is safety-critical. No verified distributor page for this exact value and fusing behaviour was found. The only candidate family is KOA RF (1/4 W fusing, 250 V listed on a Mouser search snippet, not opened). Do not substitute an ordinary or flame-proof resistor. Order only an exact fusible match confirmed on its datasheet (value, 1/4 W, voltage, fusing time), or refit the Yamaha part. Have a qualified technician approve the choice.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "KOA Speer",
+          "mpn": null,
+          "series": "RF (fusing, flame-retardant coated, 1/4 W)",
+          "specs": "per Mouser listing seen in search (not opened): 1/4 W, 5%, 250 V, flame-retardant coating UL94 V-0, quick fusing under overload; metal film. Value-specific MPN for this position not verified",
+          "why": "only fusible 1/4 W family found in this batch that is a fusing resistor by design; still needs value and fusing-curve check",
+          "fitNotes": "axial; check lead spacing on board",
+          "links": [
+            {
+              "distributor": "Mouser",
+              "url": "https://www.mouser.co.il/c/passive-components/resistors/?series=RF",
+              "linkVerified": false,
+              "note": "Mouser product pages blocked to automated fetch; URL is a series listing seen in search, not opened",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No verified value-specific fusible part in this batch. Fusible class must match exactly; do not use an ordinary resistor."
+    },
+    {
+      "specId": "s0304",
+      "type": "R.FUS",
+      "desc": "100Ω 1/4W",
+      "partNos": [
+        "VK187800"
+      ],
+      "plain": "100 Ω 1/4 W fusible resistor (1)",
+      "safety": true,
+      "safetyNote": "Fusible class is safety-critical. No verified distributor page for this exact value and fusing behaviour was found. The only candidate family is KOA RF (1/4 W fusing, 250 V listed on a Mouser search snippet, not opened). Do not substitute an ordinary or flame-proof resistor. Order only an exact fusible match confirmed on its datasheet (value, 1/4 W, voltage, fusing time), or refit the Yamaha part. Have a qualified technician approve the choice.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "KOA Speer",
+          "mpn": null,
+          "series": "RF (fusing, flame-retardant coated, 1/4 W)",
+          "specs": "per Mouser listing seen in search (not opened): 1/4 W, 5%, 250 V, flame-retardant coating UL94 V-0, quick fusing under overload; metal film. Value-specific MPN for this position not verified",
+          "why": "only fusible 1/4 W family found in this batch that is a fusing resistor by design; still needs value and fusing-curve check",
+          "fitNotes": "axial; check lead spacing on board",
+          "links": [
+            {
+              "distributor": "Mouser",
+              "url": "https://www.mouser.co.il/c/passive-components/resistors/?series=RF",
+              "linkVerified": false,
+              "note": "Mouser product pages blocked to automated fetch; URL is a series listing seen in search, not opened",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No verified value-specific fusible part in this batch. Fusible class must match exactly; do not use an ordinary resistor."
+    },
+    {
+      "specId": "s0310",
+      "type": "R.FUS",
+      "desc": "680Ω 1/4W",
+      "partNos": [
+        "VK188800"
+      ],
+      "plain": "680 Ω 1/4 W fusible resistor (2)",
+      "safety": false,
+      "safetyNote": "Fusible class is safety-critical. No verified distributor page for this exact value and fusing behaviour was found. The only candidate family is KOA RF (1/4 W fusing, 250 V listed on a Mouser search snippet, not opened). Do not substitute an ordinary or flame-proof resistor. Order only an exact fusible match confirmed on its datasheet (value, 1/4 W, voltage, fusing time), or refit the Yamaha part. Have a qualified technician approve the choice.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "KOA Speer",
+          "mpn": null,
+          "series": "RF (fusing, flame-retardant coated, 1/4 W)",
+          "specs": "per Mouser listing seen in search (not opened): 1/4 W, 5%, 250 V, flame-retardant coating UL94 V-0, quick fusing under overload; metal film. Value-specific MPN for this position not verified",
+          "why": "only fusible 1/4 W family found in this batch that is a fusing resistor by design; still needs value and fusing-curve check",
+          "fitNotes": "axial; check lead spacing on board",
+          "links": [
+            {
+              "distributor": "Mouser",
+              "url": "https://www.mouser.co.il/c/passive-components/resistors/?series=RF",
+              "linkVerified": false,
+              "note": "Mouser product pages blocked to automated fetch; URL is a series listing seen in search, not opened",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No verified value-specific fusible part in this batch. Fusible class must match exactly; do not use an ordinary resistor."
+    },
+    {
+      "specId": "s0142",
+      "type": "R.MTL.PLAT",
+      "desc": "0.22Ω+0.22 5W",
+      "partNos": [
+        "VJ787600"
+      ],
+      "plain": "0.22 Ω + 0.22 Ω 5 W metal plate resistor (5)",
+      "safety": true,
+      "safetyNote": "Metal-plate class: no distributor product was found that is a true metal-plate type. KOA BPR (metal element) matches 0.22 Ω, 5%, 5 W, flame-retardant. Confirm the '0.22Ω+0.22' value from the schematic (it may be two parts). Do not use a close substitute; if the match is not clear, use the Yamaha part or a technician.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "KOA Speer",
+          "mpn": "BPR58CR22J",
+          "series": "BPR",
+          "specs": "0.22 Ω (220 mΩ), ±5%, 5 W, metal element, radial, flame-retardant coating, 'safety' listing; body 14.00 × 5.00 mm",
+          "why": "exact value, tolerance, power and flame-retardant safety class; metal element construction (closest to metal-plate in this batch)",
+          "fitNotes": "radial 14 × 5 mm; check mounting, hole pitch and clearance on board against Yamaha part",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/koa-speer-electronics-inc/BPR58CR22J/21681121",
+              "linkVerified": true,
+              "price": "2.11",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "784 in stock (as seen); lead 16 weeks",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "Stackpole",
+          "mpn": "MPR5JBR220",
+          "series": "MPR",
+          "specs": "0.22 Ω, ±5%, 5 W, metal film, radial, flame-proof, 'safety' listing; body 0.551 in × 0.197 in",
+          "why": "same value and power, flame-proof safety class; metal film rather than metal plate",
+          "fitNotes": "same radial size as KOA; check board",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/stackpole-electronics-inc/MPR5JBR220/6272777",
+              "linkVerified": true,
+              "price": "0.43",
+              "currency": "USD",
+              "qty": 6000,
+              "stock": "only sold in 6,000 qty as seen; 'Available to order'; lead 9 weeks",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Two verified 5 W 0.22 Ω 5% flame-retardant radial parts; both differ in construction (metal element / metal film) from a metal plate. Confirm value notation from the schematic."
+    },
+    {
+      "specId": "s0131",
+      "type": "R.WW",
+      "desc": "0.22Ω 5W",
+      "partNos": [
+        "HZ003050"
+      ],
+      "plain": "0.22 Ω 5 W wirewound resistor (4)",
+      "safety": true,
+      "safetyNote": "Wirewound class matched exactly on value (0.22 Ω), tolerance (±5%), power (5 W) and flame-proof construction, all printed on the DigiKey page. Maximum working voltage and fusing behaviour are not printed. Confirm on datasheet.",
+      "options": [
+        {
+          "rank": 1,
+          "maker": "TE Connectivity",
+          "mpn": "SQMW5R22J",
+          "series": "SQMW",
+          "specs": "0.22 Ω (220 mΩ), ±5%, 5 W, wirewound, radial, cement coated, flame-proof, moisture-resistant, 'safety' listing; 13.0 × 9.0 mm",
+          "why": "exact value, tolerance, power and flame-proof class (wirewound)",
+          "fitNotes": "radial 13 × 9 mm; check mounting holes and clearance against the Yamaha part",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.be/en/products/detail/te-connectivity-passive-product/SQMW5R22J/2055559",
+              "linkVerified": true,
+              "price": "1.02",
+              "currency": "EUR",
+              "qty": 1,
+              "stock": "stock unclear on page (reads 1,351); lead 14 weeks; price excl. VAT",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Only one verified exact match. Other 0.22 Ω wirewound 5 W parts found are ±10% (Yageo PSP500KB-0R22, Stackpole CB5KBR220) and do not match the ±5% class. TT Welwyn ULW5-22RJT075 is fusible but 22 Ω, so not a match."
+    },
+    {
+      "specId": "generic-resistors",
+      "type": "R.CAR / R.CAR.CHP (generic, not flame-proof)",
+      "desc": "ordinary 1/4 W carbon film and 1/10 W chip resistors (manual tables carbonResistors and chipResistors)",
+      "partNos": [],
+      "plain": "Buying guide for ordinary small resistors. These are NOT flame-proof or fusible; do not use them where the Yamaha part is flame-proof or fusible.",
+      "safety": false,
+      "safetyNote": null,
+      "guide": {
+        "carbonFilm14W": "Manual carbonResistors table: 1/4 W Type part numbers (HJ35/HF45 prefixes, 1/6 W type HF85). Buy 1/4 W type where the table says 1/4 W. HF45 is the small body (5 mm lead span per the manual's own note); HJ35 is 10 mm lead span. Read the value from the table and buy a 1/4 W, ±5% carbon film part. Check the table's 39 Ω row: it prints HJ35 4470 (probable misprint; 39 Ω should be HJ35 4390). Verify before ordering.",
+        "carbonFilmExample": "Yageo CFR-25JB-52-100R (DigiKey) is a verified 1/4 W, ±5%, carbon film, axial, 2.4 × 6.3 mm body, 250 V range per third-party data (not on the DigiKey page). Use the matching value suffix for each table row (e.g. -52-1R, -52-47R exist as siblings).",
+        "chipResistors": "Manual chipResistors table: all rows 1/10 W. Two families: R.CAR.CHP (RD25xxxx) and R.MTL.CHP (Vi19xxxx / Vi200000 / VK58xxxx). The manual prints NO size code and NO tolerance. The verified Yageo DigiKey examples are 0603 (1608 metric), so check your board footprint before ordering. Confirm the size on the board, not from this table.",
+        "chipExample": "Yageo RC0603FR-0710RL (DigiKey CA) and RC0603FR-071KL (DigiKey US) are verified 0603 thick-film 1/10 W, ±1% parts. The manual's R.CAR.CHP family is not confirmed as ±1%; choose the tolerance to match the schematic.",
+        "series": "Yageo carbon film series page: https://yageogroup.com/en/Product/Index/CFR (opened; page loaded but contains no spec data)."
+      },
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Yageo",
+          "mpn": "CFR-25JB-52-100R",
+          "series": "CFR-25JB-52 (carbon film)",
+          "specs": "100 Ω, ±5%, 0.25 W (1/4 W), carbon film, axial, AEC-Q200 automotive, 2.40 × 6.30 mm",
+          "why": "example of ordinary 1/4 W carbon film; check the value suffix for each manual row",
+          "fitNotes": "lead spacing not printed on page; check board",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-100R/246",
+              "linkVerified": true,
+              "price": "0.10",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "46,109 in stock (as seen); lead 18 weeks",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        },
+        {
+          "rank": 2,
+          "maker": "Yageo",
+          "mpn": "RC0603FR-071KL",
+          "series": "RC0603FR (chip, 1/10 W, 0603)",
+          "specs": "1 kΩ, ±1%, 1/10 W, thick film, 0603 (1608 metric), moisture resistant",
+          "why": "example of ordinary 1/10 W chip for the R.CAR.CHP family; 0603 size",
+          "fitNotes": "0603 footprint; check board",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-071KL/726843",
+              "linkVerified": true,
+              "price": "0.10",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "257,412 in stock at DigiKey (as seen); lead 24 weeks",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Generic guide, not a Yamaha part match. Ordinary resistors are for positions where the Yamaha part is plain carbon film, not flame-proof or fusible. For those flame-proof or fusible positions see the items above."
+    }
+  ]
+}

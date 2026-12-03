@@ -1,0 +1,82 @@
+# OCR of PDF page 87 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  138 | 238:DSP-A1
+  252 | 73:DSP-A1
+  442 | 235:Learning and macro key
+  519 | 243:Key   377:NAME   549:LEARN   665:MACRO   680:JACRO   790:Key   926:NAME   1096:LEARN   1211:MACRO   1376:LEARN
+  536 | 243:NO.   246:No.   793:No.   798:NO.
+  571 | 259:1   298:TAPE   795:31   848:STOP   1376:O : Learning key A (The key of learning 1 position (Don't care every SW).)   1376:O : Learning key A (The key of lear
+  599 | 256:2   301:CD   795:32   848:A/B
+  624 | 298:TUNER   795:33   848:REC/PAUSE   1358:• : Learning key B (The key of learning 2 position of SW3-B and   1376:• : Learning key B (The key of   1480:ning key B (The key of learning 2 position of SW3-B and
+  660 | 256:4   298:VCR 1   795:34   848:DIR A   1420:SW3-C. in case of SW3-A, non-learning key, without regard to the   1421:SW3-C. in case of SW3-A, no
+  688 | 256:5   298:LD   698:o   795:35   850:DIR B   850:DIR 8
+  714 | 256:6   298:TV/DBS   693:•   798:36   848:PLAY   1421:positions of other SW.)   1480:tions of other SW.)
+  748 | 256:7   298:VCR 2   696:o   798:37   847:DEX   1373:X : Non-learning key (The key of non-learning without regard to posi-   1373:X : Non-learning key (The key of   1480:-learning key (The key of non-learning without regard to posi-
+  782 | 254:8   301:DVD/VCR 3   699:•   795:38   1420:tions of every SW.)   1480:of every SW.)
+  808 | 256:9   298:V-AUX   798:39   848:PAUSE/STOP   850:PAUSBSTOP
+  837 | 249:10   298:TAPE 2 MON/EXTDEC   801:40   848:DISC
+  868 | 249:11   298:PHONO   798:41   799:4†   848:STOP
+  898 | 249:12   301:EFFECT   798:42   850:DD   1376:MACRO   1480:•
+  927 | 249:13   298:SYSTEM POWER   801:43
+  956 | 249:14   298:POWER OFF   798:44   848:A/B/C/D/E   1376:O : The key of macro setting   1480:key of macro setting
+  990 | 249:15   298:TV POWER   798:45   850:PRESET +   1374:X : The key of macro non-setting   1376:X : The kev of macro non-settind   1480:kev of macro non-settind   1480:key of macro non-setting
+ 1016 | 251:16   296:VCR POWER   801:46   850:PRESET -
+ 1046 | 249:17   301:^ PLAY ^   795:47   852:1
+ 1076 | 251:18   299:+ Bex +   301:+DDX+   795:48   845:2
+ 1106 | 249:19   299:- KS -   303:- кк -   795:49
+ 1136 | 251:20   301:V PAUSE/STOP V   798:50   849:4
+ 1166 | 249:21   298:VOLUME +   798:51   850:5
+ 1197 | 249:22   298:VOLUME -   795:52   850:6
+ 1227 | 249:23   296:MOTE   795:53   849:7
+ 1256 | 251:24   296:LEVEL   795:54   847:8
+ 1287 | 249:25   298:TEST   795:55   849:9
+ 1317 | 249:26   296:SLEEP   795:56   848:10
+ 1347 | 249:27   298:ON SCREEN   795:57   850:11
+ 1377 | 251:28   295:PLAY   581:•   795:58   848:12
+ 1406 | 249:29   298:DD
+ 1436 | 249:30
+ 1653 | 233:The list of action when each key is pushed.   680:ach key is pushed.   800:is pushed.
+ 1713 | 636:Cover OPEN   638:vea ancn   680:er OPEN   971:Cover CLOSE   972:Co   1651:Cover OPEN   1653:vover eron   1986:Cover CLOSE
+ 1738 | 379:SW 1   651:Don't care   680:n't care   991:Don't care   1264:Key   1400:SW 1   1666:Don't care   2009:Don't care
+ 1769 | 243:Key   379:SW 2   688:B   800:c   801:C   991:Don't care   1261:No.   1264:NO.   1400:SW 2   1598:А   1706:B   1815:C   1819:c   2009:Don't care
+ 1796 | 243:No.   382:CI g   382:SW 3   647:Лanlt Лsro   649:Don't care   680:1t care   910:OFF   911:ЛEE   912:ЛГE   1012:QUICK   1123:d au   1128:SLOW   1400:SW 3   1402:01 8   1663:nani asrś   1664:Don't care   1925:OFF   1926:AEE   2030:QUICK   2031:Лuek   2145:SLOW
+ 1829 | 296:TAPE   573:AS   688:AS   798:AS   913:AS   1023:MS   1135:MS   1269:31   1318:STOP   1588:AS   1701:GS   1813:GS
+ 1859 | 254:2   298:GD   299:CD   573:AS   685:AS   798:AS   913:AS   1023:MS   1135:MS   1269:32   1319:A/B   1320:AVB   1588:AS   1701:GS   1813:GS   2161:-
+ 1889 | 298:TUNER   573:AS   685:AS   798:AS   913:AS   1023:MS   1135:MS   1269:33   1319:REC/PAUSE   1588:AS   1701:GS   1813:GS
+ 1919 | 254:4   298:VCR 1   573:AS   685:AS   798:AS   913:AS   1023:MS   1135:MS   1269:34   1319:DIR A   1588:AS   1701:GS   1813:GS
+ 1949 | 254:5   296:LD   573:AS   685:AS   798:AS   913:AS   1023:MS   1135:MS   1269:35   1319:DIR B   1588:AS   1701:GS   1813:GS
+ 1979 | 298:TV/DBS   573:AS   685:AS   798:AS   913:AS   1023:MS   1138:MS   1266:38   1271:36   1316:PLAY   1588:AS   1703:BS   1813:GS
+ 2009 | 254:7   298:VCR 2   573:AS   685:AS   798:AS   913:AS   1023:MS   1138:MS   1266:37   1316:DEY   1588:AS   1703:BS   1813:GS
+ 2039 | 254:8   298:DVD/VCR 3   573:AS   685:AS   798:AS   913:AS   1023:MS   1135:MS   1269:38   1319:кк   1588:AS   1703:BS   1813:GS
+ 2069 | 254:9   298:V-AUX   570:AS   685:AS   798:AS   913:AS   1023:MS   1135:MS   1269:39   1316:PAUSE/STOP   1588:AS   1703:BS   1813:GS
+ 2100 | 246:10   296:TAPE 2 MON/EXTDEC   573:AS   685:AS   798:AS   913:AS   1023:MS   1135:MS   1269:40   1318:DISC   1588:AS   1701:GS   1813:GS
+ 2129 | 246:11   296:PHONO   570:AS   685:AS   798:AS   913:AS   1020:MS   1135:MS   1269:41   1319:STOP   1588:AS   1701:BS   1810:GS
+ 2159 | 249:12   295:EFFECT   573:AS   685:AS   798:AS   910:AS   1026:AS   1138:AS   1269:42   1319:DD   1588:NS   1701:BS   1813:GS
+ 2190 | 246:13   298:SYSTEM POWER   1028:M   1143:M   1269:43   1588:AS   1701:BS   1810:GS
+ 2220 | 249:14   296:POWER OFF   1031:M   1143:M   1269:44   1319:A/B/C/D/E   1588:AS   1701:GS   1813:GS
+ 2249 | 246:15   298:TV POWER   578:G   691:G   803:G   918:G   1031:G   1143:G   1266:45   1319:PRESET +   1588:AS   1701:GS   1813:GS
+ 2280 | 246:16   296:VCR POWER   578:G   691:G   803:G   918:G   1031:G   1143:G   1269:46   1316:PRESET -   1316:PRESET   1588:AS   1701:GS   1813:GS
+ 2309 | 246:17   298:^ PLAY^   301:A PLAY A   301:^   323:PLAY ^   808:А   913:CS   1026:CS   1138:CS   1269:47   1822:B
+ 2339 | 246:18   298:+ DDY +   298:+ BDt +   807:А   913:CS   1026:CS   1138:CS   1269:48   1319:2   1708:B   1818:B   1823:BI
+ 2369 | 249:19   301:- KK -   913:CS   1026:CS   1138:CS   1269:49   1319:3   1593:A   1708:B   1823:B
+ 2400 | 246:20   298:V PAUSE/STOP V   913:CS   1026:CS   1138:CS   1269:50   1319:4   1711:B   1823:B
+ 2430 | 246:21   296:VOLUME +   807:А   1031:A   1269:51   1319:5   1711:B
+ 2460 | 246:22   296:VOLUME -   808:A   920:А   1143:A   1266:52   1318:6   1596:А   1711:B
+ 2490 | 246:23   295:MUTE   808:A   920:А   1146:А   1266:53   1319:7   1596:А   1708:B   1823:BI
+ 2520 | 246:24   296:LEVEL   808:A   1269:54   1319:8   1711:B   1821:B
+ 2550 | 246:25   296:TEST   1266:55   1319:9   1593:A   1597:А   1822:B   1929:-
+ 2580 | 246:26   296:SLEEP   1266:56   1316:10   1711:B
+ 2609 | 246:27   296:ON SCREEN   1269:57   1321:11   1710:B   1815:B
+ 2640 | 246:28   296:PLAY   570:AS   685:GS   798:GS   1028:-   1269:58   1316:12   1593:A   1711:B
+ 2670 | 246:29   558:• AS   573:AS   685:GS   798:GS
+ 2698 | 246:30   573:AS   685:GS   798:GS
+ 2760 | 233:A : Transmit the fixed code (non-learning key)   277:: Transmit the fixed code (non-learning key)   680:-learning key)   799:key)
+ 2802 | 233:B : Transmit the fixed code or learn code   233:B   680:arn code
+ 2848 | 230:AS : Transmit the fixed code (non-learning key) + lighting   680:-learning key) + lighting   800:key) + lighting
+ 2892 | 233:BS : Transmit the fixed code or learn code + lighting   680:arn code + lighting   800:+ lighting
+ 2936 | 229:CS : Transmit the code of control mode +.lighting   233:CS : Transmit the code of control mode +. lighting   680:mode +. lighting   800:ghting
+ 2980 | 230:G : Transmit the learn code (in case of the non-learning, transmits no code)   234:G : Transmit the learn code (in case of the non-learning, 1   680:ase of the non-learning, transmits no code)   800:e non-learning, transmits no code)
+ 3024 | 233:GS : Transmit the learn code (in case of the non-learning, transmits no code) + lighting   234:GS : Transmit the learn code (in case of the non-learning, t   680:ase of the non-learning, transmits no code) + lighting   800:e non-learning, transmits no code) + lighting
+ 3064 | 233:M : MACRO transmission
+ 3113 | 230:MS : MACRO transmission + lighting   680:ng
+ 3154 | 232:NS : Lighting only
+ 3286 | 136:101

@@ -1,0 +1,574 @@
+[
+ {
+  "specId": "s0048",
+  "type": "R.CAR.FP",
+  "desc": "180Ω 1/4W",
+  "partNos": [
+   "HV455180"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "FUNCTION:R5"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0049",
+  "type": "R.CAR.FP",
+  "desc": "150Ω 1/4W",
+  "partNos": [
+   "HV455150"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "FUNCTION:R24"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0050",
+  "type": "R.CAR.FP",
+  "desc": "1.5KΩ 1/4W",
+  "partNos": [
+   "HV456150"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "FUNCTION:R125"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0051",
+  "type": "R.CAR.FP",
+  "desc": "4.7Ω 1/4W",
+  "partNos": [
+   "HV453470"
+  ],
+  "count": 23,
+  "safety": true,
+  "refs": [
+   "FUNCTION:R128",
+   "FUNCTION:R129",
+   "MAIN:R389",
+   "MAIN:R390",
+   "MAIN:R391",
+   "MAIN:R392",
+   "MAIN:R401",
+   "MAIN:R402",
+   "MAIN:R443",
+   "MAIN:R444",
+   "MAIN:R449",
+   "MAIN:R508"
+  ],
+  "refsTotal": 23
+ },
+ {
+  "specId": "s0052",
+  "type": "R.CAR.FP",
+  "desc": "3.3Ω 1/4W",
+  "partNos": [
+   "HV453330"
+  ],
+  "count": 6,
+  "safety": false,
+  "refs": [
+   "FUNCTION:R234",
+   "FUNCTION:R235",
+   "FUNCTION:R236",
+   "FUNCTION:R237",
+   "TONE CONTROL:R838",
+   "TONE CONTROL:R839"
+  ],
+  "refsTotal": 6
+ },
+ {
+  "specId": "s0124",
+  "type": "R.CAR.FP",
+  "desc": "4.7KΩ 1/4W",
+  "partNos": [
+   "HV456470"
+  ],
+  "count": 2,
+  "safety": true,
+  "refs": [
+   "MAIN:R105",
+   "MAIN:R536"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0125",
+  "type": "R.MTL.OXD",
+  "desc": "10Ω 1W",
+  "partNos": [
+   "HL314100"
+  ],
+  "count": 6,
+  "safety": true,
+  "refs": [
+   "MAIN:R109",
+   "MAIN:R403",
+   "MAIN:R404",
+   "MAIN:R450",
+   "VIDEO:R354",
+   "VIDEO:R355"
+  ],
+  "refsTotal": 6
+ },
+ {
+  "specId": "s0126",
+  "type": "R.CAR.FP",
+  "desc": "8.2KΩ 1/4W",
+  "partNos": [
+   "HV456820"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "MAIN:R110"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0127",
+  "type": "R.CAR.FP",
+  "desc": "100Ω 1/4W",
+  "partNos": [
+   "HV455100"
+  ],
+  "count": 14,
+  "safety": true,
+  "refs": [
+   "MAIN:R111",
+   "MAIN:R371",
+   "MAIN:R372",
+   "MAIN:R434",
+   "MAIN:R479",
+   "MAIN:R492",
+   "DSP:R443",
+   "DSP:R444",
+   "DSP:R457",
+   "DSP:R458",
+   "DSP:R475",
+   "DSP:R476"
+  ],
+  "refsTotal": 14
+ },
+ {
+  "specId": "s0128",
+  "type": "R.CAR.FP",
+  "desc": "2.2Ω 1/4W",
+  "partNos": [
+   "HV453220"
+  ],
+  "count": 5,
+  "safety": true,
+  "refs": [
+   "MAIN:R112",
+   "DSP:R77",
+   "DSP:R92",
+   "DSP:R93",
+   "DSP:R98"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0129",
+  "type": "R.MTL.OXD",
+  "desc": "33Ω 1W",
+  "partNos": [
+   "HL314330"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "MAIN:R113"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0130",
+  "type": "R.CAR.FP",
+  "desc": "3.3KΩ 1/4W",
+  "partNos": [
+   "HV456330"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "MAIN:R114"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0131",
+  "type": "R.WW",
+  "desc": "0.22Ω 5W",
+  "partNos": [
+   "HZ003050"
+  ],
+  "count": 4,
+  "safety": true,
+  "refs": [
+   "MAIN:R333",
+   "MAIN:R334",
+   "MAIN:R393",
+   "MAIN:R394"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0132",
+  "type": "R.CAR.FP",
+  "desc": "220Ω 1/4W",
+  "partNos": [
+   "HV455220"
+  ],
+  "count": 12,
+  "safety": true,
+  "refs": [
+   "MAIN:R359",
+   "MAIN:R360",
+   "MAIN:R361",
+   "MAIN:R362",
+   "MAIN:R428",
+   "MAIN:R429",
+   "MAIN:R456",
+   "MAIN:R457",
+   "MAIN:R469",
+   "MAIN:R470",
+   "TONE CONTROL:R852",
+   "TONE CONTROL:R859"
+  ],
+  "refsTotal": 12
+ },
+ {
+  "specId": "s0133",
+  "type": "R.FUS",
+  "desc": "150Ω 1/4W",
+  "partNos": [
+   "VK188000"
+  ],
+  "count": 5,
+  "safety": true,
+  "refs": [
+   "MAIN:R363",
+   "MAIN:R364",
+   "MAIN:R430",
+   "MAIN:R471",
+   "MAIN:R482"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0134",
+  "type": "R.CAR.FP",
+  "desc": "15KΩ 1/4W",
+  "partNos": [
+   "HV457150"
+  ],
+  "count": 15,
+  "safety": false,
+  "refs": [
+   "MAIN:R365",
+   "MAIN:R366",
+   "MAIN:R367",
+   "MAIN:R368",
+   "MAIN:R369",
+   "MAIN:R370",
+   "MAIN:R431",
+   "MAIN:R432",
+   "MAIN:R433",
+   "MAIN:R472",
+   "MAIN:R475",
+   "MAIN:R476"
+  ],
+  "refsTotal": 15
+ },
+ {
+  "specId": "s0135",
+  "type": "R.CAR.FP",
+  "desc": "680Ω 1/4W",
+  "partNos": [
+   "HV455680"
+  ],
+  "count": 5,
+  "safety": true,
+  "refs": [
+   "MAIN:R373",
+   "MAIN:R374",
+   "MAIN:R435",
+   "MAIN:R480",
+   "MAIN:R501"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0136",
+  "type": "R.FUS",
+  "desc": "3.3KΩ 1/4W",
+  "partNos": [
+   "VK189500"
+  ],
+  "count": 5,
+  "safety": true,
+  "refs": [
+   "MAIN:R379",
+   "MAIN:R380",
+   "MAIN:R438",
+   "MAIN:R473",
+   "MAIN:R484"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0137",
+  "type": "R.FUS",
+  "desc": "560Ω 1/4W",
+  "partNos": [
+   "VK188700"
+  ],
+  "count": 5,
+  "safety": true,
+  "refs": [
+   "MAIN:R381",
+   "MAIN:R382",
+   "MAIN:R439",
+   "MAIN:R478",
+   "MAIN:R490"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0138",
+  "type": "R.CAR.FP",
+  "desc": "47Ω 1/4W",
+  "partNos": [
+   "HV454470"
+  ],
+  "count": 7,
+  "safety": true,
+  "refs": [
+   "MAIN:R383",
+   "MAIN:R384",
+   "MAIN:R440",
+   "MAIN:R481",
+   "VIDEO:R322",
+   "VIDEO:R324",
+   "VIDEO:R333"
+  ],
+  "refsTotal": 7
+ },
+ {
+  "specId": "s0139",
+  "type": "R.FUS",
+  "desc": "1.2KΩ 1/4W",
+  "partNos": [
+   "VK189100"
+  ],
+  "count": 5,
+  "safety": true,
+  "refs": [
+   "MAIN:R385",
+   "MAIN:R386",
+   "MAIN:R441",
+   "MAIN:R503",
+   "MAIN:R505"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0140",
+  "type": "R.FUS",
+  "desc": "330Ω 1/4W",
+  "partNos": [
+   "VK188400"
+  ],
+  "count": 7,
+  "safety": true,
+  "refs": [
+   "MAIN:R387",
+   "MAIN:R388",
+   "MAIN:R442",
+   "MAIN:R504",
+   "MAIN:R506",
+   "VIDEO:R338",
+   "VIDEO:R349"
+  ],
+  "refsTotal": 7
+ },
+ {
+  "specId": "s0141",
+  "type": "R.FUS",
+  "desc": "4.7Ω 1/4W",
+  "partNos": [
+   "VE009700"
+  ],
+  "count": 6,
+  "safety": true,
+  "refs": [
+   "MAIN:R405",
+   "MAIN:R406",
+   "MAIN:R407",
+   "MAIN:R408",
+   "MAIN:R519",
+   "MAIN:R526"
+  ],
+  "refsTotal": 6
+ },
+ {
+  "specId": "s0142",
+  "type": "R.MTL.PLAT",
+  "desc": "0.22Ω+0.22 5W",
+  "partNos": [
+   "VJ787600"
+  ],
+  "count": 5,
+  "safety": true,
+  "refs": [
+   "MAIN:R445",
+   "MAIN:R511",
+   "MAIN:R517",
+   "VIDEO:R339",
+   "VIDEO:R350"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0143",
+  "type": "R.CAR.FP",
+  "desc": "10Ω 1/4W",
+  "partNos": [
+   "HV454100"
+  ],
+  "count": 8,
+  "safety": true,
+  "refs": [
+   "MAIN:R520",
+   "MAIN:R527",
+   "MAIN:R545",
+   "MAIN:R546",
+   "DSP:R102",
+   "DSP:R103",
+   "DSP:R104",
+   "DSP:R105"
+  ],
+  "refsTotal": 8
+ },
+ {
+  "specId": "s0144",
+  "type": "R.MTL.OXD",
+  "desc": "220Ω 1W",
+  "partNos": [
+   "HL315220"
+  ],
+  "count": 2,
+  "safety": true,
+  "refs": [
+   "MAIN:R558",
+   "MAIN:R559"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0231",
+  "type": "R.CAR.FP",
+  "desc": "1Ω 1/4W",
+  "partNos": [
+   "HV453100"
+  ],
+  "count": 14,
+  "safety": false,
+  "refs": [
+   "DSP:R69",
+   "DSP:R74",
+   "DSP:R95",
+   "DSP:R113",
+   "DSP:R116",
+   "DSP:R119",
+   "DSP:R122",
+   "DSP:R124",
+   "DSP:R131",
+   "DSP:R244",
+   "DSP:R245",
+   "DSP:R246"
+  ],
+  "refsTotal": 14
+ },
+ {
+  "specId": "s0304",
+  "type": "R.FUS",
+  "desc": "100Ω 1/4W",
+  "partNos": [
+   "VK187800"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:R103"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0307",
+  "type": "R.MTL.OXD",
+  "desc": "56Ω 1W",
+  "partNos": [
+   "HL314560"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:R223"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0308",
+  "type": "R.MTL.OXD",
+  "desc": "27Ω 2W",
+  "partNos": [
+   "HL324270"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:R224"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0309",
+  "type": "R.CAR.FP",
+  "desc": "2.7KΩ 1/4W",
+  "partNos": [
+   "HV456270"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "VIDEO:R316",
+   "VIDEO:R327"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0310",
+  "type": "R.FUS",
+  "desc": "680Ω 1/4W",
+  "partNos": [
+   "VK188800"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "VIDEO:R319",
+   "VIDEO:R330"
+  ],
+  "refsTotal": 2
+ }
+]

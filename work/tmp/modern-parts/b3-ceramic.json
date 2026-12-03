@@ -1,0 +1,623 @@
+[
+ {
+  "specId": "s0011",
+  "type": "C.CE.M.CHP",
+  "desc": "0.1µF 25V",
+  "partNos": [
+   "UB245100"
+  ],
+  "count": 120,
+  "safety": false,
+  "refs": [
+   "FUNCTION:C1",
+   "FUNCTION:C3",
+   "FUNCTION:C4",
+   "FUNCTION:C6",
+   "FUNCTION:C7",
+   "FUNCTION:C9",
+   "FUNCTION:C11",
+   "FUNCTION:C12",
+   "FUNCTION:C13",
+   "FUNCTION:C14",
+   "FUNCTION:C16",
+   "FUNCTION:C18"
+  ],
+  "refsTotal": 120
+ },
+ {
+  "specId": "s0013",
+  "type": "C.CE.M.CHP",
+  "desc": "1000pF 50V",
+  "partNos": [
+   "UB013100"
+  ],
+  "count": 7,
+  "safety": false,
+  "refs": [
+   "FUNCTION:C5",
+   "FUNCTION:C8",
+   "DSP:C27",
+   "DSP:C32",
+   "DSP:C33",
+   "DSP:C34",
+   "DSP:C52"
+  ],
+  "refsTotal": 7
+ },
+ {
+  "specId": "s0080",
+  "type": "C.CE",
+  "desc": "0.01µF 50V",
+  "partNos": [
+   "FG214100"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "MAIN:C359"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0086",
+  "type": "C.CE",
+  "desc": "0.022µF 50V",
+  "partNos": [
+   "FG244220"
+  ],
+  "count": 6,
+  "safety": false,
+  "refs": [
+   "MAIN:C553",
+   "MAIN:C554",
+   "MAIN:C556",
+   "MAIN:C559",
+   "MAIN:C560",
+   "MAIN:C563"
+  ],
+  "refsTotal": 6
+ },
+ {
+  "specId": "s0089",
+  "type": "C.CE",
+  "desc": "0.022µF 50V(RTABG)",
+  "partNos": [
+   "FG244220"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "MAIN:C564"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0094",
+  "type": "C.CE.TUBLR",
+  "desc": "0.01µF 16V(ABG)",
+  "partNos": [
+   "VF467300"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "MAIN:C578"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0159",
+  "type": "C.CE.M.CHP",
+  "desc": "0.022µF 50V",
+  "partNos": [
+   "UB044220"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "DSP:C1",
+   "DSP:C2"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0160",
+  "type": "C.CE.M.CHP",
+  "desc": "22pF 50V",
+  "partNos": [
+   "UB051220"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "DSP:C5",
+   "DSP:C8",
+   "DSP:C11"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0161",
+  "type": "C.CE.M.CHP",
+  "desc": "75pF 50V",
+  "partNos": [
+   "VJ901600"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:C18"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0162",
+  "type": "C.CE.M.CHP",
+  "desc": "220pF 50V",
+  "partNos": [
+   "UB012220"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "DSP:C19",
+   "DSP:C22",
+   "DSP:C24"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0163",
+  "type": "C.CE.M.CHP",
+  "desc": "10pF 50V",
+  "partNos": [
+   "UB051100"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "DSP:C20",
+   "DSP:C23",
+   "DSP:C25"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0164",
+  "type": "C.CE.M.CHP",
+  "desc": "33pF 50V",
+  "partNos": [
+   "UB051330",
+   "VJ900700"
+  ],
+  "count": 6,
+  "safety": false,
+  "refs": [
+   "DSP:C29",
+   "DSP:C31",
+   "DSP:C40",
+   "DSP:C50",
+   "DSP:C67",
+   "DSP:C905"
+  ],
+  "refsTotal": 6
+ },
+ {
+  "specId": "s0165",
+  "type": "C.CE.M.CHP",
+  "desc": "0.01µF 50V",
+  "partNos": [
+   "UB044100"
+  ],
+  "count": 5,
+  "safety": false,
+  "refs": [
+   "DSP:C35",
+   "DSP:C38",
+   "DSP:C82",
+   "DSP:C83",
+   "DSP:C241"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0166",
+  "type": "C.CE.M.CHP",
+  "desc": "27pF 50V",
+  "partNos": [
+   "VJ900500"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "DSP:C36",
+   "DSP:C37"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0169",
+  "type": "C.CE.M.CHP",
+  "desc": "39pF 50V",
+  "partNos": [
+   "VJ900900"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:C66"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0171",
+  "type": "C.CE.M.CHP",
+  "desc": "18pF 50V",
+  "partNos": [
+   "VJ900100"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:C74"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0172",
+  "type": "C.CE.M.CHP",
+  "desc": "2pF 50V",
+  "partNos": [
+   "VJ898700"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:C75"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0173",
+  "type": "C.CE.M.CHP",
+  "desc": "0.22µF 25V",
+  "partNos": [
+   "UB245220"
+  ],
+  "count": 6,
+  "safety": false,
+  "refs": [
+   "DSP:C95",
+   "DSP:C96",
+   "DSP:C98",
+   "DSP:C99",
+   "DSP:C446",
+   "DSP:C447"
+  ],
+  "refsTotal": 6
+ },
+ {
+  "specId": "s0181",
+  "type": "C.CE.M.CHP",
+  "desc": "47pF 50V",
+  "partNos": [
+   "UB051470"
+  ],
+  "count": 9,
+  "safety": false,
+  "refs": [
+   "DSP:C212",
+   "DSP:C213",
+   "DSP:C214",
+   "DSP:C215",
+   "DSP:C216",
+   "DSP:C217",
+   "DSP:C330",
+   "DSP:C331",
+   "DSP:C332"
+  ],
+  "refsTotal": 9
+ },
+ {
+  "specId": "s0182",
+  "type": "C.CE.M.CHP",
+  "desc": "100pF 50V",
+  "partNos": [
+   "UB052100"
+  ],
+  "count": 22,
+  "safety": false,
+  "refs": [
+   "DSP:C225",
+   "DSP:C226",
+   "DSP:C227",
+   "DSP:C228",
+   "DSP:C229",
+   "DSP:C230",
+   "DSP:C231",
+   "DSP:C232",
+   "DSP:C233",
+   "DSP:C234",
+   "VIDEO:C3",
+   "VIDEO:C4"
+  ],
+  "refsTotal": 22
+ },
+ {
+  "specId": "s0184",
+  "type": "C.CE.M.CHP",
+  "desc": "470pF 50V",
+  "partNos": [
+   "UB012470"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:C312"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0186",
+  "type": "C.CE.TUBLR",
+  "desc": "0.1µF 50V",
+  "partNos": [
+   "VH053100"
+  ],
+  "count": 9,
+  "safety": false,
+  "refs": [
+   "DSP:C402",
+   "DSP:C403",
+   "DSP:C903",
+   "DSP:C911",
+   "DSP:C912",
+   "DSP:C914",
+   "DSP:C915",
+   "VIDEO:C29",
+   "VIDEO:C30"
+  ],
+  "refsTotal": 9
+ },
+ {
+  "specId": "s0248",
+  "type": "C.CE.TUBLR",
+  "desc": "470pF 50V",
+  "partNos": [
+   "VF466900"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "VIDEO:C11",
+   "VIDEO:C47",
+   "TONE CONTROL:C845",
+   "TONE CONTROL:C846"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0249",
+  "type": "C.CE.TUBLR",
+  "desc": "3300pF 16V",
+  "partNos": [
+   "VG279600"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:C14"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0250",
+  "type": "C.CE.TUBLR",
+  "desc": "820pF 50V",
+  "partNos": [
+   "VG279000"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "VIDEO:C28",
+   "VIDEO:C43"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0251",
+  "type": "C.CE.TUBLR",
+  "desc": "33pF 50V",
+  "partNos": [
+   "VG277000"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "VIDEO:C31",
+   "VIDEO:C32",
+   "VIDEO:C46"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0252",
+  "type": "C.CE.TUBLR",
+  "desc": "0.01µF 16V",
+  "partNos": [
+   "VF467300"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "VIDEO:C35",
+   "TONE CONTROL:C848",
+   "TONE CONTROL:C849",
+   "TONE CONTROL:C852"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0253",
+  "type": "C.CE.TUBLR",
+  "desc": "2.2pF 50V",
+  "partNos": [
+   "VG272400"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:C37"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0254",
+  "type": "C.CE.TUBLR",
+  "desc": "20pF 50V",
+  "partNos": [
+   "VG273900"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:C37"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0255",
+  "type": "C.CE.TUBLR",
+  "desc": "3.3pF 50V",
+  "partNos": [
+   "VG272600"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:C38"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0256",
+  "type": "C.CE.TUBLR",
+  "desc": "15pF 50V",
+  "partNos": [
+   "VG273600"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "VIDEO:C38",
+   "VIDEO:C38"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0257",
+  "type": "C.CE.TUBLR",
+  "desc": "220pF 50V",
+  "partNos": [
+   "VG278400"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:C40"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0258",
+  "type": "C.CE.TUBLR",
+  "desc": "120pF 50V",
+  "partNos": [
+   "VG278100"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:C41"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0261",
+  "type": "C.CE",
+  "desc": "0.01µF 275V",
+  "partNos": [
+   "VV975400"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:C104"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0268",
+  "type": "C.CE",
+  "desc": "15p 500V",
+  "partNos": [
+   "VR516400"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "VIDEO:C312",
+   "VIDEO:C319"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0323",
+  "type": "C.CE",
+  "desc": "22pF 50V",
+  "partNos": [
+   "FG251220"
+  ],
+  "count": 2,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:C837",
+   "TONE CONTROL:C842"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0324",
+  "type": "C.CE",
+  "desc": "100pF 50V",
+  "partNos": [
+   "FG212100"
+  ],
+  "count": 4,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:C838",
+   "TONE CONTROL:C841",
+   "TONE CONTROL:C855",
+   "TONE CONTROL:C856"
+  ],
+  "refsTotal": 4
+ },
+ {
+  "specId": "s0326",
+  "type": "C.CE.TUBLR",
+  "desc": "1000pF 50V",
+  "partNos": [
+   "VF467000"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "TONE CONTROL:C847",
+   "TONE CONTROL:C850",
+   "TONE CONTROL:C851"
+  ],
+  "refsTotal": 3
+ }
+]

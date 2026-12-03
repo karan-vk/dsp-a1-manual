@@ -1,0 +1,6766 @@
+{
+  "_doc": "Glossary entries keyed by the app’s term slugs. short is the plain definition, technician is an optional second reading level, aka lists searchable synonyms, and related contains glossary IDs. category groups concepts, manual usages and parts abbreviations. All 110 parts-table codes retain their exact printed expansion in text and link to the abbreviation row. General definitions cover basic electronics and bench vocabulary.",
+  "_task": "SYNTH-howitworks",
+  "_pages": [
+    5,
+    6,
+    7,
+    11,
+    17,
+    18,
+    19,
+    21,
+    22,
+    26,
+    29,
+    32,
+    35,
+    38,
+    40,
+    41,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    87,
+    88
+  ],
+  "terms": [
+    {
+      "id": "5d1",
+      "term": "+5D1",
+      "short": "One of the amplifier’s two regulated digital supplies near 5 V.",
+      "related": [
+        "5d2",
+        "rail",
+        "regulator"
+      ],
+      "technician": "VIDEO (3) IC206 feeds +5D1.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 60,
+        "manualPage": 72,
+        "bbox": [
+          4415,
+          1100,
+          1530,
+          1620
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "5d2",
+      "term": "+5D2",
+      "short": "A separately regulated supply near 5 V for circuits in the digital section.",
+      "related": [
+        "5d1",
+        "rail",
+        "regulator"
+      ],
+      "technician": "VIDEO (3) IC205 feeds +5D2.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 60,
+        "manualPage": 72,
+        "bbox": [
+          4415,
+          1100,
+          1530,
+          1620
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ac",
+      "term": "AC",
+      "short": "Current that changes direction repeatedly.",
+      "related": [
+        "dc",
+        "mains",
+        "transformer"
+      ],
+      "aka": [
+        "alternating current"
+      ],
+      "technician": "Household AC and audio signals alternate at very different rates.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "ac-3-rf",
+      "term": "AC-3 RF",
+      "short": "A LaserDisc output that carries Dolby Digital on a radio-frequency signal.",
+      "related": [
+        "dolby-digital",
+        "demodulator",
+        "pm4007a"
+      ],
+      "aka": [
+        "Dolby Digital RF"
+      ],
+      "technician": "The LD RF jack uses the PM4007A before the standard digital receiver.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 40,
+        "manualPage": "38-39",
+        "bbox": [
+          675,
+          480,
+          1990,
+          1100
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ac3plav",
+      "term": "AC3PLav",
+      "short": "The diagnostic and IC-data name for the Yamaha Dolby Digital and Pro Logic decoder.",
+      "related": [
+        "yss249",
+        "dolby-digital",
+        "pro-logic"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 32,
+        "manualPage": 30
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "active-low",
+      "term": "Active low",
+      "short": "A signal that does its named job when the voltage is low.",
+      "related": [
+        "reset",
+        "chip-enable"
+      ],
+      "technician": "A slash or bar often marks this convention.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "ad-data-chk",
+      "term": "AD DATA CHK",
+      "short": "DIAG menu 9, which shows the voltages the controller reads as percentages of 5 V.",
+      "related": [
+        "prv",
+        "prd",
+        "thm"
+      ],
+      "aka": [
+        "A/D data check"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 21,
+        "manualPage": 19,
+        "bbox": [
+          215,
+          1400,
+          2040,
+          1680
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "adc",
+      "term": "ADC",
+      "short": "A circuit that measures an analog signal at regular intervals and expresses it as numbers.",
+      "related": [
+        "dac",
+        "sample-rate",
+        "analog-signal"
+      ],
+      "aka": [
+        "A/D",
+        "A/D converter",
+        "analog-to-digital converter"
+      ],
+      "technician": "Analog-to-digital converter.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "ak4324",
+      "term": "AK4324",
+      "short": "A converter chip that turns two channels of digital samples back into analog audio.",
+      "related": [
+        "dac",
+        "cdsp",
+        "analog-signal"
+      ],
+      "technician": "Four AK4324 devices, DSP (1) IC10–IC13, serve the eight processed streams.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 56,
+        "manualPage": 68,
+        "bbox": [
+          4460,
+          2700,
+          2260,
+          2320
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ak5391",
+      "term": "AK5391",
+      "short": "The converter chip that turns selected stereo analog audio into digital data.",
+      "related": [
+        "adc",
+        "analog-signal",
+        "dsp"
+      ],
+      "technician": "DSP (1) IC9, AK5391-VS.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 56,
+        "manualPage": 68,
+        "bbox": [
+          4490,
+          1680,
+          2240,
+          990
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "am",
+      "term": "AM",
+      "short": "A way to carry information by varying a carrier wave’s strength.",
+      "related": [
+        "fm",
+        "rf"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "ampere",
+      "term": "Ampere",
+      "short": "The unit used to measure electric current.",
+      "related": [
+        "current",
+        "watt"
+      ],
+      "aka": [
+        "amp"
+      ],
+      "technician": "A is the unit symbol.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "analog-signal",
+      "term": "Analog signal",
+      "short": "A changing voltage or current that represents the original sound or picture directly.",
+      "related": [
+        "digital-signal",
+        "adc",
+        "line-level"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "analog-switch",
+      "term": "Analog switch",
+      "short": "An electrically controlled switch that routes a changing signal.",
+      "related": [
+        "analog-signal",
+        "chip-enable",
+        "lc78213"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "anode",
+      "term": "Anode",
+      "short": "In the display, the electrode bearing the coating that lights up to make a dot or symbol.",
+      "related": [
+        "grid",
+        "fl-tube",
+        "filament"
+      ],
+      "technician": "In a diode, anode names the terminal through which conventional forward current enters.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "attenuation",
+      "term": "Attenuation",
+      "short": "A reduction in signal level.",
+      "related": [
+        "gain",
+        "decibel",
+        "potentiometer"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "backup-memory",
+      "term": "Backup memory",
+      "short": "Memory the amplifier keeps powered for a time so it can remember settings and protection history.",
+      "related": [
+        "c21",
+        "ram",
+        "protection-history"
+      ],
+      "technician": "The FUNCTION +5BU branch is supported by C21.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 57,
+        "manualPage": "69",
+        "bbox": [
+          1085,
+          4370,
+          350,
+          330
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "bass-extension",
+      "term": "BASS EXTENSION",
+      "short": "A front-panel switch that changes the low-frequency response of the main tone path.",
+      "related": [
+        "filter",
+        "main",
+        "bass-management"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": 71,
+        "bbox": [
+          2150,
+          470,
+          1170,
+          1180
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "bass-management",
+      "term": "Bass management",
+      "short": "The process of sending deep bass to speakers or a subwoofer suited to playing it.",
+      "related": [
+        "lfe",
+        "subwoofer",
+        "high-pass-filter"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "bias",
+      "term": "Bias",
+      "short": "A steady voltage or current that sets a part’s operating point.",
+      "related": [
+        "transistor",
+        "idling-current",
+        "dc"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "bit",
+      "term": "Bit",
+      "short": "A single 0 or 1 in digital information.",
+      "related": [
+        "byte",
+        "digital-signal",
+        "bit-clock"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "bit-clock",
+      "term": "Bit clock",
+      "short": "The timing signal that tells a chip when to read each digital audio bit.",
+      "related": [
+        "clock",
+        "word-clock",
+        "bit"
+      ],
+      "aka": [
+        "BCK",
+        "BICK"
+      ],
+      "technician": "BCK or BICK on the drawings.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "bitstream",
+      "term": "Bitstream",
+      "short": "A sequence of digital bits carried one after another.",
+      "related": [
+        "bit",
+        "pcm",
+        "serial-bus"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "bjt",
+      "term": "BJT",
+      "short": "A transistor with terminals called base, emitter and collector.",
+      "related": [
+        "transistor",
+        "emitter-resistor",
+        "bias"
+      ],
+      "technician": "Bipolar junction transistor.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "block-diagram",
+      "term": "Block diagram",
+      "short": "A simplified drawing showing which groups of circuits pass signals, power or commands to each other.",
+      "related": [
+        "schematic",
+        "signal-path",
+        "pcb"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "bridge-rectifier",
+      "term": "Bridge rectifier",
+      "short": "A four-diode circuit that uses both halves of the AC cycle to make DC pulses.",
+      "related": [
+        "rectifier",
+        "diode",
+        "reservoir-capacitor"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "bsi",
+      "term": "BSI",
+      "short": "Information in a Dolby Digital bitstream that describes its contents or how it is coded.",
+      "related": [
+        "bitstream",
+        "dolby-digital",
+        "status"
+      ],
+      "technician": "BSI stands for bitstream information.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 22,
+        "manualPage": 20,
+        "bbox": [
+          1346,
+          1914,
+          945,
+          258
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "buffer",
+      "term": "Buffer",
+      "short": "A circuit that passes a signal along while reducing the load on the previous circuit.",
+      "related": [
+        "op-amp",
+        "line-level",
+        "impedance"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "byte",
+      "term": "Byte",
+      "short": "A group of eight bits.",
+      "related": [
+        "bit",
+        "status"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "caelchp",
+      "term": "C.A.EL.CHP",
+      "short": "An aluminum electrolytic capacitor that mounts directly on the board surface.",
+      "related": [
+        "electrolytic-capacitor",
+        "polarity"
+      ],
+      "text": "CHIP ALUMI. ELECTROLYTIC CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          246,
+          730,
+          854,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cce",
+      "term": "C.CE",
+      "short": "A capacitor with ceramic between its conductive layers.",
+      "related": [
+        "capacitor",
+        "capacitance"
+      ],
+      "text": "CERAMIC CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          246,
+          771,
+          525,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ccearray",
+      "term": "C.CE.ARRAY",
+      "short": "Several ceramic capacitors in one package.",
+      "related": [
+        "cce",
+        "capacitor"
+      ],
+      "text": "CERAMIC CAP ARRAY",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          246,
+          814,
+          657,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ccechp",
+      "term": "C.CE.CHP",
+      "short": "A small ceramic capacitor that solders directly to the board surface.",
+      "related": [
+        "cce",
+        "pad"
+      ],
+      "text": "CHIP CERAMIC CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          246,
+          856,
+          621,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ccemchp",
+      "term": "C.CE.M.CHP",
+      "short": "A multilayer ceramic capacitor in a surface-mount package.",
+      "related": [
+        "cceml",
+        "decoupling"
+      ],
+      "text": "CHIP MULTILAYER CERAMIC CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          245,
+          938,
+          854,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cceml",
+      "term": "C.CE.ML",
+      "short": "A ceramic capacitor that stacks many thin layers in one body.",
+      "related": [
+        "cce",
+        "capacitance"
+      ],
+      "text": "MULTILAYER CERAMIC CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          246,
+          896,
+          756,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ccesafty",
+      "term": "C.CE.SAFTY",
+      "short": "A ceramic capacitor with recognized safety approval for its rated circuit use.",
+      "related": [
+        "cce",
+        "mains"
+      ],
+      "text": "RECOGNIZED CERAMIC CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          245,
+          979,
+          770,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ccesmi",
+      "term": "C.CE.SMI",
+      "short": "The parts-table code for a semiconductive ceramic capacitor.",
+      "related": [
+        "cce",
+        "capacitance"
+      ],
+      "text": "SEMI CONDUCTIVE CERAMIC CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          245,
+          1062,
+          867,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ccetublr",
+      "term": "C.CE.TUBLR",
+      "short": "A ceramic capacitor built in the shape of a small tube.",
+      "related": [
+        "cce",
+        "capacitor"
+      ],
+      "text": "CERAMIC TUBULAR CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          245,
+          1021,
+          701,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cel",
+      "term": "C.EL",
+      "short": "A capacitor that uses an electrolyte to store substantial charge in a small package.",
+      "related": [
+        "electrolytic-capacitor",
+        "polarity"
+      ],
+      "text": "ELECTROLYTIC CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          245,
+          1104,
+          626,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cmica",
+      "term": "C.MICA",
+      "short": "A capacitor using thin mica as the insulating layer.",
+      "related": [
+        "capacitor",
+        "capacitance"
+      ],
+      "text": "MICA CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          245,
+          1146,
+          452,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cmlflm",
+      "term": "C.ML.FLM",
+      "short": "A capacitor that stacks thin layers of plastic film.",
+      "related": [
+        "capacitor",
+        "cmylarml"
+      ],
+      "text": "MULTILAYER FILM CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          245,
+          1186,
+          676,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cmp",
+      "term": "C.MP",
+      "short": "A paper capacitor whose conducting layer is metal deposited on the paper.",
+      "related": [
+        "cpaper",
+        "capacitor"
+      ],
+      "text": "METALLIZED PAPER CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          245,
+          1230,
+          711,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cmylar",
+      "term": "C.MYLAR",
+      "short": "A film capacitor made with Mylar, a polyester material.",
+      "related": [
+        "cpol",
+        "capacitor"
+      ],
+      "text": "MYLAR FILM CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          245,
+          1271,
+          577,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cmylarml",
+      "term": "C.MYLAR.ML",
+      "short": "A capacitor made with stacked layers of Mylar polyester film.",
+      "related": [
+        "cmylar",
+        "cmlflm"
+      ],
+      "text": "MULTILAYER MYLAR FILM CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          245,
+          1313,
+          810,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cpaper",
+      "term": "C.PAPER",
+      "short": "A capacitor that uses paper as its insulating layer.",
+      "related": [
+        "cmp",
+        "capacitor"
+      ],
+      "text": "PAPER CAPACITOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          245,
+          1354,
+          612,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cpls",
+      "term": "C.PLS",
+      "short": "A film capacitor that uses polystyrene.",
+      "related": [
+        "capacitor",
+        "cpol"
+      ],
+      "text": "POLYSTYRENE FILM CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          245,
+          1396,
+          714,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cpol",
+      "term": "C.POL",
+      "short": "A film capacitor that uses polyester.",
+      "related": [
+        "cmylar",
+        "capacitor"
+      ],
+      "text": "POLYESTER FILM CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          245,
+          1437,
+          665,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cpoly",
+      "term": "C.POLY",
+      "short": "The parts-table code for a polyethylene film capacitor.",
+      "related": [
+        "cpol",
+        "cpp"
+      ],
+      "text": "POLYETHYLENE FILM CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          1480,
+          734,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cpp",
+      "term": "C.PP",
+      "short": "A film capacitor that uses polypropylene.",
+      "related": [
+        "capacitor",
+        "cpol"
+      ],
+      "text": "POLYPROPYLENE FILM CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          1522,
+          762,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ctntl",
+      "term": "C.TNTL",
+      "short": "An electrolytic capacitor made with tantalum. Most have a marked polarity.",
+      "related": [
+        "electrolytic-capacitor",
+        "polarity"
+      ],
+      "text": "TANTALUM CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          1564,
+          551,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ctntlchp",
+      "term": "C.TNTL.CHP",
+      "short": "A tantalum capacitor that solders directly to the board surface.",
+      "related": [
+        "ctntl",
+        "pad"
+      ],
+      "text": "CHIP TANTALUM CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          1605,
+          648,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ctrim",
+      "term": "C.TRIM",
+      "short": "A small capacitor whose value can be adjusted.",
+      "related": [
+        "capacitor",
+        "trimmer"
+      ],
+      "text": "TRIMMER CAP",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          1647,
+          527,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "c21",
+      "term": "C21",
+      "short": "On FUNCTION, the capacitor that keeps the controller’s backup supply alive after unplugging.",
+      "related": [
+        "backup-memory",
+        "capacitor",
+        "rail"
+      ],
+      "technician": "47,000 µF, 5.5 V. Identify FUNCTION before using this reference.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 57,
+        "manualPage": "69",
+        "bbox": [
+          1085,
+          4370,
+          350,
+          330
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "capacitance",
+      "term": "Capacitance",
+      "short": "How much charge a capacitor stores for a given voltage.",
+      "related": [
+        "capacitor",
+        "microfarad"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "capacitor",
+      "term": "Capacitor",
+      "short": "A part that stores charge. It can smooth power or pass changing signals.",
+      "related": [
+        "capacitance",
+        "electrolytic-capacitor",
+        "reservoir-capacitor"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "cdsp",
+      "term": "CDSP",
+      "short": "The Yamaha sound-field chip that builds effects and can generate diagnostic noise.",
+      "related": [
+        "dsp",
+        "yss214",
+        "sram"
+      ],
+      "aka": [
+        "sound-field processor"
+      ],
+      "technician": "CDSP is the manual’s label for DSP (1) IC2. It has four stereo serial outputs.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 56,
+        "manualPage": 68,
+        "bbox": [
+          2890,
+          2750,
+          1560,
+          2250
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "center",
+      "term": "CENTER",
+      "short": "The channel for the speaker at the center of the soundstage.",
+      "related": [
+        "main",
+        "pro-logic",
+        "lfe"
+      ],
+      "aka": [
+        "centre"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 41,
+        "manualPage": "40-41",
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ceramic-resonator",
+      "term": "Ceramic resonator",
+      "short": "A ceramic timing part used with an oscillator to generate a clock.",
+      "related": [
+        "oscillator",
+        "crystal",
+        "clock"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "chassis",
+      "term": "Chassis",
+      "short": "The metal frame that holds the amplifier’s parts.",
+      "related": [
+        "ground",
+        "protective-earth",
+        "heat-sink"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "chip-enable",
+      "term": "Chip enable",
+      "short": "The signal that tells a particular chip or group of chips to accept a command.",
+      "related": [
+        "serial-bus",
+        "ic"
+      ],
+      "aka": [
+        "CE",
+        "chip select"
+      ],
+      "technician": "Also called CE or chip select in some circuits.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "clamp",
+      "term": "Clamp",
+      "short": "A circuit that limits how far a voltage can rise or fall.",
+      "related": [
+        "zener-diode",
+        "diode"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "clock",
+      "term": "Clock",
+      "short": "A repeating timing signal that lets circuits work in step.",
+      "related": [
+        "frequency",
+        "crystal",
+        "pll"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "cn",
+      "term": "CN",
+      "short": "A part that joins a cable or circuit board to another circuit.",
+      "related": [
+        "connector",
+        "contact"
+      ],
+      "text": "CONNECTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          1688,
+          501,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cnbspin",
+      "term": "CN.BS.PIN",
+      "short": "A row of pins on a board that accepts a matching plug.",
+      "related": [
+        "connector",
+        "cnpost"
+      ],
+      "text": "CONNECTOR, BASE PIN",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          1730,
+          689,
+          29
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cncannon",
+      "term": "CN.CANNON",
+      "short": "The parts-table name for a Cannon-style connector, often associated with XLR.",
+      "related": [
+        "connector",
+        "cndin"
+      ],
+      "text": "CONNECTOR, CANNON",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          1771,
+          674,
+          30
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cndin",
+      "term": "CN.DIN",
+      "short": "A connector that follows a DIN specification, often with several pins in a round housing.",
+      "related": [
+        "connector",
+        "cncannon"
+      ],
+      "text": "CONNECTOR, DIN",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          243,
+          1812,
+          586,
+          30
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cnflat",
+      "term": "CN.FLAT",
+      "short": "A connector designed to hold a flat ribbon or flexible cable.",
+      "related": [
+        "connector",
+        "pcb"
+      ],
+      "text": "CONNECTOR, FLAT CABLE",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          243,
+          1853,
+          740,
+          31
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cnpost",
+      "term": "CN.POST",
+      "short": "A board connector with projecting metal posts for a mating connection.",
+      "related": [
+        "connector",
+        "cnbspin"
+      ],
+      "text": "CONNECTOR, BASE POST",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          243,
+          1896,
+          729,
+          32
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "coaxial-input",
+      "term": "Coaxial input",
+      "short": "A digital audio input that receives electrical pulses over a cable with a center conductor and an outer shield.",
+      "related": [
+        "optical-input",
+        "spdif",
+        "dir"
+      ],
+      "technician": "The connector’s resemblance to an analog audio jack does not make the signals interchangeable.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "coilatfm",
+      "term": "COIL.AT.FM",
+      "short": "A coil in an FM tuner’s antenna input circuit.",
+      "related": [
+        "fm",
+        "tunerfm",
+        "inductor"
+      ],
+      "text": "COIL, FM ANTENNA",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          243,
+          1979,
+          615,
+          31
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "coildtfm",
+      "term": "COIL.DT.FM",
+      "short": "A coil used in an FM tuner’s signal detector.",
+      "related": [
+        "fm",
+        "demodulator",
+        "inductor"
+      ],
+      "text": "COIL, FM DETECT",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          243,
+          2021,
+          588,
+          31
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "coilmxam",
+      "term": "COIL.MX.AM",
+      "short": "A coil used in the mixer stage of an AM tuner.",
+      "related": [
+        "am",
+        "tuneram",
+        "inductor"
+      ],
+      "text": "COIL, AM MIX",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          243,
+          1937,
+          515,
+          31
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "coilmxfm",
+      "term": "COIL.MX.FM",
+      "short": "A coil used in the mixer stage of an FM tuner.",
+      "related": [
+        "fm",
+        "tunerfm",
+        "inductor"
+      ],
+      "text": "COIL, FM MIX",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          243,
+          2062,
+          513,
+          31
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "coiloutpt",
+      "term": "COIL.OUTPT",
+      "short": "A coil in the amplifier output path that helps it handle loads at high frequencies.",
+      "related": [
+        "power-amplifier",
+        "inductor",
+        "speaker-load"
+      ],
+      "text": "OUTPUT COIL",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          243,
+          2104,
+          518,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "cold-joint",
+      "term": "Cold joint",
+      "short": "A solder connection that formed poorly and may conduct intermittently.",
+      "related": [
+        "solder-joint",
+        "reflow",
+        "continuity"
+      ],
+      "technician": "An aged cracked joint can cause similar symptoms.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "composite-video",
+      "term": "Composite video",
+      "short": "A video signal carrying brightness, color and timing together on one line.",
+      "related": [
+        "s-video",
+        "osd",
+        "video-sync"
+      ],
+      "technician": "Often called CVBS.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "connector",
+      "term": "Connector",
+      "short": "A removable connection between parts, boards or cables.",
+      "related": [
+        "pcb",
+        "contact",
+        "jumper"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "contact",
+      "term": "Contact",
+      "short": "A metal surface in a switch or relay that makes or breaks the electrical connection.",
+      "related": [
+        "relay",
+        "continuity"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "continuity",
+      "term": "Continuity",
+      "short": "A test of whether two points have an electrical connection.",
+      "related": [
+        "multimeter",
+        "open-circuit",
+        "contact"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "coupler",
+      "term": "COUPLER",
+      "short": "The linked output and input jacks that join parts of the amplifier on its rear panel.",
+      "related": [
+        "pre-out",
+        "main-in",
+        "jumper"
+      ],
+      "technician": "The MAIN L/R and CENTER OUT-to-IN links join the line path to the corresponding power stages.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 41,
+        "manualPage": "40-41",
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "crc",
+      "term": "CRC",
+      "short": "An error check that compares a calculated value against a value sent with the data.",
+      "related": [
+        "bitstream",
+        "dolby-digital",
+        "status"
+      ],
+      "technician": "CRC stands for cyclic redundancy check.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 17,
+        "manualPage": 15,
+        "bbox": [
+          222,
+          418,
+          2060,
+          2420
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "crystal",
+      "term": "Crystal",
+      "short": "A quartz part that helps an oscillator keep steady time at a specific frequency.",
+      "related": [
+        "oscillator",
+        "clock",
+        "ceramic-resonator"
+      ],
+      "technician": "Crystals commonly use an XL designator in this manual.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "current",
+      "term": "Current",
+      "short": "How much electric charge flows past a point per second.",
+      "related": [
+        "voltage",
+        "ampere",
+        "resistance"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "dac",
+      "term": "DAC",
+      "short": "A circuit that converts numbers into a changing analog signal.",
+      "related": [
+        "adc",
+        "analog-signal",
+        "sample-rate"
+      ],
+      "aka": [
+        "D/A",
+        "D/A converter",
+        "digital-to-analog converter"
+      ],
+      "technician": "Digital-to-analog converter.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "dc",
+      "term": "DC",
+      "short": "Current that flows in one direction. A steady voltage is also called DC.",
+      "related": [
+        "ac",
+        "dc-offset",
+        "rail"
+      ],
+      "aka": [
+        "direct current"
+      ],
+      "technician": "A DC reading on a speaker output represents its steady component.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "dc-offset",
+      "term": "DC offset",
+      "short": "A steady voltage riding on a signal that should average near zero.",
+      "related": [
+        "dc",
+        "dc-prt",
+        "power-amplifier"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "dc-prt",
+      "term": "DC PRT",
+      "short": "A shutdown message given when the common DC detector on the power-amplifier outputs reads outside its normal window: usually a steady voltage on one output, though the message does not say which, and a detector fault can cause it too.",
+      "related": [
+        "prd",
+        "dc-offset",
+        "protection-history"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 11,
+        "manualPage": 9,
+        "bbox": [
+          334,
+          2323,
+          1940,
+          410
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "decibel",
+      "term": "Decibel",
+      "short": "A unit that compares two levels, such as how much a circuit raises or lowers sound.",
+      "related": [
+        "gain",
+        "attenuation"
+      ],
+      "aka": [
+        "dB"
+      ],
+      "technician": "dB is a logarithmic ratio. Units such as dBV specify a reference.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "decoder",
+      "term": "Decoder",
+      "short": "A circuit that turns encoded audio into the channels the rest of the amplifier can use.",
+      "related": [
+        "dolby-digital",
+        "dts",
+        "pro-logic"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 40,
+        "manualPage": "38-39",
+        "bbox": [
+          1980,
+          475,
+          690,
+          540
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "decoupling",
+      "term": "Decoupling",
+      "short": "Using local parts to keep changes in one circuit’s supply from spreading to another.",
+      "related": [
+        "capacitor",
+        "rail",
+        "ripple"
+      ],
+      "aka": [
+        "decoupling capacitor"
+      ],
+      "technician": "A bypass capacitor near the supply pin provides a short path for fast changing currents.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "demodulator",
+      "term": "Demodulator",
+      "short": "A circuit that extracts information carried on another wave.",
+      "related": [
+        "rf",
+        "ac-3-rf",
+        "dir"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "diag",
+      "term": "DIAG",
+      "short": "A built-in service mode for testing the display and signal paths and reading status or protection data.",
+      "related": [
+        "status",
+        "ad-data-chk",
+        "set-menu"
+      ],
+      "aka": [
+        "diagnostic mode",
+        "self-diagnosis"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 11,
+        "manualPage": 9,
+        "bbox": [
+          205,
+          815,
+          2010,
+          690
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "digital-signal",
+      "term": "Digital signal",
+      "short": "A set of distinct states that represents information as numbers or commands.",
+      "related": [
+        "bit",
+        "adc",
+        "clock"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "dim-bulb-tester",
+      "term": "Dim-bulb tester",
+      "short": "A bench current limiter that puts an incandescent lamp in series with the equipment’s mains supply.",
+      "related": [
+        "mains",
+        "fuse",
+        "variac"
+      ],
+      "aka": [
+        "DBT",
+        "dim bulb tester"
+      ],
+      "technician": "The lamp drops voltage under load. The tester provides current limiting and does not provide mains isolation.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "diodarray",
+      "term": "DIOD.ARRAY",
+      "short": "Several diodes in one package.",
+      "related": [
+        "diode",
+        "diodebrg"
+      ],
+      "text": "DIODE ARRAY",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          2146,
+          522,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "diodzchp",
+      "term": "DIOD.Z.CHP",
+      "short": "A zener diode that solders directly to the board surface.",
+      "related": [
+        "zener-diode",
+        "diodezenr"
+      ],
+      "text": "CHIP ZENER DIODE",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          2312,
+          617,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "diode",
+      "term": "Diode",
+      "short": "A part that normally lets current flow more easily in one direction.",
+      "related": [
+        "rectifier",
+        "zener-diode",
+        "led"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "diodebrg",
+      "term": "DIODE.BRG",
+      "short": "A set of four diodes wired to turn both halves of AC into pulses of one polarity.",
+      "related": [
+        "bridge-rectifier",
+        "rectifier"
+      ],
+      "text": "DIODE BRIDGE",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          2187,
+          535,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "diodechp",
+      "term": "DIODE.CHP",
+      "short": "A diode that solders directly to the board surface.",
+      "related": [
+        "diode",
+        "pad"
+      ],
+      "text": "CHIP DIODE",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          2229,
+          486,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "diodevar",
+      "term": "DIODE.VAR",
+      "short": "A diode whose capacitance changes as the applied reverse voltage changes.",
+      "related": [
+        "diode",
+        "capacitance"
+      ],
+      "text": "VARACTOR DIODE",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          2271,
+          594,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "diodezenr",
+      "term": "DIODE.ZENR",
+      "short": "A diode designed to hold near a rated reverse voltage while conducting.",
+      "related": [
+        "zener-diode",
+        "clamp"
+      ],
+      "text": "ZENER DIODE",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          244,
+          2354,
+          520,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "dir",
+      "term": "DIR",
+      "short": "The receiver chip that reads the selected digital input and recovers its timing.",
+      "related": [
+        "pll",
+        "spdif",
+        "ym3436"
+      ],
+      "aka": [
+        "DIR2",
+        "digital interface receiver"
+      ],
+      "technician": "Yamaha calls it a Digital Format Interface Receiver. DIAG uses DIR2.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 38,
+        "manualPage": 36
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "dmt",
+      "term": "DMT",
+      "short": "A command that tells the audio converters to quiet their outputs.",
+      "related": [
+        "mute",
+        "dac",
+        "ak4324"
+      ],
+      "technician": "DMT is connected to the AK4324 SMUTE inputs.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 56,
+        "manualPage": 68,
+        "bbox": [
+          4460,
+          2700,
+          2260,
+          2320
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "dolby-digital",
+      "term": "Dolby Digital",
+      "short": "A digital sound format that can carry several channels in one compressed stream.",
+      "related": [
+        "ac-3-rf",
+        "yss249",
+        "bitstream"
+      ],
+      "aka": [
+        "AC-3",
+        "AC3"
+      ],
+      "technician": "Also labeled AC-3.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 17,
+        "manualPage": 15,
+        "bbox": [
+          222,
+          418,
+          2060,
+          2420
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "dscrce",
+      "term": "DSCR.CE",
+      "short": "A ceramic part that helps recover sound from an FM signal.",
+      "related": [
+        "fm",
+        "demodulator"
+      ],
+      "text": "CERAMIC DISCRIMINATOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          243,
+          2396,
+          730,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "dsp",
+      "term": "DSP",
+      "short": "Digital signal processing changes sound using calculations. DSP is also the name of a board family in this amplifier.",
+      "related": [
+        "cdsp",
+        "dsp-program",
+        "digital-signal"
+      ],
+      "aka": [
+        "digital signal processor",
+        "digital signal processing"
+      ],
+      "technician": "The same abbreviation can denote the processing function, the processor, or a PCB assembly.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 40,
+        "manualPage": "38-39",
+        "bbox": [
+          655,
+          450,
+          4050,
+          2640
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "dsp-program",
+      "term": "DSP program",
+      "short": "A listening mode that chooses a sound field and its settings, such as room size or reflection timing.",
+      "related": [
+        "dsp",
+        "cdsp",
+        "sram"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 6,
+        "manualPage": 4,
+        "bbox": [
+          266,
+          416,
+          1353,
+          2712
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "dsp56009",
+      "term": "DSP56009",
+      "short": "The decoder chip for DTS sound.",
+      "related": [
+        "dts",
+        "dsp",
+        "rom"
+      ],
+      "aka": [
+        "DSPI56009",
+        "DSPI56009FJ81"
+      ],
+      "technician": "DSP (2) IC301, marked DSPI56009FJ81 in the schematic.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 55,
+        "manualPage": "67",
+        "bbox": [
+          380,
+          440,
+          1910,
+          2060
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "dts",
+      "term": "DTS",
+      "short": "A compressed digital surround format handled by its own decoder board in the DSP-A1.",
+      "related": [
+        "dsp56009",
+        "bitstream",
+        "diag"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 17,
+        "manualPage": 15,
+        "bbox": [
+          222,
+          418,
+          2060,
+          2420
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "electrolytic-capacitor",
+      "term": "Electrolytic capacitor",
+      "short": "A capacitor that uses an electrolyte and can store a lot of charge for its size. Most aluminum types have a marked positive and negative end.",
+      "related": [
+        "capacitor",
+        "esr",
+        "polarity"
+      ],
+      "aka": [
+        "electrolytic",
+        "electrolytic cap"
+      ],
+      "technician": "Check for a marked polarity or a bipolar specification.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "emi",
+      "term": "EMI",
+      "short": "Electrical noise that disturbs another circuit or device.",
+      "related": [
+        "ferrite",
+        "filter",
+        "decoupling"
+      ],
+      "technician": "Electromagnetic interference.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "emitter-resistor",
+      "term": "Emitter resistor",
+      "short": "A resistor in an output transistor’s emitter path that helps share current and provides a voltage that can be measured.",
+      "related": [
+        "bjt",
+        "idling-current",
+        "resistor"
+      ],
+      "technician": "The voltage drop indicates emitter current through Ohm’s law.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "esd",
+      "term": "ESD",
+      "short": "A sudden discharge of static electricity that can damage electronic parts.",
+      "related": [
+        "ic",
+        "ground",
+        "fet"
+      ],
+      "aka": [
+        "electrostatic discharge"
+      ],
+      "technician": "Electrostatic discharge.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "esr",
+      "term": "ESR",
+      "short": "The small internal resistance that makes a capacitor lose energy as current changes.",
+      "related": [
+        "capacitor",
+        "electrolytic-capacitor",
+        "ripple"
+      ],
+      "aka": [
+        "equivalent series resistance"
+      ],
+      "technician": "Equivalent series resistance depends on frequency and temperature.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "ext-decoder-in",
+      "term": "EXT. DECODER IN",
+      "short": "A group of six analog inputs for an external multichannel decoder.",
+      "related": [
+        "line-level",
+        "analog-switch",
+        "decoder"
+      ],
+      "aka": [
+        "EXT. DECODER",
+        "external decoder input"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 54,
+        "manualPage": "66",
+        "bbox": [
+          3180,
+          2520,
+          640,
+          1620
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "fan",
+      "term": "Fan",
+      "short": "A motor and blades that move air through or over hot parts.",
+      "related": [
+        "heat-sink",
+        "thm",
+        "tmp-prt"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "ferbead",
+      "term": "FER.BEAD",
+      "short": "A small ferrite part that helps block high-frequency interference on a signal or supply path.",
+      "related": [
+        "ferrite",
+        "emi"
+      ],
+      "text": "FERRITE BEADS",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          243,
+          2438,
+          558,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "fercore",
+      "term": "FER.CORE",
+      "short": "A ferrite piece that guides the magnetic field of a coil or transformer.",
+      "related": [
+        "ferrite",
+        "transformer"
+      ],
+      "text": "FERRITE CORE",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          243,
+          2480,
+          541,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ferrite",
+      "term": "Ferrite",
+      "short": "A magnetic ceramic used in cores and beads to control high-frequency currents.",
+      "related": [
+        "inductor",
+        "emi"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "fet",
+      "term": "FET",
+      "short": "A transistor with a gate voltage that controls the path between source and drain.",
+      "related": [
+        "transistor",
+        "analog-switch",
+        "fetchp"
+      ],
+      "technician": "Field-effect transistor.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "fetchp",
+      "term": "FET.CHP",
+      "short": "A field-effect transistor that solders directly to the board surface.",
+      "related": [
+        "fet",
+        "pad"
+      ],
+      "text": "CHIP FET",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          243,
+          2522,
+          443,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "filament",
+      "term": "Filament",
+      "short": "A fine wire heated so it emits electrons inside the display tube.",
+      "related": [
+        "fl-tube",
+        "grid",
+        "anode"
+      ],
+      "technician": "The VFD filament also acts as the cathode.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "filter",
+      "term": "Filter",
+      "short": "A circuit or calculation that changes some frequencies more than others.",
+      "related": [
+        "high-pass-filter",
+        "low-pass-filter",
+        "frequency"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "fl-tube",
+      "term": "FL tube",
+      "short": "A glass display whose small coated areas glow when struck by electrons.",
+      "related": [
+        "grid",
+        "anode",
+        "filament"
+      ],
+      "aka": [
+        "VFD",
+        "vacuum fluorescent display",
+        "fluorescent display"
+      ],
+      "technician": "FL refers to the vacuum fluorescent display in this manual.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "fldsply",
+      "term": "FL.DSPLY",
+      "short": "A vacuum fluorescent display, the glowing glass front-panel display in this amplifier.",
+      "related": [
+        "fl-tube",
+        "grid"
+      ],
+      "text": "FLUORESCENT DISPLAY",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          243,
+          2563,
+          697,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "fltrce",
+      "term": "FLTR.CE",
+      "short": "A ceramic filter made to pass a particular range of frequencies.",
+      "related": [
+        "filter",
+        "ceramic-resonator"
+      ],
+      "text": "CERAMIC FILTER",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          242,
+          2604,
+          572,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "fltrcomb",
+      "term": "FLTR.COMB",
+      "short": "A module that filters a regular series of frequency bands, for example to separate color and brightness in composite video.",
+      "related": [
+        "filter",
+        "composite-video"
+      ],
+      "text": "COMB FILTER MODULE",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          242,
+          2647,
+          679,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "fltrlcrf",
+      "term": "FLTR.LC.RF",
+      "short": "A filter using a coil and capacitor to reduce radio-frequency interference.",
+      "related": [
+        "inductor",
+        "capacitor",
+        "emi"
+      ],
+      "text": "LC FILTER ,EMI",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          242,
+          2688,
+          543,
+          31
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "fm",
+      "term": "FM",
+      "short": "A way to carry information by varying a carrier wave’s frequency.",
+      "related": [
+        "am",
+        "rf"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "frequency",
+      "term": "Frequency",
+      "short": "How often a repeating signal goes through a complete cycle.",
+      "related": [
+        "hertz",
+        "clock",
+        "sample-rate"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "front",
+      "term": "FRONT",
+      "short": "The DSP-A1’s extra left and right front-effect channels.",
+      "related": [
+        "main",
+        "rear",
+        "dsp-program"
+      ],
+      "aka": [
+        "front effect",
+        "front effects"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 41,
+        "manualPage": "40-41",
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "front-mix",
+      "term": "FRONT MIX",
+      "short": "A setting that can send the front-effect sound to the main left/right outputs.",
+      "related": [
+        "front",
+        "main",
+        "set-menu"
+      ],
+      "aka": [
+        "front-effect mix"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 41,
+        "manualPage": "40-41",
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "fuse",
+      "term": "Fuse",
+      "short": "A safety part that opens the circuit if too much current flows for too long.",
+      "related": [
+        "current",
+        "mains",
+        "short-circuit"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "gain",
+      "term": "Gain",
+      "short": "How much a circuit increases or reduces the level of a signal.",
+      "related": [
+        "decibel",
+        "attenuation",
+        "op-amp"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "gndmtl",
+      "term": "GND.MTL",
+      "short": "A metal plate used as a ground connection.",
+      "related": [
+        "ground",
+        "chassis"
+      ],
+      "text": "GROUND PLATE",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          241,
+          2730,
+          557,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "gndterm",
+      "term": "GND.TERM",
+      "short": "A post or contact used to connect a ground wire.",
+      "related": [
+        "ground",
+        "connector"
+      ],
+      "text": "GROUND TERMINAL",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          241,
+          2772,
+          622,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "grid",
+      "term": "Grid",
+      "short": "An electrode that controls which group of dots or symbols can glow.",
+      "related": [
+        "fl-tube",
+        "anode",
+        "filament"
+      ],
+      "technician": "The VFD is scanned one grid group at a time.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "ground",
+      "term": "Ground",
+      "short": "The point used as zero volts for a circuit or as its shared return connection.",
+      "related": [
+        "voltage",
+        "chassis",
+        "protective-earth"
+      ],
+      "aka": [
+        "GND"
+      ],
+      "technician": "Circuit ground, chassis and protective earth are different designations. Where they connect depends on the circuit.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "heat-sink",
+      "term": "Heat sink",
+      "short": "A metal part, often with fins, that spreads heat out so air can carry it away.",
+      "related": [
+        "transistor",
+        "fan",
+        "thermistor"
+      ],
+      "aka": [
+        "heatsink"
+      ],
+      "technician": "The manual’s “radiator” generally refers to a heat sink.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "hertz",
+      "term": "Hertz",
+      "short": "One cycle per second.",
+      "related": [
+        "frequency",
+        "clock"
+      ],
+      "technician": "Hz is the unit symbol.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "high-pass-filter",
+      "term": "High-pass filter",
+      "short": "A filter that passes higher frequencies and reduces lower ones.",
+      "related": [
+        "filter",
+        "low-pass-filter",
+        "bass-management"
+      ],
+      "aka": [
+        "HPF",
+        "H.P.F."
+      ],
+      "technician": "Often marked H.P.F. or HPF.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "holderfus",
+      "term": "HOLDER.FUS",
+      "short": "The clip or socket that holds a replaceable fuse and makes contact with it.",
+      "related": [
+        "fuse",
+        "contact"
+      ],
+      "text": "FUSE HOLDER",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          242,
+          2814,
+          530,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "i-protection",
+      "term": "I PROTECTION",
+      "short": "A shutdown message for excess current in a power-amplifier stage.",
+      "related": [
+        "pri",
+        "short-circuit",
+        "protection-history"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 11,
+        "manualPage": 9,
+        "bbox": [
+          334,
+          1870,
+          1940,
+          250
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ic",
+      "term": "IC",
+      "short": "Several electronic components built into a single chip.",
+      "related": [
+        "transistor",
+        "pcb",
+        "microcontroller"
+      ],
+      "aka": [
+        "integrated circuit"
+      ],
+      "technician": "IC stands for integrated circuit.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "icprtct",
+      "term": "IC.PRTCT",
+      "short": "A small fuse-like part that opens a circuit under overload to protect other parts.",
+      "related": [
+        "fuse",
+        "ic"
+      ],
+      "text": "IC PROTECTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          242,
+          2855,
+          545,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "idling-current",
+      "term": "Idling current",
+      "short": "The current a power amplifier draws through its output stage while it is quiet.",
+      "related": [
+        "bias",
+        "emitter-resistor",
+        "power-amplifier"
+      ],
+      "aka": [
+        "idle current",
+        "quiescent current"
+      ],
+      "technician": "Also called quiescent current. It can be inferred from the DC drop at the specified test points.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "iec958",
+      "term": "IEC958",
+      "short": "The name used in DIAG for the standard associated with digital audio link status fields.",
+      "related": [
+        "spdif",
+        "status",
+        "dir"
+      ],
+      "aka": [
+        "IEC 958"
+      ],
+      "technician": "DIAG STATUS (2) displays selected channel-status bytes.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 22,
+        "manualPage": 20,
+        "bbox": [
+          272,
+          1914,
+          940,
+          228
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "impedance",
+      "term": "Impedance",
+      "short": "A measure of how much a component opposes changing current.",
+      "related": [
+        "resistance",
+        "ohm",
+        "speaker-load"
+      ],
+      "technician": "Impedance can vary with frequency and includes the effect of capacitors and coils.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "inductor",
+      "term": "Inductor",
+      "short": "A coil that resists quick changes in current.",
+      "related": [
+        "ferrite",
+        "transformer",
+        "filter"
+      ],
+      "aka": [
+        "coil"
+      ],
+      "technician": "It stores energy in a magnetic field.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "inhibit",
+      "term": "INHIBIT",
+      "short": "In DIAG PRESET, the option that keeps the user’s stored settings.",
+      "related": [
+        "preset",
+        "reserved",
+        "backup-memory"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 21,
+        "manualPage": 19,
+        "bbox": [
+          226,
+          632,
+          1450,
+          228
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "input-selector",
+      "term": "Input selector",
+      "short": "The control that chooses which source you hear.",
+      "related": [
+        "rotary-encoder",
+        "tape-2-monitor",
+        "rec-out"
+      ],
+      "technician": "The panel encoder reports position changes to the main CPU.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 40,
+        "manualPage": "38-39",
+        "bbox": [
+          685,
+          1575,
+          1070,
+          1515
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "jumper",
+      "term": "Jumper",
+      "short": "A short link that connects two circuit points.",
+      "related": [
+        "connector",
+        "trace",
+        "coupler"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "jumpercn",
+      "term": "JUMPER.CN",
+      "short": "A connector or removable link used to bridge two contacts.",
+      "related": [
+        "connector",
+        "jumper"
+      ],
+      "text": "JUMPER CONNECTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          240,
+          2898,
+          658,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "jumpertst",
+      "term": "JUMPER.TST",
+      "short": "A wire link that also gives access for a measurement.",
+      "related": [
+        "jumper",
+        "test-point"
+      ],
+      "text": "JUMPER, TEST POINT",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          240,
+          2939,
+          657,
+          31
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ldtct",
+      "term": "L.DTCT",
+      "short": "A module that senses incoming light, such as an infrared or optical receiver.",
+      "related": [
+        "led",
+        "optical-input"
+      ],
+      "text": "LIGHT DETECTING MODULE",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          242,
+          2981,
+          758,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "lemit",
+      "term": "L.EMIT",
+      "short": "A module that sends out light, such as a digital audio optical transmitter.",
+      "related": [
+        "led",
+        "optical-input"
+      ],
+      "text": "LIGHT EMITTING MODULE",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1327,
+          729,
+          723,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "large",
+      "term": "LARGE",
+      "short": "A speaker-size setting that allows the channel to retain low-frequency content.",
+      "related": [
+        "small",
+        "set-menu",
+        "bass-management"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 19,
+        "manualPage": 17,
+        "bbox": [
+          215,
+          408,
+          2100,
+          2290
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "lc7535",
+      "term": "LC7535",
+      "short": "An electronically controlled volume chip for channel-level trims.",
+      "related": [
+        "master-volume",
+        "chip-enable",
+        "bass-management"
+      ],
+      "technician": "FUNCTION IC6–IC9.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 57,
+        "manualPage": "69",
+        "bbox": [
+          4600,
+          2010,
+          490,
+          790
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "lc75710ne",
+      "term": "LC75710NE",
+      "short": "One of two controller chips that light the front display’s characters and indicators.",
+      "related": [
+        "fl-tube",
+        "chip-enable",
+        "grid"
+      ],
+      "technician": "IC902 is the upper/indicator driver and IC901 is the lower driver.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 58,
+        "manualPage": "70",
+        "bbox": [
+          4170,
+          2670,
+          1380,
+          480
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "lc78213",
+      "term": "LC78213",
+      "short": "An analog routing chip used to direct signals through filters and bass paths.",
+      "related": [
+        "analog-switch",
+        "bass-management",
+        "chip-enable"
+      ],
+      "technician": "FUNCTION IC4 and IC5.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 57,
+        "manualPage": "69",
+        "bbox": [
+          5280,
+          3910,
+          1800,
+          560
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ld",
+      "term": "LD",
+      "short": "The jack or source setting for a LaserDisc player.",
+      "related": [
+        "ac-3-rf",
+        "input-selector",
+        "composite-video"
+      ],
+      "aka": [
+        "LaserDisc"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 40,
+        "manualPage": "38-39",
+        "bbox": [
+          675,
+          480,
+          1990,
+          1100
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "learning-remote",
+      "term": "Learning remote",
+      "short": "A remote that can store commands received from another remote.",
+      "related": [
+        "led",
+        "microcontroller",
+        "macro"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 87,
+        "manualPage": 101,
+        "bbox": [
+          228,
+          415,
+          1076,
+          1050
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "led",
+      "term": "LED",
+      "short": "A diode that gives off light when current flows through it in the forward direction.",
+      "related": [
+        "diode",
+        "optical-input"
+      ],
+      "technician": "Light-emitting diode.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "leddsply",
+      "term": "LED.DSPLY",
+      "short": "A display built from light-emitting diodes.",
+      "related": [
+        "led",
+        "fldsply"
+      ],
+      "text": "LED DISPLAY",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1327,
+          772,
+          505,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ledinfrd",
+      "term": "LED.INFRD",
+      "short": "A diode that emits infrared light, such as the one in a remote control.",
+      "related": [
+        "led",
+        "learning-remote"
+      ],
+      "text": "LED, INFRARED",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1327,
+          814,
+          544,
+          30
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "lfe",
+      "term": "LFE",
+      "short": "A soundtrack channel for dedicated low-frequency effects such as rumbles.",
+      "related": [
+        "bass-management",
+        "subwoofer",
+        "dolby-digital"
+      ],
+      "technician": "Low-frequency effects. The subwoofer path can also carry bass redirected from other channels.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "line-level",
+      "term": "Line level",
+      "short": "A small audio signal meant for another audio input or amplifier.",
+      "related": [
+        "preamp",
+        "pre-out",
+        "phono"
+      ],
+      "technician": "Different connections can specify different nominal levels.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "low-pass-filter",
+      "term": "Low-pass filter",
+      "short": "A filter that passes lower frequencies and reduces higher ones.",
+      "related": [
+        "filter",
+        "high-pass-filter",
+        "bass-management"
+      ],
+      "aka": [
+        "LPF",
+        "L.P.F."
+      ],
+      "technician": "Often marked L.P.F. or LPF.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "macro",
+      "term": "Macro",
+      "short": "A stored sequence that sends several remote commands from one button press.",
+      "related": [
+        "learning-remote",
+        "microcontroller",
+        "led"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 88,
+        "manualPage": 102,
+        "bbox": [
+          1250,
+          2382,
+          835,
+          855
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "main",
+      "term": "MAIN",
+      "short": "The main left and right listening channels. MAIN is also used as a board-family name.",
+      "related": [
+        "front",
+        "rear",
+        "power-amplifier"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 41,
+        "manualPage": "40-41",
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "main-cpu",
+      "term": "Main CPU",
+      "short": "The computer that runs the controls, display, relays and protection logic.",
+      "related": [
+        "microcontroller",
+        "sub-cpu",
+        "serial-bus"
+      ],
+      "technician": "FUNCTION IC1, HD64F3337YF16.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 57,
+        "manualPage": "69",
+        "bbox": [
+          1090,
+          3320,
+          620,
+          720
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "main-in",
+      "term": "MAIN IN",
+      "short": "The input that feeds the main speaker power amplifier.",
+      "related": [
+        "pre-out",
+        "coupler",
+        "power-amplifier"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 41,
+        "manualPage": "40-41",
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "mains",
+      "term": "Mains",
+      "short": "The AC electricity supplied at the wall socket.",
+      "related": [
+        "ac",
+        "transformer",
+        "fuse"
+      ],
+      "technician": "Standby circuits may remain connected to mains while the amplifier is in standby.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "mains-relay",
+      "term": "Mains relay",
+      "short": "The switch that turns on power to the large transformer.",
+      "related": [
+        "relay",
+        "pry",
+        "standby"
+      ],
+      "technician": "RY101 is on VIDEO (6).",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 60,
+        "manualPage": 72,
+        "bbox": [
+          5825,
+          2910,
+          1080,
+          1080
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "master-clock",
+      "term": "Master clock",
+      "short": "The faster reference clock used to time audio chips.",
+      "related": [
+        "clock",
+        "sample-rate",
+        "bit-clock"
+      ],
+      "aka": [
+        "MCLK"
+      ],
+      "technician": "Often marked MCLK.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "master-volume",
+      "term": "Master volume",
+      "short": "The main knob that raises or lowers the listening levels together.",
+      "related": [
+        "potentiometer",
+        "vrmtr",
+        "lc7535"
+      ],
+      "technician": "VR101 is an eight-gang motorized potentiometer.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 57,
+        "manualPage": "69",
+        "bbox": [
+          3430,
+          1440,
+          200,
+          2960
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "md",
+      "term": "MD",
+      "short": "MiniDisc, a recorder that can be connected to the MD/TAPE 1 input and output.",
+      "related": [
+        "rec-out",
+        "tape-2-monitor",
+        "optical-input"
+      ],
+      "aka": [
+        "MiniDisc"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 40,
+        "manualPage": "38-39",
+        "bbox": [
+          685,
+          1575,
+          1070,
+          1515
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "memory-guard",
+      "term": "MEMORY GUARD",
+      "short": "A SET MENU setting that restricts changes to protected settings.",
+      "related": [
+        "set-menu",
+        "backup-memory",
+        "preset"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          212,
+          365,
+          1690,
+          1275
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "microcontroller",
+      "term": "Microcontroller",
+      "short": "A small computer on a chip that runs a device and reads or drives its connections.",
+      "related": [
+        "ic",
+        "clock",
+        "serial-bus"
+      ],
+      "aka": [
+        "microcomputer",
+        "microprocessor"
+      ],
+      "technician": "Often called a microcomputer or µ-COM.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "microfarad",
+      "term": "Microfarad",
+      "short": "One millionth of a farad, a unit of capacitance.",
+      "related": [
+        "capacitance",
+        "capacitor"
+      ],
+      "technician": "µF is the unit symbol.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "millivolt",
+      "term": "Millivolt",
+      "short": "One thousandth of a volt.",
+      "related": [
+        "volt",
+        "idling-current"
+      ],
+      "technician": "mV is the unit symbol.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "mm",
+      "term": "MM",
+      "short": "Moving magnet, the type of cartridge the PHONO input is designed for.",
+      "related": [
+        "phono",
+        "riaa-equalization",
+        "line-level"
+      ],
+      "aka": [
+        "moving magnet"
+      ],
+      "technician": "See the PHONO MM input sensitivity and impedance.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 5,
+        "manualPage": 3
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "modulrf",
+      "term": "MODUL.RF",
+      "short": "A circuit module that puts a signal onto a radio-frequency carrier.",
+      "related": [
+        "modulator",
+        "rf"
+      ],
+      "text": "MODULATOR, RF",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          856,
+          568,
+          30
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "modulator",
+      "term": "Modulator",
+      "short": "A circuit that places information onto a carrier wave.",
+      "related": [
+        "demodulator",
+        "rf"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "multimeter",
+      "term": "Multimeter",
+      "short": "An instrument that measures common electrical quantities such as voltage, resistance and current.",
+      "related": [
+        "voltage",
+        "continuity",
+        "test-point"
+      ],
+      "aka": [
+        "DMM"
+      ],
+      "technician": "A digital multimeter is often called a DMM.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "mute",
+      "term": "Mute",
+      "short": "An action that quiets an audio path electronically.",
+      "related": [
+        "attenuation",
+        "sry",
+        "dmt"
+      ],
+      "technician": "The DSP-A1 has distinct soft mute, attenuation, analog mute and speaker relay control.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 40,
+        "manualPage": "38-39",
+        "bbox": [
+          3610,
+          1000,
+          1000,
+          495
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ntsc",
+      "term": "NTSC",
+      "short": "An analog television timing and color standard used by some market versions.",
+      "related": [
+        "pal",
+        "composite-video",
+        "video-sync"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "ohm",
+      "term": "Ohm",
+      "short": "The unit of resistance or impedance.",
+      "related": [
+        "resistance",
+        "impedance"
+      ],
+      "technician": "Ω is the unit symbol.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "op-amp",
+      "term": "Op-amp",
+      "short": "A small amplifier chip used for jobs such as filtering, buffering or boosting signals.",
+      "related": [
+        "buffer",
+        "filter",
+        "gain"
+      ],
+      "aka": [
+        "operational amplifier"
+      ],
+      "technician": "An operational amplifier is usually used with feedback.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "open-circuit",
+      "term": "Open circuit",
+      "short": "A broken or disconnected path that cannot carry current normally.",
+      "related": [
+        "short-circuit",
+        "continuity",
+        "contact"
+      ],
+      "technician": "Often described as open.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "optical-input",
+      "term": "Optical input",
+      "short": "A digital audio input that receives pulses of light over a fiber.",
+      "related": [
+        "coaxial-input",
+        "spdif",
+        "dir"
+      ],
+      "technician": "TOSLINK is a common optical connector format.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "optocoupler",
+      "term": "Optocoupler",
+      "short": "A part that sends a signal using light across a gap between two circuits.",
+      "related": [
+        "led",
+        "optical-input"
+      ],
+      "aka": [
+        "photocoupler",
+        "opto-isolator"
+      ],
+      "technician": "Also called a photocoupler.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "oscillator",
+      "term": "Oscillator",
+      "short": "A circuit that produces a regular repeating signal.",
+      "related": [
+        "clock",
+        "crystal",
+        "ceramic-resonator"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "oscilloscope",
+      "term": "Oscilloscope",
+      "short": "An instrument that plots voltage against time so you can see its shape and timing.",
+      "related": [
+        "clock",
+        "test-point",
+        "frequency"
+      ],
+      "aka": [
+        "scope"
+      ],
+      "technician": "Often shortened to scope.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "osd",
+      "term": "OSD",
+      "short": "Text or graphics the amplifier adds to the picture going to the TV.",
+      "related": [
+        "composite-video",
+        "video-sync",
+        "s-video"
+      ],
+      "aka": [
+        "on-screen display",
+        "superimpose"
+      ],
+      "technician": "On-screen display. VIDEO (1) IC12 is labeled SUPERIMPOSE.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 60,
+        "manualPage": 72,
+        "bbox": [
+          2680,
+          3900,
+          1780,
+          1850
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "pcb-assembly",
+      "term": "P.C.B. assembly",
+      "short": "A circuit board supplied with parts installed, sometimes covering several connected board sections.",
+      "related": [
+        "pcb",
+        "parts-list"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "pad",
+      "term": "Pad",
+      "short": "An exposed metal spot on a board where a part or wire is soldered.",
+      "related": [
+        "pcb",
+        "solder-joint",
+        "via"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "pal",
+      "term": "PAL",
+      "short": "An analog television color standard used by some market versions.",
+      "related": [
+        "ntsc",
+        "composite-video",
+        "video-sync"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "parts-list",
+      "term": "Parts list",
+      "short": "The manual table that identifies components by reference, description and part number.",
+      "related": [
+        "reference-designator",
+        "pcb",
+        "pcb-assembly"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "pcb",
+      "term": "PCB",
+      "short": "The flat board that holds parts and has copper paths that connect them.",
+      "related": [
+        "trace",
+        "solder-joint",
+        "reference-designator"
+      ],
+      "aka": [
+        "P.C.B.",
+        "printed circuit board"
+      ],
+      "technician": "Printed circuit board.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "pcm",
+      "term": "PCM",
+      "short": "A stream of numbers representing samples of the sound wave.",
+      "related": [
+        "adc",
+        "dac",
+        "sample-rate"
+      ],
+      "technician": "Pulse-code modulation.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "phono",
+      "term": "Phono",
+      "short": "The input for the very small signal made by a turntable’s cartridge.",
+      "related": [
+        "mm",
+        "line-level",
+        "riaa-equalization"
+      ],
+      "technician": "This input is designed for a moving-magnet cartridge.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 54,
+        "manualPage": "66",
+        "bbox": [
+          1700,
+          620,
+          850,
+          850
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "photcpl",
+      "term": "PHOT.CPL",
+      "short": "A part that passes a signal by light between electrically isolated circuits.",
+      "related": [
+        "optocoupler",
+        "led"
+      ],
+      "text": "PHOTO COUPLER",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1327,
+          896,
+          579,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "photintr",
+      "term": "PHOT.INTR",
+      "short": "A sensor that detects when an object breaks a light beam across a gap.",
+      "related": [
+        "photcpl",
+        "ldtct"
+      ],
+      "text": "PHOTO INTERRUPTER",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1327,
+          938,
+          660,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "photrflct",
+      "term": "PHOT.RFLCT",
+      "short": "A sensor that detects light reflected back from a nearby surface.",
+      "related": [
+        "ldtct",
+        "lemit"
+      ],
+      "text": "PHOTO REFLECTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1327,
+          978,
+          622,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "pintest",
+      "term": "PIN.TEST",
+      "short": "A metal pin provided as a place to take a measurement.",
+      "related": [
+        "test-point",
+        "pad"
+      ],
+      "text": "PIN, TEST POINT",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1327,
+          1020,
+          568,
+          30
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "pll",
+      "term": "PLL",
+      "short": "A circuit that adjusts its own clock until it follows the timing of an incoming signal.",
+      "related": [
+        "clock",
+        "dir",
+        "crystal"
+      ],
+      "aka": [
+        "phase-locked loop"
+      ],
+      "technician": "Phase-locked loop.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "plstrivet",
+      "term": "PLST.RIVET",
+      "short": "A plastic fastener that holds parts together through a hole.",
+      "related": [
+        "suprtpcb",
+        "pcb"
+      ],
+      "text": "PLASTIC RIVET",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1327,
+          1061,
+          537,
+          30
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "pm4007a",
+      "term": "PM4007A",
+      "short": "The chip that recovers a digital stream from the LaserDisc AC-3 RF signal.",
+      "related": [
+        "ac-3-rf",
+        "dir",
+        "demodulator"
+      ],
+      "aka": [
+        "PM4007"
+      ],
+      "technician": "DSP (1) IC6.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 35,
+        "manualPage": 33
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "polarity",
+      "term": "Polarity",
+      "short": "Which end or direction is positive and which is negative.",
+      "related": [
+        "voltage",
+        "diode",
+        "electrolytic-capacitor"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "potentiometer",
+      "term": "Potentiometer",
+      "short": "A knob- or slider-operated part that varies a resistance or divides a voltage.",
+      "related": [
+        "resistor",
+        "trimmer",
+        "master-volume"
+      ],
+      "aka": [
+        "pot"
+      ],
+      "technician": "Often called a pot.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "power-amplifier",
+      "term": "Power amplifier",
+      "short": "The stage that gives the audio signal enough current and voltage to drive a speaker.",
+      "related": [
+        "preamp",
+        "speaker-load",
+        "relay"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "prd",
+      "term": "PRD",
+      "short": "The main controller’s reading from the speaker-output DC detector.",
+      "related": [
+        "dc-prt",
+        "dc-offset",
+        "ad-data-chk"
+      ],
+      "technician": "Main CPU pin 31. Normal DIAG reading 1–13%.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 21,
+        "manualPage": 19,
+        "bbox": [
+          215,
+          1400,
+          2040,
+          1680
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "pre-out",
+      "term": "PRE OUT",
+      "short": "A line-level output taken before the built-in speaker amplifier.",
+      "related": [
+        "main-in",
+        "coupler",
+        "preamp"
+      ],
+      "aka": [
+        "pre-out"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 41,
+        "manualPage": "40-41",
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "preamp",
+      "term": "Preamp",
+      "short": "The small-signal stage that selects or prepares audio before the speaker amplifier.",
+      "related": [
+        "line-level",
+        "pre-out",
+        "power-amplifier"
+      ],
+      "aka": [
+        "preamplifier"
+      ],
+      "technician": "Short for preamplifier.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "preset",
+      "term": "PRESET",
+      "short": "The DIAG menu that decides whether to clear saved settings during the next startup after leaving DIAG.",
+      "related": [
+        "backup-memory",
+        "inhibit",
+        "reserved"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 21,
+        "manualPage": 19,
+        "bbox": [
+          226,
+          398,
+          1870,
+          790
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "pri",
+      "term": "PRI",
+      "short": "The main controller’s warning input for too much power-amplifier current.",
+      "related": [
+        "i-protection",
+        "current",
+        "prd"
+      ],
+      "technician": "Main CPU pin 65, a logic input.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 26,
+        "manualPage": 24
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "pro-logic",
+      "term": "Pro Logic",
+      "short": "A decoding mode that steers sounds in a two-channel mix toward main, center and surround speakers.",
+      "related": [
+        "yss249",
+        "center",
+        "rear"
+      ],
+      "aka": [
+        "Dolby Pro Logic"
+      ],
+      "technician": "Selects direction from the encoded matrix rather than receiving independent compressed channels.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 18,
+        "manualPage": 16,
+        "bbox": [
+          268,
+          408,
+          2060,
+          2490
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "protection-history",
+      "term": "Protection history",
+      "short": "The saved cause of a previous automatic shutdown, shown when DIAG opens.",
+      "related": [
+        "diag",
+        "backup-memory",
+        "preset"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 11,
+        "manualPage": 9,
+        "bbox": [
+          226,
+          2798,
+          920,
+          412
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "protective-earth",
+      "term": "Protective earth",
+      "short": "A safety connection to earth intended to carry fault current away from exposed metal.",
+      "related": [
+        "ground",
+        "chassis",
+        "mains"
+      ],
+      "technician": "Also called PE.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "prv",
+      "term": "PRV",
+      "short": "The main controller’s combined reading from the supply-voltage monitors.",
+      "related": [
+        "ps-prt",
+        "rail",
+        "ad-data-chk"
+      ],
+      "technician": "Main CPU pin 30. Normal DIAG reading 3–20%.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 21,
+        "manualPage": 19,
+        "bbox": [
+          215,
+          1400,
+          2040,
+          1680
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "pry",
+      "term": "PRY",
+      "short": "The main controller’s command for the relay that turns on the large transformer.",
+      "related": [
+        "mains-relay",
+        "standby",
+        "sry"
+      ],
+      "technician": "Main CPU pin 69.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 57,
+        "manualPage": "69",
+        "bbox": [
+          1090,
+          3320,
+          620,
+          720
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ps-prt",
+      "term": "PS PRT",
+      "short": "A shutdown message for an abnormal supply-voltage reading.",
+      "related": [
+        "prv",
+        "rail",
+        "protection-history"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 11,
+        "manualPage": 9,
+        "bbox": [
+          334,
+          2100,
+          1940,
+          520
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rarray",
+      "term": "R.ARRAY",
+      "short": "Several resistors in one package.",
+      "related": [
+        "resistor",
+        "resistance"
+      ],
+      "text": "RESISTOR ARRAY",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          1103,
+          587,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rcar",
+      "term": "R.CAR",
+      "short": "A resistor that uses a carbon resistive element, commonly a carbon film.",
+      "related": [
+        "resistor",
+        "resistance"
+      ],
+      "text": "CARBON RESISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          1144,
+          615,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rcarchp",
+      "term": "R.CAR.CHP",
+      "short": "A resistor that solders directly to pads on the board surface.",
+      "related": [
+        "resistor",
+        "pad"
+      ],
+      "text": "CHIP RESISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          1185,
+          549,
+          29
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rcarfp",
+      "term": "R.CAR.FP",
+      "short": "A carbon resistor made with flame-resistant construction.",
+      "related": [
+        "resistor",
+        "rfus"
+      ],
+      "text": "FLAME PROOF CARBON RESISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          1228,
+          887,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rfus",
+      "term": "R.FUS",
+      "short": "A resistor designed to open safely under specified overload conditions.",
+      "related": [
+        "resistor",
+        "fuse"
+      ],
+      "text": "FUSABLE RESISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          1270,
+          625,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rmtlchp",
+      "term": "R.MTL.CHP",
+      "short": "A metal-film resistor that solders directly to the board surface.",
+      "related": [
+        "rmtlflm",
+        "pad"
+      ],
+      "text": "CHIP METAL FILM RESISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          1312,
+          776,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rmtlflm",
+      "term": "R.MTL.FLM",
+      "short": "A resistor with a thin metal film as its resistive element.",
+      "related": [
+        "resistor",
+        "resistance"
+      ],
+      "text": "METAL FILM RESISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          1353,
+          677,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rmtloxd",
+      "term": "R.MTL.OXD",
+      "short": "A resistor whose resistive layer is a metal oxide.",
+      "related": [
+        "resistor",
+        "rmtlflm"
+      ],
+      "text": "METAL OXIDE FILM RESISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          1395,
+          802,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rmtlplat",
+      "term": "R.MTL.PLAT",
+      "short": "A resistor made with a metal plate or strip, commonly for low resistance and higher current.",
+      "related": [
+        "resistor",
+        "emitter-resistor"
+      ],
+      "text": "METAL PLATE RESISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          1436,
+          708,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rtwcem",
+      "term": "R.TW.CEM",
+      "short": "Two fixed power resistors in one cement body.",
+      "related": [
+        "resistor",
+        "rww"
+      ],
+      "text": "TWIN CEMENT FIXED RESISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          1562,
+          836,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rww",
+      "term": "R.WW",
+      "short": "A resistor made by winding resistance wire.",
+      "related": [
+        "resistor",
+        "rtwcem"
+      ],
+      "text": "WIRE WOUND RESISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          1604,
+          707,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rail",
+      "term": "Rail",
+      "short": "A shared wire or board trace that distributes a supply voltage.",
+      "related": [
+        "voltage",
+        "regulator",
+        "ground"
+      ],
+      "aka": [
+        "supply rail",
+        "power rail"
+      ],
+      "technician": "Rail voltages are measured against their corresponding return.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "ram",
+      "term": "RAM",
+      "short": "Memory a chip can read and write while it operates.",
+      "related": [
+        "sram",
+        "rom",
+        "backup-memory"
+      ],
+      "technician": "Random-access memory.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "rca-connector",
+      "term": "RCA connector",
+      "short": "A round plug and socket often used for analog audio, composite video or coaxial digital audio.",
+      "related": [
+        "connector",
+        "line-level",
+        "composite-video"
+      ],
+      "aka": [
+        "RCA",
+        "phono plug"
+      ],
+      "technician": "Another name is phono plug. Identify the signal by the equipment’s label.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "rear",
+      "term": "REAR",
+      "short": "The left and right surround speaker channels on the DSP-A1.",
+      "related": [
+        "main",
+        "front",
+        "dts"
+      ],
+      "aka": [
+        "rear surround"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 41,
+        "manualPage": "40-41",
+        "bbox": [
+          715,
+          440,
+          2570,
+          1905
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rec-out",
+      "term": "REC OUT",
+      "short": "The signal sent to a recorder. Its selector can choose a recording feed separately from listening.",
+      "related": [
+        "input-selector",
+        "tape-2-monitor",
+        "line-level"
+      ],
+      "aka": [
+        "record out"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 40,
+        "manualPage": "38-39",
+        "bbox": [
+          685,
+          1575,
+          1070,
+          1515
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rectifier",
+      "term": "Rectifier",
+      "short": "A circuit that changes AC into DC that pulses in one direction.",
+      "related": [
+        "diode",
+        "bridge-rectifier",
+        "reservoir-capacitor"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "reference-designator",
+      "term": "Reference designator",
+      "short": "A short printed label identifying a part on a board, such as C21 or IC1.",
+      "related": [
+        "pcb",
+        "schematic",
+        "parts-list"
+      ],
+      "aka": [
+        "ref",
+        "refdes"
+      ],
+      "technician": "Use the board name with the designator because numbers repeat.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "reflow",
+      "term": "Reflow",
+      "short": "Heating solder until it melts again to form or renew a connection.",
+      "related": [
+        "solder-joint",
+        "cold-joint",
+        "pad"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "regulator",
+      "term": "Regulator",
+      "short": "A circuit that keeps a supply voltage near a set value as the load or input changes.",
+      "related": [
+        "rail",
+        "voltage",
+        "zener-diode"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "relay",
+      "term": "Relay",
+      "short": "A switch operated by an electrical signal, usually through a coil.",
+      "related": [
+        "speaker-relay",
+        "mains-relay",
+        "contact"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "reserved",
+      "term": "RESERVED",
+      "short": "In DIAG PRESET, the option that schedules a memory reset.",
+      "related": [
+        "preset",
+        "inhibit",
+        "backup-memory"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 21,
+        "manualPage": 19,
+        "bbox": [
+          226,
+          905,
+          1880,
+          280
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "reservoir-capacitor",
+      "term": "Reservoir capacitor",
+      "short": "A large capacitor that stores energy and smooths the pulses from a rectifier.",
+      "related": [
+        "capacitor",
+        "rectifier",
+        "ripple"
+      ],
+      "aka": [
+        "filter capacitor",
+        "bulk capacitor"
+      ],
+      "technician": "It may retain charge after mains power is removed.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "reset",
+      "term": "Reset",
+      "short": "A signal or action that starts a circuit from a known state.",
+      "related": [
+        "microcontroller",
+        "clock",
+        "active-low"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "resistance",
+      "term": "Resistance",
+      "short": "How strongly a component opposes the flow of current.",
+      "related": [
+        "resistor",
+        "ohm",
+        "impedance"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "resistor",
+      "term": "Resistor",
+      "short": "A component that limits current or sets a voltage in a circuit.",
+      "related": [
+        "resistance",
+        "ohm",
+        "emitter-resistor"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "rf",
+      "term": "RF",
+      "short": "A high-frequency electrical signal that can carry other information.",
+      "related": [
+        "frequency",
+        "ac-3-rf",
+        "demodulator"
+      ],
+      "technician": "Radio frequency.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "riaa-equalization",
+      "term": "RIAA equalization",
+      "short": "Tone correction that reverses the bass and treble changes made when a record was cut.",
+      "related": [
+        "phono",
+        "mm",
+        "filter"
+      ],
+      "technician": "Implemented by the phono preamp feedback network around IC401.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 54,
+        "manualPage": "66",
+        "bbox": [
+          1700,
+          620,
+          850,
+          850
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "ripple",
+      "term": "Ripple",
+      "short": "The unwanted repeating rise and fall on a DC supply.",
+      "related": [
+        "reservoir-capacitor",
+        "rectifier",
+        "rail"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "rom",
+      "term": "ROM",
+      "short": "Memory used to hold program or other fixed data a circuit can read.",
+      "related": [
+        "ram",
+        "microcontroller"
+      ],
+      "technician": "Read-only memory.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "rotary-encoder",
+      "term": "Rotary encoder",
+      "short": "A control that sends pulses as its shaft is turned so the computer can detect movement.",
+      "related": [
+        "microcontroller",
+        "clock",
+        "input-selector"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "rsnrce",
+      "term": "RSNR.CE",
+      "short": "A ceramic part that helps set the frequency of an oscillator.",
+      "related": [
+        "ceramic-resonator",
+        "clock"
+      ],
+      "text": "CERAMIC RESONATOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          1479,
+          668,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "rsnrcrys",
+      "term": "RSNR.CRYS",
+      "short": "A crystal part that helps an oscillator hold a precise frequency.",
+      "related": [
+        "crystal",
+        "oscillator"
+      ],
+      "text": "CRYSTAL RESONATOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1326,
+          1521,
+          668,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "s-video",
+      "term": "S-video",
+      "short": "A video connection that carries brightness and color on separate lines.",
+      "related": [
+        "composite-video",
+        "osd",
+        "video-sync"
+      ],
+      "technician": "The components are Y (luma) and C (chroma).",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "sn",
+      "term": "S/N",
+      "short": "The ratio of the wanted signal to background noise.",
+      "related": [
+        "decibel",
+        "line-level",
+        "gain"
+      ],
+      "aka": [
+        "SNR",
+        "signal-to-noise ratio"
+      ],
+      "technician": "Also called signal-to-noise ratio, commonly given in dB.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 5,
+        "manualPage": 3
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "spdif",
+      "term": "S/PDIF",
+      "short": "A digital audio link that carries timing and audio on one electrical or optical signal.",
+      "related": [
+        "coaxial-input",
+        "optical-input",
+        "dir"
+      ],
+      "aka": [
+        "SPDIF"
+      ],
+      "technician": "Sony/Philips Digital Interface. DIAG refers to channel status using IEC958.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "sample-rate",
+      "term": "Sample rate",
+      "short": "How many audio measurements are taken or played back each second.",
+      "related": [
+        "adc",
+        "dac",
+        "word-clock"
+      ],
+      "technician": "Often written fₛ and measured in hertz.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "schematic",
+      "term": "Schematic",
+      "short": "A drawing that shows how the electrical connections and components work together.",
+      "related": [
+        "block-diagram",
+        "pcb",
+        "reference-designator"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "scrbndhd",
+      "term": "SCR.BND.HD",
+      "short": "The parts-table code for a B-tite screw with a low rounded bind head.",
+      "related": [
+        "plstrivet",
+        "scrcup"
+      ],
+      "text": "BIND HEAD B-TITE SCREW",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1324,
+          1646,
+          741,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "scrbwhd",
+      "term": "SCR.BW.HD",
+      "short": "A self-threading screw with the head style Yamaha labels BW.",
+      "related": [
+        "scrbndhd",
+        "scrcup"
+      ],
+      "text": "BW HEAD TAPPING SCREW",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1324,
+          1687,
+          754,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "scrcup",
+      "term": "SCR.CUP",
+      "short": "The parts-table code for Yamaha’s Cup Tite screw category.",
+      "related": [
+        "scrbndhd",
+        "scrbwhd"
+      ],
+      "text": "CUP TITE SCREW",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1324,
+          1729,
+          582,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "scrterm",
+      "term": "SCR.TERM",
+      "short": "A threaded terminal that clamps a wire or metal connection with a screw.",
+      "related": [
+        "contact",
+        "connector",
+        "termsp"
+      ],
+      "text": "SCREW TERMINAL",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1324,
+          1770,
+          594,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "scrtr",
+      "term": "SCR.TR",
+      "short": "A screw that fastens a transistor, often to the heat sink.",
+      "related": [
+        "transistor",
+        "heat-sink"
+      ],
+      "text": "SCREW, TRANSISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1324,
+          1812,
+          653,
+          32
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "serial-bus",
+      "term": "Serial bus",
+      "short": "A set of signal wires that sends data one bit at a time.",
+      "related": [
+        "bit",
+        "clock",
+        "chip-enable"
+      ],
+      "technician": "The display bus uses clock, data and select lines.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "set-menu",
+      "term": "SET MENU",
+      "short": "The settings menu for speaker setup, listening options, display brightness and other preferences.",
+      "related": [
+        "small",
+        "memory-guard",
+        "diag"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          212,
+          365,
+          1690,
+          1275
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "short-circuit",
+      "term": "Short circuit",
+      "short": "An unintended, very low resistance connection between two points.",
+      "related": [
+        "open-circuit",
+        "current",
+        "fuse"
+      ],
+      "aka": [
+        "short"
+      ],
+      "technician": "A short can cause excessive current.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "signal-path",
+      "term": "Signal path",
+      "short": "The route sound, picture or command information follows through a device.",
+      "related": [
+        "block-diagram",
+        "analog-signal",
+        "digital-signal"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "small",
+      "term": "SMALL",
+      "short": "A speaker-size setting that redirects some deep bass away from the selected channel.",
+      "related": [
+        "large",
+        "set-menu",
+        "bass-management"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 19,
+        "manualPage": 17,
+        "bbox": [
+          215,
+          408,
+          2100,
+          2290
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "solder-joint",
+      "term": "Solder joint",
+      "short": "A spot where melted solder has cooled to join a wire or component lead to metal on the board.",
+      "related": [
+        "pad",
+        "cold-joint",
+        "reflow"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "speaker-load",
+      "term": "Speaker load",
+      "short": "The electrical demand a speaker and its wiring place on an amplifier output.",
+      "related": [
+        "impedance",
+        "power-amplifier"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "speaker-relay",
+      "term": "Speaker relay",
+      "short": "The switch that connects a power amplifier’s output to the speaker terminals.",
+      "related": [
+        "relay",
+        "sry",
+        "mains-relay"
+      ],
+      "technician": "RY301–RY304 are on MAIN (1).",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 61,
+        "manualPage": 73,
+        "bbox": [
+          1050,
+          900,
+          1010,
+          830
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "sram",
+      "term": "SRAM",
+      "short": "Working memory that holds data as long as it has power, without periodic refresh.",
+      "related": [
+        "ram",
+        "cdsp",
+        "backup-memory"
+      ],
+      "technician": "Static random-access memory.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "sry",
+      "term": "SRY",
+      "short": "The controller’s command for the speaker relays.",
+      "related": [
+        "speaker-relay",
+        "pry",
+        "mute"
+      ],
+      "technician": "Main CPU pin 68.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 57,
+        "manualPage": "69",
+        "bbox": [
+          1090,
+          3320,
+          620,
+          720
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "standby",
+      "term": "Standby",
+      "short": "The state in which the amplifier waits for the power button or remote, with the small supply still active.",
+      "related": [
+        "mains-relay",
+        "pry",
+        "backup-memory"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 60,
+        "manualPage": 72,
+        "bbox": [
+          5825,
+          2910,
+          1080,
+          1080
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "status",
+      "term": "STATUS",
+      "short": "DIAG menu 10, which shows coded information about the source and digital circuits.",
+      "related": [
+        "diag",
+        "bit",
+        "byte"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 22,
+        "manualPage": 20,
+        "bbox": [
+          262,
+          400,
+          2040,
+          2790
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "sub-cpu",
+      "term": "Sub CPU",
+      "short": "The second computer, which manages the digital-audio inputs and sound chips.",
+      "related": [
+        "main-cpu",
+        "dir",
+        "cdsp"
+      ],
+      "technician": "DSP (1) IC1, HD6473257P10.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 56,
+        "manualPage": 68,
+        "bbox": [
+          3060,
+          2115,
+          1270,
+          510
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "subwoofer",
+      "term": "Subwoofer",
+      "short": "A speaker for deep bass, often with its own amplifier.",
+      "related": [
+        "lfe",
+        "bass-management",
+        "pre-out"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "suprtpcb",
+      "term": "SUPRT.PCB",
+      "short": "A spacer or support that holds a board in position.",
+      "related": [
+        "pcb",
+        "plstrivet"
+      ],
+      "text": "SUPPORT, P.C.B.",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1323,
+          1854,
+          568,
+          31
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "surgprtct",
+      "term": "SURG.PRTCT",
+      "short": "A part intended to limit or absorb short voltage spikes.",
+      "related": [
+        "clamp",
+        "mains"
+      ],
+      "text": "SURGE PROTECTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1323,
+          1896,
+          630,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "swleaf",
+      "term": "SW.LEAF",
+      "short": "A switch that uses a flexible metal strip to make or break a contact.",
+      "related": [
+        "switch",
+        "contact"
+      ],
+      "text": "LEAF SWITCH",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1323,
+          1980,
+          512,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "swlever",
+      "term": "SW.LEVER",
+      "short": "A switch moved by a lever.",
+      "related": [
+        "switch",
+        "contact"
+      ],
+      "text": "LEVER SWITCH",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1323,
+          2021,
+          539,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "swmicro",
+      "term": "SW.MICRO",
+      "short": "A small switch with a fast snap-action contact mechanism.",
+      "related": [
+        "switch",
+        "swlever"
+      ],
+      "text": "MICRO SWITCH",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1323,
+          2062,
+          541,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "swpush",
+      "term": "SW.PUSH",
+      "short": "A switch operated by pressing a button.",
+      "related": [
+        "switch",
+        "swtact"
+      ],
+      "text": "PUSH SWITCH",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1323,
+          2104,
+          521,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "swrt",
+      "term": "SW.RT",
+      "short": "A switch turned to select one of several positions.",
+      "related": [
+        "switch",
+        "input-selector"
+      ],
+      "text": "ROTARY SWITCH",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1322,
+          2228,
+          570,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "swrtenc",
+      "term": "SW.RT.ENC",
+      "short": "A knob control that produces electrical pulses as it turns.",
+      "related": [
+        "rotary-encoder",
+        "input-selector"
+      ],
+      "text": "ROTARY ENCODER",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1323,
+          2146,
+          606,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "swrtmtr",
+      "term": "SW.RT.MTR",
+      "short": "A rotary switch whose position can be changed by a motor.",
+      "related": [
+        "swrt",
+        "vrmtr"
+      ],
+      "text": "ROTARY SWITCH WITH MOTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1322,
+          2186,
+          821,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "swslide",
+      "term": "SW.SLIDE",
+      "short": "A switch operated by sliding its handle.",
+      "related": [
+        "switch",
+        "contact"
+      ],
+      "text": "SLIDE SWITCH",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1322,
+          2270,
+          526,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "swtact",
+      "term": "SW.TACT",
+      "short": "A small pushbutton that gives a brief electrical contact and a tactile click.",
+      "related": [
+        "switch",
+        "contact"
+      ],
+      "text": "TACT SWITCH",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1323,
+          1938,
+          516,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "switch",
+      "term": "Switch",
+      "short": "A part that opens, closes or changes an electrical connection.",
+      "related": [
+        "relay",
+        "contact",
+        "analog-switch"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "tape-2-monitor",
+      "term": "TAPE 2 MONITOR",
+      "short": "A switch that lets you listen to TAPE 2 playback while a recording feed can still go to the deck.",
+      "related": [
+        "input-selector",
+        "rec-out",
+        "line-level"
+      ],
+      "aka": [
+        "TAPE 2 MON"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 54,
+        "manualPage": "66",
+        "bbox": [
+          2700,
+          1885,
+          190,
+          520
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "termsp",
+      "term": "TERM.SP",
+      "short": "The connection where a speaker wire attaches.",
+      "related": [
+        "connector",
+        "speaker-load"
+      ],
+      "text": "SPEAKER TERMINAL",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2312,
+          632,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "termwrap",
+      "term": "TERM.WRAP",
+      "short": "A terminal with a post intended to have wire tightly wrapped around it.",
+      "related": [
+        "connector",
+        "contact"
+      ],
+      "text": "WRAPPING TERMINAL",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2354,
+          657,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "test-point",
+      "term": "Test point",
+      "short": "A marked place in a circuit intended for a service measurement.",
+      "related": [
+        "multimeter",
+        "oscilloscope",
+        "idling-current"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "thd",
+      "term": "THD",
+      "short": "A measure of how much an audio circuit adds frequencies that are multiples of the original tone.",
+      "related": [
+        "frequency",
+        "gain",
+        "power-amplifier"
+      ],
+      "technician": "THD stands for total harmonic distortion. Compare readings only at the stated load, frequency and level.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 5,
+        "manualPage": 3
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "thermistor",
+      "term": "Thermistor",
+      "short": "A resistor whose resistance changes with temperature.",
+      "related": [
+        "resistance",
+        "heat-sink",
+        "thm"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "thm",
+      "term": "THM",
+      "short": "The main controller’s reading from the temperature detector.",
+      "related": [
+        "tmp-prt",
+        "heat-sink",
+        "thermistor"
+      ],
+      "technician": "Main CPU pin 34. Normal DIAG reading 6–40%.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 21,
+        "manualPage": 19,
+        "bbox": [
+          215,
+          1400,
+          2040,
+          1680
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "thrmstchp",
+      "term": "THRMST.CHP",
+      "short": "A temperature-sensitive resistor mounted on the board surface.",
+      "related": [
+        "thermistor",
+        "thm"
+      ],
+      "text": "CHIP THERMISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2396,
+          603,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "tmp-prt",
+      "term": "TMP PRT",
+      "short": "A shutdown message for a temperature warning from the heat-sink sensing circuit.",
+      "related": [
+        "thm",
+        "heat-sink",
+        "protection-history"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 11,
+        "manualPage": 9,
+        "bbox": [
+          334,
+          2543,
+          1940,
+          430
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "trchp",
+      "term": "TR.CHP",
+      "short": "A transistor that solders directly to the board surface.",
+      "related": [
+        "transistor",
+        "pad"
+      ],
+      "text": "CHIP TRANSISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2438,
+          597,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "trdgt",
+      "term": "TR.DGT",
+      "short": "A transistor with built-in input resistors, commonly used to turn a circuit on or off.",
+      "related": [
+        "transistor",
+        "bjt",
+        "switch"
+      ],
+      "text": "DIGITAL TRANSISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2480,
+          651,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "trdgtchp",
+      "term": "TR.DGT.CHP",
+      "short": "A transistor with built-in resistors in a surface-mount package.",
+      "related": [
+        "trdgt",
+        "pad"
+      ],
+      "text": "CHIP DIGITAL TRANSISTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2521,
+          750,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "trace",
+      "term": "Trace",
+      "short": "A copper strip on a board that acts as a wire.",
+      "related": [
+        "pcb",
+        "pad",
+        "via"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "trans",
+      "term": "TRANS",
+      "short": "A part that transfers AC energy between coils using a magnetic field.",
+      "related": [
+        "transformer",
+        "ac"
+      ],
+      "text": "TRANSFORMER",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2564,
+          542,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "transpuls",
+      "term": "TRANS.PULS",
+      "short": "A transformer made to transfer short electrical pulses.",
+      "related": [
+        "transformer",
+        "digital-signal"
+      ],
+      "text": "PULSE TRANSFORMER",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2604,
+          672,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "transpwr",
+      "term": "TRANS.PWR",
+      "short": "The complete transformer assembly used in a power supply.",
+      "related": [
+        "transformer",
+        "mains"
+      ],
+      "text": "POWER TRANSFORMER ASS'y",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2646,
+          800,
+          33
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "transformer",
+      "term": "Transformer",
+      "short": "Coils linked by a magnetic field that transfer AC energy and can change its voltage.",
+      "related": [
+        "ac",
+        "mains",
+        "inductor"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "transistor",
+      "term": "Transistor",
+      "short": "A part that uses one electrical signal to control another. It can work as a switch or an amplifier.",
+      "related": [
+        "bjt",
+        "fet",
+        "power-amplifier"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "trimmer",
+      "term": "Trimmer",
+      "short": "A small adjustable part used to set a circuit value during service or assembly.",
+      "related": [
+        "potentiometer",
+        "idling-current"
+      ],
+      "technician": "Can be a resistor or capacitor.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "tuneram",
+      "term": "TUNER.AM",
+      "short": "A module for receiving AM radio signals.",
+      "related": [
+        "am",
+        "tunerpk"
+      ],
+      "text": "TUNER PACK, AM",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2688,
+          579,
+          31
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "tunerfm",
+      "term": "TUNER.FM",
+      "short": "A module for receiving FM radio signals.",
+      "related": [
+        "fm",
+        "tunerpk"
+      ],
+      "text": "TUNER PACK, FM",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1320,
+          2730,
+          578,
+          30
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "tunerpk",
+      "term": "TUNER.PK",
+      "short": "A tuner module containing the first stages that receive a radio signal.",
+      "related": [
+        "tuneram",
+        "tunerfm"
+      ],
+      "text": "FRONT-END TUNER PACK",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1320,
+          2772,
+          726,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "tvdbs",
+      "term": "TV/DBS",
+      "short": "The source name for a television or direct-broadcast satellite receiver.",
+      "related": [
+        "input-selector",
+        "composite-video",
+        "coaxial-input"
+      ],
+      "aka": [
+        "DBS"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 40,
+        "manualPage": "38-39",
+        "bbox": [
+          675,
+          480,
+          1990,
+          1100
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "variac",
+      "term": "Variac",
+      "short": "A knob-adjustable transformer commonly used to vary AC voltage on a bench.",
+      "related": [
+        "mains",
+        "transformer",
+        "dim-bulb-tester"
+      ],
+      "technician": "Usually a variable autotransformer with a shared winding, so a typical unit provides no mains isolation. A plain variac only lowers the voltage; it does not limit the current into a fault, so for a first switch-on it is used only together with a current limiter (dim-bulb tester) or a variac with its own current limit.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "vcr",
+      "term": "VCR",
+      "short": "A videocassette recorder. Yamaha uses this label for several audio and video connections.",
+      "related": [
+        "rec-out",
+        "composite-video",
+        "s-video"
+      ],
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 41,
+        "manualPage": "40-41",
+        "bbox": [
+          695,
+          2330,
+          3690,
+          970
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "vcxo",
+      "term": "VCXO",
+      "short": "A crystal oscillator whose frequency can be nudged by a voltage.",
+      "related": [
+        "crystal",
+        "pll",
+        "ac-3-rf"
+      ],
+      "technician": "Voltage-controlled crystal oscillator.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "via",
+      "term": "Via",
+      "short": "A plated hole that links copper paths on different layers of a board.",
+      "related": [
+        "pcb",
+        "trace",
+        "pad"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "video-sync",
+      "term": "Video sync",
+      "short": "Timing information that tells video circuits where each line and field starts.",
+      "related": [
+        "composite-video",
+        "s-video",
+        "osd"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "volt",
+      "term": "Volt",
+      "short": "The unit used to measure voltage.",
+      "related": [
+        "voltage",
+        "millivolt"
+      ],
+      "technician": "V is the unit symbol.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "voltage",
+      "term": "Voltage",
+      "short": "The electrical difference between two points that can drive current.",
+      "related": [
+        "current",
+        "ground",
+        "volt"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "vp",
+      "term": "VP",
+      "short": "The negative supply used by the fluorescent display drivers.",
+      "related": [
+        "rail",
+        "fl-tube",
+        "filament"
+      ],
+      "aka": [
+        "negative display rail",
+        "-VP"
+      ],
+      "technician": "The DSP (3) driver VFL pins are drawn near −31 V.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 61,
+        "manualPage": 73,
+        "bbox": [
+          740,
+          4585,
+          750,
+          465
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "vr",
+      "term": "VR",
+      "short": "A rotary control that varies resistance or divides a voltage.",
+      "related": [
+        "potentiometer",
+        "resistor"
+      ],
+      "text": "ROTARY POTENTIOMETER",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2814,
+          735,
+          26
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "vrmtr",
+      "term": "VR.MTR",
+      "short": "A potentiometer with a motor that can turn its shaft.",
+      "related": [
+        "potentiometer",
+        "master-volume"
+      ],
+      "text": "POTENTIOMETER WITH MOTOR",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2855,
+          823,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "vrslide",
+      "term": "VR.SLIDE",
+      "short": "A potentiometer moved by sliding its control.",
+      "related": [
+        "potentiometer",
+        "attenuation"
+      ],
+      "text": "SLIDE POTENTIOMETER",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2939,
+          690,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "vrsw",
+      "term": "VR.SW",
+      "short": "A potentiometer combined with a rotary switch.",
+      "related": [
+        "potentiometer",
+        "swrt"
+      ],
+      "text": "POTENTIOMETER WITH ROTARY SW",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1321,
+          2897,
+          912,
+          27
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "vrtrim",
+      "term": "VR.TRIM",
+      "short": "A small adjustable resistor used to set a service or factory value.",
+      "related": [
+        "trimmer",
+        "potentiometer",
+        "idling-current"
+      ],
+      "text": "TRIMMER POTENTIOMETER",
+      "category": "parts abbreviation",
+      "src": {
+        "pdfPage": 62,
+        "manualPage": 74,
+        "bbox": [
+          1320,
+          2980,
+          752,
+          28
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "watt",
+      "term": "Watt",
+      "short": "A unit that measures how fast energy is used or delivered.",
+      "related": [
+        "ampere",
+        "volt"
+      ],
+      "technician": "W is the unit symbol.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "word-clock",
+      "term": "Word clock",
+      "short": "The timing signal that marks audio sample words or left/right slots.",
+      "related": [
+        "clock",
+        "sample-rate",
+        "bit-clock"
+      ],
+      "aka": [
+        "WCK",
+        "LRCK"
+      ],
+      "technician": "WCK or LRCK on the drawings.",
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    },
+    {
+      "id": "ym3436",
+      "term": "YM3436",
+      "short": "The DSP-A1’s digital input receiver chip.",
+      "related": [
+        "dir",
+        "spdif",
+        "pll"
+      ],
+      "aka": [
+        "YM3436DK"
+      ],
+      "technician": "DSP (1) IC8, type YM3436DK.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 56,
+        "manualPage": 68,
+        "bbox": [
+          2100,
+          2530,
+          720,
+          740
+        ]
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "yss214",
+      "term": "YSS214",
+      "short": "The Yamaha chip that applies sound-field processing.",
+      "related": [
+        "cdsp",
+        "dsp-program",
+        "sram"
+      ],
+      "technician": "DSP (1) IC2. External SRAM holds delay data.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 29,
+        "manualPage": 27
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "yss249",
+      "term": "YSS249",
+      "short": "The chip that handles Dolby Digital and Pro Logic and can pass stereo PCM.",
+      "related": [
+        "ac3plav",
+        "dolby-digital",
+        "pro-logic"
+      ],
+      "technician": "DSP (1) IC5.",
+      "category": "manual usage",
+      "src": {
+        "pdfPage": 32,
+        "manualPage": 30
+      },
+      "kind": "derived",
+      "basis": "Manual label, table entry or circuit cited at src, with an explanatory definition.",
+      "confidence": "high"
+    },
+    {
+      "id": "zener-diode",
+      "term": "Zener diode",
+      "short": "A diode designed to conduct backwards at a specified voltage.",
+      "related": [
+        "diode",
+        "regulator",
+        "clamp"
+      ],
+      "category": "concept",
+      "kind": "general",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,2142 @@
+{
+  "_doc": "Every line of the SPECIFICATIONS page (manual page 3, pdf page 5), in printed order: left column top to bottom, then right column. `groups[].title` is the bold heading without its bracketed qualifier; `titleAsPrinted` is the full heading when it carries a qualifier (test condition or model restriction); `models` (on a group or an item) is the list of market codes the line is restricted to, or null when it applies to all models. `items[].label` / `value` are the printed left and right halves of the line; where a line is nested under a sub-heading the label is given as 'Sub-heading: line' with the sub-heading in `subgroup` and the bare printed label in `labelAsPrinted`; two-line labels list the lines in `labelLines`. Typography: '–' (en dash) marks both ranges (20Hz–20kHz) and the minus sign (–20dB), Ω/µ/± as printed. `beginner` (what the figure means and why a repairer cares) and `technician` are NOT printed in the manual: their kind/confidence is in `beginnerSrc`. Extra fields: `parsed`, `mm`, `inch`, `kg`, `finish` (machine-readable copies of printed values), `valueOnTitleLine` (the heading line itself carries the value), `marketLegend` (the U/C/B/A/G/R/T key printed under the table), `pageHeading`. Verification fixes (2026-12-03): `ownerManual` on an item = the value Yamaha's owner's manual prints for the same line where it differs (kind external, url, condition, note); `discrepancy` on a group = both sources side by side. The printed service value always stays in `value`.",
+  "_task": "T01",
+  "_pages": [
+    5
+  ],
+  "pageHeading": {
+    "text": "SPECIFICATIONS",
+    "src": {
+      "pdfPage": 5,
+      "manualPage": "3",
+      "bbox": [
+        215,
+        278,
+        565,
+        58
+      ]
+    }
+  },
+  "groups": [
+    {
+      "title": "Minimum RMS Output Power Per Channel",
+      "technician": "5 × 110 W (main L/R, center, rear L/R; 20 Hz–20 kHz, 0.015 % THD, 8 Ω) + 2 × 35 W (front effect L/R; 1 kHz, 0.05 % THD, 8 Ω).",
+      "items": [
+        {
+          "label": "Main (20Hz–20kHz, 0.015% THD, 8Ω)",
+          "value": "110W + 110W",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              436,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "Center (20Hz–20kHz, 0.015% THD, 8Ω)",
+          "value": "110W",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              477,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "Rear (20Hz–20kHz, 0.015% THD, 8Ω)",
+          "value": "110W + 110W",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              519,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "Front (1kHz, 0.05% THD, 8Ω)",
+          "value": "35W + 35W",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              561,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "The guaranteed continuous power of each of the seven built-in amplifiers into an 8 Ω speaker: 110 W for each main (left/right), center and rear channel across the whole audible range at very low distortion, and 35 W for each of the two small 'front effect' channels. For a repairer this is the pass mark: a healthy channel must reach this power on a dummy load before the waveform clips or distortion rises. A channel that clips early, or distorts well below this, has a fault in its power amplifier or supply.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          394,
+          965,
+          212
+        ]
+      }
+    },
+    {
+      "title": "Maxmum Power Per Channel",
+      "titleAsPrinted": "Maxmum Power Per Channel (R, T models only)",
+      "sic": "'Maxmum' is the manual's spelling.",
+      "models": [
+        "R",
+        "T"
+      ],
+      "discrepancy": {
+        "kind": "external",
+        "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=78",
+        "localCopy": "work/tmp/T22a-pages/om/DSP-A1_om.pdf (printed page 76, SPECIFICATIONS)",
+        "text": "Service manual page 3 prints 8Ω for all four maximum-power entries. The owner's manual (Maximum Power [China and General models only]) prints 1 kHz, 10% THD, 6Ω, both channels driven, for the same 150W/150W/150W/45W figures. Both are kept; which load is the intended acceptance condition is unresolved."
+      },
+      "items": [
+        {
+          "label": "Main (1kHz, 10% THD, 8Ω)",
+          "value": "150W + 150W",
+          "models": [
+            "R",
+            "T"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              645,
+              965,
+              44
+            ]
+          },
+          "ownerManual": {
+            "value": "150W+150W",
+            "kind": "external",
+            "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=78",
+            "source": "Yamaha DSP-A1 owner's manual, SPECIFICATIONS",
+            "localCopy": "work/tmp/T22a-pages/om/DSP-A1_om.pdf (printed page 76, SPECIFICATIONS)",
+            "condition": "1 kHz, 10% THD, 6Ω, both channels driven [China and General models only]",
+            "note": "The owner's manual prints the same power and distortion figures into 6 Ω; the service manual prints 8 Ω. Which load Yamaha intended is unresolved."
+          }
+        },
+        {
+          "label": "Center (1kHz, 10% THD, 8Ω)",
+          "value": "150W",
+          "models": [
+            "R",
+            "T"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              686,
+              965,
+              44
+            ]
+          },
+          "ownerManual": {
+            "value": "150W",
+            "kind": "external",
+            "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=78",
+            "source": "Yamaha DSP-A1 owner's manual, SPECIFICATIONS",
+            "localCopy": "work/tmp/T22a-pages/om/DSP-A1_om.pdf (printed page 76, SPECIFICATIONS)",
+            "condition": "1 kHz, 10% THD, 6Ω, both channels driven [China and General models only]",
+            "note": "The owner's manual prints the same power and distortion figures into 6 Ω; the service manual prints 8 Ω. Which load Yamaha intended is unresolved."
+          }
+        },
+        {
+          "label": "Rear (1kHz, 10% THD, 8Ω)",
+          "value": "150W + 150W",
+          "models": [
+            "R",
+            "T"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              726,
+              965,
+              44
+            ]
+          },
+          "ownerManual": {
+            "value": "150W+150W",
+            "kind": "external",
+            "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=78",
+            "source": "Yamaha DSP-A1 owner's manual, SPECIFICATIONS",
+            "localCopy": "work/tmp/T22a-pages/om/DSP-A1_om.pdf (printed page 76, SPECIFICATIONS)",
+            "condition": "1 kHz, 10% THD, 6Ω, both channels driven [China and General models only]",
+            "note": "The owner's manual prints the same power and distortion figures into 6 Ω; the service manual prints 8 Ω. Which load Yamaha intended is unresolved."
+          }
+        },
+        {
+          "label": "Front (1kHz, 10% THD, 8Ω)",
+          "value": "45W + 45W",
+          "models": [
+            "R",
+            "T"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              768,
+              965,
+              44
+            ]
+          },
+          "ownerManual": {
+            "value": "45W+45W",
+            "kind": "external",
+            "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=78",
+            "source": "Yamaha DSP-A1 owner's manual, SPECIFICATIONS",
+            "localCopy": "work/tmp/T22a-pages/om/DSP-A1_om.pdf (printed page 76, SPECIFICATIONS)",
+            "condition": "1 kHz, 10% THD, 6Ω, both channels driven [China and General models only]",
+            "note": "The owner's manual prints the same power and distortion figures into 6 Ω; the service manual prints 8 Ω. Which load Yamaha intended is unresolved."
+          }
+        }
+      ],
+      "beginner": "The power when the amplifier is driven hard into clipping (10 % distortion) at 1 kHz. It is always a bigger number than the clean 'RMS' power and is quoted only for the General and China models. Yamaha's own documents disagree on the load: this service page prints 8 Ω, the owner's manual prints the same figures into 6 Ω with both channels driven. Do not use this disputed, high-distortion figure as a bench acceptance test without the applicable service revision, at 10 % distortion the output is visibly flattened on an oscilloscope anyway.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          598,
+          965,
+          215
+        ]
+      }
+    },
+    {
+      "title": "Dynamic Power Per Channel",
+      "titleAsPrinted": "Dynamic Power Per Channel (U, C, R, T models only)",
+      "subtitle": "(by IHF Dynamic Headroom Measuring Method)",
+      "models": [
+        "U",
+        "C",
+        "R",
+        "T"
+      ],
+      "items": [
+        {
+          "label": "Main (8Ω/6Ω/4Ω/2Ω)",
+          "value": "150W/180W/240W/340W",
+          "models": [
+            "U",
+            "C",
+            "R",
+            "T"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              893,
+              965,
+              44
+            ]
+          },
+          "parsed": [
+            {
+              "load": "8Ω",
+              "power": "150W"
+            },
+            {
+              "load": "6Ω",
+              "power": "180W"
+            },
+            {
+              "load": "4Ω",
+              "power": "240W"
+            },
+            {
+              "load": "2Ω",
+              "power": "340W"
+            }
+          ]
+        }
+      ],
+      "beginner": "Short-burst power: what a main channel can deliver for a few thousandths of a second (a drum hit) before the power supply sags. The figure rises as the speaker impedance falls, showing that the output stage and supply can deliver heavy current briefly. It depends on healthy reservoir capacitors, tired capacitors reduce it.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          807,
+          965,
+          131
+        ]
+      }
+    },
+    {
+      "title": "DIN Standard Output Power Per Channel",
+      "titleAsPrinted": "DIN Standard Output Power Per Channel (B, G models only)",
+      "models": [
+        "B",
+        "G"
+      ],
+      "items": [
+        {
+          "label": "Main (1kHz, 0.7% THD, 4Ω)",
+          "value": "180W",
+          "models": [
+            "B",
+            "G"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              976,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "The same amplifier rated the German (DIN) way for the British and European models: 1 kHz, 4 Ω load, 0.7 % distortion. A lower load and a looser distortion limit give a bigger number; it is not a more powerful amplifier.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          932,
+          965,
+          91
+        ]
+      }
+    },
+    {
+      "title": "Dynamic Headroom",
+      "titleAsPrinted": "Dynamic Headroom (U, C, R, T models only)",
+      "models": [
+        "U",
+        "C",
+        "R",
+        "T"
+      ],
+      "items": [
+        {
+          "label": "Main (8Ω)",
+          "value": "1.3dB",
+          "models": [
+            "U",
+            "C",
+            "R",
+            "T"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1061,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "How much louder than its continuous rating the amplifier can go for a brief peak, in decibels. 1.3 dB corresponds to roughly 150 W peaks against the 110 W continuous rating.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          1017,
+          965,
+          90
+        ]
+      }
+    },
+    {
+      "title": "IEC Power",
+      "titleAsPrinted": "IEC Power (B, G models only)",
+      "models": [
+        "B",
+        "G"
+      ],
+      "items": [
+        {
+          "label": "Main (1kHz, 0.015% THD, 8Ω)",
+          "value": "120W",
+          "models": [
+            "B",
+            "G"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1144,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "Another rating method (IEC) used for the British and European models: 120 W at 1 kHz into 8 Ω at 0.015 % distortion.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          1101,
+          965,
+          87
+        ]
+      }
+    },
+    {
+      "title": "Damping Factor",
+      "items": [
+        {
+          "label": "Main, Center (20Hz–20kHz, 8Ω)",
+          "value": "200",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1227,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "A measure of how firmly the amplifier controls the speaker cone: the speaker impedance (8 Ω) divided by the amplifier's own output impedance. 200 means the output looks like about 0.04 Ω. Burnt speaker-relay contacts, a poor solder joint in the output path or a tired output inductor raise that resistance and lower this figure.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          1182,
+          965,
+          92
+        ]
+      }
+    },
+    {
+      "title": "Input Sensitivity/Impedance",
+      "items": [
+        {
+          "label": "Phono MM",
+          "value": "2.5mV/47kΩ",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1311,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "CD etc",
+          "value": "150mV/47kΩ",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1354,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "MAIN IN",
+          "value": "1.0V/47kΩ",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1393,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "How small a signal at each input drives the amplifier to full rated power (with the volume at maximum), and the load the input presents to the source. A record-player cartridge gives only a few thousandths of a volt, so PHONO is far more sensitive than CD and the other line inputs. MAIN IN goes straight to the power amplifiers: 1 V there gives full power. Use these figures as test-signal levels when checking a channel.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          1268,
+          965,
+          171
+        ]
+      }
+    },
+    {
+      "title": "Maximum Input Signal",
+      "titleAsPrinted": "Maximum Input Signal (1kHz, 0.05% THD)",
+      "items": [
+        {
+          "label": "Phono MM",
+          "value": "130mV",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1478,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "CD etc",
+          "value": "2.3V",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1520,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "The largest input the first stages accept at 1 kHz before they overload (0.05 % distortion). If an input distorts at normal source levels below these figures, suspect the input stage rather than the power amplifier.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          1433,
+          965,
+          134
+        ]
+      }
+    },
+    {
+      "title": "Output Level/Impedance",
+      "discrepancy": {
+        "kind": "external",
+        "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=78",
+        "localCopy": "work/tmp/T22a-pages/om/DSP-A1_om.pdf (printed page 76, SPECIFICATIONS)",
+        "text": "Service page 3: REC OUT 150mV/1kΩ, SW OUT (SPLIT L/R) 2.0V/1.2kΩ, SW OUT (MONO) 4.0V/1.2kΩ, no effect condition. Owner's manual: REC OUT 150 mV/1.5 kΩ; SUBWOOFER (SPLIT L, R) (EFFECT OFF) 1.2V/1.2 kΩ; SUBWOOFER (MONO) (EFFECT OFF) 2V/1.2 kΩ. Both kept; unresolved."
+      },
+      "items": [
+        {
+          "label": "REC OUT",
+          "value": "150mV/1kΩ",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1602,
+              965,
+              44
+            ]
+          },
+          "ownerManual": {
+            "value": "150 mV/1.5 kΩ",
+            "kind": "external",
+            "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=78",
+            "source": "Yamaha DSP-A1 owner's manual, SPECIFICATIONS",
+            "localCopy": "work/tmp/T22a-pages/om/DSP-A1_om.pdf (printed page 76, SPECIFICATIONS)",
+            "note": "Owner's manual gives 1.5 kΩ; the service manual prints 1kΩ. Unresolved."
+          }
+        },
+        {
+          "label": "PRE OUT (MAIN, CENTER, REAR, FRONT)",
+          "value": "1V/1.2kΩ",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1643,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "SW OUT (SPLIT L/R)",
+          "value": "2.0V/1.2kΩ",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1686,
+              965,
+              44
+            ]
+          },
+          "ownerManual": {
+            "value": "1.2V/1.2 kΩ",
+            "kind": "external",
+            "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=78",
+            "source": "Yamaha DSP-A1 owner's manual, SPECIFICATIONS",
+            "localCopy": "work/tmp/T22a-pages/om/DSP-A1_om.pdf (printed page 76, SPECIFICATIONS)",
+            "condition": "EFFECT OFF",
+            "note": "Owner's manual: SUBWOOFER (SPLIT L, R) (EFFECT OFF) 1.2V/1.2 kΩ. The service table states no effect condition for this row."
+          }
+        },
+        {
+          "label": "SW OUT (MONO)",
+          "value": "4.0V/1.2kΩ",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1726,
+              965,
+              44
+            ]
+          },
+          "ownerManual": {
+            "value": "2V/1.2 kΩ",
+            "kind": "external",
+            "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=78",
+            "source": "Yamaha DSP-A1 owner's manual, SPECIFICATIONS",
+            "localCopy": "work/tmp/T22a-pages/om/DSP-A1_om.pdf (printed page 76, SPECIFICATIONS)",
+            "condition": "EFFECT OFF",
+            "note": "Owner's manual: SUBWOOFER (MONO) (EFFECT OFF) 2V/1.2 kΩ. The service table states no effect condition for this row."
+          }
+        }
+      ],
+      "beginner": "The signal level at the line-level output jacks, and the output's own source impedance. REC OUT feeds recorders; PRE OUT are the preamplifier outputs for each channel; SW OUT are the subwoofer outputs (a mono jack and a split left/right pair). These are the levels to expect on an oscilloscope or millivoltmeter at those jacks when the unit is driven to rated output. Caution: Yamaha's owner's manual gives different figures for three rows; REC OUT 150 mV/1.5 kΩ, and with EFFECT OFF the subwoofer outputs 1.2 V (split) and 2 V (mono); and this service table names no effect condition. Establish the input signal and the mode before treating either set as a bench limit.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          1561,
+          965,
+          211
+        ]
+      }
+    },
+    {
+      "title": "Maximum Voltage Output",
+      "titleAsPrinted": "Maximum Voltage Output (20Hz–20kHz, 1% THD)",
+      "items": [
+        {
+          "label": "PRE OUT (MAIN L/R)",
+          "value": "3V",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1808,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "The most the main pre-outputs can deliver before distortion reaches 1 %.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          1766,
+          965,
+          87
+        ]
+      }
+    },
+    {
+      "title": "Headphone Jack Rated Output/Impedance",
+      "items": [
+        {
+          "label": "Input CD etc, 50mV RL=8Ω",
+          "value": "0.2V",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1895,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "Impedance",
+          "value": "100Ω",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              1938,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "With 50 mV fed into a line input, the PHONES jack gives 0.2 V into an 8 Ω test load, and the jack has 100 Ω output impedance. The headphones have their own small amplifier: the schematic (pdfPage 59, PHONES AMP on the TONE CONTROL board) shows the dual op-amp IC804 (NJM4556AL) feeding the HL and HR lines through the two 100 Ω resistors R860 and R861. So for a dead or weak headphone channel while the speakers work, check that stage (IC804, R860/R861, its supply and the signal feeding it) and the jack, not the power amplifier.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          1847,
+          965,
+          134
+        ]
+      }
+    },
+    {
+      "title": "Frequency Response",
+      "titleAsPrinted": "Frequency Response (20Hz–20kHz)",
+      "items": [
+        {
+          "label": "CD etc",
+          "value": "0±0.5dB",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              2018,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "From the lowest to the highest audible note (20 Hz to 20 kHz) the line inputs are amplified equally, within half a decibel. A response that droops at either end points to dried-out coupling capacitors or a tone/filter circuit fault.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          1975,
+          965,
+          87
+        ]
+      }
+    },
+    {
+      "title": "RIAA Equalization Deviation",
+      "titleAsPrinted": "RIAA Equalization Deviation (20Hz–20kHz)",
+      "items": [
+        {
+          "label": "Phono MM",
+          "value": "0±0.5dB",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              2100,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "Records are cut with the bass reduced and the treble boosted; the phono stage must apply the exact opposite curve (the RIAA curve). This line says it follows that curve within half a decibel. Drifted capacitors in the phono equaliser show up as an error here.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          2056,
+          965,
+          90
+        ]
+      }
+    },
+    {
+      "title": "Total Harmonic Distortion",
+      "titleAsPrinted": "Total Harmonic Distortion (20Hz–20kHz)",
+      "items": [
+        {
+          "label": "Phono MM to REC OUT, 3V",
+          "value": "0.01%",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              2186,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "CD etc to PRE OUT (MAIN L/R), 1V",
+          "value": "0.005%",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              2227,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "MAIN IN to SP out (MAIN L/R, CENTER) 55W/8Ω",
+          "value": "0.005%",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              2268,
+              965,
+              84
+            ]
+          },
+          "labelLines": [
+            "MAIN IN to SP out (MAIN L/R, CENTER)",
+            "55W/8Ω"
+          ]
+        }
+      ],
+      "beginner": "Distortion is how much the amplifier alters the shape of the signal, as a percentage. Three paths are specified separately: the phono stage, the preamplifier, and the power amplifiers alone (MAIN IN to speaker terminals at half power). Testing the paths separately tells you which section a distortion fault is in.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          2140,
+          965,
+          212
+        ]
+      }
+    },
+    {
+      "title": "Signal-to-Noise Ratio",
+      "titleAsPrinted": "Signal-to-Noise Ratio (IHF-A Network)",
+      "items": [
+        {
+          "label": "Phono MM (Input Shorted), 5mV",
+          "value": "More than 86dB",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              2396,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "CD etc (Input Shorted), 150mV",
+          "value": "More than 96dB",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              2436,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "How far the background hiss and hum sit below the music. Bigger is quieter. The figure is measured under set conditions: IHF-A weighting, input shorted, at the stated reference levels (5 mV phono, 150 mV line). So passing or failing it needs that measurement, not your ears. Audible noise is still a useful symptom: hum usually points to power-supply filtering or a grounding fault, hiss to a noisy transistor or op-amp.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          2346,
+          965,
+          135
+        ]
+      }
+    },
+    {
+      "title": "Residual Noise",
+      "titleAsPrinted": "Residual Noise (IHF-A Network)",
+      "items": [
+        {
+          "label": "MAIN L/R SP out",
+          "value": "150µV",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              2520,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "The noise voltage left at the main speaker terminals with no signal: 150 millionths of a volt, inaudible from a normal listening position.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          2475,
+          965,
+          89
+        ]
+      }
+    },
+    {
+      "title": "Channel Separation",
+      "titleAsPrinted": "Channel Separation (Vol –30dB)",
+      "items": [
+        {
+          "label": "Phono MM Input shorted 1kHz/10kHz",
+          "value": "More than 70dB/60dB",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              2603,
+              965,
+              84
+            ]
+          },
+          "labelLines": [
+            "Phono MM Input shorted",
+            "1kHz/10kHz"
+          ]
+        },
+        {
+          "label": "CD etc Input 5.1kΩ Terminated 1kHz/10kHz",
+          "value": "More than 70dB/60dB",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              2684,
+              965,
+              84
+            ]
+          },
+          "labelLines": [
+            "CD etc Input 5.1kΩ Terminated",
+            "1kHz/10kHz"
+          ]
+        }
+      ],
+      "beginner": "How little of the left signal leaks into the right channel and the other way round. Poor separation after a repair usually means a wiring, grounding or input-switching fault.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          2558,
+          965,
+          219
+        ]
+      }
+    },
+    {
+      "title": "Tone Control Characteristics",
+      "items": [
+        {
+          "label": "Bass: Boost/Cut",
+          "value": "±10dB (50Hz)",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              2854,
+              965,
+              44
+            ]
+          },
+          "subgroup": "Bass",
+          "labelAsPrinted": "Boost/Cut"
+        },
+        {
+          "label": "Bass: Turnover frequency",
+          "value": "350Hz",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              2894,
+              965,
+              44
+            ]
+          },
+          "subgroup": "Bass",
+          "labelAsPrinted": "Turnover frequency"
+        },
+        {
+          "label": "Treble: Boost/Cut",
+          "value": "±10dB (20kHz)",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              2976,
+              965,
+              44
+            ]
+          },
+          "subgroup": "Treble",
+          "labelAsPrinted": "Boost/Cut"
+        },
+        {
+          "label": "Treble: Turnover frequency",
+          "value": "3.5kHz",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              3019,
+              965,
+              44
+            ]
+          },
+          "subgroup": "Treble",
+          "labelAsPrinted": "Turnover frequency"
+        }
+      ],
+      "beginner": "The range of the front-panel BASS and TREBLE knobs: each can raise or lower its end of the spectrum by up to 10 dB, measured at 50 Hz and 20 kHz. The 'turnover frequency' is where the control starts to act.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          2771,
+          965,
+          295
+        ]
+      }
+    },
+    {
+      "title": "Center Graphic Equalizer",
+      "items": [
+        {
+          "label": "Frequency",
+          "value": "100/300/1k/3k/10k",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              3104,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "Boost/Cut",
+          "value": "±6dB",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              3144,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "Q",
+          "value": "0.7",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              205,
+              3186,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "A five-band equaliser for the center speaker only, set from the SET MENU (item 6). It lets the tone of the center speaker be matched to the main speakers. Bands at 100 Hz, 300 Hz, 1 kHz, 3 kHz and 10 kHz, each adjustable by ±6 dB; Q is the width of each band.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          205,
+          3060,
+          965,
+          172
+        ]
+      }
+    },
+    {
+      "title": "Cinema Equalizer",
+      "items": [
+        {
+          "label": "High Shelving Filter: Frequency",
+          "value": "1k to 12.7kHz",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              480,
+              965,
+              44
+            ]
+          },
+          "subgroup": "High Shelving Filter",
+          "labelAsPrinted": "Frequency"
+        },
+        {
+          "label": "High Shelving Filter: Boost/Cut",
+          "value": "–9 to +6dB",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              521,
+              965,
+              44
+            ]
+          },
+          "subgroup": "High Shelving Filter",
+          "labelAsPrinted": "Boost/Cut"
+        },
+        {
+          "label": "Parametric Equalizer: Frequency",
+          "value": "1k to 12.7kHz",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              603,
+              965,
+              44
+            ]
+          },
+          "subgroup": "Parametric Equalizer",
+          "labelAsPrinted": "Frequency"
+        },
+        {
+          "label": "Parametric Equalizer: Boost/Cut",
+          "value": "–9 to +6dB",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              647,
+              965,
+              44
+            ]
+          },
+          "subgroup": "Parametric Equalizer",
+          "labelAsPrinted": "Boost/Cut"
+        },
+        {
+          "label": "Parametric Equalizer: Q",
+          "value": "1.85",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              686,
+              965,
+              44
+            ]
+          },
+          "subgroup": "Parametric Equalizer",
+          "labelAsPrinted": "Q"
+        }
+      ],
+      "beginner": "A digital treble-shaping equaliser for film sound, set from the SET MENU (item 7). It has two parts: a 'shelving' filter that tilts everything above a chosen frequency, and a 'parametric' filter that lifts or cuts a band around a chosen frequency. Both are done inside the DSP, so a fault here is a digital/settings matter, not an analogue one.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          390,
+          965,
+          340
+        ]
+      }
+    },
+    {
+      "title": "Low Pass Filter Characteristics",
+      "titleAsPrinted": "Low Pass Filter Characteristics (Sub Woofer)",
+      "items": [
+        {
+          "label": "High cut Filter",
+          "value": "fc=90Hz, 24dB/oct",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              768,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "The subwoofer output passes through a low-pass filter with its cutoff at 90 Hz and a 24 dB per octave slope: sound above 90 Hz is not removed outright but is reduced more and more steeply (about 24 dB weaker at 180 Hz). Some output above 90 Hz is normal and is not a fault.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          724,
+          965,
+          88
+        ]
+      }
+    },
+    {
+      "title": "BASS EXTENSION",
+      "titleAsPrinted": "BASS EXTENSION (Main L/R)",
+      "valueOnTitleLine": true,
+      "items": [
+        {
+          "label": "BASS EXTENSION (Main L/R)",
+          "value": "+6dB (70Hz)",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              808,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "The front-panel BASS EXTENSION switch lifts the low bass of the main left/right channels by 6 dB around 70 Hz.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          806,
+          965,
+          50
+        ]
+      }
+    },
+    {
+      "title": "AUDIO MUTING",
+      "valueOnTitleLine": true,
+      "items": [
+        {
+          "label": "AUDIO MUTING",
+          "value": "–20dB",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              852,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "The MUTE key on the remote does not silence the sound completely; it drops the level by 20 dB (to about a tenth of the voltage).",
+      "beginnerSrc": {
+        "kind": "derived",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          850,
+          965,
+          44
+        ]
+      }
+    },
+    {
+      "title": "Video",
+      "technician": "Composite 1 Vp-p / 75 Ω; S-video Y 1 Vp-p, C 0.286 Vp-p / 75 Ω; max input 1.5 Vp-p; S/N 50 dB; monitor out 5 Hz–10 MHz –3 dB. R/T sets carry a PAL/NTSC slide switch on the rear panel (see rear-panels.json).",
+      "items": [
+        {
+          "label": "Video Signal Type (U, C models)",
+          "value": "NTSC",
+          "models": [
+            "U",
+            "C"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              977,
+              965,
+              44
+            ]
+          },
+          "subgroup": "Video Signal Type",
+          "labelAsPrinted": "(U, C models)"
+        },
+        {
+          "label": "Video Signal Type (A, B, G models)",
+          "value": "PAL",
+          "models": [
+            "A",
+            "B",
+            "G"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1018,
+              965,
+              44
+            ]
+          },
+          "subgroup": "Video Signal Type",
+          "labelAsPrinted": "(A, B, G models)"
+        },
+        {
+          "label": "Video Signal Type (R, T models)",
+          "value": "NTSC/PAL",
+          "models": [
+            "R",
+            "T"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1062,
+              965,
+              44
+            ]
+          },
+          "subgroup": "Video Signal Type",
+          "labelAsPrinted": "(R, T models)"
+        },
+        {
+          "label": "Video Signal Level",
+          "value": "1Vp-p/75Ω",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1101,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "S-Video Signal Level: Y",
+          "value": "1Vp-p/75Ω",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1184,
+              965,
+              44
+            ]
+          },
+          "subgroup": "S-Video Signal Level",
+          "labelAsPrinted": "Y"
+        },
+        {
+          "label": "S-Video Signal Level: C",
+          "value": "0.286Vp-p/75Ω",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1226,
+              965,
+              44
+            ]
+          },
+          "subgroup": "S-Video Signal Level",
+          "labelAsPrinted": "C"
+        },
+        {
+          "label": "Maximum Input Level",
+          "value": "1.5Vp-p",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1269,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "Video S/N",
+          "value": "50dB",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1310,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "Monitor Out Frequency response",
+          "value": "5Hz–10MHz, –3dB",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1352,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "The amplifier also switches pictures. These lines give the TV standard each market's unit is built for (NTSC for North America, PAL for Australia, Britain and Europe, switchable on the General and China models) and the standard video levels: 1 volt peak-to-peak into 75 Ω for composite video and for the brightness (Y) part of S-video, 0.286 V for the colour (C) part. When checking the video path with an oscilloscope, every video jack must be terminated in 75 Ω or the level reads double.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          888,
+          965,
+          505
+        ]
+      }
+    },
+    {
+      "title": "Power Supply",
+      "technician": "U, C: 120 V 60 Hz. A: 240 V 50 Hz. B, G: 230 V 50 Hz. R, T: 110/120/220/240 V selectable, 50/60 Hz.",
+      "items": [
+        {
+          "label": "U, C models",
+          "value": "AC 120V, 60Hz",
+          "models": [
+            "U",
+            "C"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1436,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "A model",
+          "value": "AC 240V, 50Hz",
+          "models": [
+            "A"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1478,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "B, G models",
+          "value": "AC 230V, 50Hz",
+          "models": [
+            "B",
+            "G"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1519,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "R, T models",
+          "value": "AC 110/120/220/240V 60/50Hz",
+          "models": [
+            "R",
+            "T"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1557,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "The mains voltage each market's unit is built for. Only the General (R) and China (T) models have a VOLTAGE SELECTOR on the back; all the others have a power transformer wound for one voltage only. Before powering any unit, check its model code and, on R/T sets, the selector position, a 120 V unit plugged into 230 V will be destroyed in seconds.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          1387,
+          965,
+          218
+        ]
+      }
+    },
+    {
+      "title": "Power Consumption",
+      "items": [
+        {
+          "label": "U model",
+          "value": "500W",
+          "models": [
+            "U"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1644,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "C model",
+          "value": "500W, 650VA",
+          "models": [
+            "C"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1686,
+              965,
+              44
+            ]
+          }
+        },
+        {
+          "label": "A, B, G, R, T models",
+          "value": "500W",
+          "models": [
+            "A",
+            "B",
+            "G",
+            "R",
+            "T"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1725,
+              965,
+              44
+            ]
+          }
+        }
+      ],
+      "beginner": "The rated power drawn from the wall at the standard test condition: 500 W for every model (the Canadian model also quotes 650 VA, the 'apparent' power). At idle the amplifier draws far less. A unit that draws much more than normal at idle, or blows its fuse, has a shorted output stage or supply fault. Note: the rating plates drawn on the rear-panel pictures of the A, B, G and R/T models appear to read a different wattage (see rear-panels.json), the figure on the actual unit's plate is the one to trust.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          1599,
+          965,
+          172
+        ]
+      }
+    },
+    {
+      "title": "AC Outlets",
+      "note": "The subgroup headings '1 Switched Outlets' and '1 Unswitched Outlets' are printed with the plural 's'.",
+      "items": [
+        {
+          "label": "2 Switched Outlets (U model)",
+          "value": "120W max. total",
+          "models": [
+            "U"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1851,
+              965,
+              44
+            ]
+          },
+          "subgroup": "2 Switched Outlets",
+          "labelAsPrinted": "(U model)"
+        },
+        {
+          "label": "2 Switched Outlets (C, R, T models)",
+          "value": "100W max. total",
+          "models": [
+            "C",
+            "R",
+            "T"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1894,
+              965,
+              44
+            ]
+          },
+          "subgroup": "2 Switched Outlets",
+          "labelAsPrinted": "(C, R, T models)"
+        },
+        {
+          "label": "1 Switched Outlets (A, B, G models)",
+          "value": "100W max. total",
+          "models": [
+            "A",
+            "B",
+            "G"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              1976,
+              965,
+              44
+            ]
+          },
+          "subgroup": "1 Switched Outlets",
+          "labelAsPrinted": "(A, B, G models)"
+        },
+        {
+          "label": "1 Unswitched Outlets (U, C models)",
+          "value": "180W max. total",
+          "models": [
+            "U",
+            "C"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              2060,
+              965,
+              44
+            ]
+          },
+          "subgroup": "1 Unswitched Outlets",
+          "labelAsPrinted": "(U, C models)"
+        },
+        {
+          "label": "1 Unswitched Outlets (R, T models)",
+          "value": "200W max. total",
+          "models": [
+            "R",
+            "T"
+          ],
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              2101,
+              965,
+              44
+            ]
+          },
+          "subgroup": "1 Unswitched Outlets",
+          "labelAsPrinted": "(R, T models)"
+        }
+      ],
+      "beginner": "Convenience mains sockets on the back for other equipment. 'Switched' sockets are turned on and off together with the amplifier (through an internal relay); the 'unswitched' socket is live whenever the amplifier is plugged in. The wattage is the most you may plug in. For a repairer: these sockets and their wiring carry mains voltage even when the amplifier is in standby.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          1765,
+          965,
+          384
+        ]
+      }
+    },
+    {
+      "title": "Dimensions",
+      "titleAsPrinted": "Dimensions (W x H x D)",
+      "items": [
+        {
+          "label": "Black Panel model",
+          "value": "435 x 191 x 473mm (17-1/8\" x 7-9/16\" x 18-5/8\")",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              2187,
+              965,
+              84
+            ]
+          },
+          "finish": "Black",
+          "mm": {
+            "w": 435,
+            "h": 191,
+            "d": 473
+          },
+          "inch": {
+            "w": "17-1/8",
+            "h": "7-9/16",
+            "d": "18-5/8"
+          }
+        },
+        {
+          "label": "Titanium & Gold Panel models",
+          "value": "473 x 191.5 x 473mm (18-5/8\" x 7-9/16\" x 18-5/8\")",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              2268,
+              965,
+              84
+            ]
+          },
+          "finish": "Titanium, Gold",
+          "mm": {
+            "w": 473,
+            "h": 191.5,
+            "d": 473
+          },
+          "inch": {
+            "w": "18-5/8",
+            "h": "7-9/16",
+            "d": "18-5/8"
+          }
+        }
+      ],
+      "beginner": "Overall width × height × depth. The titanium and gold versions are wider because of the extra panel on each side of the cabinet. See set-menu.json → dimensions for the detailed drawings.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          2143,
+          965,
+          211
+        ]
+      }
+    },
+    {
+      "title": "Weight",
+      "items": [
+        {
+          "label": "Black Panel model",
+          "value": "23.0kg (50 lbs. 11 oz)",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              2393,
+              965,
+              44
+            ]
+          },
+          "finish": "Black",
+          "kg": 23.0
+        },
+        {
+          "label": "Titanium & Gold Panel models",
+          "value": "25.0kg (55 lbs. 1 oz)",
+          "models": null,
+          "src": {
+            "pdfPage": 5,
+            "manualPage": "3",
+            "bbox": [
+              1285,
+              2436,
+              965,
+              44
+            ]
+          },
+          "finish": "Titanium, Gold",
+          "kg": 25.0
+        }
+      ],
+      "beginner": "This is a heavy unit: 23 to 25 kg, most of it the power transformer and heatsinks. Lift it with care and support the whole chassis when turning it over on the bench.",
+      "beginnerSrc": {
+        "kind": "general",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          2348,
+          965,
+          142
+        ]
+      }
+    }
+  ],
+  "footnotes": [
+    {
+      "text": "* Specifications subject to change without notice.",
+      "plain": "Yamaha may change these figures without telling anyone, so a later unit can differ slightly.",
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          2495,
+          760,
+          60
+        ]
+      }
+    }
+  ],
+  "marketLegend": {
+    "items": [
+      {
+        "code": "U",
+        "text": "U ....... U. S. A model"
+      },
+      {
+        "code": "C",
+        "text": "C ....... Canadian model"
+      },
+      {
+        "code": "B",
+        "text": "B ....... British model"
+      },
+      {
+        "code": "A",
+        "text": "A ....... Australian model"
+      },
+      {
+        "code": "G",
+        "text": "G ....... European model"
+      },
+      {
+        "code": "R",
+        "text": "R ....... General model"
+      },
+      {
+        "code": "T",
+        "text": "T ....... China model"
+      }
+    ],
+    "layout": "Two columns in bold italics: left U, C, B, A; right G, R, T.",
+    "src": {
+      "pdfPage": 5,
+      "manualPage": "3",
+      "bbox": [
+        1285,
+        2585,
+        940,
+        170
+      ]
+    }
+  },
+  "legal": [
+    {
+      "about": "DTS",
+      "text": "Manufactured under license from DTS technology LLC. Additionally licensed under the following U. S. patent 5,451,942 and national patent applications derived from PCT/US95/00959. Additional U. S. and foreign patents pending \"DTS\" logos are trademarks of DTS technology LLC. All rights reserved.",
+      "plain": "The DTS surround decoder is built under licence from DTS; 'DTS' and its logos are DTS's trademarks.",
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          2784,
+          950,
+          215
+        ]
+      }
+    },
+    {
+      "about": "Dolby",
+      "text": "Manufactured under license from Dolby Laboratories Licensing Corporation. “Dolby”, “AC-3”, “PRO LOGIC”, and the double-D symbol [DD] are trademarks of Dolby Laboratories Licensing Corporation. Copyright 1992 Dolby Laboratories, inc. All rights reserved.",
+      "note": "[DD] stands for the Dolby double-D symbol printed in the text. 'inc.' is lower-case in the manual.",
+      "plain": "The Dolby Digital (AC-3) and Dolby Pro Logic decoders are built under licence from Dolby Laboratories; those names and the double-D symbol are Dolby's trademarks.",
+      "src": {
+        "pdfPage": 5,
+        "manualPage": "3",
+        "bbox": [
+          1285,
+          3024,
+          950,
+          175
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "beginner": "In one paragraph: seven amplifier channels: five big ones of 110 W (main left/right, center, rear left/right) and two small ones of 35 W (front effect left/right), plus line outputs for a subwoofer; inputs for a turntable, CD, tuner, two tape/MD recorders and five video sources; built in seven market versions that differ in mains voltage, TV standard and rear mains sockets; about 500 W from the wall and 23–25 kg on the bench.",
+    "beginnerSrc": {
+      "kind": "derived",
+      "basis": "the specification lines in this file plus the rear-panel drawing",
+      "confidence": "high"
+    }
+  },
+  "_counts": {
+    "groups": 30,
+    "items": 75
+  }
+}

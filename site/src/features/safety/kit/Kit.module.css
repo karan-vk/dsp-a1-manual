@@ -1,0 +1,177 @@
+/* Procedures area kit: tokens only. */
+
+/* ---------- area nav ---------- */
+.procNav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-2); }
+.procItem {
+  display: flex; align-items: center; gap: var(--sp-3);
+  min-height: var(--hit); padding: var(--sp-2) var(--sp-3);
+  border: var(--hairline) solid var(--line); border-radius: var(--radius-md);
+  background: var(--surface); color: var(--nav-text); text-decoration: none;
+}
+.procItem:hover { border-color: var(--text-3); color: var(--text); }
+.procCur { border-color: var(--accent); background: var(--accent-surface); }
+.procCur .procLabel { color: var(--accent); font-weight: 600; }
+.procNum {
+  flex: none; width: 24px; height: 24px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: var(--hairline) solid var(--control-line);
+  font-family: var(--font-mono); font-size: var(--fs-label); color: var(--text-3);
+}
+.procCur .procNum { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--accent-ink); }
+.procText { display: flex; flex-direction: column; min-width: 0; }
+.procLabel { font-size: var(--fs-ui); font-weight: 500; }
+.procHint { font-size: var(--fs-small); color: var(--text-3); }
+@media (max-width: 720px) {
+  .procHint { display: none; }
+  .procItem { padding: var(--sp-2); gap: var(--sp-2); }
+}
+
+/* ---------- summary strip ---------- */
+.summary {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  border: var(--hairline) solid var(--line); border-radius: var(--radius-lg);
+  background: var(--surface); overflow: hidden;
+}
+.sumCell { padding: 14px 16px; border-right: var(--hairline) solid var(--line); border-bottom: var(--hairline) solid var(--line); margin: 0 -1px -1px 0; min-width: 0; }
+.sumVal { margin: 4px 0 0; font-weight: 600; color: var(--text); overflow-wrap: anywhere; }
+.t_signal { color: var(--signal); }
+.t_danger { color: var(--danger); }
+.t_accent { color: var(--accent); }
+
+/* ---------- layout ---------- */
+.split { display: flex; flex-wrap: wrap; gap: var(--sp-7); align-items: flex-start; }
+.main { flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: var(--sp-7); }
+.rail { flex: 2 1 300px; min-width: 0; max-width: 100%; display: flex; flex-direction: column; gap: var(--sp-4); position: sticky; top: calc(var(--topbar-h) + var(--sp-4)); }
+@media (max-width: 1000px) { .rail { position: static; } }
+.railCard {
+  display: flex; flex-direction: column; gap: var(--sp-3);
+  padding: 18px; background: var(--surface);
+  border: var(--hairline) solid var(--line); border-radius: var(--radius-lg);
+}
+.railTitle { font-size: 0.9375rem; font-weight: 600; }
+
+/* ---------- need list ---------- */
+.need { list-style: none; display: flex; flex-direction: column; gap: var(--sp-1); }
+.need li { display: flex; align-items: flex-start; gap: var(--sp-3); }
+.needBox {
+  flex: none; width: 20px; height: 20px; margin: 12px 0 0 2px;
+  accent-color: var(--accent-fill); cursor: pointer;
+}
+.needLabel { flex: 1; min-height: var(--hit); padding: 10px 0; color: var(--text-2); cursor: pointer; }
+.needOn { color: var(--text-3); text-decoration: line-through; text-decoration-color: var(--text-4); }
+
+/* ---------- tips ---------- */
+.tips { display: flex; flex-direction: column; gap: var(--sp-2); }
+.tipList { list-style: none; display: flex; flex-direction: column; gap: var(--sp-2); }
+.tipList li { display: flex; gap: 10px; align-items: baseline; color: var(--text-2); }
+.tipMark { color: var(--signal); flex: none; }
+
+/* ---------- guided steps ---------- */
+.guide { display: flex; flex-direction: column; gap: var(--sp-3); }
+.guideBar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-3); }
+.progress { flex: 1 1 160px; height: 4px; border-radius: 2px; background: var(--surface-2); overflow: hidden; }
+.progress span { display: block; height: 100%; background: var(--ok); transition: width var(--dur) var(--ease); }
+.count { font-family: var(--font-mono); font-size: var(--fs-small); color: var(--text-3); }
+.steps { list-style: none; display: flex; flex-direction: column; gap: var(--sp-3); }
+.step {
+  display: flex; gap: var(--sp-4); padding: 14px 18px;
+  border: var(--hairline) solid var(--line); border-radius: var(--radius-lg);
+}
+.stepOpen { background: var(--surface); border-color: var(--accent); padding: 18px 20px; }
+.stepDone:not(.stepOpen) { background: transparent; }
+.badge {
+  flex: none; position: relative; width: 32px; height: 32px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: var(--hairline) solid var(--control-line); background: transparent; color: var(--text-2);
+  font-family: var(--font-mono); font-size: var(--fs-small); cursor: pointer;
+}
+.badge::before { content: ''; position: absolute; inset: -6px; border-radius: 50%; }
+.badge svg { width: 16px; height: 16px; }
+.stepOpen .badge { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--accent-ink); font-weight: 600; }
+.stepDone .badge { background: var(--ok-surface); border-color: var(--ok); color: var(--ok); }
+.stepMain { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--sp-2); }
+.stepHead {
+  display: flex; align-items: flex-start; gap: var(--sp-3); width: 100%;
+  min-height: 32px; padding: 4px 0; text-align: left; background: none; border: 0; color: var(--text); cursor: pointer;
+}
+.stepTitle { flex: 1; min-width: 0; font-size: var(--fs-body); font-weight: 600; }
+.stepOpen .stepTitle { font-size: 1.125rem; }
+.stepDone:not(.stepOpen) .stepTitle { color: var(--text-3); font-weight: 500; }
+.doneTag { font-family: var(--font-mono); font-size: var(--fs-label); color: var(--ok); padding-top: 3px; }
+.chev { flex: none; width: 18px; height: 18px; color: var(--text-4); margin-top: 3px; transition: transform var(--dur-fast) var(--ease); }
+.stepOpen .chev { transform: rotate(180deg); }
+.stepSummary { color: var(--text-3); font-size: var(--fs-ui); }
+.stepBody { display: flex; flex-direction: column; gap: var(--sp-4); color: var(--text-2); font-size: var(--fs-body); max-width: 72ch; }
+.collapsed { display: none; }
+.stepActions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); }
+.stepSource { margin-left: auto; display: inline-flex; flex-wrap: wrap; gap: var(--sp-2); }
+.stuck {
+  display: flex; flex-direction: column; gap: var(--sp-3); padding: var(--sp-4);
+  border: var(--hairline) dashed var(--line-strong); border-radius: var(--radius-md);
+}
+.stuckItem { display: flex; flex-direction: column; gap: 4px; }
+.stuckItem strong { color: var(--text); font-weight: 600; }
+.allDone { display: flex; align-items: center; gap: var(--sp-2); color: var(--ok); font-weight: 500; }
+.allDone svg { width: 18px; height: 18px; }
+@media (max-width: 560px) {
+  .step { padding: var(--sp-3); gap: var(--sp-3); }
+  .stepOpen { padding: var(--sp-4) var(--sp-3); }
+  .stepActions > * { flex: 1 1 auto; }
+  .stepSource { margin-left: 0; }
+}
+
+/* ---------- misc ---------- */
+.checkMark {
+  display: inline-flex; align-items: center; gap: 3px; vertical-align: baseline;
+  padding: 0 6px; border: var(--hairline) dashed var(--warn-line); border-radius: var(--radius-pill);
+  font-family: var(--font-mono); font-size: var(--fs-label); color: var(--accent); cursor: help;
+}
+.checkMark svg { width: 12px; height: 12px; }
+.toc { list-style: none; display: flex; flex-direction: column; }
+.tocLink { display: flex; align-items: center; min-height: 36px; padding: 0 var(--sp-2); border-radius: var(--radius-sm); color: var(--text-2); text-decoration: none; font-size: var(--fs-ui); }
+.tocLink:hover { color: var(--accent); }
+.tocCur { color: var(--accent); background: var(--surface-2); }
+
+@media print {
+  .collapsed { display: flex; }
+  .step, .stepOpen { border: 1px solid #999; background: none; padding: 8px 10px; }
+  .badge, .stepOpen .badge, .stepDone .badge { border: 1.5px solid #000; border-radius: 3px; background: none; color: #000; }
+  .chev { display: none; }
+  .rail { position: static; }
+  .summary, .railCard { border-color: #999; background: none; }
+  .stepTitle, .stepBody, .sumVal { color: #000 !important; }
+}
+
+/* deep-link targets clear the sticky top bar */
+.main [id], .step { scroll-margin-top: calc(var(--topbar-h) + var(--sp-4)); }
+@media (max-width: 480px) {
+  .procNum { display: none; }
+  .procItem { justify-content: center; text-align: center; padding: var(--sp-2) 6px; }
+  .procLabel { font-size: var(--fs-small); }
+}
+@media (max-width: 560px) {
+  .stepBody { margin-left: -44px; }
+  .stepSummary { margin-left: 0; }
+}
+
+/* ---- generated by scripts/dev/pane-css.py: split-view pane twins of the max-width rules above ---- */
+@container pane (max-width: 488px) {
+  .procHint { display: none; }
+  .procItem { padding: var(--sp-2); gap: var(--sp-2); }
+}
+@container pane (max-width: 768px) { .rail { position: static; } }
+@container pane (max-width: 328px) {
+  .step { padding: var(--sp-3); gap: var(--sp-3); }
+  .stepOpen { padding: var(--sp-4) var(--sp-3); }
+  .stepActions > * { flex: 1 1 auto; }
+  .stepSource { margin-left: 0; }
+}
+@container pane (max-width: 248px) {
+  .procNum { display: none; }
+  .procItem { justify-content: center; text-align: center; padding: var(--sp-2) 6px; }
+  .procLabel { font-size: var(--fs-small); }
+}
+@container pane (max-width: 328px) {
+  .stepBody { margin-left: -44px; }
+  .stepSummary { margin-left: 0; }
+}

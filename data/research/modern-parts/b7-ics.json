@@ -1,0 +1,1234 @@
+{
+ "_doc": "Modern replacement research for batch b7-ics: 44 IC specs from the DSP-A1 parts list. Semiconductor analysis taken from data/research/semiconductors.json; function from data/manual/ics-a.json and ics-b.json. Distributor pages (DigiKey, Mouser, Nexperia, Farnell, TME) blocked automated fetches in this session, so most links are to the maker's TI product page, which was opened and confirmed to name the part. Links marked linkVerified:false were not opened. No prices or stock were recorded because none were visible on the pages opened.",
+ "batch": "b7-ics",
+ "accessed": "2026-12-03",
+ "items": [
+  {
+   "specId": "s0036",
+   "type": "IC",
+   "desc": "CPU",
+   "partNos": [
+    "XU032C00",
+    "XU391B00"
+   ],
+   "plain": "Yamaha-programmed 8-bit microcontrollers: the main controller (FUNCTION IC1, Hitachi H8/3337Y flash type) and the DSP sub-controller (DSP IC1, Hitachi H8/3257 OTP type). The part-number-to-board mapping is presumed, not confirmed.",
+   "count": 2,
+   "refs": [
+    "FUNCTION:IC1",
+    "DSP:IC1"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "No pin-compatible in-production replacement: the chips run Yamaha firmware, so any substitute needs a reprogrammed device and a verified firmware image. A blank original part also needs that image. Research: semiconductors.json HD64F3337YF16 and HD6473257P10 (no replacements)."
+  },
+  {
+   "specId": "s0037",
+   "type": "IC",
+   "desc": "AN78N05",
+   "partNos": [
+    "XA507A00"
+   ],
+   "plain": "Fixed +5 V 300 mA linear regulator in a TO-126 package (FUNCTION IC2). Its common pin is lifted by a diode, so the output is about 5.5 V relative to board ground.",
+   "count": 1,
+   "refs": [
+    "FUNCTION:IC2"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "No pin-compatible TO-126 5 V regulator verified in this pass. The research's only substitute, L7805CP (TO-220FP), has a larger body and 2.54 mm lead spacing instead of 2.3 mm, so it is not a pin-compatible fit. A redesign or a TO-126 search is needed."
+  },
+  {
+   "specId": "s0038",
+   "type": "IC",
+   "desc": "LC78211",
+   "partNos": [
+    "XP894A00"
+   ],
+   "plain": "Sanyo serial analog audio switch, two banks of 8 switches under CCB serial control (FUNCTION IC3). DIP-30 400 mil.",
+   "count": 1,
+   "refs": [
+    "FUNCTION:IC3"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Obsolete/legacy; the only same-number variant found is LC78211-E, itself an obsolete ordering code. No in-production pin-compatible switch with the same serial address map found. Sanyo CCB routing is specific to this family."
+  },
+  {
+   "specId": "s0039",
+   "type": "IC",
+   "desc": "LC78213",
+   "partNos": [
+    "XP896A00"
+   ],
+   "plain": "Sanyo serial analog audio switch, two banks of 7 switches (FUNCTION IC4, IC5). DIP-30 400 mil.",
+   "count": 2,
+   "refs": [
+    "FUNCTION:IC4",
+    "FUNCTION:IC5"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Obsolete: Mouser lists the -E order code as obsolete (research). LC78213-E is the same device in a lead-free package and is also obsolete. No modern pin-compatible switch with the same routing and serial address found."
+  },
+  {
+   "specId": "s0040",
+   "type": "IC",
+   "desc": "LC7535",
+   "partNos": [
+    "XE536001"
+   ],
+   "plain": "Sanyo serial electronic volume / loudness controller, 1 dB steps over 80 dB (FUNCTION IC6–IC9). 22-pin DIP (LC7535P).",
+   "count": 4,
+   "refs": [
+    "FUNCTION:IC6",
+    "FUNCTION:IC7",
+    "FUNCTION:IC8",
+    "FUNCTION:IC9"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Legacy Sanyo part with a serial control protocol and loudness function. No pin-compatible in-production electronic volume IC found in this pass. The surface-mount LC7535M is a different package."
+  },
+  {
+   "specId": "s0041",
+   "type": "IC",
+   "desc": "µPC4570G2 (dual op-amp, 8-pin SOP, NEC 225 mil)",
+   "partNos": [
+    "XF291A00"
+   ],
+   "plain": "Dual low-noise, high-voltage bipolar op-amp in an 8-pin SOP (the audio gain stages on FUNCTION and DSP). Standard 4558-style dual pinout: 1 OUT A, 2 IN− A, 3 IN+ A, 4 V−, 5 IN+ B, 6 IN− B, 7 OUT B, 8 V+.",
+   "count": 21,
+   "refs": [
+    "FUNCTION:IC11",
+    "FUNCTION:IC12",
+    "FUNCTION:IC13",
+    "FUNCTION:IC18",
+    "FUNCTION:IC19",
+    "FUNCTION:IC20",
+    "FUNCTION:IC21",
+    "FUNCTION:IC22",
+    "FUNCTION:IC23",
+    "FUNCTION:IC24",
+    "FUNCTION:IC25",
+    "FUNCTION:IC27"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Renesas",
+     "mpn": "UPC4570G2-AP",
+     "series": "µPC4570",
+     "specs": "Same device: dual bipolar low-noise op-amp, 8-pin SOP, ±4 to ±16 V recommended (research). Renesas lists it as Active.",
+     "why": "Same part number family in the same 8-pin SOP. Renesas summary lists the part Out of Stock at a distributor, so check stock before ordering. Tape-and-reel variant UPC4570G2-E1-AP also listed.",
+     "fitNotes": "Same 8-pin SOP footprint; confirm the 225 mil body on the board.",
+     "links": [
+      {
+       "distributor": "Renesas (maker site)",
+       "url": "https://www.renesas.com/en/products/upc4570/part-details/upc4570g2-ap",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page title names UPC4570G2-AP and lists SOP package",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "rank": 2,
+     "maker": "Texas Instruments",
+     "mpn": "OPA2134UA",
+     "series": "OPA2134",
+     "specs": "Audio-grade dual FET-input op-amp, SOIC-8 (D), 8-pin standard dual layout.",
+     "why": "Pin-compatible 8-pin dual pinout per the research's NEC sheet layout. Sound audio grade, but a different die: check stage gain and output drive against the circuit.",
+     "fitNotes": "SOIC-8 pads; the 8-pin layout is standard dual.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/OPA2134",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names OPA2134 and lists SOIC (D) and PDIP packages; orderable UA variant not individually opened",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "The Renesas UPC4570G2-AP is the same device, so it is the first choice; OPA2134 is a substitute, not a same-device swap."
+  },
+  {
+   "specId": "s0042",
+   "type": "IC",
+   "desc": "NJM2068MD-T1 (dual audio op-amp, DMP8 surface-mount)",
+   "partNos": [
+    "XJ553A00"
+   ],
+   "plain": "Dual low-noise audio op-amp in an 8-pin DMP (SOP) package (FUNCTION surface-mount audio stages; DSP IC14-group). Pinout: 1 OUT A, 2 IN− A, 3 IN+ A, 4 V−, 5 IN+ B, 6 IN− B, 7 OUT B, 8 V+.",
+   "count": 4,
+   "refs": [
+    "FUNCTION:IC14",
+    "FUNCTION:IC15",
+    "FUNCTION:IC16",
+    "FUNCTION:IC17"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Texas Instruments",
+     "mpn": "NE5532D",
+     "series": "NE5532",
+     "specs": "Dual low-noise audio op-amp, SOIC-8 (D), ±3 to ±20 V.",
+     "why": "Classic audio dual with the same 8-pin layout (1 OUT A … 8 V+). Original rated ±4 to ±18 V, which sits inside the NE5532 range.",
+     "fitNotes": "Check the board footprint: the research records DMP8 for the original, which is the same SOP-8 class as the TI D package. Confirm before fitting.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/NE5532",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names NE5532 and lists SOIC (D) and PDIP packages; orderable D variant not individually opened",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    },
+    {
+     "rank": 2,
+     "maker": "Texas Instruments",
+     "mpn": "OPA2134UA",
+     "series": "OPA2134",
+     "specs": "Audio-grade dual FET-input op-amp, SOIC-8 (D).",
+     "why": "Same 8-pin dual layout; alternative if the NE5532 is not used.",
+     "fitNotes": "Different die from the NJM2068; check gain, drive and noise against the stage.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/OPA2134",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names OPA2134 and lists SOIC (D) packages",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "Same-device NJM2068MD: the research notes DMP8 remains in the maker datasheet, but no in-stock distributor link was verified in this pass."
+  },
+  {
+   "specId": "s0043",
+   "type": "IC",
+   "desc": "µPC4574G2 (quad op-amp, 14-pin SOP, 225 mil)",
+   "partNos": [
+    "XE518A00"
+   ],
+   "plain": "Quad general-purpose low-noise op-amp in a 14-pin SOP (FUNCTION IC26, IC28–IC31; DSP IC16). Supply pins: 4 V+, 11 V−.",
+   "count": 6,
+   "refs": [
+    "FUNCTION:IC26",
+    "FUNCTION:IC28",
+    "FUNCTION:IC29",
+    "FUNCTION:IC30",
+    "FUNCTION:IC31",
+    "DSP:IC16"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Texas Instruments",
+     "mpn": "TL074CD",
+     "series": "TL074",
+     "specs": "Quad JFET-input op-amp, SOIC-14 (D), standard 14-pin quad layout with V+ at pin 4 and V− at pin 11.",
+     "why": "Matches the 4 V+ / 11 V− supply pins of the NEC part. JFET input, so noise and bias current differ from the 4574: check the stage.",
+     "fitNotes": "Check SOIC-14 body (150 mil D) against the 225 mil SOP footprint of the original; the pad pitch is 1.27 mm for both.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/TL074",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names TL074 and lists SOIC (D) and PDIP (N) packages; orderable TL074CD not individually opened",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    },
+    {
+     "rank": 2,
+     "maker": "Texas Instruments",
+     "mpn": "OPA4134UA",
+     "series": "OPA4134",
+     "specs": "Quad audio-grade FET-input op-amp, SOIC-14 (D).",
+     "why": "Quad audio alternative. Verify the pin map against the TI datasheet before fitting, since the 4 V+ / 11 V− assignment was not checked on the datasheet itself.",
+     "fitNotes": "Same footprint caveat as the TL074.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/OPA4134",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names OPA4134 and lists SOIC (D) packages",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "low"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "The NEC 4574 has no same-device current source found; both options are substitutes and need stage checks."
+  },
+  {
+   "specId": "s0199",
+   "type": "IC",
+   "desc": "YSS214-F CDSP",
+   "partNos": [
+    "XM099A00"
+   ],
+   "plain": "Yamaha custom digital signal processor for spatial effects and digital audio mixing (DSP IC2). 128-pin QFP.",
+   "count": 1,
+   "refs": [
+    "DSP:IC2"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Yamaha-specific custom LSI. No public datasheet or in-production equivalent verified. Only a verified same-number donor would be a repair option; none is documented here."
+  },
+  {
+   "specId": "s0200",
+   "type": "IC",
+   "desc": "M5M51008BFP-55 SRAM",
+   "partNos": [
+    "XT954A00"
+   ],
+   "plain": "128K × 8 static RAM, 5 V, 55 ns, 32-pin 525 mil SOP (DSP IC3, IC4, IC37; working buffer for the audio processors).",
+   "count": 3,
+   "refs": [
+    "DSP:IC3",
+    "DSP:IC4",
+    "DSP:IC37"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "No pin-compatible in-production 128K × 8 SOP-32 SRAM was verified in this pass; the search only returned SOJ/TSOP 32K × 8 parts. Follow-up needed: search 32-pin 525 mil SOP 128K × 8 parallel SRAMs in production, then check speed grade and supply. Treat as open rather than confirmed."
+  },
+  {
+   "specId": "s0201",
+   "type": "IC",
+   "desc": "YSS249-F AC3PLav",
+   "partNos": [
+    "XT959A00"
+   ],
+   "plain": "Yamaha Dolby Digital (AC-3) and Pro Logic decoder (DSP IC5), 100-pin QFP. Serial audio input and three PCM outputs.",
+   "count": 1,
+   "refs": [
+    "DSP:IC5"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Custom Yamaha decoder; no public datasheet or in-production equivalent verified. Modern AC-3 decoders are different devices with different host interfaces and are not pin-compatible."
+  },
+  {
+   "specId": "s0202",
+   "type": "IC",
+   "desc": "PM4007A AC-3 RF demodulator",
+   "partNos": [
+    "XT958A00"
+   ],
+   "plain": "Pioneer AC-3 RF demodulator used with LaserDisc players (DSP IC6), 100-pin QFP.",
+   "count": 1,
+   "refs": [
+    "DSP:IC6"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Pioneer custom part; no datasheet or in-production equivalent verified."
+  },
+  {
+   "specId": "s0203",
+   "type": "IC",
+   "desc": "UM61256FS-15Q SRAM (32K × 8, 15 ns, SOP-28)",
+   "partNos": [
+    "XS282A00"
+   ],
+   "plain": "32K × 8 static RAM, 15 ns speed class, 28-pin SOP (DSP IC7, IC303).",
+   "count": 2,
+   "refs": [
+    "DSP:IC7",
+    "DSP:IC303"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Alliance Memory",
+     "mpn": "AS7C256A-15JCN",
+     "series": "AS7C256A",
+     "specs": "256 Kb (32K × 8) parallel SRAM, 15 ns, 28-pin SOJ (J-lead). JEDEC 32K × 8 pin layout.",
+     "why": "Electrically the same organisation and speed class, but a J-lead SOJ body rather than the SOP gull-wing.",
+     "fitNotes": "Not a pad-for-pad swap: SOJ and SOP differ in lead form and footprint. Needs a SOJ socket or pad change, and the supply voltage class must be checked against the board's 5 V rail.",
+     "links": [
+      {
+       "distributor": "DigiKey (URL from search index, not fetched)",
+       "url": "https://www.digikey.com.mx/en/products/detail/alliance-memory-inc/AS7C256A-15JCN/4498990",
+       "linkVerified": false,
+       "linkUnverifiedReason": "DigiKey and Mouser block automated fetches here (403 / timeout); URL taken from a web-search result, not opened",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "low"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "A true 28-pin SOP 32K × 8 15 ns part was not found; search returned only SOJ/TSOP packages. Treat the option as a footprint project, not a drop-in."
+  },
+  {
+   "specId": "s0204",
+   "type": "IC",
+   "desc": "YM3436DK digital audio receiver (DIR)",
+   "partNos": [
+    "XG948E00"
+   ],
+   "plain": "Yamaha digital audio interface receiver (EIAJ CP-1201 / AES-EBU) that recovers clock and data from the digital input (DSP IC8). 44-pin QFP.",
+   "count": 1,
+   "refs": [
+    "DSP:IC8"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Yamaha-family receiver; no pin-compatible in-production DIR was verified. A modern receiver would be a new circuit, not a swap."
+  },
+  {
+   "specId": "s0205",
+   "type": "IC",
+   "desc": "AK5391-VS ADC",
+   "partNos": [
+    "XT956A00"
+   ],
+   "plain": "Asahi Kasei stereo audio analog-to-digital converter (DSP IC9).",
+   "count": 1,
+   "refs": [
+    "DSP:IC9"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "The only AKM alternative in the research is AK5392-VS, which needs circuit changes (reference and format pins) and gives a 24-bit-only output. It is not a pin-compatible swap. No in-production pin-compatible ADC verified."
+  },
+  {
+   "specId": "s0206",
+   "type": "IC",
+   "desc": "AK4324-VF DAC",
+   "partNos": [
+    "XT955A00"
+   ],
+   "plain": "Asahi Kasei 24-bit stereo DAC in a 24-pin VSOP (DSP IC10–IC13).",
+   "count": 4,
+   "refs": [
+    "DSP:IC10",
+    "DSP:IC11",
+    "DSP:IC12",
+    "DSP:IC13"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Search found no end-of-life notice from AKM and no pin-compatible successor. Most 24-bit DACs on distributor results use different packages and pin maps. Checked and not found: a drop-in in VSOP-24. Consider a circuit redesign (not verified here)."
+  },
+  {
+   "specId": "s0207",
+   "type": "IC",
+   "desc": "TC4052BF analog multiplexer (dual 4-channel)",
+   "partNos": [
+    "XG903A00"
+   ],
+   "plain": "Dual four-channel CMOS analog multiplexer with two select bits and an inhibit (DSP IC14). SOP-16 300 mil.",
+   "count": 1,
+   "refs": [
+    "DSP:IC14"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Texas Instruments",
+     "mpn": "CD4052BM",
+     "series": "CD4052B",
+     "specs": "Dual 4-channel analog multiplexer, 3–18 V, SOIC-16 (D) and PDIP-16 (N) packages.",
+     "why": "Standard CD4052B layout matches the Toshiba pin map in the research: 16 VDD, 8 VSS, 7 VEE, 6 INH, 10 A, 9 B, 13 X common, 3 Y common.",
+     "fitNotes": "Check SOIC body width against the 300 mil original. The research notes TI and Toshiba outlines can differ.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/CD4052B",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names CD4052B and lists SOIC (D) and PDIP (N) packages; orderable CD4052BM not individually opened",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "Research also suggests evaluating the CD4052BM on fit and logic levels."
+  },
+  {
+   "specId": "s0208",
+   "type": "IC",
+   "desc": "MC14577CP",
+   "partNos": [
+    "Xi110D00"
+   ],
+   "plain": "Motorola CMOS part on the DSP board (DSP IC17). Research notes an RF signal-conditioning role in the AC-3 path; exact function not confirmed from a datasheet.",
+   "count": 1,
+   "refs": [
+    "DSP:IC17"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "No Motorola datasheet for MC14577CP was retrieved in this pass; a 1991/1988 Motorola CMOS data book is the lead to read the exact function. Until the function is confirmed, no pin-compatible modern part can be named."
+  },
+  {
+   "specId": "s0209",
+   "type": "IC",
+   "desc": "NJM2904M dual op-amp (DMP8)",
+   "partNos": [
+    "XR038A00"
+   ],
+   "plain": "Dual low-voltage op-amp in an 8-pin SOP (DSP IC19, IC27). Supply 3–32 V total.",
+   "count": 2,
+   "refs": [
+    "DSP:IC19",
+    "DSP:IC27"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Texas Instruments",
+     "mpn": "LM2904DR",
+     "series": "LM2904",
+     "specs": "Dual general-purpose op-amp, SOIC-8 (D), standard 8-pin dual layout.",
+     "why": "Same pinout and the same low-voltage class as the NJM2904. Standard LM2904 is rated to 26 V; the NJM2904 is rated 32 V. For the full 32 V rating use the 'V' (LM2904V) variant.",
+     "fitNotes": "Check the variant against the supply rail; the rest is pad-compatible SOP-8.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/LM2904",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names LM2904 and lists SOIC (D) and PDIP (N) packages; orderable DR and V variants not individually opened",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "The same-device NJM2904M-T1 is still in the maker datasheet per research, but no in-stock distributor link was verified."
+  },
+  {
+   "specId": "s0210",
+   "type": "IC",
+   "desc": "TC74HCU04AF-TP1 (unbuffered hex inverter, SOP-14)",
+   "partNos": [
+    "XD660A00"
+   ],
+   "plain": "Six unbuffered CMOS inverters, used in oscillator and interface stages (DSP). The unbuffered type matters: a buffered 74HC04 changes the oscillator behaviour.",
+   "count": 4,
+   "refs": [
+    "DSP:IC20",
+    "DSP:IC21",
+    "DSP:IC28",
+    "DSP:IC304"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Texas Instruments",
+     "mpn": "SN74HCU04D",
+     "series": "SN74HCU04",
+     "specs": "Unbuffered hex inverter, 2–6 V, SOIC-14 (D). 7 GND, 14 VCC.",
+     "why": "Same unbuffered function and same 7 GND / 14 VCC pins as the Toshiba part. Oscillator start-up depends on the single-stage transfer characteristic, so the unbuffered type is essential.",
+     "fitNotes": "Toshiba SOP package width ('300' designation) is not confirmed against the TI D (SOIC, 150 mil) body; check the board pads before fitting. Pin map matches the standard 74HC layout that the research lists for the Toshiba part. Verify oscillator start-up and amplitude after fitting.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/SN74HCU04",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names SN74HCU04 and lists SOIC, TSSOP, SOP and PDIP packages",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "Not safety-critical."
+  },
+  {
+   "specId": "s0211",
+   "type": "IC",
+   "desc": "TC74HC00AF NAND (quad 2-input)",
+   "partNos": [
+    "XD655A00"
+   ],
+   "plain": "Quad two-input NAND gate, CMOS (DSP logic, five positions).",
+   "count": 5,
+   "refs": [
+    "DSP:IC22",
+    "DSP:IC23",
+    "DSP:IC24",
+    "DSP:IC31",
+    "DSP:IC36"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Texas Instruments",
+     "mpn": "SN74HC00D",
+     "series": "SN74HC00",
+     "specs": "Quad 2-input NAND, 2–6 V, SOIC-14 (D). 7 GND, 14 VCC.",
+     "why": "Same logic function, same 14-pin quad layout and supply pins as the Toshiba AF.",
+     "fitNotes": "Toshiba SOP package width ('300' designation) is not confirmed against the TI D (SOIC, 150 mil) body; check the board pads before fitting. Pin map matches the standard 74HC layout that the research lists for the Toshiba part.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/SN74HC00",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200; WebFetch of the same page: lifecycle ACTIVE, SOIC/SSOP/TSSOP/PDIP/SOP listed",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0212",
+   "type": "IC",
+   "desc": "TC74HC151AF 8-to-1 selector",
+   "partNos": [
+    "XR041A00"
+   ],
+   "plain": "8-to-1 data selector with complementary outputs (DSP IC25). SOP-16.",
+   "count": 1,
+   "refs": [
+    "DSP:IC25"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Texas Instruments",
+     "mpn": "SN74HC151D",
+     "series": "SN74HC151",
+     "specs": "8-to-1 selector, 2–6 V, SOIC-16 (D). 8 GND, 16 VCC.",
+     "why": "Same logic function and standard 74HC151 pinout (8 GND, 16 VCC).",
+     "fitNotes": "Toshiba SOP package width ('300' designation) is not confirmed against the TI D (SOIC, 150 mil) body; check the board pads before fitting. Pin map matches the standard 74HC layout that the research lists for the Toshiba part.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/SN74HC151",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names SN74HC151 and lists SOIC and PDIP packages",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0213",
+   "type": "IC",
+   "desc": "TC74HC153AF dual 4-to-1 selector",
+   "partNos": [
+    "XR042A00"
+   ],
+   "plain": "Dual four-to-one selector (DSP IC26). SOP-16.",
+   "count": 1,
+   "refs": [
+    "DSP:IC26"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Texas Instruments",
+     "mpn": "SN74HC153D",
+     "series": "SN74HC153",
+     "specs": "Dual 4-to-1 selector, 2–6 V, SOIC-16 (D). 8 GND, 16 VCC.",
+     "why": "Same function and standard pinout.",
+     "fitNotes": "Toshiba SOP package width ('300' designation) is not confirmed against the TI D (SOIC, 150 mil) body; check the board pads before fitting. Pin map matches the standard 74HC layout that the research lists for the Toshiba part.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/SN74HC153",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names SN74HC153 and lists SOIC and PDIP packages",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0214",
+   "type": "IC",
+   "desc": "TC74HC02AF-TP1 NOR (quad 2-input)",
+   "partNos": [
+    "XD600A00"
+   ],
+   "plain": "Quad two-input NOR gate (DSP IC29). SOP-14.",
+   "count": 1,
+   "refs": [
+    "DSP:IC29"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Texas Instruments",
+     "mpn": "SN74HC02D",
+     "series": "SN74HC02",
+     "specs": "Quad 2-input NOR, 2–6 V, SOIC-14 (D). 7 GND, 14 VCC.",
+     "why": "Same function and pinout as the Toshiba AF.",
+     "fitNotes": "Toshiba SOP package width ('300' designation) is not confirmed against the TI D (SOIC, 150 mil) body; check the board pads before fitting. Pin map matches the standard 74HC layout that the research lists for the Toshiba part.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/SN74HC02",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names SN74HC02 and lists SOIC and PDIP packages",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0215",
+   "type": "IC",
+   "desc": "TC74HC157AF-TP1 quad 2-to-1 selector",
+   "partNos": [
+    "XH603A00"
+   ],
+   "plain": "Quad two-to-one selector (DSP IC30). SOP-16.",
+   "count": 1,
+   "refs": [
+    "DSP:IC30"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Texas Instruments",
+     "mpn": "SN74HC157D",
+     "series": "SN74HC157",
+     "specs": "Quad 2-to-1 selector, 2–6 V, SOIC-16 (D). 8 GND, 16 VCC.",
+     "why": "Same function and pinout.",
+     "fitNotes": "Toshiba SOP package width ('300' designation) is not confirmed against the TI D (SOIC, 150 mil) body; check the board pads before fitting. Pin map matches the standard 74HC layout that the research lists for the Toshiba part.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/SN74HC157",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names SN74HC157 and lists SOIC and PDIP packages",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0216",
+   "type": "IC",
+   "desc": "DSPI56009FJ81 (DSP56009, DTS decoder)",
+   "partNos": [
+    "XT957A00"
+   ],
+   "plain": "Motorola/NXP DSP56009 decoder with DTS ROM code (DSP IC301), 80-pin QFP.",
+   "count": 1,
+   "refs": [
+    "DSP:IC301"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "NXP has marked the DSP56009 NRND and archived the datasheet (research). The DTS ROM variant is Motorola-specific. No pin-compatible modern DTS decoder verified; a modern decoder would need new firmware and a new board."
+  },
+  {
+   "specId": "s0217",
+   "type": "IC",
+   "desc": "EPROM CPU (DSP program memory)",
+   "partNos": [
+    "XU494B00"
+   ],
+   "plain": "Program memory EPROM for the DSP sub-controller (DSP IC302). Research identifies it as an OKI MSM27C131ZB.",
+   "count": 1,
+   "refs": [
+    "DSP:IC302"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Legacy EPROM with Yamaha program content. A flash chip could hold a copy of the program, but only with a verified firmware image and a reprogramming step, and it is not a pin-compatible drop-in. No in-production EPROM with this pinout verified."
+  },
+  {
+   "specId": "s0218",
+   "type": "IC",
+   "desc": "NJM2068LD dual op-amp",
+   "partNos": [
+    "XM356A00"
+   ],
+   "plain": "Dual audio op-amp (DSP IC401, IC402; TONE CONTROL IC801, IC803). Research records the NJM2068L-D as an 8-pin single-in-line (SIP) package, discontinued per datasheet.",
+   "count": 4,
+   "refs": [
+    "DSP:IC401",
+    "DSP:IC402",
+    "TONE CONTROL:IC801",
+    "TONE CONTROL:IC803"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Package conflict to resolve on the board: if the part is SIP-8, no in-production pin-compatible dual op-amp was found. If it is a DIP-8, NE5532P or OPA2134PA (TI) use the standard 8-pin dual layout and are candidates (not verified as drop-ins). Check the package before ordering."
+  },
+  {
+   "specId": "s0219",
+   "type": "IC",
+   "desc": "TC9273N-004 audio switch",
+   "partNos": [
+    "XP580A00"
+   ],
+   "plain": "Toshiba audio routing switch (DSP IC403, IC405). The -004 suffix matters.",
+   "count": 2,
+   "refs": [
+    "DSP:IC403",
+    "DSP:IC405"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Legacy Toshiba part. Family listings do not establish that other suffixes interoperate. No in-production equivalent verified."
+  },
+  {
+   "specId": "s0220",
+   "type": "IC",
+   "desc": "TC9162AN analog switch",
+   "partNos": [
+    "XR027A00"
+   ],
+   "plain": "Sixteen-channel analog switch array with serial control, SDIP-28 (DSP IC404).",
+   "count": 1,
+   "refs": [
+    "DSP:IC404"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Legacy Toshiba; the switch map is family-specific. No pin-compatible in-production part verified."
+  },
+  {
+   "specId": "s0221",
+   "type": "IC",
+   "desc": "LC75710NE VFD display driver",
+   "partNos": [
+    "XR188A00"
+   ],
+   "plain": "Vacuum-fluorescent display driver and character ROM (DSP IC901, IC902), 64-pin QFP.",
+   "count": 2,
+   "refs": [
+    "DSP:IC901",
+    "DSP:IC902"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Sanyo VFD controller with character ROM content specific to this front panel. No modern pin-compatible display driver with the same ROM was verified."
+  },
+  {
+   "specId": "s0278",
+   "type": "IC",
+   "desc": "MC14576CP",
+   "partNos": [
+    "Xi109D00"
+   ],
+   "plain": "Motorola CMOS part at four VIDEO board positions (IC1, IC2, IC3, IC401). Research notes Yamaha groups it with MC14577CP in the DIP-8 drawing; exact function not confirmed from a datasheet.",
+   "count": 4,
+   "refs": [
+    "VIDEO:IC1",
+    "VIDEO:IC2",
+    "VIDEO:IC3",
+    "VIDEO:IC401"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "No Motorola datasheet was retrieved in this pass. Same status as MC14577CP: identify the function first."
+  },
+  {
+   "specId": "s0279",
+   "type": "IC",
+   "desc": "µPD4051BC analog multiplexer (8-channel, DIP-16)",
+   "partNos": [
+    "iG105800"
+   ],
+   "plain": "Single eight-channel analog multiplexer with three select lines and inhibit, 16-pin DIP (VIDEO IC4–IC7, IC402, IC403).",
+   "count": 6,
+   "refs": [
+    "VIDEO:IC4",
+    "VIDEO:IC5",
+    "VIDEO:IC6",
+    "VIDEO:IC7",
+    "VIDEO:IC402",
+    "VIDEO:IC403"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Texas Instruments",
+     "mpn": "CD4051BE",
+     "series": "CD4051B",
+     "specs": "Single 8-channel analog multiplexer, 3–18 V, PDIP-16 (N). Standard 4051 layout: 16 VDD, 8 VSS, 7 VEE, 6 INH.",
+     "why": "Same DIP-16 body and an 8-channel single mux; Yamaha lists a Toshiba TC4051BP as a factory alternate, and the research lists CD4051BE as a functional substitute.",
+     "fitNotes": "The research has no pin map for the NEC part, so confirm the channel pin assignments against the Yamaha schematic before fitting. Check logic thresholds and bandwidth.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/CD4051B",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names CD4051B and lists PDIP (N) and SOIC (D) packages; orderable CD4051BE not individually opened",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0280",
+   "type": "IC",
+   "desc": "LC7824 analog function switch",
+   "partNos": [
+    "XK313A00"
+   ],
+   "plain": "Sanyo serial analog function switch (VIDEO IC8), 16-pin DIP.",
+   "count": 1,
+   "refs": [
+    "VIDEO:IC8"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Sanyo datasheet stamped discontinued (research). No in-production pin-compatible serial switch verified."
+  },
+  {
+   "specId": "s0281",
+   "type": "IC",
+   "desc": "µPD4053BC analog multiplexer (triple 2-channel, DIP-16)",
+   "partNos": [
+    "iG105900"
+   ],
+   "plain": "Triple two-channel analog multiplexer, 16-pin DIP (VIDEO IC9–IC11, IC404).",
+   "count": 4,
+   "refs": [
+    "VIDEO:IC9",
+    "VIDEO:IC10",
+    "VIDEO:IC11",
+    "VIDEO:IC404"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Texas Instruments",
+     "mpn": "CD4053BE",
+     "series": "CD4053B",
+     "specs": "Triple 2-channel analog multiplexer, 3–18 V, PDIP-16 (N).",
+     "why": "Same DIP-16 package and triple 2-channel function; research lists CD4053BE as a functional substitute, and Yamaha lists TC4053BP as a factory alternate.",
+     "fitNotes": "Confirm the channel pin map against the Yamaha schematic and the installed NEC part before fitting; the research has no NEC pin map.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/CD4053B",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names CD4053B and lists PDIP (N) and SOIC (D) packages; orderable CD4053BE not individually opened",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0282",
+   "type": "IC",
+   "desc": "M35013-076SP on-screen display controller",
+   "partNos": [
+    "XU035A00"
+   ],
+   "plain": "Mitsubishi on-screen (superimpose) text controller, DIP-20 (VIDEO IC12).",
+   "count": 1,
+   "refs": [
+    "VIDEO:IC12"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Custom Mitsubishi display controller with a specific character set and serial protocol. No pin-compatible modern OSD controller verified."
+  },
+  {
+   "specId": "s0283",
+   "type": "IC",
+   "desc": "TC74HCU04AP unbuffered inverter (DIP-14)",
+   "partNos": [
+    "iG142200"
+   ],
+   "plain": "Six unbuffered CMOS inverters in DIP-14, used in the VIDEO oscillator (VIDEO IC13, IC14).",
+   "count": 2,
+   "refs": [
+    "VIDEO:IC13",
+    "VIDEO:IC14"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Texas Instruments",
+     "mpn": "SN74HCU04N",
+     "series": "SN74HCU04",
+     "specs": "Unbuffered hex inverter, 2–6 V, PDIP-14 (N). 7 GND, 14 VCC.",
+     "why": "Same DIP-14 pin layout and unbuffered function. Research lists SN74HCU04N as a Yamaha factory alternate.",
+     "fitNotes": "Verify oscillator start-up and amplitude in the circuit after fitting.",
+     "links": [
+      {
+       "distributor": "Texas Instruments (maker site)",
+       "url": "https://www.ti.com/product/SN74HCU04",
+       "linkVerified": true,
+       "verifiedVia": "curl 2026-12-03: HTTP 200, page names SN74HCU04 and lists PDIP (N) packages; orderable N variant not individually opened",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "Not safety-critical."
+  },
+  {
+   "specId": "s0284",
+   "type": "IC",
+   "desc": "NJM78M15FA +15 V regulator (TO-220F)",
+   "partNos": [
+    "XJ603A00"
+   ],
+   "plain": "Fixed +15 V 500 mA positive regulator in a full-mold TO-220F (VIDEO IC201). Input up to 35 V.",
+   "count": 1,
+   "refs": [
+    "VIDEO:IC201"
+   ],
+   "safety": true,
+   "safetyNote": "Exact-part replacement only. No other +15 V TO-220F part was accepted: the research substitutes (L7815CP, AN78M15F) differ in current rating, package or lead pitch. If the part cannot be obtained, use a Yamaha-sourced part or a qualified technician.",
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Nisshinbo Micro Devices",
+     "mpn": "NJM78M15FA",
+     "series": "NJM78M15FA",
+     "specs": "Same part: +15 V, 500 mA, TO-220F full-mold, 3 terminals, input max 35 V (research and distributor listings).",
+     "why": "Exact same part, so every safety characteristic (voltage, current, package, pin order) matches. Nisshinbo marks the FA package NRND (research), so stock is uncertain; distributor pages found show active listings with long lead times.",
+     "fitNotes": "Same mounting, polarity and bypass as the original. Verify live stock before ordering.",
+     "links": [
+      {
+       "distributor": "DigiKey (URL from search index, not fetched)",
+       "url": "https://www.digikey.com.au/en/products/detail/nisshinbo-micro-devices-inc/NJM78M15FA/805798",
+       "linkVerified": false,
+       "linkUnverifiedReason": "DigiKey and Mouser block automated fetches here (403 / timeout); URL taken from a web-search result, not opened",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": null
+  },
+  {
+   "specId": "s0285",
+   "type": "IC",
+   "desc": "NJM79M15FA −15 V regulator (TO-220F)",
+   "partNos": [
+    "XG505A00"
+   ],
+   "plain": "Fixed −15 V 500 mA negative regulator in a full-mold TO-220F (VIDEO IC202).",
+   "count": 1,
+   "refs": [
+    "VIDEO:IC202"
+   ],
+   "safety": true,
+   "safetyNote": "No accepted substitute. Recommend the Yamaha part or a qualified technician. Do not fit a non-exact negative regulator into the supply path.",
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "No exact-spec in-production replacement found. Distributor search found only broker listings for this part (quality and provenance unverified). Research substitutes (L7915CP, AN79M15F) are not exact matches (L-series package and current)."
+  },
+  {
+   "specId": "s0286",
+   "type": "IC",
+   "desc": "PQ05RF1 5 V 1 A switched LDO",
+   "partNos": [
+    "Xi124A00"
+   ],
+   "plain": "Sharp 5 V 1 A low-dropout regulator with an enable (VC) input (VIDEO IC203, IC205, IC206). The enable function must be preserved.",
+   "count": 3,
+   "refs": [
+    "VIDEO:IC203",
+    "VIDEO:IC205",
+    "VIDEO:IC206"
+   ],
+   "safety": true,
+   "safetyNote": "No exact-spec, pin-compatible in-production substitute found. Keep the Sharp part (or a verified donor) and recommend a qualified technician for replacement. TPS7A4701 is a redesign candidate only.",
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Pin-compatible options not found. The same-family PQ05RF11 is legacy (research). TI TPS7A4701-Q1 is an adjustable LDO with enable, but it is QFN, needs a board redesign, and is not pin-compatible."
+  },
+  {
+   "specId": "s0287",
+   "type": "IC",
+   "desc": "NJM79M05FA −5 V regulator (TO-220F)",
+   "partNos": [
+    "XE436A00"
+   ],
+   "plain": "Fixed −5 V 500 mA negative regulator in a full-mold TO-220F (VIDEO IC204).",
+   "count": 1,
+   "refs": [
+    "VIDEO:IC204"
+   ],
+   "safety": true,
+   "safetyNote": "No accepted substitute. Recommend the Yamaha part or a qualified technician. Do not substitute a non-exact negative regulator.",
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "No exact-spec in-production replacement found. Only broker listings (PNEDA, marked 'for reference only') were found for the same part; provenance not verified. Research substitute L7905CP is not an exact match (package, bypass values)."
+  },
+  {
+   "specId": "s0328",
+   "type": "IC",
+   "desc": "LB1641 volume motor driver (SIP-10)",
+   "partNos": [
+    "XF494A00"
+   ],
+   "plain": "Bidirectional motor driver with brake, used for the volume knob motor (TONE CONTROL IC302). Motor drive voltage set by an external Zener.",
+   "count": 1,
+   "refs": [
+    "TONE CONTROL:IC302"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "Legacy Sanyo SIP-10 motor driver. Pin-compatible in-production equivalents not verified. Check the motor and supply before replacing."
+  },
+  {
+   "specId": "s0329",
+   "type": "IC",
+   "desc": "µPC4570HA dual op-amp (9-pin slim SIP)",
+   "partNos": [
+    "XB247301"
+   ],
+   "plain": "Dual op-amp in a 9-pin slim SIP (TONE CONTROL IC802). Pinout (NEC HA face view): 1 V−, 2 OUT1, 3 IN−1, 4 IN+1, 5 V+, 6 IN+2, 7 IN−2, 8 OUT2, 9 V−.",
+   "count": 1,
+   "refs": [
+    "TONE CONTROL:IC802"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "No pin-compatible in-production SIP-9 dual op-amp found. Research route: UPC4570G2-AP (8-pin SOP, Renesas Active) needs an adapter that maps both negative-supply pins and the channel terminals. Not a pin-compatible swap; verify noise and stability after adapting. See s0041 for the G2 part."
+  },
+  {
+   "specId": "s0330",
+   "type": "IC",
+   "desc": "NJM4556AL dual op-amp (8-pin SIP, high-current)",
+   "partNos": [
+    "XP844A00"
+   ],
+   "plain": "High-output-current dual op-amp in an 8-pin SIP (TONE CONTROL IC804). Supply ±2 to ±18 V.",
+   "count": 1,
+   "refs": [
+    "TONE CONTROL:IC804"
+   ],
+   "safety": false,
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "NRND per Nisshinbo (research). No in-production pin-compatible SIP-8 dual op-amp verified. Compare output current into the actual load before any substitution in a DIP or SOP package, which would need board rework."
+  }
+ ]
+}

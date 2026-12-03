@@ -1,0 +1,918 @@
+{
+ "_doc": "Modern replacement research for the Yamaha DSP-A1 electromechanical parts batch b8a (connectors, jacks, switches, fuses, fuse holders, relays, trimmers, resonators). Fuses and holders are safety-relevant. Links were fetched via a web-fetch agent (DigiKey pages); curl to Mouser and Littelfuse was denied. Prices and stock come from page summaries and are not dated by the seller; treat them as indicative. Items with no options were not resolved in this pass (see notes).",
+ "batch": "b8a-electromech",
+ "accessed": "2026-12-03",
+ "items": [
+  {
+   "specId": "s0001",
+   "type": "CN.BS.PIN",
+   "desc": "21P",
+   "partNos": [
+    "VQ047600"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "21-position board-mounted base pin header (the socket a wire-harness plug pushes onto)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Board-pin pitch and pin spacing are not recorded in the manual data and were not measured. Confirm 2.54 mm vs 2.50 mm (and the mating plug) before ordering. No verified modern part for this count was found in this pass."
+  },
+  {
+   "specId": "s0002",
+   "type": "CN.BS.PIN",
+   "desc": "6P",
+   "partNos": [
+    "VB858500"
+   ],
+   "count": 2,
+   "safety": false,
+   "refsTotal": 2,
+   "plain": "6-position board-mounted base pin header (the socket a wire-harness plug pushes onto)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Board-pin pitch and pin spacing are not recorded in the manual data and were not measured. Confirm 2.54 mm vs 2.50 mm (and the mating plug) before ordering. No verified modern part for this count was found in this pass."
+  },
+  {
+   "specId": "s0003",
+   "type": "CN.BS.PIN",
+   "desc": "10P",
+   "partNos": [
+    "VP113500",
+    "VQ961300",
+    "VQ963100"
+   ],
+   "count": 10,
+   "safety": false,
+   "refsTotal": 10,
+   "plain": "10-position board-mounted base pin header (the socket a wire-harness plug pushes onto)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Board-pin pitch and pin spacing are not recorded in the manual data and were not measured. Confirm 2.54 mm vs 2.50 mm (and the mating plug) before ordering. No verified modern part for this count was found in this pass."
+  },
+  {
+   "specId": "s0004",
+   "type": "CN.BS.PIN",
+   "desc": "13P",
+   "partNos": [
+    "VM923600",
+    "VQ044600",
+    "VQ963400"
+   ],
+   "count": 4,
+   "safety": false,
+   "refsTotal": 4,
+   "plain": "13-position board-mounted base pin header (the socket a wire-harness plug pushes onto)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Board-pin pitch and pin spacing are not recorded in the manual data and were not measured. Confirm 2.54 mm vs 2.50 mm (and the mating plug) before ordering. No verified modern part for this count was found in this pass."
+  },
+  {
+   "specId": "s0005",
+   "type": "CN.BS.PIN",
+   "desc": "19P",
+   "partNos": [
+    "VQ044900",
+    "VQ047400"
+   ],
+   "count": 4,
+   "safety": false,
+   "refsTotal": 4,
+   "plain": "19-position board-mounted base pin header (the socket a wire-harness plug pushes onto)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Board-pin pitch and pin spacing are not recorded in the manual data and were not measured. Confirm 2.54 mm vs 2.50 mm (and the mating plug) before ordering. No verified modern part for this count was found in this pass."
+  },
+  {
+   "specId": "s0006",
+   "type": "CN.BS.PIN",
+   "desc": "12P",
+   "partNos": [
+    "VN066500",
+    "VQ047300"
+   ],
+   "count": 4,
+   "safety": false,
+   "refsTotal": 4,
+   "plain": "12-position board-mounted base pin header (the socket a wire-harness plug pushes onto)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Board-pin pitch and pin spacing are not recorded in the manual data and were not measured. Confirm 2.54 mm vs 2.50 mm (and the mating plug) before ordering. No verified modern part for this count was found in this pass."
+  },
+  {
+   "specId": "s0007",
+   "type": "CN.BS.PIN",
+   "desc": "3P",
+   "partNos": [
+    "LB919030",
+    "VB858200"
+   ],
+   "count": 4,
+   "safety": false,
+   "refsTotal": 4,
+   "plain": "3-position board-mounted base pin header (the socket a wire-harness plug pushes onto)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Board-pin pitch and pin spacing are not recorded in the manual data and were not measured. Confirm 2.54 mm vs 2.50 mm (and the mating plug) before ordering. No verified modern part for this count was found in this pass."
+  },
+  {
+   "specId": "s0008",
+   "type": "CN.BS.PIN",
+   "desc": "8P",
+   "partNos": [
+    "VB858700"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "8-position board-mounted base pin header (the socket a wire-harness plug pushes onto)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Board-pin pitch and pin spacing are not recorded in the manual data and were not measured. Confirm 2.54 mm vs 2.50 mm (and the mating plug) before ordering. No verified modern part for this count was found in this pass."
+  },
+  {
+   "specId": "s0009",
+   "type": "CN.BS.PIN",
+   "desc": "11P",
+   "partNos": [
+    "VM859500"
+   ],
+   "count": 2,
+   "safety": false,
+   "refsTotal": 2,
+   "plain": "11-position board-mounted base pin header (the socket a wire-harness plug pushes onto)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Board-pin pitch and pin spacing are not recorded in the manual data and were not measured. Confirm 2.54 mm vs 2.50 mm (and the mating plug) before ordering. No verified modern part for this count was found in this pass."
+  },
+  {
+   "specId": "s0010",
+   "type": "CN.BS.PIN",
+   "desc": "2P",
+   "partNos": [
+    "LB919020",
+    "VB858100",
+    "VD005400",
+    "VG879900"
+   ],
+   "count": 7,
+   "safety": false,
+   "refsTotal": 7,
+   "plain": "2-position board-mounted base pin header (the socket a wire-harness plug pushes onto)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Board-pin pitch and pin spacing are not recorded in the manual data and were not measured. Confirm 2.54 mm vs 2.50 mm (and the mating plug) before ordering. No verified modern part for this count was found in this pass."
+  },
+  {
+   "specId": "s0053",
+   "type": "VR.MTR",
+   "desc": "RK16Y18MCL",
+   "partNos": [
+    "VZ621400"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "motor-driven rotary potentiometer (main volume, remote-controlled), model RK16Y18MCL",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "No verified listing for RK16Y18MCL. The Alps RK168 motor-driven family (per Mouser RK16 datasheet) is the nearest family found, but it is unconfirmed as a drop-in (shaft, travel, motor voltage and taper are not matched). Needs the original datasheet or a physical check."
+  },
+  {
+   "specId": "s0054",
+   "type": "RSNR.CE",
+   "desc": "8MHz",
+   "partNos": [
+    "VE222400"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "8 MHz ceramic resonator with built-in load capacitors (3-terminal SMD clock source)",
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Murata",
+     "mpn": "CSTNE8M00G550000R0",
+     "series": "Ceralock",
+     "specs": "8.000 MHz, 33 pF built-in load capacitance, 40 Ω, 3.20×1.30×0.80 mm SMD, -40 to 85 °C; tolerance quoted as ±0.5% on the page summary (a search snippet said ±0.2%, unresolved)",
+     "why": "Named by DigiKey and Murata as the replacement for the obsolete CSTCE8M00G55-R0 (the original-style part); same frequency, same built-in 33 pF",
+     "fitNotes": "Same 3.2×1.3 mm body class as the original. Check the 3-terminal pinout against the board before fitting. Original mark has no suffix here, so confirm the variant.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/murata-electronics/CSTNE8M00G550000R0/8747739",
+       "linkVerified": true,
+       "price": "0.42",
+       "currency": "CAD",
+       "qty": 1,
+       "stock": "116,874 in stock",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "The original CSTCE8M00G55-R0 is obsolete at DigiKey; the replacement was named by DigiKey's forum and manufacturer EOL notice (both seen in search). Clock-critical: test the unit after fitting."
+  },
+  {
+   "specId": "s0055",
+   "type": "PIN",
+   "desc": "IMSA-6024-03E",
+   "partNos": [
+    "VJ828000"
+   ],
+   "count": 4,
+   "safety": false,
+   "refsTotal": 4,
+   "plain": "board hardware, 'IMSA-6024-03E' (4 pieces, no schematic reference)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Not researched in this pass. The mark is a manufacturer code only; identify the physical part before searching."
+  },
+  {
+   "specId": "s0056",
+   "type": "SCR.TERM",
+   "desc": "8.3x13",
+   "partNos": [
+    "BB071360"
+   ],
+   "count": 4,
+   "safety": false,
+   "refsTotal": 4,
+   "plain": "screw terminal post, 8.3×13 mm (board hardware, 4 pieces)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Not researched in this pass. Size only is printed; thread and board hole are needed."
+  },
+  {
+   "specId": "s0057",
+   "type": "TERM.WRAP",
+   "desc": "3P L-753B",
+   "partNos": [
+    "LA002400"
+   ],
+   "count": 2,
+   "safety": false,
+   "refsTotal": 2,
+   "plain": "wire-wrap terminal, 3 positions (L-753B), 2 pieces",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Not researched in this pass. Post pitch and width must be checked against the board (no verified part)."
+  },
+  {
+   "specId": "s0058",
+   "type": "HOLDER.FUS",
+   "desc": "EYF-52BC",
+   "partNos": [
+    "VP206500"
+   ],
+   "count": 8,
+   "safety": true,
+   "refsTotal": 8,
+   "plain": "5×20 mm fuse holder (clip that holds one cartridge fuse), 8 pieces across the boards",
+   "safetyNote": "Safety-relevant per owner instruction (the Yamaha mark is not set; the input file has safety=false). Fuse holders carry fuse contact pressure: a proposed holder must match the fuse size (5×20 mm), voltage and current rating and must hold the fuse firmly. The EYF-52BC is not identified, so no exact-spec match is claimed. Recommend a technician check the original holder dimensions and mounting before fitting, or fit the Yamaha part.",
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Keystone Electronics",
+     "mpn": "4628",
+     "series": "4628",
+     "specs": "5×20 mm cartridge, 250 V, 5 A, 1 circuit, PC-pin through-hole, horizontal, brass contacts with tin finish",
+     "why": "5 A/250 V rating is at or above the 4 A fuse; 5×20 mm holder for the same fuse size",
+     "fitNotes": "Pin spacing, panel vs PCB and retention spring are not confirmed against the original EYF-52BC (not on any page checked). Measure the original before ordering.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/keystone-electronics/4628/2137316",
+       "linkVerified": true,
+       "price": "0.88",
+       "currency": "USD",
+       "qty": 1,
+       "stock": "36,755 in stock",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "low"
+    },
+    {
+     "rank": 2,
+     "maker": "Keystone Electronics",
+     "mpn": "4527",
+     "series": "4527",
+     "specs": "5×20 mm cartridge, 250 V, 5 A, 1 circuit, PC-pin through-hole, horizontal, brass with tin finish",
+     "why": "Same class as option 1; a second source",
+     "fitNotes": "Same as option 1: confirm pitch and footprint against the original holder.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/keystone-electronics/4527/8397",
+       "linkVerified": true,
+       "price": "0.79",
+       "currency": "USD",
+       "qty": 1,
+       "stock": "26,154 in stock",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "low"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "Original EYF-52BC not identified in search (no Panasonic/Yamaha cross-reference). Holder is treated as safety-relevant per owner."
+  },
+  {
+   "specId": "s0059",
+   "type": "TERM.WRAP",
+   "desc": "2P",
+   "partNos": [
+    "LA002140",
+    "LA002390"
+   ],
+   "count": 5,
+   "safety": false,
+   "refsTotal": 5,
+   "plain": "wire-wrap terminal, 2 positions, 5 pieces (two Yamaha part numbers)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Not researched in this pass. Two part numbers (LA002140 / LA002390) with the same ref shape; post pitch to be checked."
+  },
+  {
+   "specId": "s0060",
+   "type": "CN.BS.PIN",
+   "desc": "FE 21P TE",
+   "partNos": [
+    "VN924200"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "21-position connector printed 'FE 21P TE' (exact family not decodable from the mark)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Printed mark is ambiguous ('FE' and 'TE' with a gap). Identify the physical connector (pitch, housing) before searching."
+  },
+  {
+   "specId": "s0061",
+   "type": "CN",
+   "desc": "13P",
+   "partNos": [
+    "VQ961600"
+   ],
+   "count": 2,
+   "safety": false,
+   "refsTotal": 2,
+   "plain": "13-position connector (type code 'CN' only, no family given)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Type code gives no family or pitch. Identify the physical part first."
+  },
+  {
+   "specId": "s0105",
+   "type": "FUSE",
+   "desc": "4A 250V(RTABG)",
+   "partNos": [
+    "VT943100"
+   ],
+   "count": 2,
+   "safety": true,
+   "refsTotal": 2,
+   "plain": "4 A time-lag (slow-blow) glass fuse, 250 V, 5×20 mm, 'T4.0AL250' type, for markets other than U/C (main power fuses F101/F102)",
+   "safetyNote": "Safety-critical (Yamaha mark). Settled value applied: T4.0AL250 for non-U/C markets. Exact match on each characteristic: 4 A, 250 V, time-lag, 5×20 mm, breaking capacity ≥ original. The original's breaking capacity is not printed, so 40 A is checked only as above the T-class minimum. IEC 60127 approval is not confirmed on the page summary. Use only in the same market class; do not substitute a fast-blow fuse.",
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Littelfuse",
+     "mpn": "0218004.MXP",
+     "series": "218",
+     "specs": "4 A, 250 VAC, 5×20 mm glass, slow-blow (time-lag), breaking capacity 40 A (IR), UL/CSA/CE/VDE/PSE/K-mark listed per page summary; needs holder",
+     "why": "4 A 250 V time-lag 5×20 mm is the settled T4.0AL250 value; breaking capacity 40 A is above the 35 A minimum set for T-class 5×20 fuses in IEC 60127-2 (the minimum is my recollection of the standard, not checked on a page here)",
+     "fitNotes": "5×20 mm, must go in a 5×20 mm holder (see s0058). Fits a same-size holder; confirm holder rating ≥ 250 V.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/littelfuse-inc/0218004-MXP/777602",
+       "linkVerified": true,
+       "price": "2.32",
+       "currency": "CAD",
+       "qty": 1,
+       "stock": "9,609 in stock",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "Desc '4A 250V(RTABG)' printed on the board for markets R/T/A/B/G. Option is the 0218 (time-lag) series."
+  },
+  {
+   "specId": "s0106",
+   "type": "FUSE",
+   "desc": "4A 125A(UC)",
+   "partNos": [
+    "VU079100"
+   ],
+   "count": 2,
+   "safety": true,
+   "refsTotal": 2,
+   "plain": "4 A fast-acting (no time-lag letter printed) glass fuse, 125 V, 5×20 mm, U/C market (main power fuses F101/F102)",
+   "safetyNote": "Safety-critical (Yamaha mark). Settled value applied: 4 A 125 V for U/C units. Characteristics to match: 4 A, 125 V AC (AC rated), fast-blow, 5×20 mm, breaking capacity ≥ original (not printed), UL/CSA listing for U/C. The printed desc reads '4A 125A(UC)', which is taken as 125 V (typo).",
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Littelfuse",
+     "mpn": "0235004.HXP",
+     "series": "235",
+     "specs": "4 A, 125 VAC, 5×20 mm glass, fast-blow, breaking capacity 10 kA; approvals CE, CSA, KC, PSE, UL (page summary)",
+     "why": "4 A 125 V fast-blow 5×20 mm, UL and CSA listed for the U/C class",
+     "fitNotes": "5×20 mm, needs a 5×20 mm holder (s0058 options). The original's speed is not printed; fast-blow is assumed from the absence of a T/time-lag marking and must be confirmed.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/littelfuse-inc/0235004-HXP/778154",
+       "linkVerified": true,
+       "price": "1.04",
+       "currency": "CAD",
+       "qty": 1,
+       "stock": "1,273 in stock",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    },
+    {
+     "rank": 2,
+     "maker": "Eaton (Bussmann)",
+     "mpn": "BK/GMA-4-R",
+     "series": "GMA",
+     "specs": "4 A, 125 VAC, 5×20 mm glass, fast-blow, breaking capacity 10 kA; approvals CSA, PSE, UL (page summary)",
+     "why": "Second source for 4 A 125 V fast-blow 5×20 mm, UL/CSA listed",
+     "fitNotes": "Same as option 1: 5×20 mm; confirm fast-blow speed.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/eaton-electronics-division/BK-GMA-4-R/1023981",
+       "linkVerified": true,
+       "price": "0.84",
+       "currency": "USD",
+       "qty": 1,
+       "stock": "3,479 in stock",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "high"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "Speed inference is an assumption (see fitNotes). Breaking capacity of the original is not printed. Ask the owner or a technician to confirm before ordering a different supplier."
+  },
+  {
+   "specId": "s0107",
+   "type": "TERM.GND",
+   "desc": "D3.5 TP00385",
+   "partNos": [
+    "VR463400"
+   ],
+   "count": 6,
+   "safety": false,
+   "refsTotal": 6,
+   "plain": "ground terminal, 3.5 mm diameter, 6 pieces",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Not researched in this pass (TP00385 is a Yamaha code; dimensions unknown)."
+  },
+  {
+   "specId": "s0110",
+   "type": "JACK.PIN",
+   "desc": "4P",
+   "partNos": [
+    "VJ696300",
+    "VJ715400",
+    "VK421600",
+    "VM725900",
+    "VN930600"
+   ],
+   "count": 5,
+   "safety": false,
+   "refsTotal": 5,
+   "plain": "4-pin board jack (4 pins; likely two channels; type not decoded)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Not researched in this pass. Five part numbers under one spec; need the physical connector identified first."
+  },
+  {
+   "specId": "s0111",
+   "type": "JACK.PIN",
+   "desc": "2P",
+   "partNos": [
+    "VJ133600",
+    "VN930700",
+    "VR110100",
+    "VZ537500",
+    "VZ726200"
+   ],
+   "count": 9,
+   "safety": false,
+   "refsTotal": 9,
+   "plain": "2-pin board jack (a phono/RCA-style pin pair, one channel), 9 pieces",
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Switchcraft",
+     "mpn": "PJRAS1X2S01AUX",
+     "series": "PJRA",
+     "specs": "Female mono RCA phono jack, right-angle through-hole PCB, gold plating over copper alloy, 2 A, 34 V; 'two sets of 2 conductors, 3 contacts' (ground tab) per page summary",
+     "why": "Gold-plated, PCB right-angle RCA with a mono pin pair; a modern match for the signal/ground pin pair",
+     "fitNotes": "Has a third (grounding) contact that the original may not have. Check pin layout and the PCB hole pattern against the board before fitting.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.ca/en/products/detail/switchcraft-inc/PJRAS1X2S01AUX/1288771",
+       "linkVerified": true,
+       "price": "8.42",
+       "currency": "CAD",
+       "qty": 1,
+       "stock": "251 in stock",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "The Same Sky RCJ-054 (search hit) is obsolete and was dropped. Original pin pitch not checked."
+  },
+  {
+   "specId": "s0145",
+   "type": "RELAY",
+   "desc": "DH24D2-OT/M",
+   "partNos": [
+    "KC002020"
+   ],
+   "count": 3,
+   "safety": false,
+   "refsTotal": 3,
+   "plain": "power relay, 24 V DC coil, DPDT (2 Form C), board mount (3 pieces, DH24D2-OT/M)",
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Aratas (formerly Omron Components)",
+     "mpn": "G2RL-2 DC24",
+     "series": "G2RL",
+     "specs": "DPDT (2 Form C), 24 VDC coil (~16.7 mA, 1.44 kΩ per page summary), 8 A contacts, 440 VAC / 300 VDC max, PCB through-hole; approvals CQC, CSA, UR, VDE",
+     "why": "24 V DC DPDT PCB relay is the closest general-purpose class found; the original DH24D2 datasheet was not found, so this is a candidate only",
+     "fitNotes": "Original DH24D2-OT/M pinout, coil resistance, and contact rating are not confirmed. Compare datasheets before swapping; pin layout may differ.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/G2RL-2-DC24/368871",
+       "linkVerified": true,
+       "price": "4.38",
+       "currency": "USD",
+       "qty": 1,
+       "stock": "7,751 in stock",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "low"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "No record found for DH24D2-OT/M (manufacturer unknown). Substitution is provisional until the original is identified."
+  },
+  {
+   "specId": "s0146",
+   "type": "RELAY",
+   "desc": "DH24D2-OT/M2",
+   "partNos": [
+    "VK438300"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "power relay, 24 V DC coil, DPDT, board mount (variant 'DH24D2-OT/M2', 1 piece)",
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Aratas (formerly Omron Components)",
+     "mpn": "G2RL-2 DC24",
+     "series": "G2RL",
+     "specs": "DPDT (2 Form C), 24 VDC coil, 8 A contacts, PCB through-hole (page summary)",
+     "why": "Same class as the other DH24D2 relays; candidate only",
+     "fitNotes": "As s0145: confirm the M2 variant's pinout and coil before fitting.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/G2RL-2-DC24/368871",
+       "linkVerified": true,
+       "price": "4.38",
+       "currency": "USD",
+       "qty": 1,
+       "stock": "7,751 in stock",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "low"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "Original not identified; see s0145."
+  },
+  {
+   "specId": "s0147",
+   "type": "SW.SLIDE",
+   "desc": "SSAA22(RT)",
+   "partNos": [
+    "VT903900"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "slide switch, 2-pole, 2-position (SSAA22 (RT), 1 piece)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "No verified match. The Alps SSA22 (2P2T, vertical through-hole) is the closest family found, but the mounting is vertical, not right-angle as the manual's (RT) suggests. The Alps SSSS811101 (right angle) is SPDT, not a match. Needs the original datasheet."
+  },
+  {
+   "specId": "s0148",
+   "type": "SW.SLIDE",
+   "desc": "ESD-2764",
+   "partNos": [
+    "VJ769200"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "slide switch, ESD-2764 (1 piece)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Not researched in this pass; the ESD code is not decoded."
+  },
+  {
+   "specId": "s0149",
+   "type": "TERM.SP",
+   "desc": "8P(UCRTA)",
+   "partNos": [
+    "VJ792600"
+   ],
+   "count": 2,
+   "safety": false,
+   "refsTotal": 2,
+   "plain": "speaker terminal block, 8-position '(UCRTA)' market variant (2 pieces)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Not researched in this pass. Speaker terminals are a current-carrying connection; a modern equivalent needs pitch and current rating checked."
+  },
+  {
+   "specId": "s0150",
+   "type": "TERM.SP",
+   "desc": "8P(BG)",
+   "partNos": [
+    "VV452500"
+   ],
+   "count": 2,
+   "safety": false,
+   "refsTotal": 2,
+   "plain": "speaker terminal block, 8-position '(BG)' market variant (2 pieces)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Not researched in this pass; see s0149."
+  },
+  {
+   "specId": "s0151",
+   "type": "VR.TRIM",
+   "desc": "B330Ω",
+   "partNos": [
+    "VJ692700"
+   ],
+   "count": 5,
+   "safety": false,
+   "refsTotal": 5,
+   "plain": "trimmer potentiometer, 330 Ω, cermet top-adjust (5 pieces)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Bourns 3296W series is the usual modern match, but the 330 Ω part (3296W-1-331LF) was NOT found on a verified page; the 3.3 kΩ 3296W-1-332LF was found but is a different value (10× off). Check DigiKey parametric search for 330 Ω."
+  },
+  {
+   "specId": "s0152",
+   "type": "HEAT.SINK",
+   "desc": "PWR",
+   "partNos": [
+    "VZ681300"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "TO-220 heatsink, power device (1 piece, 'PWR')",
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Boyd Laconia",
+     "mpn": "507302B00000G",
+     "series": "507302",
+     "specs": "board-level TO-220 heatsink, aluminium, black anodised, bolt-on, 19.05 × 19.05 mm base, 9.65 mm fin height (page summary), 2.5 W @ 60 °C",
+     "why": "TO-220 board-level, 19 mm square, the size class of the original",
+     "fitNotes": "Original dimensions and mounting hole pattern not measured. Check the board hole pattern and the device's insulation before fitting.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.com/en/products/detail/boyd-laconia-llc/507302B00000G/5849",
+       "linkVerified": true,
+       "price": "0.38",
+       "currency": "USD",
+       "qty": 1,
+       "stock": "49,404 in stock",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "low"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "Original heatsink not measured; fit must be checked physically."
+  },
+  {
+   "specId": "s0153",
+   "type": "SCR.BND.HD",
+   "desc": "3x10 SP ZMC2-Y",
+   "partNos": [
+    "VK697600"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "binding-head tapping screw, 3×10 mm, zinc plated (1 piece)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Not researched in this pass; a generic M3×10 binding-head self-tapping screw should cover it (not verified to a part number)."
+  },
+  {
+   "specId": "s0155",
+   "type": "L.EMIT",
+   "desc": "TOTX178",
+   "partNos": [
+    "VT707200"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "optical (TOSLINK-style) transmitter module, Toshiba TOTX178 (1 piece)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Search found TOTX178A/S/SFT listings on aggregator sites only (no distributor page verified). The exact suffix of the original is unknown. Check Toshiba's list for the active variant."
+  },
+  {
+   "specId": "s0156",
+   "type": "CN.BS.PIN",
+   "desc": "20P",
+   "partNos": [
+    "VQ045000",
+    "VQ047500"
+   ],
+   "count": 2,
+   "safety": false,
+   "refsTotal": 2,
+   "plain": "20-position board-mounted base pin header (the socket a wire-harness plug pushes onto)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Board-pin pitch and pin spacing are not recorded in the manual data and were not measured. Confirm 2.54 mm vs 2.50 mm (and the mating plug) before ordering. No verified modern part for this count was found in this pass."
+  },
+  {
+   "specId": "s0157",
+   "type": "SOCKET.IC",
+   "desc": "CLC3064-0101",
+   "partNos": [
+    "VG904000"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "IC socket, CLC3064-0101 (for the DSP board, 1 piece)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Not researched in this pass. The socket's pin count and package are not decoded."
+  },
+  {
+   "specId": "s0158",
+   "type": "TERM.WRAP",
+   "desc": "2P(C)",
+   "partNos": [
+    "LA002000"
+   ],
+   "count": 2,
+   "safety": false,
+   "refsTotal": 2,
+   "plain": "wire-wrap terminal, 2 positions '(C)' market variant (DSP board)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "Not researched in this pass."
+  },
+  {
+   "specId": "s0185",
+   "type": "C.CE.SMI",
+   "desc": "0.1µF 25V",
+   "partNos": [
+    "VD930900"
+   ],
+   "count": 4,
+   "safety": false,
+   "refsTotal": 4,
+   "plain": "0.1 µF 25 V semiconductive ceramic disc (4 pieces)",
+   "safetyNote": null,
+   "options": [
+    {
+     "rank": 1,
+     "maker": "Murata",
+     "mpn": "RDER71E104K0K1H03B",
+     "series": "RDE",
+     "specs": "0.1 µF ±10%, 25 V, X7R, radial, 5.00 mm lead spacing, 4.00×2.50 mm body, 6.00 mm seated height, -55 to 125 °C (page summary)",
+     "why": "Same value and voltage, 5 mm radial pitch; X7R is the standard modern ceramic for this decoupling role",
+     "fitNotes": "Original is a 'semiconductive' (high-K) disc; X7R is a close modern replacement but not the same dielectric. Check the body size fits the board holes.",
+     "links": [
+      {
+       "distributor": "DigiKey",
+       "url": "https://www.digikey.fr/en/products/detail/murata-electronics/RDER71E104K0K1H03B/4770963",
+       "linkVerified": true,
+       "price": "0.46",
+       "currency": "EUR",
+       "qty": 1,
+       "stock": "3,100 in stock",
+       "accessed": "2026-12-03"
+      }
+     ],
+     "confidence": "medium"
+    }
+   ],
+   "noModernEquivalent": false,
+   "notes": "Dielectric difference is noted; the tone-control positions are signal-path parts."
+  },
+  {
+   "specId": "s0196",
+   "type": "C.TRIM",
+   "desc": "KV1851-TL",
+   "partNos": [
+    "VT707700"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "trimmer capacitor, KV1851-TL (1 piece)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": false,
+   "notes": "No cross-reference found in search (the value, voltage and mount were not decoded). Needs the original datasheet."
+  },
+  {
+   "specId": "s0222",
+   "type": "JUMPER.TST",
+   "desc": "",
+   "partNos": [
+    "VL448600"
+   ],
+   "count": 1,
+   "safety": false,
+   "refsTotal": 1,
+   "plain": "wire jumper used as a test point (1 piece)",
+   "safetyNote": null,
+   "options": [],
+   "noModernEquivalent": true,
+   "notes": "This is a wire link, not a purchasable part. Use a short length of tinned copper wire."
+  }
+ ]
+}

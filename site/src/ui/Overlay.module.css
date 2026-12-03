@@ -1,0 +1,96 @@
+.tooltip {
+  position: fixed;
+  z-index: var(--z-toast);
+  max-width: 280px;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--text);
+  color: var(--bg);
+  font-size: var(--fs-small);
+  line-height: 1.4;
+  pointer-events: none;
+}
+
+.popover {
+  position: fixed;
+  z-index: var(--z-overlay);
+  min-width: 200px;
+  max-width: min(420px, calc(100vw - 16px));
+  overflow: auto;
+  padding: var(--sp-2);
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-pop);
+  color: var(--text);
+  animation: pop var(--dur) var(--ease);
+}
+@keyframes pop {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* native <dialog> shared by Dialog and Drawer */
+.dialog,
+.drawer {
+  padding: 0;
+  border: 0;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-pop);
+  max-width: none;
+  max-height: none;
+}
+.dialog::backdrop,
+.drawer::backdrop {
+  background: var(--scrim);
+}
+
+.dialog {
+  width: min(560px, calc(100vw - 32px));
+  max-height: calc(100dvh - 64px);
+  border-radius: var(--radius-xl);
+  margin: auto;
+  overflow: hidden;
+}
+.dialog[open] { display: flex; flex-direction: column; animation: pop var(--dur) var(--ease); }
+.dialogWide { width: min(880px, calc(100vw - 32px)); }
+
+.drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  height: 100dvh;
+  width: min(var(--drawer-w, 720px), 100vw);
+  margin: 0;
+  border-left: var(--hairline) solid var(--line);
+}
+.drawer[open] { display: flex; flex-direction: column; animation: slideIn var(--dur-slow) var(--ease); }
+.drawerLeft { inset: 0 auto 0 0; border-left: 0; border-right: var(--hairline) solid var(--line); }
+.drawerLeft[open] { animation-name: slideInLeft; }
+.drawerBottom { inset: auto 0 0 0; width: 100vw; height: auto; max-height: 92dvh; border-left: 0; border-top: var(--hairline) solid var(--line); border-radius: var(--radius-xl) var(--radius-xl) 0 0; }
+.drawerBottom[open] { animation-name: slideUp; }
+@keyframes slideIn { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes slideInLeft { from { transform: translateX(-24px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes slideUp { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  min-height: 60px;
+  padding: var(--sp-2) var(--sp-2) var(--sp-2) 20px;
+  border-bottom: var(--hairline) solid var(--line);
+  flex: none;
+}
+.headTitle { flex: 1; min-width: 0; font-size: var(--fs-body); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.headExtra { display: flex; align-items: center; gap: var(--sp-1); }
+.body { flex: 1; min-height: 0; overflow: auto; padding: 20px; }
+.bodyFlush { padding: 0; display: flex; flex-direction: column; }
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--sp-2);
+  padding: var(--sp-3) 20px;
+  border-top: var(--hairline) solid var(--line);
+  flex: none;
+}

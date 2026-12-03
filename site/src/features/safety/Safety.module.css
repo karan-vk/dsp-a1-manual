@@ -1,0 +1,53 @@
+.p { max-width: var(--measure); color: var(--text-2); font-size: var(--fs-body); }
+.small { font-size: var(--fs-small); color: var(--text-3); max-width: var(--measure); }
+.inline { font-size: var(--fs-small); }
+.chips { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); }
+
+.rules { list-style: none; counter-reset: r; display: flex; flex-direction: column; gap: var(--sp-3); max-width: var(--measure); }
+.rules li { counter-increment: r; display: flex; gap: var(--sp-3); font-size: var(--fs-body); color: var(--text-2); }
+.rules li::before {
+  content: counter(r); flex: none; width: 28px; height: 28px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: var(--hairline) solid var(--accent); color: var(--accent);
+  font-family: var(--font-mono); font-size: var(--fs-small);
+}
+.rules strong { color: var(--text); }
+
+.mapWrap { display: flex; flex-wrap: wrap; gap: var(--sp-5); align-items: flex-start; }
+.mapWrap > figure { flex: 3 1 320px; min-width: 0; }
+.hazList { flex: 2 1 240px; list-style: none; display: flex; flex-direction: column; gap: var(--sp-3); min-width: 0; }
+.hazItem { display: flex; gap: var(--sp-3); align-items: flex-start; }
+.dot { flex: none; width: 12px; height: 12px; margin-top: 5px; border-radius: 50%; border: 2px solid currentColor; }
+.dot_danger { color: var(--danger); }
+.dot_accent { color: var(--accent); }
+.dot_signal { color: var(--signal); border-style: dashed; }
+.hazWhat { font-weight: 600; }
+.hazBoard { font-family: var(--font-mono); font-size: var(--fs-small); color: var(--text-3); }
+
+.tableBox { position: relative; overflow-x: auto; max-width: 100%; border: var(--hairline) solid var(--line); border-radius: var(--radius-md); }
+.table { width: 100%; border-collapse: collapse; font-size: var(--fs-ui); }
+.table caption { text-align: left; padding: var(--sp-2) 12px; }
+.table th, .table td { padding: 9px 12px; border-top: var(--hairline) solid var(--row-line); text-align: left; vertical-align: baseline; }
+.table thead th { color: var(--text-3); font-weight: 500; background: var(--surface); border-top: 0; }
+.table tbody th { font-weight: 500; color: var(--text); }
+.num { text-align: right !important; }
+
+.leakGrid { display: flex; flex-wrap: wrap; gap: var(--sp-4); align-items: flex-start; }
+.leakGrid > * { flex: 1 1 300px; min-width: 0; }
+.numbered { padding-left: 1.5em; display: flex; flex-direction: column; gap: var(--sp-2); color: var(--text-2); max-width: var(--measure); }
+
+.notices { list-style: none; display: flex; flex-direction: column; gap: var(--sp-3); }
+.notice { padding: var(--sp-4); border: var(--hairline) solid var(--line); border-radius: var(--radius-lg); background: var(--surface); display: flex; flex-direction: column; gap: var(--sp-2); }
+.noticeHead { display: flex; justify-content: space-between; gap: var(--sp-2); align-items: center; }
+
+.next { list-style: none; display: flex; flex-direction: column; }
+.next a { display: flex; align-items: center; min-height: var(--hit); }
+
+@media print {
+  .table th, .table td { border-color: #999; color: #000; }
+}
+
+.start { align-self: flex-start; }
+.leakGrid > .tableBox { flex: 1 1 360px; }
+.leakGrid th { min-width: 9em; }
+.h3 { font-size: var(--fs-section, 1.25rem); font-weight: 600; margin: var(--sp-6) 0 var(--sp-3); }

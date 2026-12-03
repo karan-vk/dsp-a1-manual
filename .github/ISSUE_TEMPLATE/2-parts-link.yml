@@ -1,0 +1,36 @@
+name: Parts link or replacement problem
+description: A buy link is broken, out of stock, wrong, or a suggested replacement does not fit.
+title: "[Parts] "
+labels: [parts, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Replacement suggestions are research, not guarantees. Prices and stock are dated. Safety-marked parts
+        should be the exact Yamaha part or an exact-spec match approved by a technician.
+  - type: input
+    id: part
+    attributes:
+      label: Part reference and board
+      placeholder: "MAIN C21, or 2SC5200"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What's wrong
+      options:
+        - Link is broken or goes to the wrong part
+        - Part is discontinued or out of stock
+        - Suggested part does not fit (size, pitch, pinout)
+        - Suggested part has the wrong rating
+        - I found a better or verified replacement
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What you found, with links. If it didn't fit, give the measurements.
+    validations:
+      required: true

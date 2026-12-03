@@ -1,0 +1,324 @@
+/* The buy affordance (icon button + status dot), the popover panel and the option cards. */
+.wrap {
+  display: inline-flex;
+  align-items: center;
+}
+.trigger {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  min-width: var(--hit);
+  min-height: 36px;
+  padding: 0 var(--sp-2);
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text-2);
+  font: inherit;
+  font-size: var(--fs-small);
+  cursor: pointer;
+  transition: border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+.trigger:hover,
+.trigger[aria-expanded='true'] {
+  border-color: var(--accent);
+  color: var(--text);
+}
+.trigger svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+.md {
+  min-height: var(--hit);
+}
+.withLabel {
+  padding: 0 var(--sp-3);
+}
+.triggerText {
+  font-weight: 500;
+}
+@media (pointer: coarse) {
+  .trigger {
+    min-height: var(--hit);
+  }
+}
+/* Status dot: shape carries the meaning as well as colour (filled, ring, square, dash, dotted). */
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  flex: none;
+  border: 2px solid var(--text-3);
+  border-radius: 50%;
+  background: transparent;
+  box-sizing: border-box;
+}
+.trigger:not(.withLabel) .dot {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+}
+.dot[data-status='verified'] {
+  background: var(--ok);
+  border-color: var(--ok);
+}
+.dot[data-status='candidate'] {
+  border-color: var(--signal);
+}
+.dot[data-status='common'] {
+  background: var(--text-3);
+  border-color: var(--text-3);
+  border-radius: 2px;
+}
+.dot[data-status='none'] {
+  border-color: var(--accent);
+  border-radius: 2px;
+}
+.dot[data-status='unresolved'] {
+  border-style: dotted;
+  border-color: var(--muted-line);
+}
+
+/* ---- panel ---- */
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  padding: var(--sp-3);
+  min-width: 0;
+  font-size: var(--fs-small);
+  color: var(--text-2);
+}
+.title {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--text-4);
+}
+.title svg {
+  width: 16px;
+  height: 16px;
+}
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  min-width: 0;
+}
+.item + .item {
+  padding-top: var(--sp-4);
+  border-top: var(--hairline) solid var(--line);
+}
+.itemHead {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.plain,
+.h3 {
+  margin: 0;
+  color: var(--text);
+  font-size: var(--fs-body);
+  font-weight: 600;
+  line-height: var(--lh-snug);
+}
+.h3 {
+  font-size: var(--fs-ui);
+}
+.itemMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2) var(--sp-3);
+}
+.pns {
+  color: var(--text-3);
+  overflow-wrap: anywhere;
+}
+.p {
+  margin: 0;
+  line-height: var(--lh-snug);
+}
+.muted {
+  color: var(--text-3);
+  font-size: var(--fs-small);
+  margin: 0;
+}
+.options {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+.option {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface-2);
+  min-width: 0;
+}
+.best {
+  border-color: var(--accent-line);
+}
+.optHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+.mpn {
+  font-family: var(--font-mono);
+  font-size: var(--fs-ui);
+  font-weight: 500;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.optMeta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  align-items: center;
+}
+.specs {
+  margin: 0;
+  color: var(--text-2);
+  overflow-wrap: anywhere;
+}
+.links {
+  list-style: none;
+  margin: var(--sp-1) 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.link {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1) var(--sp-3);
+  padding: var(--sp-2) 0;
+  border-top: var(--hairline) solid var(--row-line);
+}
+.shop {
+  font-weight: 600;
+}
+.ok {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--ok);
+}
+.ok svg {
+  width: 14px;
+  height: 14px;
+}
+.price {
+  white-space: nowrap;
+}
+.note {
+  flex-basis: 100%;
+  color: var(--text-3);
+}
+.ext {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 28px;
+  color: var(--signal);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+}
+.ext svg {
+  width: 13px;
+  height: 13px;
+  flex: none;
+}
+.searchBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+}
+.searchRow {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1) var(--sp-2);
+  color: var(--text-3);
+}
+.searchRow > span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.searchLabel {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-label);
+  color: var(--text-4);
+}
+.searchLink {
+  font-weight: 400;
+  color: var(--text-2);
+}
+.caution {
+  margin: 0;
+  color: var(--text-3);
+  line-height: var(--lh-snug);
+}
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2) var(--sp-4);
+  padding-top: var(--sp-3);
+  border-top: var(--hairline) solid var(--line);
+}
+.report {
+  color: var(--text-2);
+}
+.report svg:first-child {
+  width: 14px;
+  height: 14px;
+}
+.all {
+  color: var(--signal);
+  text-underline-offset: 2px;
+  min-height: 28px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2) var(--sp-3);
+}
+.summaryName {
+  color: var(--text-2);
+  overflow-wrap: anywhere;
+}
+
+.cp {
+  margin: var(--sp-2) 0 0;
+  line-height: var(--lh-snug);
+}

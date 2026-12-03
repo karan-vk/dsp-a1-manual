@@ -1,0 +1,110 @@
+.tools { display: flex; flex-wrap: wrap; gap: var(--sp-3); align-items: center; }
+.searchBox {
+  flex: 1 1 380px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--hit);
+  padding: 0 14px;
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text-3);
+}
+.searchBox:focus-within { border-color: var(--focus); }
+.searchBox input { flex: 1; min-width: 0; height: 42px; border: 0; background: transparent; color: var(--text); font-size: var(--fs-body); }
+.searchBox input:focus-visible { outline: none; }
+.jump { display: flex; align-items: center; gap: var(--sp-2); }
+.jumpLabel { font-size: var(--fs-small); color: var(--text-3); white-space: nowrap; }
+.jumpInput, .jumpSmall input {
+  width: 84px;
+  height: var(--hit);
+  padding: 0 var(--sp-3);
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-mono);
+}
+.err { color: var(--danger); font-size: var(--fs-small); }
+
+.grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--sp-4) var(--sp-3); }
+.card { display: flex; flex-direction: column; gap: 6px; border-radius: var(--radius-md); padding: 6px; margin: -6px; }
+.card:hover .thumbFrame { border-color: var(--accent-line); }
+.card:hover .cardTitle { color: var(--text); }
+.thumbFrame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 400 / 566;
+  overflow: hidden;
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--lineart-paper);
+}
+.thumb { width: 100%; height: auto; filter: var(--lineart-filter); }
+.cardMeta { display: flex; justify-content: space-between; align-items: baseline; gap: var(--sp-2); }
+.mp { font-family: var(--font-mono); font-size: var(--fs-small); color: var(--accent-text); }
+.pdf { font-family: var(--font-mono); font-size: var(--fs-label); color: var(--text-4); }
+.cardTitle { font-size: var(--fs-small); color: var(--text-2); line-height: 1.35; }
+
+.hits { list-style: none; display: flex; flex-direction: column; gap: var(--sp-2); }
+.hit { display: flex; gap: var(--sp-4); padding: var(--sp-3); border: var(--hairline) solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
+.hit:hover { border-color: var(--text-4); }
+.hitThumb { flex: none; width: 80px; height: auto; border: var(--hairline) solid var(--line); border-radius: 4px; background: var(--lineart-paper); filter: var(--lineart-filter); align-self: flex-start; }
+.hitBody { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.hitHead { font-weight: 500; }
+.dim { color: var(--text-3); font-weight: 400; font-size: var(--fs-small); }
+.snippet { font-family: var(--font-mono); font-size: var(--fs-small); color: var(--text-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.snippet mark, .hitHead mark { background: var(--accent-surface); color: var(--accent-text); border-radius: 2px; }
+
+/* page view */
+.pageWrap { display: flex; flex-direction: column; gap: var(--sp-3); padding: var(--sp-4) var(--sp-6) var(--sp-5); min-width: 0; }
+@media (max-width: 720px) { .pageWrap { padding: var(--sp-3) var(--sp-3) var(--sp-4); } }
+.bar { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--sp-3); }
+.titleBlock { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1 1 320px; }
+.crumbs { display: flex; gap: var(--sp-2); font-family: var(--font-mono); font-size: var(--fs-label); letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--text-4); }
+.crumbs a { color: var(--text-3); }
+.crumbs a:hover { color: var(--accent-text); }
+.h1 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px var(--sp-3); font-size: var(--fs-section); }
+.mpBig { font-family: var(--font-mono); color: var(--accent-text); font-weight: 500; }
+.titleText { min-width: 0; }
+.pdfSmall { font-family: var(--font-mono); font-size: var(--fs-small); color: var(--text-4); font-weight: 400; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); }
+.findBox {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: var(--hit);
+  padding: 0 4px 0 12px;
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text-3);
+}
+.findBox:focus-within { border-color: var(--focus); }
+.findBox input { width: 170px; height: 40px; border: 0; background: transparent; color: var(--text); }
+.findBox input:focus-visible { outline: none; }
+.hitCount { font-family: var(--font-mono); font-size: var(--fs-label); color: var(--text-3); min-width: 36px; text-align: center; }
+.pager { display: flex; gap: var(--sp-1); }
+.viewer { flex: none; }
+.boxNote { font-size: var(--fs-small); color: var(--text-3); }
+.linkish { color: var(--signal); }
+.strip { display: flex; gap: var(--sp-2); overflow-x: auto; padding: 2px 2px var(--sp-2); }
+.stripItem { flex: none; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 64px; font-size: var(--fs-label); color: var(--text-3); }
+.stripThumb { display: block; width: 64px; height: 64px; overflow: hidden; border: var(--hairline) solid var(--line); border-radius: 4px; background: var(--lineart-paper); }
+.stripThumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; filter: var(--lineart-filter); }
+.stripItem:hover .stripThumb { border-color: var(--text-4); }
+.stripActive { color: var(--accent-text); }
+.stripActive .stripThumb { border: 2px solid var(--accent); }
+@media (max-width: 720px) {
+  .findBox input { width: 120px; }
+  .controls { width: 100%; }
+}
+
+/* ---- generated by scripts/dev/pane-css.py: split-view pane twins of the max-width rules above ---- */
+@container pane (max-width: 488px) { .pageWrap { padding: var(--sp-3) var(--sp-3) var(--sp-4); } }
+@container pane (max-width: 488px) {
+  .findBox input { width: 120px; }
+  .controls { width: 100%; }
+}

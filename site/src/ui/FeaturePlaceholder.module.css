@@ -1,0 +1,11 @@
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: var(--sp-6); }
+.plan { padding-left: 20px; display: flex; flex-direction: column; gap: var(--sp-2); font-size: var(--fs-body); color: var(--text-2); max-width: 64ch; }
+.data { list-style: none; display: flex; flex-direction: column; gap: var(--sp-2); }
+.data li { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); min-height: 28px; }
+.data svg { width: 16px; height: 16px; flex: none; }
+.ok svg { color: var(--ok); }
+.pending svg { color: var(--text-4); }
+.muted { color: var(--text-3); font-size: var(--fs-small); }
+.orig { max-width: 560px; }
+.link { color: var(--signal); }
+.link:hover { text-decoration: underline; }

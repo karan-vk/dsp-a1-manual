@@ -1,0 +1,503 @@
+{
+  "_doc": "Modern replacement candidates for batch b8b-electromech (connectors, jacks, switches, relays, fuses, resistors, resonator, trimmers, potentiometers, thermistor, transformers, mechanical parts), plus two items from data/research/refurbishment.json (speaker relays DH24D2-OT/M and cooling fan MMS-06D24DU) listed under extraItems. Each item states the decoded part, its safety status and the best candidates found. Links marked linkVerified:true were opened in this pass by a fetch agent, which read the page for the MPN and key specs; prices and stock are as seen that day (accessed 2026-12-03). Items with researchStatus 'not-found' could not be identified from the Yamaha code by web search and need the marking, the board or a measurement before anything can be ordered. Nothing here is a substitute for the Yamaha part on a safety-marked item unless the status says an exact-class match was verified. researchStatus values: candidate-verified, candidate-unverified, candidate-family-only, not-found, generic-family, no-modern-equivalent, mechanical.",
+  "batch": "b8b-electromech",
+  "accessed": "2026-12-03",
+  "items": [
+    {
+      "specId": "s0224", "type": "FLTR.LC", "desc": "SBP-4930", "partNos": ["VT623200"],
+      "plain": "LC filter module, Yamaha code SBP-4930 (one position, DSP board L7); the inductor/capacitor values and pinout are not known from the parts list",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "not-found",
+      "notes": "Web search returned nothing for SBP-4930. Needs the schematic values (L and C) and pin count from the board, then a generic LC filter of the same value and current rating could be sourced."
+    },
+    {
+      "specId": "s0226", "type": "JACK.PIN", "desc": "6P", "partNos": ["VM726000", "VM750600", "VV577800"],
+      "plain": "six-pin audio pin jack (multi-contact RCA-type chassis socket, 4 positions on DSP and VIDEO boards)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "generic-family",
+      "notes": "Not searched in this pass. Multi-pin chassis jacks of this type are made, but the pin layout, pitch and mounting must match the board. Measure the existing jack before choosing."
+    },
+    {
+      "specId": "s0232", "type": "SW.SLIDE", "desc": "SL14-22AM5F", "partNos": ["VZ075500"],
+      "plain": "slide switch, 14 mm class, 2 positions, mains-voltage rated (DSP board SW701)",
+      "safety": true,
+      "safetyNote": "Mains-class slide switch. The exact part was not found. Only an exact-spec match on voltage, current, contact form and pin layout may be used, otherwise order the Yamaha part. A related Multicomp part (MCSL14-22AH) is seen in search results but was not opened and is not a verified match.",
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "not-found",
+      "notes": "Search returned only generic slide switches. Read the switch marking and the board footprint before ordering."
+    },
+    {
+      "specId": "s0233", "type": "SW.TACT", "desc": "SKHVAA", "partNos": ["VG392900"],
+      "plain": "tactile push-button switch, 9 positions (front-panel SW901–SW909)",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "ALPS Alpine", "mpn": "SKHHBVA010", "series": "SKHH",
+          "specs": "SPST-NO top-actuated tact switch, 6.0 x 6.0 mm body, actuator height 7.0 mm, 100 gf, 0.25 mm travel, 0.05 A at 12 VDC, through-hole PC pin, 1,000,000 cycles, -40 to 90 °C",
+          "why": "Same 6 x 6 mm tact family and the same kind of through-hole SPST switch as the original; the original SKHVAA was not found, so this is a family match only",
+          "fitNotes": "Check the actuator height and operating force against the panel and the original switch. Nine switches of this height may need the cap or bezel checked. Pin pitch must match the board holes; original pitch not confirmed.",
+          "links": [{"distributor": "DigiKey", "url": "https://www.digikey.co.uk/en/products/detail/alps-alpine/SKHHBVA010/19529092", "linkVerified": true, "accessed": "2026-12-03", "price": "0.19", "currency": "GBP", "qty": 1, "stock": "2,336 seen"}],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "researchStatus": "candidate-family-only",
+      "notes": "The exact SKHVAA was not found in search. Confirm the original's height, force and pin layout with a physical comparison before ordering nine."
+    },
+    {
+      "specId": "s0235", "type": "FL.DSPLY", "desc": "32-BT-04G", "partNos": ["VZ524400"],
+      "plain": "vacuum fluorescent display (VFD) for the front panel display (V901), a glass tube module with its own driver voltages",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "researchStatus": "no-modern-equivalent",
+      "notes": "No datasheet or current listing for 32-BT-04G was found. The search results suggest Futaba VFD production has largely ended, which would mean only new-old-stock is available (unverified). A modern OLED or character LCD module is a different interface and would need driver and firmware changes, so it is not a drop-in replacement."
+    },
+    {
+      "specId": "s0239", "type": "RSNR.CE", "desc": "20MHz", "partNos": ["Vi951800"],
+      "plain": "20 MHz ceramic resonator with built-in load capacitors, 3 pins (clock oscillator XL5 on the DSP board)",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "Murata", "mpn": "CSTNE20M0V53Z000R0", "series": "CERALOCK CSTNE",
+          "specs": "20.0 MHz ceramic resonator, 15 pF built-in load capacitance, ±0.3% (±0.5% tolerance), 40 Ω, 3-SMD 3.20 x 1.30 x 1.00 mm, -40 to 125 °C, active",
+          "why": "Same frequency, 3-pin built-in-capacitor type and 40 Ω impedance as the original family. The original CSTCE20M0V53-R0 is obsolete (verified on DigiKey), so this is the active successor in the same family.",
+          "fitNotes": "Surface-mount 3-SMD package. The original Yamaha part is a 3-pin resonator; check whether it is through-hole or SMD and whether the pad layout matches. Check the oscillator's required load capacitance and frequency tolerance against the DSP clock needs; the -40 to 125 °C range is wider than the original's -20 to 80 °C.",
+          "links": [{"distributor": "DigiKey", "url": "https://www.digikey.ca/en/products/detail/murata-electronics/CSTNE20M0V53Z000R0/8747736", "linkVerified": true, "accessed": "2026-12-03", "price": "0.44", "currency": "CAD", "qty": 1, "stock": "21,522 seen (cut tape; 3,000-piece reel CAD 0.276)"}],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "researchStatus": "candidate-verified",
+      "notes": "Original CSTCE20M0V53-R0 (Murata) was opened on DigiKey.de (https://www.digikey.de/en/products/detail/murata-electronics/CSTCE20M0V53-R0/584407) and shows Obsolete, 'no longer manufactured'. Confirm the oscillator circuit still starts with the new resonator, and that it is not a different package."
+    },
+    {
+      "specId": "s0240", "type": "RESONATOR", "desc": "1MHz DOC-49S1", "partNos": ["VZ820400"],
+      "plain": "1 MHz ceramic resonator (oscillator XL301); the code DOC-49S1 was not found",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "not-found",
+      "notes": "Search found several 1 MHz ceramic resonators (Murata CSBLA1M00J58-B0, listed obsolete on DigiKey; ECS ZTB1.0M; others), but none matches the DOC-49S1 code. Pin count and built-in load capacitance are needed before choosing. Do not order until the marking and pin count are confirmed."
+    },
+    {
+      "specId": "s0241", "type": "SCR.TERM", "desc": "MEP1700", "partNos": ["VP750600"],
+      "plain": "screw terminal, Yamaha code MEP1700 (no board position in the parts list)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "not-found",
+      "notes": "Not searched further. Needs the pitch and current rating from the drawing; standard screw terminal blocks of matching pitch can be bought."
+    },
+    {
+      "specId": "s0242", "type": "SUPRT", "desc": "", "partNos": ["VZ628400"],
+      "plain": "mechanical support (bracket), no electrical rating; dimensions come from the drawing",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "mechanical",
+      "notes": "Mechanical part identified only by its Yamaha number. Not a catalogue item; fabricate from the drawing or source from Yamaha."
+    },
+    {
+      "specId": "s0243", "type": "SHEET", "desc": "", "partNos": ["VZ628500"],
+      "plain": "insulating sheet (mechanical), no electrical rating stated",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "mechanical",
+      "notes": "Cut from a generic insulating sheet material of the same thickness and temperature rating as the original; check the thickness from the drawing or the original part."
+    },
+    {
+      "specId": "s0244", "type": "CN.BS.PIN", "desc": "14P", "partNos": ["VF982200"],
+      "plain": "14-pin board-to-board pin header (VIDEO CB2, CB402)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "generic-family",
+      "notes": "Not searched in this pass. Standard pin headers exist in this count; the pitch, pin layout and whether the header is straight or right-angle must match the board. Measure before ordering."
+    },
+    {
+      "specId": "s0245", "type": "CLIP.FUSE", "desc": "EYF64BC", "partNos": ["VS996100"],
+      "plain": "PCB fuse clip for 5 x 20 mm cartridge fuses (2 positions, VIDEO board CB104, CB106)",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "Littelfuse", "mpn": "521 series (PCB fuse clip, phosphor bronze)", "series": "521",
+          "specs": "Phosphor-bronze PCB-mount clip for 5 x 20 mm fuse, 250 V, 6.3 A rating and 9.5 mm height as seen in a search snippet",
+          "why": "Generic PCB fuse clip for the same 5 x 20 mm fuse size. Exact MPN and page were not opened.",
+          "fitNotes": "Check the clip's hole pitch, pin length and that its contacts grip the fuse with the same force as the original. The fuse holder is part of a fire-safety path, so keep the contact clean and the fuse fully seated.",
+          "links": [{"distributor": "RS Components", "url": "https://uk.rs-online.com/web/p/fuse-clips/7874173P", "linkVerified": false, "reason": "Only seen as a search result; not opened in the fetch pass", "accessed": "2026-12-03"}],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "researchStatus": "candidate-unverified",
+      "notes": "EYF64BC not found in search. The clip is only needed if the fuse size is confirmed as 5 x 20 mm."
+    },
+    {
+      "specId": "s0246", "type": "CN.BS.PIN", "desc": "5P", "partNos": ["VB858400"],
+      "plain": "5-pin board-to-board pin header (VIDEO CB203)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "generic-family",
+      "notes": "Not searched in this pass. Use a standard header of the same pitch and count after measuring the board."
+    },
+    {
+      "specId": "s0247", "type": "CN.BS.PIN", "desc": "9P", "partNos": ["VL845300"],
+      "plain": "9-pin board-to-board pin header (VIDEO CB301)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "generic-family",
+      "notes": "Not searched in this pass. Use a standard header of the same pitch and count after measuring the board."
+    },
+    {
+      "specId": "s0275", "type": "FUSE", "desc": "T5.0A 250V", "partNos": ["KB000780"],
+      "plain": "5 A time-lag (slow) glass 5 x 20 mm fuse, 250 V, mains line fuse (F101, F102)",
+      "safety": true,
+      "safetyNote": "Mains fuse. Match on all of: 5 A, 250 V, time-lag (T) speed, 5 x 20 mm size, and breaking capacity at least as high as the original. The Littelfuse 0218005 family is a time-lag glass fuse in the same size, verified below, but the original's breaking capacity and I²t were not read from the Yamaha part, so confirm before fitting. Use only with a holder rated for 250 V.",
+      "options": [
+        {
+          "rank": 1, "maker": "Littelfuse", "mpn": "0218005.MXP", "series": "218 (5x20 mm time-lag glass)",
+          "specs": "5 A, 250 VAC, glass 5 x 20 mm, slow blow, breaking capacity 50 A, I²t 111.0, -55 to 125 °C, IEC 60127-2 time-lag, requires holder; active",
+          "why": "Same rating (5 A / 250 V), same size (5 x 20 mm) and same time-lag speed as T5.0A 250V",
+          "fitNotes": "Requires a 5 x 20 mm holder. Lead form is the MXP variant (not PCB clip). Check the holder and the original's marking.",
+          "links": [{"distributor": "DigiKey", "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0218005-MXP/777604", "linkVerified": true, "accessed": "2026-12-03", "price": "1.56", "currency": "USD", "qty": 1, "stock": "16,347 seen"}],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "researchStatus": "candidate-verified",
+      "notes": "Two fuses F101 and F102 in the list. The T5.0A 250V and the 0218005 family are both time-lag. Confirm the original's breaking capacity (not read here)."
+    },
+    {
+      "specId": "s0276", "type": "FUSE", "desc": "TH2.5A 250V", "partNos": ["VT942900"],
+      "plain": "2.5 A time-lag 5 x 20 mm fuse, 250 V (F101 alternate fitment)",
+      "safety": true,
+      "safetyNote": "Mains fuse. Only the same class (2.5 A, 250 V, time-lag, 5 x 20 mm, equal or higher breaking capacity) may be used. Confirm the TH marking on the original before choosing a time-lag part; the 'TH' prefix was not decoded.",
+      "options": [
+        {
+          "rank": 1, "maker": "Littelfuse", "mpn": "021802.5MXP", "series": "218 (5x20 mm time-lag glass)",
+          "specs": "2.5 A, 250 VAC, glass 5 x 20 mm, time-lag (slow blow), IEC 60127-2 sheet 3, breaking capacity 35 A, -55 to 125 °C (from the Littelfuse series page)",
+          "why": "Same rating and size as TH2.5A 250V, within the same 218 time-lag family",
+          "fitNotes": "Requires 5 x 20 mm holder. The Littelfuse product page could not be opened (HTTP 403), so the specs are from the search snippet only.",
+          "links": [{"distributor": "Littelfuse", "url": "https://littelfuse.com/products/fuses/cartridge-fuses/5x20mm-fuses/218/21802_5.aspx", "linkVerified": false, "reason": "HTTP 403 from the fetch agent; not verifiable in this pass", "accessed": "2026-12-03"}],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "researchStatus": "candidate-unverified",
+      "notes": "The Littelfuse page for 021802.5 could not be read. The MPN is consistent across three search results (Littelfuse series listing, Farnell, Buerklin), but no distributor page was opened."
+    },
+    {
+      "specId": "s0277", "type": "FUSE", "desc": "12A 250V", "partNos": ["VU238300"],
+      "plain": "12 A fuse, 250 V, 5 x 20 mm class, mains line fuse (F102)",
+      "safety": true,
+      "safetyNote": "Mains fuse. Match 12 A, 250 V, the speed class (time-lag or fast, which the Yamaha code does not state on the parts list) and breaking capacity. The Littelfuse 0215012 is a time-lag ceramic 5 x 20 mm fuse; a ceramic body and a time-lag speed differ from some original glass fuses, so confirm the speed class against the original marking before fitting.",
+      "options": [
+        {
+          "rank": 1, "maker": "Littelfuse", "mpn": "0215012.MXP", "series": "215 (5x20 mm time-lag ceramic)",
+          "specs": "12 A, 250 VAC, ceramic 5 x 20 mm, time-lag, breaking capacity 1.5 kA, I²t 515.5, -55 to 125 °C, requires holder; active",
+          "why": "Same rating (12 A / 250 V) and size; time-lag speed as seen on the datasheet",
+          "fitNotes": "Ceramic body and 1.5 kA breaking capacity. The original's breaking capacity was not read, so confirm it is not lower. Requires a holder that accepts ceramic 5 x 20 mm.",
+          "links": [{"distributor": "DigiKey", "url": "https://www.digikey.ca/en/products/detail/littelfuse-inc/0215012-MXP/777451", "linkVerified": true, "accessed": "2026-12-03", "price": "3.49", "currency": "CAD", "qty": 1, "stock": "0 in stock; 1,000 expected 18-Jan-2027"}],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "researchStatus": "candidate-verified",
+      "notes": "Out of stock on DigiKey.ca until January 2027 (as seen). Check other distributors if needed."
+    },
+    {
+      "specId": "s0288", "type": "CN.DIN", "desc": "1P", "partNos": ["VT034300", "VU245200"],
+      "plain": "one-pole DIN-style audio connector (VIDEO JK1; TONE CONTROL JK801)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "generic-family",
+      "notes": "Not searched in this pass. Match the pin count, pitch and contact arrangement to the original before ordering."
+    },
+    {
+      "specId": "s0289", "type": "CN.DIN", "desc": "2P", "partNos": ["VP113600", "VT973000"],
+      "plain": "two-pole DIN-style audio connector (VIDEO JK2–JK5, 4 positions)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "generic-family",
+      "notes": "Not searched in this pass. Match pin count, pitch and the board footprint before ordering."
+    },
+    {
+      "specId": "s0291", "type": "JACK.PIN", "desc": "1P", "partNos": ["VN134600"],
+      "plain": "single-pin audio pin jack (VIDEO PJ405)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "generic-family",
+      "notes": "Not searched in this pass. Standard single-contact RCA-type chassis jacks are made; match the mounting and pin pitch."
+    },
+    {
+      "specId": "s0298", "type": "FET", "desc": "2SK246 Y", "partNos": ["iE102620"],
+      "plain": "N-channel JFET, Y rank (IDSS 1.2–3.0 mA at VDS 10 V, VGS 0), TO-92, pinout source–gate–drain when viewed upright with leads down (VIDEO Q103)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "not-found",
+      "notes": "No replacement is recorded in data/research/semiconductors.json and the production status there is unverified. A modern JFET with the same IDSS range and the same TO-92 pinout could be a substitute; it needs checking against the Y-rank IDSS, the pinout (the 2SK246 pinout differs from some common JFETs) and the input circuit. Not resolved in this pass."
+    },
+    {
+      "specId": "s0305", "type": "R.MTL.FLM", "desc": "4.7Ω 1W", "partNos": ["VP939700"],
+      "plain": "4.7 Ω 1 W metal film resistor, fusible, flame-retardant (VIDEO R206, R207)",
+      "safety": true,
+      "safetyNote": "Safety-relevant resistor. Use only a fusible, flame-retardant metal film part with the same value and power. The Vishay/Beyschlag PR01 listed here is marked fusible and flame retardant on the DigiKey page. Confirm the fusing characteristic and the voltage rating against the original before fitting; the page did not show the voltage rating.",
+      "options": [
+        {
+          "rank": 1, "maker": "Vishay Beyschlag (Draloric / BC Components)", "mpn": "PR01000104708JA500", "series": "PR01 (AEC-Q200, flame retardant, fusible)",
+          "specs": "4.7 Ω ±5%, 1 W, ±250 ppm/°C, metal film axial 2.5 x 6.5 mm, -55 to 200 °C, AEC-Q200, flame retardant coating, fusible, active; voltage rating not shown",
+          "why": "Exact value and power, metal film, marked fusible and flame retardant as the original class requires",
+          "fitNotes": "Axial 2.5 x 6.5 mm body; check lead spacing against the board holes. Confirm the original's fusing current and voltage rating against the datasheet.",
+          "links": [{"distributor": "DigiKey (UK)", "url": "https://www.digikey.co.uk/en/products/detail/vishay-beyschlag-draloric-bc-components/PR01000104708JA500/7350644", "linkVerified": true, "accessed": "2026-12-03", "price": "0.19", "currency": "GBP", "qty": 1, "stock": "4,997 seen"}],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "researchStatus": "candidate-verified",
+      "notes": "Yageo FMP100JT-52-4R7 (verified, flame proof and safety but not listed as fusible) is NOT offered as a substitute here because the original class is fusible; use it only if the original is confirmed as flame-proof only."
+    },
+    {
+      "specId": "s0306", "type": "R.MTL.FLM", "desc": "1Ω 1W", "partNos": ["VP939500"],
+      "plain": "1 Ω 1 W metal film resistor, fusible, flame-retardant (VIDEO R208, R209)",
+      "safety": true,
+      "safetyNote": "Safety-relevant resistor. Same rule as the 4.7 Ω part: fusible, flame-retardant metal film, same value and power. Confirm fusing current and voltage rating against the original.",
+      "options": [
+        {
+          "rank": 1, "maker": "Vishay Beyschlag (Draloric / BC Components)", "mpn": "PR01000101008JR500", "series": "PR01 (AEC-Q200, flame retardant, fusible)",
+          "specs": "1 Ω ±5%, 1 W, ±250 ppm/°C, metal film axial 2.5 x 6.5 mm, -55 to 200 °C, AEC-Q200, flame retardant coating, fusible, active; voltage rating not shown",
+          "why": "Exact value and power, metal film, fusible and flame retardant, same class as the original",
+          "fitNotes": "Axial 2.5 x 6.5 mm body; check lead spacing against the board holes. Confirm the fusing current and voltage rating against the original.",
+          "links": [{"distributor": "DigiKey (NZ)", "url": "https://www.digikey.co.nz/en/products/detail/vishay-beyschlag-draloric-bc-components/PR01000101008JR500/596001", "linkVerified": true, "accessed": "2026-12-03", "price": "0.51", "currency": "NZD", "qty": 1, "stock": "26,260 seen"}],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "researchStatus": "candidate-verified",
+      "notes": "Yageo FMP100JR-52-1R (verified, flame proof and safety, not listed as fusible) is not offered as a substitute for the same reason."
+    },
+    {
+      "specId": "s0311", "type": "RELAY", "desc": "DC DH12D1-O/M", "partNos": ["VK539200"],
+      "plain": "DC-coil power relay, mains-switching position RY101 for the R and T market versions",
+      "safety": true,
+      "safetyNote": "Mains-switching relay in a safety path. No datasheet was found for DH12D1-O/M in this or the earlier research pass, so the contact rating, insulation and approvals cannot be matched. Use only the Yamaha part or a qualified technician's source with a verified datasheet.",
+      "options": [],
+      "noModernEquivalent": true,
+      "researchStatus": "no-modern-equivalent",
+      "notes": "Search for DH12D1-O/M returned only Yamaha outboard relays, none of which match. Do not substitute a relay of the same coil voltage alone: it must also match contact rating, isolation and approvals."
+    },
+    {
+      "specId": "s0312", "type": "RELAY", "desc": "VS-12MB-NR", "partNos": ["VV950000"],
+      "plain": "12 V DC power relay (Fujitsu VS series), mains-switching RY101 for the U, C, A, B and G market versions",
+      "safety": true,
+      "safetyNote": "Mains-switching relay in a safety path. The part is the Fujitsu VS-NR series. Search sources disagree on its rating (14 A, 15 A or 10 A), and no current distributor listing was verified. Only a relay with verified equal contact rating, coil voltage, isolation and approvals may be used; otherwise use the Yamaha part or a qualified source.",
+      "options": [],
+      "noModernEquivalent": true,
+      "researchStatus": "no-modern-equivalent",
+      "notes": "Fujitsu VS-NR datasheet exists per search (eeworld, datasheets.com) but was not opened. Check the datasheet's rating before any sourcing decision."
+    },
+    {
+      "specId": "s0313", "type": "TRANS.PWR", "desc": "", "partNos": ["XC115B00", "XC116B00", "XC117B00"],
+      "plain": "power transformer, three part numbers for three market variants (VIDEO T101)",
+      "safety": true,
+      "safetyNote": "Mains power transformer. No modern equivalent: it is a custom wound unit matched to the amplifier's voltages, primary/secondary taps and isolation. Use the Yamaha part, or a rewind service that matches the original windings and insulation. Do not substitute a catalogue transformer.",
+      "options": [],
+      "noModernEquivalent": true,
+      "researchStatus": "no-modern-equivalent",
+      "notes": "Refer to a transformer rewinder or the Yamaha parts list. A catalogue toroid of similar VA rating will not match the tap voltages and safety isolation."
+    },
+    {
+      "specId": "s0314", "type": "TRANS", "desc": "", "partNos": ["XK354A00"],
+      "plain": "transformer (VIDEO T101 secondary or auxiliary winding set); exact function not stated in the parts list",
+      "safety": true,
+      "safetyNote": "Mains-side transformer. No catalogue equivalent; use the Yamaha part or a qualified rewinder.",
+      "options": [],
+      "noModernEquivalent": true,
+      "researchStatus": "no-modern-equivalent",
+      "notes": "Same reasoning as s0313."
+    },
+    {
+      "specId": "s0315", "type": "CN.OUTLET", "desc": "3P", "partNos": ["VU107000"],
+      "plain": "three-pin AC mains outlet (VIDEO TE101)",
+      "safety": true,
+      "safetyNote": "Mains outlet with earth (3-pin). Do not substitute unless the replacement is rated for the same mains current, has the earth contact and is approved for the market. Use the Yamaha part or a qualified technician.",
+      "options": [],
+      "noModernEquivalent": true,
+      "researchStatus": "no-modern-equivalent",
+      "notes": "Not researched further; the mains-outlet standard differs by market and the original market's outlet type must be checked."
+    },
+    {
+      "specId": "s0316", "type": "POSISTOR", "desc": "PTH9M04 BE (90°C)", "partNos": ["VM842400"],
+      "plain": "PTC thermistor (posistor), Murata PTH9M04 series, Curie point about 90 °C; thermal sensor (VIDEO TH601)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "not-found",
+      "notes": "Murata PTH9M series exists (PTH9M04BB471TS2F333 and PTH9M04BD222TS2F333 seen in listings), but no DigiKey listing for a 90 °C variant was found. The Curie-point suffix mapping conflicts between two Murata catalog snippets (BC vs BD for 90 °C), so the exact suffix must be read from the Murata PTH9M datasheet. Resistance at 25 °C must match the original. Not resolved in this pass."
+    },
+    {
+      "specId": "s0317", "type": "VR.TRIM", "desc": "B470Ω", "partNos": ["VJ692800"],
+      "plain": "470 Ω cermet trimmer, two positions (VIDEO VR301, VR302); 'B' taper suffix not decoded",
+      "safety": false, "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "Bourns", "mpn": "3296W-1-471LF", "series": "3296W (top-adjust, 25-turn cermet)",
+          "specs": "470 Ω ±10%, 0.5 W at 70 °C, 25-turn cermet, through-hole pins, 9.53 x 4.83 x 11.55 mm, ±100 ppm/°C, -55 to 125 °C; supplier notes 'no longer being manufactured' (EOL, last-order date blank)",
+          "why": "Same value, power and format as the original, from a major maker, available from Master Electronics",
+          "fitNotes": "The 3296W is a top-adjust trimmer. Check whether the original is side- or top-adjust. The 'B' taper suffix on the Yamaha part is not decoded; 3296 is normally linear, so confirm the taper with a measurement before fitting. Pitch must match the board holes.",
+          "links": [{"distributor": "Master Electronics", "url": "https://www.masterelectronics.com/en/bourns/3296w1471lf-10718737.html", "linkVerified": true, "accessed": "2026-12-03", "price": "1.55", "currency": "USD", "qty": 300, "stock": "2,782 seen; MOQ 100 (price shown is at 300)"}],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "researchStatus": "candidate-verified",
+      "notes": "The part is listed as discontinued, so buy the stock soon or consider the 3296X side-adjust variant (not opened)."
+    },
+    {
+      "specId": "s0320", "type": "CN.BS.PIN", "desc": "4P", "partNos": ["VB858300", "VD004700"],
+      "plain": "4-pin board-to-board pin header (TONE CONTROL CB302, CB805)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "generic-family",
+      "notes": "Not searched in this pass. Use a standard header of matching pitch after measuring the board."
+    },
+    {
+      "specId": "s0321", "type": "CN.BS.PIN", "desc": "18P", "partNos": ["VQ962100", "VQ963900"],
+      "plain": "18-pin board-to-board pin header (TONE CONTROL CB802, CB803)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "generic-family",
+      "notes": "Not searched in this pass. Use a standard header of matching pitch after measuring the board."
+    },
+    {
+      "specId": "s0331", "type": "JACK.PHONE", "desc": "HLJ5307", "partNos": ["VT749200"],
+      "plain": "headphone jack (TONE CONTROL JK802); the HLJ5307 code was not found",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "not-found",
+      "notes": "Search returned only generic headphone jacks. Measure the jack: diameter, number of contacts and mounting, then choose a jack of the same type."
+    },
+    {
+      "specId": "s0332", "type": "JACK.PIN", "desc": "3P", "partNos": ["VU459400"],
+      "plain": "three-pin audio pin jack (TONE CONTROL PJ801)",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "generic-family",
+      "notes": "Not searched in this pass. Match the contacts and mounting."
+    },
+    {
+      "specId": "s0333", "type": "SW.RT.ENC", "desc": "EC16B12202", "partNos": ["VZ630900"],
+      "plain": "rotary encoder with switch? 16 mm class (TONE CONTROL SW301); code not decoded",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "not-found",
+      "notes": "Search found Alps EC16B 24-pulse encoders (RS listings, one currently unavailable) but no 12-pulse 16 mm EC16B part with a push switch. Pulse count, detents and whether it has a switch must be read from the original before choosing. Not resolved in this pass."
+    },
+    {
+      "specId": "s0334", "type": "SW.PUSH", "desc": "SPUN12", "partNos": ["VD357300"],
+      "plain": "push switch (TONE CONTROL SW801); code SPUN12 not decoded",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "not-found",
+      "notes": "Not found by search. Measure the body size and the actuator, then match a generic push switch of the same size and contact form."
+    },
+    {
+      "specId": "s0335", "type": "SW.RT", "desc": "SRRM17", "partNos": ["VT904100"],
+      "plain": "rotary switch (TONE CONTROL SW803); SRRM17 code not found",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "candidate-family-only",
+      "notes": "Alps Alpine SRRM rotary switches exist (SP12T, DP5T, 4P3T variants seen on RS and Arrow), but none is confirmed as SRRM17. Pole count, positions and shaft must be read from the original before ordering."
+    },
+    {
+      "specId": "s0336", "type": "VR", "desc": "16KΩ", "partNos": ["VU145100"],
+      "plain": "16 kΩ potentiometer (TONE CONTROL VR801); taper not stated",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "not-found",
+      "notes": "Not searched in this pass. Measure the taper (linear or log), shaft and mounting bush first; then choose a potentiometer of the same value and taper."
+    },
+    {
+      "specId": "s0337", "type": "VR", "desc": "20KΩ", "partNos": ["VU145200"],
+      "plain": "20 kΩ potentiometer (TONE CONTROL VR802); taper not stated",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "not-found",
+      "notes": "Not searched in this pass. As for s0336."
+    },
+    {
+      "specId": "s0338", "type": "VR", "desc": "MN30KΩ", "partNos": ["VU145000"],
+      "plain": "30 kΩ potentiometer (TONE CONTROL VR803); the 'MN' prefix may be a taper or detent code, not decoded",
+      "safety": false, "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "researchStatus": "not-found",
+      "notes": "Not searched in this pass. Decode the 'MN' code from the drawing or measure the taper before choosing."
+    }
+  ],
+  "extraItems": [
+    {
+      "source": "data/research/refurbishment.json, relays",
+      "partNos": ["KC002020 (RY301, RY302, RY304)", "VK438300 (RY303)"],
+      "type": "RELAY", "desc": "DH24D2-OT/M (RY303 variant DH24D2-OT/M2)",
+      "plain": "24 V DC speaker relays on the MAIN board; no datasheet found in this or the earlier research pass",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "Aratas (formerly Omron Components)", "mpn": "G2RL-2 DC24", "series": "G2RL-2 (low-profile DPDT PCB power relay)",
+          "specs": "24 VDC coil, 16.7 mA, 1.44 kΩ, must-operate 16.8 V, must-release 2.4 V; DPDT (2 Form C), 8 A contacts, max load 2000 VA / 240 W; operate/release 15/5 ms; -40 to 85 °C; PC pin; approvals CQC, CSA, UR, VDE; active. Pin count and dimensions not shown on the page.",
+          "why": "Same coil voltage and a DPDT contact arrangement, which the 'D2' in the Yamaha code suggests (DPDT). The original DH24D2 datasheet was not found, so the contact form is inferred.",
+          "fitNotes": "The original's contact form, pinout and footprint are unverified. Measure the original's pin positions, contact continuity and coil resistance and compare with the G2RL-2 (1.44 kΩ coil). Speaker relays are not safety-marked, but a wrong pinout could short the speaker outputs, so check the wiring before power-up. RY303 is a different Yamaha number (VK438300); check it separately.",
+          "links": [{"distributor": "DigiKey", "url": "https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/G2RL-2-DC24/368871", "linkVerified": true, "accessed": "2026-12-03", "price": "4.38", "currency": "USD", "qty": 1, "stock": "7,751 seen (3,200 factory stock)"}],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "researchStatus": "candidate-family-only",
+      "notes": "Refurbishment.json lists the speaker relays as non-safety. Not a verified equivalent: the match depends on the original's contact form and pinout, which were not found."
+    },
+    {
+      "source": "data/research/refurbishment.json, fan",
+      "partNos": ["V2063800 (printed; reads like VZ063800, not confirmed)"],
+      "type": "DC FAN MOTOR", "desc": "MMS-06D24DU",
+      "plain": "24 V DC cooling fan, 60 mm class by type code (not confirmed); exact dimensions, current and airflow not known",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1, "maker": "Sunon", "mpn": "PMD2406PTVX-A.U.GN", "series": "PMD25 (60 x 60 x 25 mm, 24 VDC)",
+          "specs": "60 x 60 x 25 mm brushless axial, 24 VDC (10–27.6 V), 0.207 A, 5 W, 40.0 CFM (1.12 m³/min), 7600 RPM, 45 dB(A), Vapo-Bearing, 2 wire leads, -10 to 70 °C; status Last Time Buy, 31 Dec 2026",
+          "why": "Same frame size class (60 mm), same 24 V DC supply, and a Sunon 24 V fan is a common match for the 'D24' type code. The original MMS-06D24DU datasheet was not found.",
+          "fitNotes": "Dimensions are 60 x 60 x 25 mm only if the original is 25 mm deep; measure the original's depth and mounting holes (60 mm spacing assumed). Confirm the original's current draw and that the amplifier's fan drive, which the research says is not checked, can start this fan at low voltage. Two-wire leads: check polarity against the connector.",
+          "links": [{"distributor": "DigiKey (Brazil)", "url": "https://www.digikey.com.br/en/products/detail/sunon-fans/PMD2406PTVX-A-U-GN/3480094", "linkVerified": true, "accessed": "2026-12-03", "price": "20.60", "currency": "USD", "qty": 1, "stock": "1,391 seen"}],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "researchStatus": "candidate-family-only",
+      "notes": "Last Time Buy 31 Dec 2026, so order before then if this is the pick. The DigiKey page lists PF60252V1-1000U-A99 (197 in stock, USD 21.81) as a substitute; it was seen in the listing but not opened. Not a verified match for the MMS-06D24DU."
+    }
+  ]
+}

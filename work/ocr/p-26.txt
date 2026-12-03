@@ -1,0 +1,58 @@
+# OCR of PDF page 26 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  132 | 2150:DSP-A1
+  245 | 2423:DSP-A1
+  431 | 274:IC1 : HD64F3337YF16 (P.C.B. FUNCTION)   275:IC1 : HD64F3337YF16 (P.C.B. FUNCTI   680:(P.C.B. FUNCTION)   800:B. FUNCTION)
+  481 | 277:8 bit u-COM (Main CPU)   680:PU)
+  604 | 294:No.   392:Terminal   866:Port   1044:Port Name   1310:Function   1802:Power On Power Off Backup
+  653 | 296:30   392:P70/ANO   866:ANO   1044:PRV   1311:Power supply error detect   1480:ly error detect   2158:HiZ   2159:HIZ
+  702 | 298:31   392:P71/AN1   866:AN1   1044:PRD   1311:Power amplifier output DC detect   1480:lifier output DC detect   2158:HiZ
+  752 | 296:32   395:P72/AN2   866:AN2   1041:KEY   1310:Key scan   2157:ZIH
+  806 | 298:33   395:P73/AN3   397:Г/OnINO   866:AN3   866:RIYO   1044:REC   1046:ricУ   1313:Rec out selector posision detect   1315:nec out serector posision deteci   1480:ector posision detect   1480:eolor posision deteci   2158:Z!H
+  853 | 296:34   395:P74/AN4   866:AN4   1041:THM   1311:Radiator temperature detect   1479:mperature detect   2156:Hiz   2159:Z!H
+  902 | 296:35   392:P75/AN5   866:AN5   1310:Not used (OV)   1480:V)   2158:Z!H
+  952 | 296:36   392:P76/AN6/DAO   866:AN6   1311:Not used (OV)   1480:V)   2158:Z!H
+ 1001 | 296:37   392:P77/AN7/DA1   395:P77ЛALTIРA1   863:DA1   1041:FAN   1310:DAC output for Fan drive   1480:for Fan drive   2001:70   2156:Hiz
+ 1052 | 296:38   392:Avss   863:Avss   1041:Ground   1311:Ground for AD   1480:AD
+ 1102 | 296:39   392:P40/TMCI0   866:P40   1041:HMT   1308:Head phones mute   1480:es mute   2001:70   2156:OL
+ 1151 | 296:40   392:P41/TMO0   863:P41   1041:HPІ   1308:Head phones detect   1479:es detect   2156:70
+ 1202 | 296:41   392:P42/TMRIO   863:P42   1308:Not used (OV)   1480:V)   2157:70
+ 1251 | 296:42   392:P43/TMCI1   863:P43   1308:Not used (OV)   1480:V)   2157:70
+ 1302 | 296:43   392:P44/TMO1   863:P44   1308:Not used (OV)   1480:V)   2156:70
+ 1352 | 293:44   392:P45/TMRI1   863:P45   1308:Not used (OV)   1480:V)   2156:70
+ 1402 | 293:45   390:P46/PW0   863:P46   1308:Not used (OV)   2156:70
+ 1450 | 293:46   390:P47/PW1   863:P47   1308:Not used (OV)   2154:70   2158:OL
+ 1503 | 293:47   387:Vcc   861:Vec   863:Vcc   1039:+5BU   1039:TODU   1308:Power supply   1308:rowol supply
+ 1551 | 293:48   390:P27   861:P27   1308:Not used (OV)   2154:70   2156:OL
+ 1601 | 293:49   295:AL   390:P26   850:'P26   861:P26   1305:Not used (OV)   1307:Not asco tov,   2153:OL   2154:70
+ 1651 | 293:50   390:P25   863:P25   1305:Not used (OV)   2156:OL
+ 1702 | 293:51   294:19   390:P24   861:P24   1306:Not used (OV)   2156:OL
+ 1752 | 293:52   390:P23   861:P23   1305:Not used (OV)   2153:OL
+ 1799 | 293:53   387:P22   392:PAA   861:P22   864:ЛЛЛ   1305:Not used (OV)   2153:OL
+ 1852 | 293:54   387:P21   390:LZd   861:P21   863:1Zd   1305:Not used (OV)   2153:OL
+ 1903 | 290:55   387:P20   860:P20   863:OZd   1305:Not used (OV)   2153:OL
+ 1952 | 290:56   294:99   385:Vss   861:Vss   1038:Ground   1306:OV
+ 2001 | 290:57   387:P17   861:P17   1305:Not used (OV)   2153:OL
+ 2051 | 290:58   387:P16   861:P16   1305:Not used (OV)   2153:OL
+ 2101 | 290:59   387:P15   389:gld   861:P15   1303:Not used (OV)   2153:OL
+ 2150 | 290:60   387:P14   861:P14   1305:Not used (OV)   2153:OL
+ 2200 | 290:61   292:19   387:P13   861:P13   1305:Not used (OV)   2153:OL
+ 2251 | 290:62   385:P12   387:₴ld   858:P12   862:Zld   1036:EX/AT   1306:SPI : FIXED/AUTO (H/L)   1480:/AUTO (H/L)   2153:OL
+ 2301 | 290:63   387:P11   390:LLd   858:P11   862:LLď   1033:INP/N   1305:SPI : PAL/NTSC (H/L)   1480:TSC (H/L)   2150:OL
+ 2351 | 290:64   291:+9   387:P10   858:P10   1036:RP/N   1306:R model PAL/NTSC SW detect   1480:\L/NTSC SW detect   2153:OL
+ 2403 | 290:65   387:P30   858:P30   860:0Ed   1036:PRI   1040:Г Г11   1303:Power amplitier excess current detec   1306:rowel ampltlel excess canent deleoi   1480:er excess current detect   1480:er exeess cunen aeleci   2153:OL
+ 2451 | 288:66   387:P31   858:P31   1036:FMT   1303:Full mute   1996:OL   2150:OL
+ 2501 | 290:67   387:P32   388:ZEd   858:P32   1033:MLV   1303:Main level : OdB/-10dB(H/L)   1480:OdB/-10dB(H/L)   1996:OL   1996:70   2153:OL
+ 2553 | 290:68   387:P33   858:P33   1036:SRY   1303:Speaker relay   1480:ay   1996:OL   2153:OL
+ 2602 | 290:69   387:P34   858:P34   1036:PRY   1303:Power relay   1996:OL   2150:OL
+ 2650 | 288:70   385:P35   858:P35   1036:CET   1303:CE: TC9273N/TC9162AN   1480:N/TC9162AN   1995:70   2001:OL   2150:OL
+ 2701 | 288:71   385:P36   858:P36   1036:CEL1   1303:CE: LC7824/LC75710NE/LC7535   1480:/LC75710NE/LC7535   1993:OL   1995:70   2145:OL
+ 2751 | 290:72   385:P37   858:P37   1036:CEL2   1303:CE: LC75710NE/LC78213....   1480:ONE/LC78213....   1993:OL   2148:OL   2150:70
+ 2803 | 288:73   385:Vss   856:Vss   1036:Ground   1303:oV   2150:---
+ 2852 | 288:74   387:P80   858:P80   1033:SCK   1303:External clock   1480:ck   1993:OL   2148:OL
+ 2903 | 288:75   385:P81   858:P81   1033:SDT   1302:External data   1480:a   1991:70   1993:OL   2148:OL   2149:70
+ 2952 | 288:76   385:P82   856:P82   1033:CES   1303:CE: M35013   1993:OL   2148:OL
+ 3003 | 290:77   385:P83   856:P83   1033:EЛI   1303:Video Sync : External/Internal(H/L   1480:: External/Internal(H/L)   1993:OL   2148:OL
+ 3053 | 288:78   385:P84/IRQ3/TxD1   856:TxD1   1033:Programboot   1303:Data transfer   1991:OL   2148:OL
+ 3104 | 288:79   384:P85/IRQ4/RxD1   858:RxD1   1033:Programboot   1303:Data receive   2148:OL
+ 3153 | 288:80   385:P86/SCK1/IRQ5/SCL   853:IRQ5   1033:VSY   1300:V-sync detect   2148:OL
+ 3291 | 2323:tz   2324:24

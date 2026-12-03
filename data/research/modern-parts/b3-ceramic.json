@@ -1,0 +1,1474 @@
+{
+  "_doc": "Modern replacement candidates for the ceramic capacitors in the DSP-A1 parts list (batch b3-ceramic): 38 specs covering chip MLCCs (C.CE.M.CHP), leaded disc (C.CE) and tubular ceramic (C.CE.TUBLR). Options are in-production parts from DigiKey, found by keyword search of the exact MPN and opened with WebFetch (linkVerified). The search URL lands on the product page when the match is unique; urlKind says which. Specs, prices and stock were read from model-extracted page summaries, so they should be re-checked before ordering. Prices are USD, qty 1 unless stated. Package size and lead pitch of the ORIGINAL parts were not in the data; check them on the board. Items with noModernEquivalent are not substituted; see notes and safetyNote.",
+  "batch": "b3-ceramic",
+  "accessed": "2026-12-03",
+  "items": [
+    {
+      "specId": "s0011",
+      "type": "C.CE.M.CHP",
+      "desc": "0.1µF 25V",
+      "partNos": [
+        "UB245100"
+      ],
+      "count": 120,
+      "plain": "0.1 µF (100 nF) 25 V chip multilayer ceramic capacitor (surface-mount, X7R-type decoupling)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0805KRX7R9BB104",
+          "series": "CC X7R",
+          "specs": "100 nF, ±10%, 50 V, X7R, 0805 (2012 metric)",
+          "why": "same value, 50 V is above the original 25 V; X7R general-purpose decoupling",
+          "fitNotes": "0805 footprint: confirm the original pad size; 1206 would need a different pad.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0805KRX7R9BB104",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.18",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "4,507,741 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "120 positions: the largest chip group. Check one original part's marking/size on the board first."
+    },
+    {
+      "specId": "s0013",
+      "type": "C.CE.M.CHP",
+      "desc": "1000pF 50V",
+      "partNos": [
+        "UB013100"
+      ],
+      "count": 7,
+      "plain": "1 nF 50 V chip multilayer ceramic capacitor (0603)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603KRX7R9BB102",
+          "series": "CC X7R",
+          "specs": "1 nF, ±10%, 50 V, X7R, 0603 (1608 metric)",
+          "why": "same value and voltage; X7R general-purpose",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB102",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.10",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "609,075 in stock (qty 500: 0.023)",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0080",
+      "type": "C.CE",
+      "desc": "0.01µF 50V",
+      "partNos": [
+        "FG214100"
+      ],
+      "count": 1,
+      "plain": "10 nF 50 V ceramic disc (leaded, radial), non-polarised",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K103K15X7RF5UH5",
+          "series": "K series X7R",
+          "specs": "10 nF, ±10%, 50 V, X7R, 5.00 mm pitch, body 4.0 x 2.6 mm",
+          "why": "same value and voltage; standard X7R leaded disc",
+          "fitNotes": "5.00 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K103K15X7RF5UH5",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.24",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "24,244 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0086",
+      "type": "C.CE",
+      "desc": "0.022µF 50V",
+      "partNos": [
+        "FG244220"
+      ],
+      "count": 6,
+      "plain": "22 nF 50 V ceramic disc (leaded, radial), non-polarised",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K223K15X7RF5UH5",
+          "series": "K series X7R",
+          "specs": "22 nF, ±10%, 50 V, X7R, 5.00 mm pitch, body 4.0 x 2.6 mm",
+          "why": "same value and voltage; standard X7R leaded disc",
+          "fitNotes": "5.00 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K223K15X7RF5UH5",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.06208 (tape & box, qty 2,500)",
+              "currency": "USD",
+              "qty": 2500,
+              "stock": "20,000 shown (qty-1 price not shown)",
+              "accessed": "2026-12-03",
+              "note": "Qty-1 price not shown on the page."
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0089",
+      "type": "C.CE",
+      "desc": "0.022µF 50V (RTABG)",
+      "partNos": [
+        "FG244220"
+      ],
+      "count": 1,
+      "plain": "22 nF 50 V ceramic disc (leaded, radial); same part number as s0086",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K223K15X7RF5UH5",
+          "series": "K series X7R",
+          "specs": "22 nF, ±10%, 50 V, X7R, 5.00 mm pitch, body 4.0 x 2.6 mm",
+          "why": "same value and voltage",
+          "fitNotes": "5.00 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K223K15X7RF5UH5",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.06208 (tape & box, qty 2,500)",
+              "currency": "USD",
+              "qty": 2500,
+              "stock": "20,000 shown (qty-1 price not shown)",
+              "accessed": "2026-12-03",
+              "note": "Qty-1 price not shown on the page."
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "'RTABG' is a taping/lead-form suffix; the value is the same as s0086."
+    },
+    {
+      "specId": "s0094",
+      "type": "C.CE.TUBLR",
+      "desc": "0.01µF 16V(ABG)",
+      "partNos": [
+        "VF467300"
+      ],
+      "count": 1,
+      "plain": "10 nF tubular ceramic capacitor, low voltage (16 V)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K103K15X7RF5UH5",
+          "series": "K series X7R",
+          "specs": "10 nF, ±10%, 50 V, X7R, 5.00 mm pitch",
+          "why": "same value; 50 V is above the original 16 V. Tubular type is no longer made, so a radial X7R is the nearest modern form",
+          "fitNotes": "5.00 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K103K15X7RF5UH5",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.24",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "24,244 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Tubular ceramic (the old form) has no direct modern equivalent; the radial X7R is the usual replacement."
+    },
+    {
+      "specId": "s0159",
+      "type": "C.CE.M.CHP",
+      "desc": "0.022µF 50V",
+      "partNos": [
+        "UB044220"
+      ],
+      "count": 2,
+      "plain": "22 nF 50 V chip multilayer ceramic capacitor (0603)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603KRX7R9BB223",
+          "series": "CC X7R",
+          "specs": "22 nF, ±10%, 50 V, X7R, 0603 (1608 metric)",
+          "why": "same value and voltage; X7R",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB223",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.11",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "0 in stock (4,000 expected Feb 2027, backorder allowed)",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0160",
+      "type": "C.CE.M.CHP",
+      "desc": "22pF 50V",
+      "partNos": [
+        "UB051220"
+      ],
+      "count": 3,
+      "plain": "22 pF 50 V chip ceramic capacitor, C0G/NP0 (stable, low-loss)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603JRNPO9BN220",
+          "series": "CC C0G",
+          "specs": "22 pF, ±5%, 50 V, C0G/NP0, 0603",
+          "why": "same value and voltage; C0G keeps the value stable",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603JRNPO9BN220",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.11",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "416,168 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0161",
+      "type": "C.CE.M.CHP",
+      "desc": "75pF 50V",
+      "partNos": [
+        "VJ901600"
+      ],
+      "count": 1,
+      "plain": "75 pF 50 V chip ceramic capacitor, C0G/NP0",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603JRNPO9BN750",
+          "series": "CC C0G",
+          "specs": "75 pF, ±5%, 50 V, C0G/NP0, 0603",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603JRNPO9BN750",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.13",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "11,502 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0162",
+      "type": "C.CE.M.CHP",
+      "desc": "220pF 50V",
+      "partNos": [
+        "UB012220"
+      ],
+      "count": 3,
+      "plain": "220 pF 50 V chip ceramic capacitor",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603KRX7R9BB221",
+          "series": "CC X7R",
+          "specs": "220 pF, ±10%, 50 V, X7R, 0603",
+          "why": "same value and voltage. The original dielectric is not recorded: if it is a tuning/filter cap use the C0G part CC0603JRNPO9BN221 instead",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB221",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.10",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "32,952 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Dielectric (X7R vs C0G) not captured for this 220 pF; confirm from the board marking or context."
+    },
+    {
+      "specId": "s0163",
+      "type": "C.CE.M.CHP",
+      "desc": "10pF 50V",
+      "partNos": [
+        "UB051100"
+      ],
+      "count": 3,
+      "plain": "10 pF 50 V chip ceramic capacitor, C0G/NP0",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603JRNPO9BN100",
+          "series": "CC C0G",
+          "specs": "10 pF, ±5%, 50 V, C0G/NP0, 0603",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603JRNPO9BN100",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.11",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "0 at DigiKey (4,000 expected Jan 2027)",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0164",
+      "type": "C.CE.M.CHP",
+      "desc": "33pF 50V",
+      "partNos": [
+        "UB051330",
+        "VJ900700"
+      ],
+      "count": 6,
+      "plain": "33 pF 50 V chip ceramic capacitor, C0G/NP0 (two Yamaha part numbers, same value)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603JRNPO9BN330",
+          "series": "CC C0G",
+          "specs": "33 pF, ±5%, 50 V, C0G/NP0, 0603",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603JRNPO9BN330",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.11",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "307,090 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0165",
+      "type": "C.CE.M.CHP",
+      "desc": "0.01µF 50V",
+      "partNos": [
+        "UB044100"
+      ],
+      "count": 5,
+      "plain": "10 nF 50 V chip multilayer ceramic capacitor (X7R decoupling)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603KRX7R9BB103",
+          "series": "CC X7R",
+          "specs": "10 nF, ±10%, 50 V, X7R, 0603",
+          "why": "same value and voltage; X7R",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB103",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.10",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "3,237,169 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0166",
+      "type": "C.CE.M.CHP",
+      "desc": "27pF 50V",
+      "partNos": [
+        "VJ900500"
+      ],
+      "count": 2,
+      "plain": "27 pF 50 V chip ceramic capacitor, C0G/NP0",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603JRNPO9BN270",
+          "series": "CC C0G",
+          "specs": "27 pF, ±5%, 50 V, C0G/NP0, 0603",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603JRNPO9BN270",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.11",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "34,653 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0169",
+      "type": "C.CE.M.CHP",
+      "desc": "39pF 50V",
+      "partNos": [
+        "VJ900900"
+      ],
+      "count": 1,
+      "plain": "39 pF 50 V chip ceramic capacitor, C0G/NP0",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603JRNPO9BN390",
+          "series": "CC C0G",
+          "specs": "39 pF, 50 V, C0G/NP0, 0603 (tolerance not shown on the results list)",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603JRNPO9BN390",
+              "linkVerified": true,
+              "urlKind": "keyword search showing a results list with this exact MPN",
+              "price": "0.10",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "not shown",
+              "accessed": "2026-12-03",
+              "note": "Tolerance and stock not shown."
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0171",
+      "type": "C.CE.M.CHP",
+      "desc": "18pF 50V",
+      "partNos": [
+        "VJ900100"
+      ],
+      "count": 1,
+      "plain": "18 pF 50 V chip ceramic capacitor, C0G/NP0",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603JRNPO9BN180",
+          "series": "CC C0G",
+          "specs": "18 pF, ±5%, 50 V, C0G/NP0, 0603",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603JRNPO9BN180",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.11",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "199,240 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0172",
+      "type": "C.CE.M.CHP",
+      "desc": "2pF 50V",
+      "partNos": [
+        "VJ898700"
+      ],
+      "count": 1,
+      "plain": "2 pF 50 V chip ceramic capacitor, C0G/NP0",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603CRNPO9BN2R0",
+          "series": "CC C0G",
+          "specs": "2.0 pF, ±0.25 pF, 50 V, C0G/NP0, 0603",
+          "why": "same value and voltage; tight tolerance suits a small tuning/filter value",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603CRNPO9BN2R0",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.16",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "21,382 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0173",
+      "type": "C.CE.M.CHP",
+      "desc": "0.22µF 25V",
+      "partNos": [
+        "UB245220"
+      ],
+      "count": 6,
+      "plain": "220 nF 25 V chip multilayer ceramic capacitor (0805, X7R)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0805KRX7R8BB224",
+          "series": "CC X7R",
+          "specs": "220 nF, ±10%, 25 V, X7R, 0805 (2012 metric)",
+          "why": "same value and voltage; X7R",
+          "fitNotes": "0805 footprint: confirm the original pad size. Check the original size (0805/1206) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0805KRX7R8BB224",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.19",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "65,569 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0181",
+      "type": "C.CE.M.CHP",
+      "desc": "47pF 50V",
+      "partNos": [
+        "UB051470"
+      ],
+      "count": 9,
+      "plain": "47 pF 50 V chip ceramic capacitor, C0G/NP0",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603JRNPO9BN470",
+          "series": "CC C0G",
+          "specs": "47 pF, ±5%, 50 V, C0G/NP0, 0603",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603JRNPO9BN470",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.11",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "60,118 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0182",
+      "type": "C.CE.M.CHP",
+      "desc": "100pF 50V",
+      "partNos": [
+        "UB052100"
+      ],
+      "count": 22,
+      "plain": "100 pF 50 V chip ceramic capacitor, C0G/NP0",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603JRNPO9BN101",
+          "series": "CC C0G",
+          "specs": "100 pF, ±5%, 50 V, C0G/NP0, 0603",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603JRNPO9BN101",
+              "linkVerified": true,
+              "urlKind": "keyword search showing a results list with this exact MPN",
+              "price": "0.11",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "not shown",
+              "accessed": "2026-12-03",
+              "note": "Stock not shown; the second list entry's spec was not fully readable."
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0184",
+      "type": "C.CE.M.CHP",
+      "desc": "470pF 50V",
+      "partNos": [
+        "UB012470"
+      ],
+      "count": 1,
+      "plain": "470 pF 50 V chip ceramic capacitor, X7R",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "YAGEO",
+          "mpn": "CC0603KRX7R9BB471",
+          "series": "CC X7R",
+          "specs": "470 pF, ±10%, 50 V, X7R, 0603",
+          "why": "same value and voltage; X7R",
+          "fitNotes": "Chip package: original size not captured in the data; check the board pad size (0603/0805) before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB471",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.10",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "140,274 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0186",
+      "type": "C.CE.TUBLR",
+      "desc": "0.1µF 50V",
+      "partNos": [
+        "VH053100"
+      ],
+      "count": 9,
+      "plain": "100 nF 50 V tubular ceramic capacitor (leaded)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K104K15X7RF5UH5",
+          "series": "K series X7R",
+          "specs": "100 nF, ±10%, 50 V, X7R, 5.00 mm pitch",
+          "why": "same value and voltage; tubular type has no modern equivalent, so radial X7R is used",
+          "fitNotes": "5.00 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K104K15X7RF5UH5",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.29",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "12,788 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Original tubular part (decoupling, DSP and VIDEO boards): replace with the radial form; verify the lead pitch on the board."
+    },
+    {
+      "specId": "s0248",
+      "type": "C.CE.TUBLR",
+      "desc": "470pF 50V",
+      "partNos": [
+        "VF466900"
+      ],
+      "count": 4,
+      "plain": "470 pF 50 V tubular ceramic capacitor (leaded)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K471K15X7RF5UH5",
+          "series": "K series X7R",
+          "specs": "470 pF, ±10%, 50 V, X7R, 5.00 mm pitch",
+          "why": "same value and voltage; radial replacement for tubular",
+          "fitNotes": "5.00 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K471K15X7RF5UH5",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.04774 (qty 20,000)",
+              "currency": "USD",
+              "qty": 20000,
+              "stock": "not normally stocked; 18-week lead time",
+              "accessed": "2026-12-03",
+              "note": "Qty-1 price not shown; listed Active."
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Stock is limited at DigiKey (18-week lead)."
+    },
+    {
+      "specId": "s0249",
+      "type": "C.CE.TUBLR",
+      "desc": "3300pF 16V",
+      "partNos": [
+        "VG279600"
+      ],
+      "count": 1,
+      "plain": "3.3 nF tubular ceramic capacitor, 16 V",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K332K15X7RF5UH5",
+          "series": "K series X7R",
+          "specs": "3.3 nF, ±10%, 50 V, X7R, 5.00 mm pitch",
+          "why": "same value; 50 V is above the 16 V original. No 16 V radial 3.3 nF part was found in a DigiKey search",
+          "fitNotes": "5.00 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K332K15X7RF5UH5",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.04729 (qty 20,000)",
+              "currency": "USD",
+              "qty": 20000,
+              "stock": "not normally stocked; 18-week lead time",
+              "accessed": "2026-12-03",
+              "note": "Qty-1 price not shown; listed Active."
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Only a 50 V radial was found; the higher voltage is acceptable for this position."
+    },
+    {
+      "specId": "s0250",
+      "type": "C.CE.TUBLR",
+      "desc": "820pF 50V",
+      "partNos": [
+        "VG279000"
+      ],
+      "count": 2,
+      "plain": "820 pF 50 V tubular ceramic capacitor",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K821K15X7RF5UH5",
+          "series": "K series X7R",
+          "specs": "820 pF, ±10%, 50 V, X7R, 5.00 mm pitch",
+          "why": "same value and voltage; radial replacement",
+          "fitNotes": "5.00 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K821K15X7RF5UH5",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.05224 (qty 20,000)",
+              "currency": "USD",
+              "qty": 20000,
+              "stock": "not normally stocked; 18-week lead time",
+              "accessed": "2026-12-03",
+              "note": "Qty-1 price not shown; listed Active."
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0251",
+      "type": "C.CE.TUBLR",
+      "desc": "33pF 50V",
+      "partNos": [
+        "VG277000"
+      ],
+      "count": 3,
+      "plain": "33 pF 50 V tubular ceramic capacitor, small value (use C0G)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K330J15C0GF5TL2",
+          "series": "K series C0G",
+          "specs": "33 pF, ±5%, 50 V, C0G/NP0, 2.50 mm pitch, body 4.0 x 2.6 mm",
+          "why": "same value and voltage; C0G is the stable dielectric used for small values",
+          "fitNotes": "2.50 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K330J15C0GF5TL2",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.27",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "19,167 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0252",
+      "type": "C.CE.TUBLR",
+      "desc": "0.01µF 16V",
+      "partNos": [
+        "VF467300"
+      ],
+      "count": 4,
+      "plain": "10 nF 16 V tubular ceramic capacitor (same part number as s0094)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K103K15X7RF5UH5",
+          "series": "K series X7R",
+          "specs": "10 nF, ±10%, 50 V, X7R, 5.00 mm pitch",
+          "why": "same value; 50 V above the 16 V original",
+          "fitNotes": "5.00 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K103K15X7RF5UH5",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.24",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "24,244 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0253",
+      "type": "C.CE.TUBLR",
+      "desc": "2.2pF 50V",
+      "partNos": [
+        "VG272400"
+      ],
+      "count": 1,
+      "plain": "2.2 pF 50 V tubular ceramic capacitor, C0G",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "TDK",
+          "mpn": "FA18C0G1H2R2CNU06",
+          "series": "FA C0G",
+          "specs": "2.2 pF, ±0.25 pF, 50 V, C0G/NP0, 2.50 mm pitch, body 4.0 x 2.5 mm",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "2.50 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=FA18C0G1H2R2CNU06",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.28",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "4,526 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Tolerance is ±0.25 pF in the new part; check the original tolerance if it is critical."
+    },
+    {
+      "specId": "s0254",
+      "type": "C.CE.TUBLR",
+      "desc": "20pF 50V",
+      "partNos": [
+        "VG273900"
+      ],
+      "count": 1,
+      "plain": "20 pF 50 V tubular ceramic capacitor",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K220J15C0GF5TL2",
+          "series": "K series C0G",
+          "specs": "22 pF, ±5%, 50 V, C0G/NP0, 2.50 mm pitch",
+          "why": "NEAREST value only (22 pF, not 20 pF). No 20 pF radial was found in a DigiKey search (K200J15C0GF5TL2 not found)",
+          "fitNotes": "2.50 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K220J15C0GF5TL2",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.27",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "17,682 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Not an exact match: a 10% value change. Use only if the circuit tolerates it, or have a technician check it."
+    },
+    {
+      "specId": "s0255",
+      "type": "C.CE.TUBLR",
+      "desc": "3.3pF 50V",
+      "partNos": [
+        "VG272600"
+      ],
+      "count": 1,
+      "plain": "3.3 pF 50 V tubular ceramic capacitor, C0G",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "TDK",
+          "mpn": "FA18C0G1H3R3CNU06",
+          "series": "FA C0G",
+          "specs": "3.3 pF, ±0.25 pF, 50 V, C0G/NP0, 2.50 mm pitch",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "2.50 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=FA18C0G1H3R3CNU06",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.30",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "14,521 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0256",
+      "type": "C.CE.TUBLR",
+      "desc": "15pF 50V",
+      "partNos": [
+        "VG273600"
+      ],
+      "count": 2,
+      "plain": "15 pF 50 V tubular ceramic capacitor, C0G",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K150J15C0GF5TL2",
+          "series": "K series C0G",
+          "specs": "15 pF, ±5%, 50 V, C0G/NP0, 2.50 mm pitch",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "2.50 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K150J15C0GF5TL2",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.27",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "28,225 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0257",
+      "type": "C.CE.TUBLR",
+      "desc": "220pF 50V",
+      "partNos": [
+        "VG278400"
+      ],
+      "count": 1,
+      "plain": "220 pF 50 V tubular ceramic capacitor, C0G",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K221J15C0GF5TL2",
+          "series": "K series C0G",
+          "specs": "220 pF, ±5%, 50 V, C0G/NP0, 2.50 mm pitch",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "2.50 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K221J15C0GF5TL2",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.31",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "21,310 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0258",
+      "type": "C.CE.TUBLR",
+      "desc": "120pF 50V",
+      "partNos": [
+        "VG278100"
+      ],
+      "count": 1,
+      "plain": "120 pF 50 V tubular ceramic capacitor, C0G",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K121J15C0GF5TL2",
+          "series": "K series C0G",
+          "specs": "120 pF, ±5%, 50 V, C0G/NP0, 2.50 mm pitch",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "2.50 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K121J15C0GF5TL2",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.31",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "11,040 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0326",
+      "type": "C.CE.TUBLR",
+      "desc": "1000pF 50V",
+      "partNos": [
+        "VF467000"
+      ],
+      "count": 3,
+      "plain": "1 nF 50 V tubular ceramic capacitor",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K102K15X7RF5UH5",
+          "series": "K series X7R",
+          "specs": "1 nF, ±10%, 50 V, X7R, 5.00 mm pitch",
+          "why": "same value and voltage; radial replacement",
+          "fitNotes": "5.00 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K102K15X7RF5UH5",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.04608 (qty 20,000)",
+              "currency": "USD",
+              "qty": 20000,
+              "stock": "not normally stocked; 18-week lead time",
+              "accessed": "2026-12-03",
+              "note": "Qty-1 price not shown; listed Active."
+            }
+          ],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K102K15X7RF5TH5",
+          "series": "K series X7R",
+          "specs": "1 nF, 50 V, X7R, radial (pitch and size not shown)",
+          "why": "same value and voltage; alternative ordering code",
+          "fitNotes": "Confirm pitch on the board before ordering.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K102K15X7RF5TH5",
+              "linkVerified": true,
+              "urlKind": "keyword search showing a results list with this exact MPN",
+              "price": "0.26",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "not shown",
+              "accessed": "2026-12-03",
+              "note": "Currency not shown on the price line."
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0323",
+      "type": "C.CE",
+      "desc": "22pF 50V",
+      "partNos": [
+        "FG251220"
+      ],
+      "count": 2,
+      "plain": "22 pF 50 V ceramic disc (leaded, radial), C0G-type small value",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K220J15C0GF5TL2",
+          "series": "K series C0G",
+          "specs": "22 pF, ±5%, 50 V, C0G/NP0, 2.50 mm pitch",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "2.50 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K220J15C0GF5TL2",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.27",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "17,682 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0324",
+      "type": "C.CE",
+      "desc": "100pF 50V",
+      "partNos": [
+        "FG212100"
+      ],
+      "count": 4,
+      "plain": "100 pF 50 V ceramic disc (leaded, radial), C0G-type small value",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay Beyschlag/Draloric/BC Components",
+          "mpn": "K101J15C0GF5TL2",
+          "series": "K series C0G",
+          "specs": "100 pF, ±5%, 50 V, C0G/NP0, 2.50 mm pitch",
+          "why": "same value and voltage; C0G",
+          "fitNotes": "2.50 mm pitch, body 4.0 x 2.6 mm. Original lead pitch/body not captured in the data; check the board hole spacing (pitch given for the new part).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/result?keywords=K101J15C0GF5TL2",
+              "linkVerified": true,
+              "urlKind": "keyword search that lands on the product page",
+              "price": "0.27",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "5,700 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": null
+    },
+    {
+      "specId": "s0268",
+      "type": "C.CE",
+      "desc": "15p 500V",
+      "partNos": [
+        "VR516400"
+      ],
+      "count": 2,
+      "plain": "15 pF 500 V ceramic disc (leaded), high-voltage small value",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "No Active 15 pF 500 V ceramic disc was found. Only two Vishay parts matched (D150G20C0GL63J5R and D150G20C0GL65J5R, both Obsolete, 5.00 mm pitch). The 500 V rating is needed for this position (VIDEO C312/C319), so the 50 V C0G parts (e.g. K150J15C0GF5TL2) are NOT acceptable substitutes. Options: a 500 V-rated new-old-stock part (quality risk) or a 500 V C0G disc from a maker not yet checked (Murata DE1 series, KYOCERA AVX) confirmed on its datasheet."
+    },
+    {
+      "specId": "s0261",
+      "type": "C.CE",
+      "desc": "0.01µF 275V",
+      "partNos": [
+        "VV975400"
+      ],
+      "count": 1,
+      "plain": "10 nF 275 V safety-recognised ceramic capacitor (mains-connected, VIDEO C104)",
+      "safety": true,
+      "safetyNote": "Safety-critical. No in-production safety-rated part with 10 nF and 275 V was found in a DigiKey search (searched for X1/275 VAC; nothing returned). Do NOT substitute a general-purpose 50 V ceramic or film capacitor. Use the Yamaha part (VV975400) or have a qualified technician source a certified X1/Y-class part whose class, AC/DC voltage, capacitance and lead pitch are checked against the original's marking.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Reason for no match: the original's safety class and AC rating are not captured in the data. Read the marking on the original part before sourcing."
+    }
+  ]
+}

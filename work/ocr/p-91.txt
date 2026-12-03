@@ -1,0 +1,4 @@
+# OCR of PDF page 91 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  266 | 65:DSP-A1
+  594 | 217:DSP-A1   680:41
+  933 | 214:YAMAHA

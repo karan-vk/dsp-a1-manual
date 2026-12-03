@@ -1,0 +1,59 @@
+# OCR of PDF page 33 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  127 | 225:DSP-A1
+  241 | 63:DSP-A1
+  426 | 220:IC5 : YSS249 (P.C.B. DSP)   680:SP)
+  475 | 221:AC3PLav   225:АС3PLav
+  579 | 251:No.   412:Name   613:I/0   1281:Function
+  628 | 275:1   361:VDD   696:+5V power supply   800:wer supply
+  678 | 269:2   364:TESTCKO   694:Test terminal (norma   696:Test terminal (normally unconnected)   800:rminal (normally unconnected)
+  728 | 273:3   361:TESTIOO   606:Itp   696:Test terminal (norma   696:Test terminal (normally unconnected)   800:rminal (normally unconnected)
+  779 | 269:4   361:TESTI01   612:Itp   624:tp.   696:Test terminal (norma   696:Test terminal (normally unconnected)   800:rminal (normally unconnected)
+  828 | 272:5   361:TESTI02   612:Itp   696:Test terminal (norma   696:Test terminal (normally unconnected)   800:rminal (normally unconnected)
+  878 | 269:6   361:TESTI03   612:Itp   696:Test terminal (norma   696:Test terminal (normally unconnected)   800:rminal (normally unconnected)
+  928 | 273:7   361:TESTI04   612:Itp   694:Test terminal (norma   696:Test terminal (normally unconnected)   800:rminal (normally unconnected)
+  979 | 269:8   362:ХI   620:Ic   696:Crystal oscillator connecting terminal (5.0MHz ~ 40.0MHz)   696:Crystal oscillator con   800:oscillator connecting terminal (5.0MHz ~ 40.0MHz)   1480:(ZHV
+ 1029 | 269:9   364:xO   696:Crystal oscillator connecting terminal   696:Crystal oscillator con   800:oscillator connecting terminal
+ 1077 | 264:10   361:VSS   696:Ground terminal   800:I terminal
+ 1128 | 262:11   364:CРО   612:AO   696:PLL output terminal (connected to VIN through external analog filter circuit)   698:PLL output terminal   1480:al analog filter circuit)
+ 1179 | 262:12   361:TESTI05   612:Itp   693:Test terminal (normally unconnected)   694:Test terminal (norma   800:rminal (normally unconnected)
+ 1229 | 262:13   361:TESTR1   587:ltp   613:Itp   694:Test terminal (norma   696:Test termina. (normally unconnected)   800:rminal (normally unconnected)
+ 1279 | 262:14   361:TESTR2   612:Itp   693:Test terminal (normally unconnected)   694:Test terminal (norma
+ 1329 | 262:15   361:TESTI06   612:Itp   693:Test terminal (normally unconnected)   694:Test terminal (norma   800:rminal (normally unconnected)
+ 1379 | 262:16   361:TESTI07   612:Itp   695:Test terminal (norma   696:Test terminal (normally unconnected)   800:rminal (normally unconnected)
+ 1429 | 262:17   361:TEST108   612:Itp   693:Test terminal (normally unconnected)   694:Test terminal (norma   800:rminal (normally unconnected)
+ 1479 | 262:18   361:TEST109   612:Itp   693:Test terminal (norma   693:Test terminal (normally unconnected)   800:rminal (normally unconnected)
+ 1528 | 262:19   359:VIN   617:AI   696:PLL input terminal (connected to CPO through external analog filter circuit)   696:PLL input terminal (c   1480:al analog filter circuit)
+ 1578 | 259:20   361:VREF   617:AI   621:AI .   693:PLL input terminal (connected to VDD through external analog filter circuit)   696:PLL input terminal (c   1480:al analog filter circuit)
+ 1630 | 259:21   361:VDD   693:+5V power supply   800:wer supply
+ 1679 | 259:22   361:TESTI10   612:Itp   693:Test terminal (normally unconnected)   694:Test terminal (norma   800:rminal (normally unconnected)
+ 1729 | 259:23   358:TESTI11   612:Itp   693:Test terminal (norma   693:Test terminal (normally unconnected)   800:rminal (normally unconnected)
+ 1778 | 259:24   361:TESTI12   612:Itp   693:Test terminal (normally unconnected)   694:Test terminal (norma   800:rminal (normally unconnected)
+ 1829 | 259:25   361:TESTI13   612:Itp   691:Test terminal (normally unconnected)   693:Test terminal (norma   800:rminal (normally unconnected)
+ 1878 | 259:26   361:TESTI14   612:Itp   691:Test terminal (normally unconnected)   693:Test terminal (norma   800:rminal (normally unconnected)
+ 1928 | 259:27   361:TESTI15   612:Itp   693:Test terminal (normally unconnected)   693:Test terminal (norma   800:rminal (normally unconnected)
+ 1977 | 259:28   361:TESTI16   610:Itp   690:Test terminal (normally unconnected)   693:Test terminal (norma   800:rminal (normally unconnected)
+ 2027 | 259:29   361:TESTI17   612:Itp   691:Test terminal (normally unconnected)   693:Test terminal (norma   800:rminal (normally unconnected)
+ 2076 | 259:30   361:VSS   693:Ground terminal   800:terminal
+ 2128 | 259:31   358:VDD   690:+5V power supply   800:wer supply
+ 2178 | 259:32   361:OPORTO   625:•   693:General purpose output terminal   694:General purpose out   800:ll purpose output terminal
+ 2228 | 259:33   361:OPORT1   625:•   693:General purpose output terminal   694:General purpose out   800:l purpose output terminal
+ 2279 | 259:34   361:OPORT2   625:•   693:General purpose output terminal   693:General purpose out   800:I purpose output terminal
+ 2328 | 259:35   361:OPORT3   693:General purpose output terminal   694:General purpose out   800:l purpose output terminal
+ 2379 | 259:36   361:OPORT4   693:General purpose output terminal   694:General purpose out   800:l purpose output terminal
+ 2429 | 259:37   361:OPORT5   693:General purpose out   693:General purpose output terminal   799:purpose output terminal   800:il purpose output terminal
+ 2479 | 259:38   361:OPORT6   693:General purpose output terminal   694:General purpose out   800:l purpose output terminal
+ 2529 | 259:39   361:OPORT7   691:General purpose output terminal   693:General purpose out   800:l purpose output terminal
+ 2576 | 256:40   361:VSS   693:Ground terminal   800:I terminal
+ 2627 | 259:41   361:VDD   693:+5V power supply   800:wer supply
+ 2679 | 256:42   361:TESTI18   610:Itp   693:Test terminal (norma   693:Test terminal (normally unconnected)   800:minal (normally unconnected)
+ 2729 | 259:43   361:TESTI19   612:Itp   693:Test terminal (norma   693:Test terminal (normally unconnected)   800:minal (normally unconnected)
+ 2778 | 259:44   361:TESTI20   612:Itp   693:Test terminal (norma   693:Test terminal (normally unconnected)   800:minal (normally unconnected)
+ 2830 | 256:45   361:SDO2   693:PCM output terminal (C/LFE output at AC-3, C/S output at Pro Logic)   695:PCM output terminal   800:utput terminal (C/LFE output at AC-3, C/S output at Pro Logic).   1480:ut at Pro Logic)
+ 2878 | 256:46   361:SDO1   693:PCM output terminal (LS/RS output at AC-3, Lt/Rt output at Pro Logic)   694:PCM output terminal   1480:out at Pro Logic)
+ 2928 | 259:47   361:SDO0   622:•   693:PCM output terminal (L/R output both ạt AC-3 and at Pro Logic)   695:PCM output terminal   1480:Pro Logic)
+ 2979 | 256:48   361:SDOBCK   612:Itp   693:Bit clock input terminal for SDO output signal   693:Bit clock input termin   800:k input terminal for SDO output signal
+ 3029 | 256:49   361:SDOWCK   612:Itp   693:Word clock input terminal for SDO output signal   693:Word clock input terr   800:lock input terminal for SDO output signal
+ 3078 | 259:50   361:VSS   693:Ground terminal   800:terminal
+ 3129 | 259:51   358:VDD   693:+5V power supply   800:wer supply
+ 3177 | 259:52   361:AC3DATA   693:AC-3 data detect terr   693:AC-3 data detect terminal   800:ata detect terminal
+ 3284 | 136:31

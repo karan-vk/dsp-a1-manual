@@ -1,0 +1,1132 @@
+{
+  "_doc": "The SET MENU TABLE and the two dimension drawings from manual page 5 (pdf page 7). `setMenu` has one object per printed table line, in printed order: `no` is the number of the menu item the line belongs to ('1A', '2', ...); `group` is the numbered top-level item it sits under; `item` the SET MENU column; `preset` the PRESET VALUE column and `range` the SETTING RANGES column, verbatim (null = cell empty). Lines that continue an item (the three LOW FREQ. TEST parameters, the two STD scale lines) repeat the item's `no` with `continuation: true` and name the parameter in `param`; group heading lines have `isGroupHeader: true`. `presetInterpreted` / `rangeInterpreted` give my reading where the table's columns are used irregularly. Ranges are written with 'to' (for example '0.0 to 1.0') and '–' is the minus sign. `beginner` (what the setting does) is NOT in the manual: it is derived from the menu strings and general practice, labelled in `beginnerSrc`. `dimensions` has one object per drawing: `values[]` lists every printed dimension with mm (number), inch (string as printed, without the inch mark), `asPrinted`, the view it is drawn on and `at` (centre of the printed number); `what` is my naming of the dimension (`whatSrc`). Weight is not on this page; it is copied from the specification page with its own src. Extra fields: `tableSrc`, `columns`, `howToUse`, `unitsNote`, `checks`; on the item 4 / 4A lines `operationalLabel` = the label confirmed by Yamaha's owner's manual (DTS SET) where the service table misprints the heading (kept as printed in `item`/`group`).",
+  "_task": "T01",
+  "_pages": [
+    7
+  ],
+  "title": "SET MENU TABLE",
+  "tableSrc": {
+    "pdfPage": 7,
+    "manualPage": "5",
+    "bbox": [
+      212,
+      365,
+      1690,
+      1275
+    ]
+  },
+  "columns": [
+    "No.",
+    "SET MENU",
+    "PRESET VALUE",
+    "SETTING RANGES"
+  ],
+  "howToUse": {
+    "beginner": "The SET MENU is the amplifier's set-up menu, reached with the SET MENU –/+ and NEXT buttons behind the front-panel door (drawn on the cover). 'Preset value' is the factory setting: what you should see after the memory has been reset or the back-up has been lost. After a repair, compare the unit's settings with this table, a 'fault' such as no subwoofer output or a silent center speaker is often just a setting (1D set to MAIN, 1A set to NONE).",
+    "beginnerSrc": {
+      "kind": "derived",
+      "basis": "table headings; SET MENU / NEXT buttons on the cover's front-panel drawing",
+      "confidence": "medium"
+    }
+  },
+  "setMenu": [
+    {
+      "no": "1",
+      "group": "1. SPEAKER SET",
+      "item": "SPEAKER SET",
+      "preset": null,
+      "range": null,
+      "isGroupHeader": true,
+      "beginner": "Heading for the six settings (1A–1F) that tell the amplifier what speakers are connected, so it can send the bass to speakers that can handle it.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          468,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "1A",
+      "group": "1. SPEAKER SET",
+      "item": "CENTER SPEAKER",
+      "preset": "LARGE",
+      "range": "LARGE/SMALL/NONE",
+      "beginner": "Tells the amplifier whether the center speaker is a big full-range one (LARGE), a small one that should not get deep bass (SMALL), or not fitted at all (NONE; the center sound is then shared between the main left and right speakers).",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          509,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "1B",
+      "group": "1. SPEAKER SET",
+      "item": "REAR SPEAKER",
+      "preset": "LARGE",
+      "range": "LARGE/SMALL",
+      "beginner": "The same choice for the rear (surround) speakers: LARGE sends them the full range, SMALL redirects their deep bass elsewhere.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          552,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "1C",
+      "group": "1. SPEAKER SET",
+      "item": "MAIN SPEAKER",
+      "preset": "LARGE",
+      "range": "LARGE/SMALL",
+      "beginner": "The same choice for the main left and right speakers.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          593,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "1D",
+      "group": "1. SPEAKER SET",
+      "item": "LFE/BASS OUT",
+      "preset": "SUBWOOFER",
+      "range": "SUBWOOFER/MAIN/BOTH",
+      "beginner": "Chooses where the film's bass-effects channel (LFE) and the deep bass taken from any speakers set to SMALL are sent. SUBWOOFER: both go to the subwoofer output. MAIN (for a system without a subwoofer): both go to the main speakers, which also keep their own full-range sound. BOTH: like SUBWOOFER, the LFE channel and the redirected bass go to the subwoofer; in addition, when the main speakers are set to LARGE, the low bass of the main channels is played by the main speakers and also copied to the subwoofer. BOTH does not send the LFE channel to the main speakers.",
+      "beginnerSrc": {
+        "kind": "external",
+        "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=29",
+        "localCopy": "work/tmp/T22a-pages/om/DSP-A1_om.pdf",
+        "confidence": "high",
+        "basis": "Yamaha DSP-A1 owner's manual, SET MENU item 1D. LFE/BASS OUT (Choices SW/MAIN/BOTH): routing of LFE and redirected bass for each choice. The service manual prints only the menu strings."
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          635,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "1E",
+      "group": "1. SPEAKER SET",
+      "item": "FRONT MIX",
+      "preset": "OFF-7ch",
+      "range": "OFF-7ch/ON-5ch",
+      "beginner": "The DSP-A1 has two extra 'front effect' speaker channels. OFF-7ch keeps them separate (seven speakers in use); ON-5ch mixes the front-effect sound into the main speakers for a five-speaker system without front-effect speakers.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          677,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "1F",
+      "group": "1. SPEAKER SET",
+      "item": "MAIN LEVEL",
+      "preset": "NORMAL",
+      "range": "NORMAL/–10dB",
+      "beginnerBasis": "menu strings + block diagram (pdf page 41): box 'MAIN LEVEL 0/-10dB Q348, 365' before the main pre-outs",
+      "beginner": "Lowers the level of the main channels by 10 dB when set to –10dB: for very sensitive main speakers or an external power amplifier with high gain. The block diagram shows this as a 'MAIN LEVEL 0/-10dB' stage in the main-channel path.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          719,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "2",
+      "group": "2. LOW FREQ. TEST",
+      "item": "LOW FREQ. TEST",
+      "preset": "TONE : OFF",
+      "range": "ON/OFF",
+      "param": "TONE",
+      "beginner": "A built-in low-frequency test tone, used to balance the subwoofer against the other speakers. This first line switches the tone on or off.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          760,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "2",
+      "group": "2. LOW FREQ. TEST",
+      "item": "LOW FREQ. TEST",
+      "preset": "OUTPUT : MAIN L",
+      "range": "L/C/R/RS/LS/SW/FRONT",
+      "param": "OUTPUT",
+      "continuation": true,
+      "beginner": "Chooses which speaker output the test tone is sent to: main left, center, main right, right surround, left surround, subwoofer or the front-effect pair.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          800,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "2",
+      "group": "2. LOW FREQ. TEST",
+      "item": "LOW FREQ. TEST",
+      "preset": "FREQUENCY : 88Hz",
+      "range": "35 to 250Hz",
+      "param": "FREQUENCY",
+      "continuation": true,
+      "beginner": "Sets the pitch of the test tone anywhere from 35 Hz to 250 Hz (starting value 88 Hz).",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          842,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "3",
+      "group": "3. DOLBY DIGITAL SET",
+      "item": "DOLBY DIGITAL SET",
+      "preset": null,
+      "range": null,
+      "isGroupHeader": true,
+      "beginner": "Heading for the settings that apply only when a Dolby Digital (AC-3) signal is being decoded.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          884,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "3A",
+      "group": "3. DOLBY DIGITAL SET",
+      "item": "LFE LEVEL",
+      "preset": "0dB",
+      "range": "–20dB to 0dB",
+      "beginner": "Lets you turn the Dolby Digital bass-effects (LFE) channel down by up to 20 dB if explosions and rumbles are too heavy for the speakers. 0 dB is the level the film-makers intended.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          925,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "3B",
+      "group": "3. DOLBY DIGITAL SET",
+      "item": "DYNAMIC RANGE",
+      "preset": "MAX",
+      "range": "MAX/STD/MIN",
+      "beginner": "Controls how big the difference between the quietest and loudest sounds of a Dolby Digital soundtrack is. MAX is the full cinema range; STD is a moderate range for normal home listening; MIN squeezes it most, for late-night listening at low volume.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          965,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "3B",
+      "group": "3. DOLBY DIGITAL SET",
+      "item": "DYNAMIC RANGE",
+      "preset": "HIGH LEVEL CUT SCALE",
+      "range": "1.0   0.0 to 1.0",
+      "sublabel": "STD :",
+      "param": "HIGH LEVEL CUT SCALE",
+      "presetInterpreted": "1.0",
+      "rangeInterpreted": "0.0 to 1.0",
+      "continuation": true,
+      "note": "In this row and the next the table prints the parameter NAME in the PRESET VALUE column and puts both the preset (1.0) and the range (0.0 to 1.0) in the SETTING RANGES column. 'STD :' is printed in the SET MENU column, marking these as sub-settings of DYNAMIC RANGE = STD.",
+      "beginner": "Fine adjustment used with the STD setting: how strongly the loudest passages are turned down. 1.0 applies the full amount of reduction the soundtrack asks for; 0.0 applies none.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1007,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "3B",
+      "group": "3. DOLBY DIGITAL SET",
+      "item": "DYNAMIC RANGE",
+      "preset": "LOW LEVEL BOOST SCALE",
+      "range": "1.0   0.0 to 1.0",
+      "sublabel": "STD :",
+      "param": "LOW LEVEL BOOST SCALE",
+      "presetInterpreted": "1.0",
+      "rangeInterpreted": "0.0 to 1.0",
+      "continuation": true,
+      "beginner": "Fine adjustment used with the STD setting: how strongly the quietest passages are turned up. 1.0 applies the full boost; 0.0 none.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1048,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "4",
+      "group": "4. DOLBY DIGITAL SET",
+      "item": "DOLBY DIGITAL SET",
+      "preset": null,
+      "range": null,
+      "isGroupHeader": true,
+      "sic": true,
+      "note": "Printed exactly as 'DOLBY DIGITAL SET' for both item 3 and item 4 (kept as printed, sic). Yamaha's owner's manual names item 4 'DTS SET' and item 4A 'LFE LEVEL', so the operational label is DTS SET.",
+      "beginner": "Heading for the DTS settings. The service manual prints 'DOLBY DIGITAL SET' here a second time; Yamaha's owner's manual names this group '4. DTS SET', so the repeated Dolby heading is a misprint.",
+      "beginnerSrc": {
+        "kind": "external",
+        "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=36",
+        "localCopy": "work/tmp/T22a-pages/om/DSP-A1_om.pdf",
+        "confidence": "high",
+        "basis": "Owner's manual: '4. DTS SET' with '4A. LFE LEVEL' (Adjusting the output level at the LFE channel)."
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1090,
+          1682,
+          42
+        ]
+      },
+      "operationalLabel": "DTS SET"
+    },
+    {
+      "no": "4A",
+      "group": "4. DOLBY DIGITAL SET",
+      "item": "LFE LEVEL",
+      "preset": "0dB",
+      "range": "–10dB to +10dB",
+      "beginner": "Level of the bass-effects (LFE) channel of DTS soundtracks: it can be lowered or raised by up to 10 dB (factory setting 0 dB). The Dolby Digital LFE level is item 3A.",
+      "beginnerSrc": {
+        "kind": "external",
+        "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=36",
+        "localCopy": "work/tmp/T22a-pages/om/DSP-A1_om.pdf",
+        "confidence": "high",
+        "basis": "Owner's manual: 4. DTS SET / 4A. LFE LEVEL."
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1132,
+          1682,
+          42
+        ]
+      },
+      "operationalLabel": "4A. LFE LEVEL (DTS)"
+    },
+    {
+      "no": "5",
+      "group": "5. CENTER DELAY",
+      "item": "CENTER DELAY",
+      "preset": "0ms",
+      "range": "0ms to 5ms",
+      "beginner": "Delays the center speaker's sound by up to 5 thousandths of a second. If the center speaker is closer to you than the main speakers, a small delay makes its sound arrive at the same moment as theirs.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1174,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "6",
+      "group": "6. CENTER GRAPHIC EQ.",
+      "item": "CENTER GRAPHIC EQ.",
+      "preset": "EACH ch : 0dB",
+      "range": "100Hz to 10kHz, –6dB to +6dB",
+      "beginnerBasis": "menu strings + specification page 'Center Graphic Equalizer: Frequency 100/300/1k/3k/10k, Boost/Cut ±6dB'",
+      "beginner": "A five-band tone equaliser for the center speaker only (bands at 100 Hz, 300 Hz, 1 kHz, 3 kHz and 10 kHz according to the specification page), each band adjustable from –6 dB to +6 dB. Used to match the center speaker's tone to the main speakers.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1216,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "7",
+      "group": "7. CINEMA EQ.",
+      "item": "CINEMA EQ.",
+      "preset": "ALL “OFF”",
+      "range": "L, C, R EQ/FRONT EQ/REAR EQ ON/OFF",
+      "beginner": "A treble-shaping equaliser for film sound, in three separately switchable parts: one for the left/center/right speakers, one for the front-effect speakers and one for the rear speakers. All three start switched off.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1258,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "7A",
+      "group": "7. CINEMA EQ.",
+      "item": "L, C, R EQ.",
+      "preset": "HIGH 12.7kHz, –3dB PEQ 12.7kHz, –4dB",
+      "range": "HIGH, PEQ :   1kHz to 12.7kHz",
+      "rangeNote": "The SETTING RANGES cell for 7A–7C is shared: line 1 'HIGH, PEQ : 1kHz to 12.7kHz' (frequency range, printed on the 7A line) and line 2 'GAIN : –9dB to +6dB' (printed on the 7B line).",
+      "beginner": "Cinema EQ for the left, center and right speakers. HIGH is a shelving filter (tilts everything above its frequency); PEQ is a parametric filter (lifts or cuts a band around its frequency). Each has a frequency from 1 kHz to 12.7 kHz and a gain from –9 dB to +6 dB.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1300,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "7B",
+      "group": "7. CINEMA EQ.",
+      "item": "FRONT EQ.",
+      "preset": "HIGH 12.7kHz, 0dB PEQ 8kHz, –3dB",
+      "range": "GAIN :   –9dB to +6dB",
+      "rangeInterpreted": "HIGH, PEQ : 1kHz to 12.7kHz; GAIN : –9dB to +6dB (shared with 7A and 7C)",
+      "beginner": "The same two filters for the front-effect speakers.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1341,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "7C",
+      "group": "7. CINEMA EQ.",
+      "item": "REAR EQ.",
+      "preset": "HIGH 12.7kHz, 0dB PEQ 8kHz, –3dB",
+      "range": null,
+      "rangeInterpreted": "HIGH, PEQ : 1kHz to 12.7kHz; GAIN : –9dB to +6dB (shared with 7A and 7B; nothing is printed on the 7C line itself)",
+      "beginner": "The same two filters for the rear (surround) speakers.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1383,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "8",
+      "group": "8. PARAMETER INITIALIZE",
+      "item": "PARAMETER INITIALIZE",
+      "preset": "OFF",
+      "range": "PROGRAM 1 to 12",
+      "beginner": "Resets the adjustable parameters of one sound-field program (1 to 12) back to the factory values. Useful when a program sounds odd because someone has changed its settings (the factory values are in the parameter table on manual page 4).",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1425,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "9",
+      "group": "9. MEMORY GUARD",
+      "item": "MEMORY GUARD",
+      "preset": "OFF",
+      "range": "ON/OFF",
+      "beginner": "A lock. When ON, the program parameters and menu settings cannot be changed by accident. If a customer says the settings 'won't change', check this first.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1466,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "10",
+      "group": "10. VCR3 VIDEO OUT",
+      "item": "VCR3 VIDEO OUT",
+      "preset": "REC OUT",
+      "range": "REC OUT/MONITOR",
+      "beginnerBasis": "menu strings + the note box printed beside the DVD/VCR 3 OUT jacks on the rear-panel drawing (manual page 1)",
+      "beginner": "Decides what the DVD/VCR 3 video output jacks on the back carry: the recording signal for a third video recorder (REC OUT), or a second copy of the monitor picture (MONITOR). The rear panel carries a label saying the same thing: 'DVD/VCR 3 OUT can be used as a second monitor out, if selected by set menu'.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1508,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "11",
+      "group": "11. INPUT MODE",
+      "item": "INPUT MODE",
+      "preset": "AUTO TV/DBS DVD/VCR3",
+      "range": "AUTO/LAST",
+      "beginner": "For the TV/DBS and DVD/VCR 3 inputs (inputs that have digital jacks as well as analogue ones): AUTO lets the amplifier detect the kind of signal automatically each time; LAST makes it start with whatever input mode was used last time.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1551,
+          1682,
+          42
+        ]
+      }
+    },
+    {
+      "no": "12",
+      "group": "12. DIMMER",
+      "item": "DIMMER",
+      "preset": "0",
+      "range": "–4 to 0",
+      "beginner": "Brightness of the front display: 0 is full brightness and –4 the dimmest.",
+      "beginnerSrc": {
+        "kind": "derived",
+        "basis": "the menu strings in this table read together with ordinary surround-amplifier practice; the service manual prints no description of the settings",
+        "confidence": "medium"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          216,
+          1593,
+          1682,
+          42
+        ]
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "models": "Black model",
+      "caption": "● Black model",
+      "finishes": [
+        "Black"
+      ],
+      "bbox": [
+        205,
+        1765,
+        880,
+        1300
+      ],
+      "views": [
+        {
+          "view": "top",
+          "bbox": [
+            300,
+            1920,
+            560,
+            610
+          ],
+          "description": "Top view: rear panel (with protruding jacks and terminals) at the top of the drawing, front panel with knobs at the bottom."
+        },
+        {
+          "view": "front",
+          "bbox": [
+            300,
+            2650,
+            560,
+            270
+          ],
+          "description": "Front view: standing on its feet."
+        }
+      ],
+      "values": [
+        {
+          "what": "overall width",
+          "mm": 435,
+          "inch": "17-1/8",
+          "asPrinted": "435(17-1/8\")",
+          "view": "front",
+          "at": [
+            572,
+            2918
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "rear protrusion (jacks and terminals beyond the back of the cabinet)",
+          "mm": 21.5,
+          "inch": "7/8",
+          "asPrinted": "21.5 (7/8\")",
+          "view": "top",
+          "at": [
+            889,
+            1866
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "cabinet depth (body only)",
+          "mm": 429,
+          "inch": "16-7/8",
+          "asPrinted": "429 (16-7/8\")",
+          "view": "top",
+          "at": [
+            894,
+            2207
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "overall depth (rear terminals to front knobs)",
+          "mm": 473,
+          "inch": "18-5/8",
+          "asPrinted": "473 (18-5/8\")",
+          "view": "top",
+          "at": [
+            980,
+            2222
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "front protrusion (knobs beyond the front of the cabinet)",
+          "mm": 22.5,
+          "inch": "7/8",
+          "asPrinted": "22.5 (7/8\")",
+          "view": "top",
+          "at": [
+            889,
+            2578
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "cabinet height without feet",
+          "mm": 170,
+          "inch": "6-11/16",
+          "asPrinted": "170 (6-11/16\")",
+          "view": "front",
+          "at": [
+            890,
+            2765
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "overall height including feet",
+          "mm": 191,
+          "inch": "7-9/16",
+          "asPrinted": "191 (7-9/16\")",
+          "view": "front",
+          "at": [
+            975,
+            2775
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "foot height",
+          "mm": 21,
+          "inch": "13/16",
+          "asPrinted": "21 (13/16\")",
+          "view": "front",
+          "at": [
+            888,
+            2968
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        }
+      ],
+      "weight": {
+        "asPrinted": "23.0kg (50 lbs. 11 oz)",
+        "kg": 23.0,
+        "src": {
+          "pdfPage": 5,
+          "manualPage": "3",
+          "bbox": [
+            1285,
+            2391,
+            965,
+            46
+          ]
+        },
+        "note": "Printed on the specification page (manual page 3), not on the drawing."
+      },
+      "specLine": "435 x 191 x 473mm (17-1/8\" x 7-9/16\" x 18-5/8\")",
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          205,
+          1765,
+          880,
+          1300
+        ]
+      }
+    },
+    {
+      "models": "Titanium model & Gold model",
+      "caption": "● Titanium model & Gold model",
+      "finishes": [
+        "Titanium",
+        "Gold"
+      ],
+      "bbox": [
+        1285,
+        1765,
+        880,
+        1300
+      ],
+      "views": [
+        {
+          "view": "top",
+          "bbox": [
+            1345,
+            1920,
+            595,
+            610
+          ],
+          "description": "Top view. Unlike the black model, a separate panel is drawn along each side of the cabinet."
+        },
+        {
+          "view": "front",
+          "bbox": [
+            1345,
+            2650,
+            595,
+            270
+          ],
+          "description": "Front view, with the side panels visible at the left and right edges."
+        }
+      ],
+      "values": [
+        {
+          "what": "overall width",
+          "mm": 473,
+          "inch": "18-5/8",
+          "asPrinted": "473(18-5/8\")",
+          "view": "front",
+          "at": [
+            1635,
+            2915
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "rear protrusion (jacks and terminals beyond the back of the cabinet)",
+          "mm": 21.5,
+          "inch": "7/8",
+          "asPrinted": "21.5 (7/8\")",
+          "view": "top",
+          "at": [
+            1983,
+            1868
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "cabinet depth (body only)",
+          "mm": 429,
+          "inch": "16-7/8",
+          "asPrinted": "429 (16-7/8\")",
+          "view": "top",
+          "at": [
+            1984,
+            2205
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "overall depth (rear terminals to front knobs)",
+          "mm": 473,
+          "inch": "18-5/8",
+          "asPrinted": "473 (18-5/8\")",
+          "view": "top",
+          "at": [
+            2068,
+            2220
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "front protrusion (knobs beyond the front of the cabinet)",
+          "mm": 22.5,
+          "inch": "7/8",
+          "asPrinted": "22.5 (7/8\")",
+          "view": "top",
+          "at": [
+            1980,
+            2576
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "cabinet height without feet",
+          "mm": 170.5,
+          "inch": "6-11/16",
+          "asPrinted": "170.5 (6-11/16\")",
+          "view": "front",
+          "at": [
+            1980,
+            2762
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "overall height including feet",
+          "mm": 191.5,
+          "inch": "7-9/16",
+          "asPrinted": "191.5 (7-9/16\")",
+          "view": "front",
+          "at": [
+            2066,
+            2768
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        },
+        {
+          "what": "foot height",
+          "mm": 21,
+          "inch": "13/16",
+          "asPrinted": "21 (13/16\")",
+          "view": "front",
+          "at": [
+            1978,
+            2968
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "basis": "which extension lines each dimension arrow spans in the drawing; the manual prints only the numbers",
+            "confidence": "high"
+          }
+        }
+      ],
+      "weight": {
+        "asPrinted": "25.0kg (55 lbs. 1 oz)",
+        "kg": 25.0,
+        "src": {
+          "pdfPage": 5,
+          "manualPage": "3",
+          "bbox": [
+            1285,
+            2434,
+            965,
+            46
+          ]
+        },
+        "note": "Printed on the specification page (manual page 3), not on the drawing."
+      },
+      "specLine": "473 x 191.5 x 473mm (18-5/8\" x 7-9/16\" x 18-5/8\")",
+      "differencesFromBlack": "38 mm wider (473 against 435 mm) because of the side panels; 0.5 mm taller (170.5 / 191.5 against 170 / 191 mm); depth identical; 2 kg heavier.",
+      "differencesSrc": {
+        "kind": "derived",
+        "basis": "comparison of the two drawings and the two weight lines",
+        "confidence": "high"
+      },
+      "src": {
+        "pdfPage": 7,
+        "manualPage": "5",
+        "bbox": [
+          1285,
+          1765,
+          880,
+          1300
+        ]
+      }
+    }
+  ],
+  "unitsNote": {
+    "text": "Units : mm (inch)",
+    "src": {
+      "pdfPage": 7,
+      "manualPage": "5",
+      "bbox": [
+        1930,
+        3170,
+        300,
+        45
+      ]
+    }
+  },
+  "checks": {
+    "note": "Arithmetic cross-checks of the printed dimensions (all consistent): 21.5 + 429 + 22.5 = 473 (depth); 170 + 21 = 191 and 170.5 + 21 = 191.5 (height). Both drawings agree with the Dimensions lines of the specification page.",
+    "kind": "derived",
+    "confidence": "high"
+  },
+  "beginner": "Why a repairer cares about size and weight: the amplifier needs a bench at least half a metre deep, weighs as much as a large suitcase, and has knobs at the front and terminals at the back that stick out about 2 cm; do not stand it on its face or its back without supports, or the knobs, jacks and speaker terminals take the load.",
+  "beginnerSrc": {
+    "kind": "general",
+    "confidence": "high"
+  },
+  "_counts": {
+    "setMenuLines": 28,
+    "numberedItems": 24,
+    "dimensionValues": 16
+  }
+}

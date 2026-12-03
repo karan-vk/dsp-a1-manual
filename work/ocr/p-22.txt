@@ -1,0 +1,61 @@
+# OCR of PDF page 22 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  132 | 2148:DSP-A1
+  256 | 2421:DSP-A1
+  319 | 2428:J
+  431 | 277:10. STATUS (1) ~ (8)
+  482 | 277:There are 8 SUB-MENU items.   678:items.
+  531 | 277:According to the sub-menu operation, the f   277:According to the sub-menu operation, the following status information is indicated in hexad   680:enu operation, the following status information is indicated in hexadecimal notation. The   800:ration, the following status information is indicated in hexad   1480:indicated in hexadecimal notation. The
+  574 | 276:signal process remains in the state before e   277:signal process remains in the state before execution of this menu.   680:n the state before execution of this menu.   800:ate before execution of this menu.
+  675 | 277:STATUS (1): Indicates the information communicated between microprocessors.   278:STATUS (1): Indicates the information com   680:he information communicated between microprocessors.   1480:cessors.
+  700 | 1831:Indicate
+  755 | 413:10. STATUS(1)   507:STATUSK1?   680:<1≥
+  801 | 413:I/F 00 00   517:08 ₫6   1795:bit   1902:7654   2080:3210
+  885 | 680:— 2nd byte   704:- 2nd byte   800:yte   1818:Indicate   2059:bit
+  937 | 492:1st byte   2040:2   2104:1
+  986 | 1980:7   2040:6   2101:5   2158:4
+ 1041 | 275:1st byte (Port information & request)   680:& request)   800:est)
+ 1085 | 274:bit7: Normally "0"   1875:1   2162:1
+ 1133 | 274:bit6: Normally "0"   1865:2   2103:1
+ 1167 | 275:bit5: MUTE REQ (Mute request for the main signal)   680:uest for the main signal)   800:the main signal)
+ 1198 | 272:bit4: ALL REQ (All data transmission request for the main signal)   275:bit4: ALL REQ (All data transmission request for 1   680:smission request for the main signal)   800:n request for the main signal)   1984:•   2101:1   2161:1
+ 1243 | 273:bit3: STM (Data transmitted from sub CPU to mai   275:bit3: STM (Data transmitted from sub CPU to main CPU)   680:from sub CPU to main CPU)   800:b CPU to main CPU)   1870:·   2043:1   2160:O
+ 1288 | 272:bit2: MTS (Data transmitted from main CPU to sub CPU)   680:Ifrom main CPU to sub CPU)   800:ain CPU to sub CPU)   1860:5   2041:1   2160:1
+ 1335 | 272:bit1: SRQ (Transmission request from sub CPU to main CPU)   273:bit1: SRQ (Transmission request from sub CPU t   680:quest from sub CPU to main CPU)   800:m sub CPU to main CPU)   2038:1   2098:1
+ 1381 | 272:bitO: MRQ (Transmission request from main CPU to sub CPU)   273:bitO: MRQ (Transmission request from main CPU   680:quest from main CPU to sub CPU)   800:om main CPU to sub CPU)   1868:7   2038:1   2095:1   2160:1
+ 1438 | 1868:8   1978:1
+ 1458 | 272:2nd byte (Digital data)
+ 1494 | 272:bit7: DEM MUTO ("0" when AC-3 RF signal is input)   680:AC-3 RF signal is input)   800:F signal is input)   1868:9   1980:1   2161:1
+ 1541 | 272:bit 6: OPTICAL ("1" when selected signal is input   272:bit 6: OPTICAL ("1" when selected signal is input to the optical terminal)   680:elected signal is input to the optical terminal)   800:signal is input to the optical terminal)   1860:А   1980:1
+ 1586 | 272:bit5: DIGITAL DATA ("0" when PCM AUDIO signa   272:bit5: DIGITAL DATA ("0" when PCM AUDIO signal is input)   680:en PCM AUDIO signal is input)   800:1 AUDIO signal is input)   1865:B   1980:1   2098:1   2158:1
+ 1629 | 272:bit4: DIGITAL FORMAT ("1" when in the undefine   272:bit4: DIGITAL FORMAT ("1" when in the undefined channel status)   272:bit4: DIGITAL FORMAT ("!" when in the undefined channel status)   680:' when in the undefined channel status)   800:n the undefined channel status)   1980:1   2038:1
+ 1667 | 272:bit3: AC3PLav MUTE ("1" when a YSS249 error I   272:bit3: АС3PLav MUTE ("1 when a YSS249 error has occurred)   680:hen a YSS249 error has occurred)   800:SS249 error has occurred)
+ 1688 | 1865:D   1978:1   2040:1   2160:1
+ 1710 | 271:bit2: CDSP/IRQ (*0" when a YSS214 error has o   272:bit2: CDSP/IRQ ('0" when a YSS214 error has oc   272:bit2: CDSP/IRQ ('0" when a YSS214 error has occurred)   680:1 YSS214 error has occurred)   800:4 error has occurred)   819:oiando ovvdttca
+ 1743 | 272:bit1: DTS UNDECODE ("1" when DTS DECODE   272:bit1: DTS UNDECODE ("1" when DTS DECODE NG has occurred)   680:when DTS DECODE NG has occurred)   800:TS DECODE NG has occurred)   1865:E   1980:1   2038:1   2098:1
+ 1788 | 270:bit0: DIR2 UNLOCK & ERR (1i when the lock ha   270:bito: DIR2 UNLOCK & ERR ("1" when the lock ha   272:bito° DIR2 NI OCK & FRR AI1ii when the lock hee come off or an error kae occurred   272:bito: DIR2 UNLOCK & ERR ('1" when the lock has come off or an error has occurred)   680:(1" when the lock hac come off or an arror hae occurred)   680:("1" when the lock has come off or an error has occurred)   800:en the lock has come off or an error has occurred)   1480:ed)   1863:F   1980:1   2040:1   2099:1   2153:1
+ 1938 | 272:STATUS (2): Indicates the channel status data of IEC958   273:STATUS (2): Indicates the channel status da   680:le channel status data of IEC958   800:nel status data of IEC958   1345:STATUS (3) ~ (7): Indicat   1345:STATUS (3) ~ (7): Indicates the bit stream information
+ 1986 | 267:in order starting from the 1st byte.   678:1st byte.   800:e.   1342:included in the AC-3 signal in order starting from the 1st   1342:included in the AC-3 signal   1480:in the AC-3 signal in order starting from the 1st
+ 2032 | 1326:byte.
+ 2061 | 403:10. STATUS(2)   680:(2)
+ 2090 | 1506:10. STATUS(3)   1507:10. STATUS:
+ 2112 | 395:DIR 00 00 00 00   680:00 00
+ 2137 | 1504:BSI 00 00 G   1507:B5I 00 00 00 00
+ 2304 | 272:STATUS (8): Indicates AC-3 and DTS DECODER   272:STATUS (8): Indicates AC-3 and DTS   680:s AC-3 and DTS DECODER   800:3 and DTS DECODER
+ 2350 | 267:information.
+ 2436 | 400:10. STATUS(80   403:10. STATUS(8)   680:(8)
+ 2482 | 403:DEC 00 00 00   680:00   1350:1st byte (AC-3 DATA STREA   1480:(AC-3 DATA STREAM)
+ 2520 | 1337:Information to indicate in what   1339:Information to indicate in what number of the multi-bit stream the   1348:Intormation to indicate in what   1480:on to indicate in what number of the multi-bit stream the   1480:on to indicate in what number of the multi-pit stream the
+ 2563 | 1350:AC-3 signal is included   1480:nal is included
+ 2618 | 476:1st byte   669:3rd byte
+ 2681 | 560:2nd byte
+ 2775 | 269:2nd byte (AC3 STATUS)   1347:3rd byte (DTS STATUS)   1480:(DTS STATUS)
+ 2817 | 267:bit7: Normally "0"   1347:bit7: "1" when FL red DTS light   1479:vhen FL red DTS lights up.
+ 2861 | 267:bit6: Normally "0"   1347:bit6: Normally "0"   1479:nally "O"
+ 2901 | 269:bit5: 2/0 MODE ("1" when AC-3 2/0 signal is input)   680:C-3 2/0 signal is input)   800:signal is input)   1347:bit5: Norr   1347:bit5: Normally "0"   1479:nally "O"
+ 2944 | 267:bit4: SURENC("1" when AC-3 2/0 + PRO LOGIC   269:bit4: SURENC("1" when AC-3 2/0 + PRO LOGIC signal is input)   680:-3 2/0 + PRO LOGIC signal is input)   800:PRO LOGIC signal is input)   1347:bit4: Normally "0"   1480:nally "O"
+ 2986 | 267:bit3: KARAOKE ("1" when AC-3 KARAOKE signal is input)   680:C-3 KARAOKE signal is input)   800:RAOKE signal is input)   1347:bit3: Normally "0"   1479:nally "0"
+ 3027 | 264:bit2: MUTE ("1" when YSS249 error has occurred)   680:49 error has occurred)   800:has occurred)   1347:bit2: Normally "0"   1479:nally "0"
+ 3070 | 267:bit1: CRC ("1" when AC-3 decode error has occurred, undefined   269:bit1: CRC ("1" when AC-3 decode error has occur   680:ecode error has occurred, undefined   800:rror has occurred, undefined   1346:bit1: DTS DECODE ("1" when   1347:bit1: DTS DECODE ("1" when DTS is decoded)   1347:bit1: DTS DECODE ("1 when   1480:DECODE ("Iạỗ when DTS is decoded)   1480:DECODE (Ii when DTS is decoded)
+ 3109 | 267:at PCM)   1347:bitO: DTS BOARD ('1" when D   1347:bitO: DTS BOARD (1" when DTS circuit board exists)   1480:BOARD 1i 1   1480:BOARD ("1" when DTS circuit board exists)   1702:hen DTS circuit board exists)
+ 3150 | 267:bito: AC3DATA ("1" at AC3 DECODE OK)   680:DECODE OK)   799:E OK)
+ 3284 | 2326:20

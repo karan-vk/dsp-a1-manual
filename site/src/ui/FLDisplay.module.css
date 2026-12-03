@@ -1,0 +1,21 @@
+.fl {
+  display: flex;
+  justify-content: center;
+  padding: 16px 18px;
+  background: var(--fl-bg);
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  color-scheme: dark;
+}
+.bare { padding: 0; border: 0; background: transparent; }
+.svg { width: 100%; height: auto; overflow: visible; }
+.off { fill: var(--fl-off); }
+.on { fill: var(--fl-on); filter: drop-shadow(0 0 0.35px var(--fl-glow)); }
+.blink { animation: blink 1s steps(1, end) infinite; }
+@keyframes blink { 50% { opacity: 0.08; } }
+@media (prefers-reduced-motion: reduce) { .blink { animation: none; } }
+@media print {
+  .fl { background: #fff; border-color: #000; }
+  .on { fill: #000; filter: none; }
+  .off { fill: #eee; }
+}

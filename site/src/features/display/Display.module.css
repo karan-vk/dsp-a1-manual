@@ -1,0 +1,278 @@
+.page { --display-gap: var(--sp-4); }
+.page h3, .page p, .inspector p { margin-block: 0; }
+.page section[id], .faults details[id] { scroll-margin-top: 84px; }
+.bench { min-width: 0; }
+.benchBar, .faceCaption, .test {
+  padding: var(--sp-4);
+}
+.benchBar, .faceCaption, .toolbar, .testControls, .traceTitle, .jump {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  flex-wrap: wrap;
+}
+.benchBar, .faceCaption { justify-content: space-between; }
+.toolbar { row-gap: var(--sp-1); }
+.jump { gap: var(--sp-4); }
+.jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--hit);
+  color: var(--signal);
+  font-size: var(--fs-small);
+}
+.glass {
+  overflow-x: auto;
+  background: var(--fl-bg);
+  color-scheme: dark;
+  border-block: var(--hairline) solid var(--line-strong);
+  scrollbar-width: thin;
+  overscroll-behavior-inline: contain;
+}
+.face {
+  display: grid;
+  align-items: center;
+  padding: var(--sp-3);
+  gap: var(--sp-2);
+  font-family: var(--font-mono);
+  color: var(--fl-lit);
+}
+.interactiveFace {
+  min-width: 1102px;
+  grid-template-columns: 128px minmax(704px, 1fr) 230px;
+}
+.testFace {
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 5.6fr) minmax(0, 1.75fr);
+  container-type: inline-size;
+  padding: clamp(6px, 1.6vw, 18px);
+}
+.test .glass {
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+}
+.characters { display: grid; gap: var(--sp-1); min-width: 0; }
+.charactersRow { display: grid; grid-template-columns: repeat(16, minmax(0, 1fr)); }
+.character, .legend {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  min-width: 0;
+}
+.interactiveFace :is(.character, .legend) {
+  min-height: var(--hit);
+  cursor: pointer;
+}
+.interactiveFace .character { padding: 4px; }
+.interactiveFace .character:hover, .interactiveFace .legend:hover {
+  border-color: var(--fl-glow);
+}
+.interactiveFace :is(.character, .legend):focus-visible { outline-color: var(--fl-lit); outline-offset: -2px; }
+.interactiveFace .character[aria-pressed="true"], .interactiveFace .legendActive {
+  border-color: var(--fl-lit);
+  background: var(--fl-unlit);
+}
+.glyph { width: 100%; max-width: 46px; }
+.glyph .lit { fill: var(--fl-lit); }
+.glyph .unlit { fill: var(--fl-unlit); }
+.glyph .selectedPixel { fill: var(--fl-bg); stroke: var(--fl-lit); stroke-width: .22; }
+.testFace .character { padding: 0 4%; }
+.legend {
+  font-size: 10px;
+  text-align: center;
+  line-height: 1.1;
+  color: var(--fl-unlit);
+}
+.legendLit { color: var(--fl-lit); }
+.leftBank, .rightBank { min-width: 0; display: grid; }
+.leftBank { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.leftBank > :nth-child(-n+2) { grid-column: span 3; font-style: italic; }
+.leftBank > :nth-child(n+3):nth-child(-n+6) { grid-column: span 6; }
+.leftBank > :nth-child(n+7) { grid-column: span 2; }
+.rightBank { grid-template-columns: minmax(0, 1fr) auto auto minmax(0, 1fr); }
+.rightBank > :nth-child(4n+1) { justify-items: end; }
+.rightBank > :nth-child(4n) { justify-items: start; }
+.interactiveFace .rightBank > :is(:nth-child(4n+2), :nth-child(4n+3)) { min-width: var(--hit); }
+.rightBank > :nth-last-child(-n+2) { grid-column: span 2; justify-items: center; }
+.testFace .legend { font-size: clamp(4px, 1.1cqw, 12px); border: none; }
+.testFace .characters { gap: 0; }
+.dimFace :is(.lit, .legendLit) { opacity: .5; }
+.faceCaption { font-size: var(--fs-small); color: var(--text-3); }
+.trace {
+  display: grid;
+  grid-template-columns: minmax(240px, .7fr) minmax(0, 2fr);
+  gap: var(--sp-5);
+  padding: var(--sp-4);
+  border-top: var(--hairline) solid var(--line);
+}
+.detailPicker, .zoomDots, .traceDetails, .theoryHead, .test, .phaseText, .inspector, .pinDetail {
+  min-width: 0;
+}
+.detailPicker, .zoomDots, .traceDetails, .test, .phaseText, .inspector, .pinDetail, .drivers {
+  display: grid;
+  align-content: start;
+  gap: var(--sp-3);
+}
+.detailPicker, .zoomDots { justify-items: start; }
+.traceDetails { grid-column: 2; grid-row: 1 / span 2; }
+.zoomDots { grid-column: 1; }
+.pickerLabel, .detailPicker label, .measurement label {
+  color: var(--text-3);
+  font-size: var(--fs-small);
+}
+.detailPicker select, .measurement select, .measurement input {
+  width: min(100%, 290px);
+  min-height: var(--hit);
+  padding: var(--sp-2);
+  background: var(--surface);
+  border: 1px solid var(--control-line);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-family: var(--font-mono);
+}
+.dotPicker {
+  display: grid;
+  grid-template-columns: repeat(5, var(--hit));
+  grid-auto-rows: var(--hit);
+  background: var(--fl-bg);
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  padding: var(--sp-1);
+}
+.dotButton {
+  display: grid;
+  place-items: center;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  cursor: pointer;
+}
+.dotButton span { width: 42%; aspect-ratio: 1; background: color-mix(in srgb, var(--fl-unlit), var(--fl-lit) 27%); }
+.dotButton:hover { border-color: var(--fl-glow); }
+.dotButton[aria-pressed="true"] { border-color: var(--fl-lit); }
+.dotButton:focus-visible { outline-color: var(--fl-lit); outline-offset: -2px; }
+.dotButton:is([aria-pressed="true"], :hover, :focus-visible) span { background: var(--fl-lit); }
+.traceTitle h3 { font-size: var(--fs-section); font-family: var(--font-mono); }
+.signalList {
+  display: grid;
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-sm);
+}
+.signalRow {
+  display: grid;
+  grid-template-columns: 64px 56px minmax(116px, 1fr) minmax(130px, 1.2fr);
+  align-items: center;
+  column-gap: var(--sp-3);
+  row-gap: var(--sp-1);
+  padding: var(--sp-3);
+}
+.signalRow + .signalRow { border-top: var(--hairline) solid var(--line); }
+.signalRow > strong { color: var(--signal); }
+.signalCell { min-width: 0; display: flex; align-items: center; flex-wrap: wrap; gap: var(--sp-1); }
+.comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-4); grid-column: 1 / -1; }
+.phaseText, .pinDetail, .repair {
+  padding: var(--sp-4);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+.muted { color: var(--text-3); font-size: var(--fs-small); }
+.test > a { justify-self: start; }
+.testControls button[aria-pressed="true"]:not(:disabled) {
+  background: var(--accent-surface);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.theory, .pinLayout {
+  display: grid;
+  gap: var(--sp-3);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.theoryHead { display: flex; align-items: center; gap: var(--sp-2); }
+.theoryHead svg { width: 18px; flex: none; color: var(--signal); }
+.theoryHead h3 { font-size: var(--fs-body); }
+.theoryHead + div { margin-top: var(--sp-2); }
+.drivers .theoryHead + div { margin-top: 0; }
+.pinLayout {
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: start;
+}
+.orientation {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  padding: var(--sp-3) var(--sp-4);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+.orientation > p { flex: 1 1 24ch; color: var(--text-3); }
+.pinEdges { font-family: var(--font-mono); }
+.pinEdges > span { display: grid; grid-template-columns: 3ch 1fr 2ch; align-items: center; gap: var(--sp-2); }
+.edgeLine { border-top: 1px dashed var(--signal); min-width: 4rem; }
+.disclosure {
+  width: 100%;
+  min-width: 0;
+  background: var(--surface);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-sm);
+}
+.disclosure > summary {
+  min-height: var(--hit);
+  padding: var(--sp-3) var(--sp-4);
+  font-weight: 600;
+  cursor: pointer;
+}
+.disclosure > summary:hover { color: var(--accent); }
+.disclosure > summary > span { margin-inline: var(--sp-1); }
+.disclosureBody {
+  display: grid;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4) var(--sp-4);
+  margin: 0;
+  border-top: var(--hairline) solid var(--line);
+}
+ul.disclosureBody { padding-inline-start: var(--sp-6); }
+.faults { display: grid; gap: var(--sp-2); }
+.repair { display: grid; justify-items: start; gap: var(--sp-2); }
+.faultFinding ul { margin-block: var(--sp-1) 0; }
+.pinNote { display: grid; grid-template-columns: minmax(120px, 1fr) minmax(0, 3fr); gap: var(--sp-3); }
+.pinNote dd { margin: 0; }
+.measurement { display: flex; gap: var(--sp-2); flex-wrap: wrap; align-items: end; }
+.measurement input { display: block; margin-top: var(--sp-1); }
+@media (max-width: 1150px) {
+  .signalRow { grid-template-columns: 60px minmax(0, 1fr); }
+  .signalCell { grid-column: 2; }
+}
+@media (max-width: 720px) {
+  .trace, .theory, .pinLayout { grid-template-columns: minmax(0, 1fr); }
+  .comparison { grid-template-columns: minmax(0, 1fr); }
+  .detailPicker { grid-template-columns: auto minmax(0, 1fr); align-items: center; }
+  .traceDetails { grid-column: 1; grid-row: auto; }
+  .pinNote { grid-template-columns: minmax(0, 1fr); gap: var(--sp-1); }
+  .testFace { gap: var(--sp-1); }
+  .benchBar, .faceCaption { padding: var(--sp-3); }
+}
+@media print {
+  .glass, .dotPicker { display: none; }
+}
+
+/* ---- generated by scripts/dev/pane-css.py: split-view pane twins of the max-width rules above ---- */
+@container pane (max-width: 918px) {
+  .signalRow { grid-template-columns: 60px minmax(0, 1fr); }
+  .signalCell { grid-column: 2; }
+}
+@container pane (max-width: 488px) {
+  .trace, .theory, .pinLayout { grid-template-columns: minmax(0, 1fr); }
+  .comparison { grid-template-columns: minmax(0, 1fr); }
+  .detailPicker { grid-template-columns: auto minmax(0, 1fr); align-items: center; }
+  .traceDetails { grid-column: 1; grid-row: auto; }
+  .pinNote { grid-template-columns: minmax(0, 1fr); gap: var(--sp-1); }
+  .testFace { gap: var(--sp-1); }
+  .benchBar, .faceCaption { padding: var(--sp-3); }
+}

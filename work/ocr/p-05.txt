@@ -1,0 +1,76 @@
+# OCR of PDF page 5 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  120 | 217:DSP-A1
+  236 | 50:DSP-A1
+  306 | 251:I SPECIFICATIONS   680:NS
+  416 | 215:Minimum RMS Output Power Per Channel   680:Per Channel   800:annel   1297:Cinema Equalizer   1478:ıalizer
+  460 | 264:Main (20Hz-20kHz, 0.015% THD, 822)   680:6 THD, 82)   796:822)   944:110W + 110W   945:110   1344:High Shelving Filter   1479:Iving Filter
+  502 | 262:Center (20Hz-20kHz, 0.015% THD, 892)   679:5% THD, 8Q)   798:, 822)   1070:110W   1372:Frequency   1480:псу   2030:1k to 12.7kHz
+  541 | 264:Rear (20Hz-20kHz, 0.015% THD, 822)   679:6 THD, 8Q)   796:82)   944:110W + 110W   945:110   1373:Boost/Cut   1480:Cut   2069:-9 to +6dB
+  584 | 259:Front (1kHz, 0.05% THD, 82)   978:35W + 35W   980:3   1342:Parametric Equalizer   1480:ic Equalizer
+  626 | 215:Maxmum Power Per Channel (R, T models only)   680:(R, T models only)   800:odels only)   1370:Frequency   1480:ncy   2030:1k to 12.7kHz
+  666 | 262:Main (1kHz, 10% THD, 8S2)   944:150W + 150W   945:150   1374:Boost/Cut   1480:Cut   2069:-9 to +6dB
+  708 | 262:Center (1kHz, 10% THD, 802)   1070:150W   1371:Q   2174:1.85
+  750 | 261:Rear (1kHz, 10% THD, 82)   942:150W + 150W   943:150   1297:Low Pass Filter Characteristics (Sub Woofer)   1298:Low Pass Filter Characteristics   1480:ilter Characteristics (Sub Woofer)
+  791 | 262:Front (1kHz, 10% THD, 822)   978:4   978:45W + 45W   1342:High cut Filter   1480:Filter   1956:fc=90Hz, 24dB/oct
+  833 | 214:Dynamic Power Per Channel (U, C, R, T models only)   680:(U, C, R, T models only)   800:1, T models only)   1297:BASS EXTENSION (Main L/R)   1480:ENSION (Main L/R)   2045:+6dB (70Hz)
+  874 | 259:(by IHF Dynamic Headroom Measuring Method)   680:Measuring Method)   800:ing Method)   1298:AUDIO MUTING   1479:"ING   2140:-20dB
+  914 | 288:Main (80/602/402/202)   782:150W/180W/240W/340W   785:150W/180W/2   1294:Video
+  959 | 214:DIN Standard Output Power Per Channel (B, G models only)   215:DIN Standard Output Power Per Channel (B, G m   680:Per Channel (B, G models only)   800:nnel (B, G models only)   1342:Video Signa Type   1480:jnal Type
+  996 | 254:Main (1kHz, 0.7% THD, 422)   262:Msin ЛLUS 0 70% TUD ЛO1   262:Main (1KHz, 0.7% THD, 492)   1070:180W   1073:19011   1368:(U, C models)   1371:(1 0 тara ci   1479:1odels)   1480:maria a   2148:NTSC
+ 1041 | 217:Dynamic Headroom (U, C, R, T models only)   679:T models only)   800:Is only)   1368:(A, B, G models)   1480:à models)   2177:PAL
+ 1082 | 243:Main (802)   1070:1.3dB   1368:(R, T models)   1480:odels)   2074:NTSC/PAL
+ 1124 | 209:IEC Power (B, G models only)   1342:Video Signal Level   1479:nal Level   2074:1Vp-p/7502
+ 1166 | 262:Main (1kHz, 0.015% THD, 8.2)   1044:120W   1342:S-Video Signal Level   1479:Signal Level
+ 1206 | 214:Damping Factor   1368:Y   2074:1Vp-p/7502
+ 1249 | 262:Main, Center (20Hz-20kHz, 82)   680:,82)   1099:200   2009:0.286Vp-p/7502
+ 1292 | 209:Input Sensitivity/Impedance   1342:Maximum Input Levei   1480:1 Input Level   2122:1.5Vp-p
+ 1331 | 261:Phono MM   970:2.5mV/47kg   1342:Video S/N   2158:50dB
+ 1375 | 259:CD etc   962:150mV/47kJ   963:150mV/47kQ   965:15   1342:Monitor Out Frequency respon   1479:Jut Frequency response   1936:5Hz-10MHz, -3dB
+ 1416 | 259:MAIN IN   1001:1.0V/47kg   1002:1.0V/47kQ   1294:Power Supply   1480:ly
+ 1458 | 212:Maximum Input Signal (1kHz, 0.05% THD)   690:0.05% THD)   800:THD)   1339:U, C models   1480:lels   2001:AC 120V, 60Hz
+ 1498 | 259:Phono MM   1052:130mV   1342:A model   1999:AC 240V, 50Hz
+ 1541 | 259:CD etc   1086:2.3V   1342:B, G models   1480:lels   1998:AC 230V, 50Hz
+ 1581 | 215:Output Level/Impedance   1341:R, T models   1480:els   1768:AC 110/120/220/240V 60/50Hz
+ 1622 | 262:REC OUT   981:150mV/1kQ   985:1   1295:Power Consumption   1479:sumption
+ 1665 | 262:PRE OUT (MAIN, CENTER, REAR, FRONT)   680:,REAR, FRONT)   808:FRONT)   1018:1V/1.2kg   1342:U model   2148:500W
+ 1708 | 259:SW OUT (SPLIT L/R)   989:2.0V/1.2kg   990:2.0V/1.2kD   1340:C model   2025:500W, 650VA
+ 1747 | 259:SW OUT (MONO)   989:4.0V/1.2kg   1341:A, B, G, R, T models   1479:R, T models   2148:500W
+ 1789 | 215:Maximum Voltade Outout (20H7-20kH7 1% THD)   215:Maximum Voltage Output (20Hz-20kHz, 1% THD)   680:H7—20kH7 1% THDI   680:Hz-   680:Hz20kHz, 1% THD)   742:-20kHz, 1% THD)   800:(Hz. 1% THD)   800:‹Hz, 1% THD)   1292:AC Outlete   1295:AC Outlets
+ 1831 | 259:PRE OUT (MAIN L/R)   1112:ЗV   1339:2 Switched Outlets   1480:ed Outlets
+ 1874 | 212:Headphone Jack Rated Output/Impedance   680:ut/Impedance   799:lance   1365:(U model)   1480:el)   1988:120W max. total
+ 1917 | 256:Input CD etc, 50mV RL=89   1086:0.2V   1368:(C, R, T models)   1480:models)   1988:100W max. total
+ 1958 | 256:Impedance   1071:10052   1075:1002   1340:1 Switched Outlets   1480:ed Outlets
+ 1998 | 212:Frequency Response (20Hz-20kHz)   678:20kHz)   1366:(A, B, G models)   1480:à models)   1988:100W max. total
+ 2039 | 258:CD etc   1030:0+0.5dB   1339:1 Unswitched Outlets   1480:ched Outlets
+ 2082 | 212:RIAA Equalization Deviation (20Hz-20kHz)   680:(20Hz-   680:(20Hz-20kHz)   784:-20kHz)   799:20kHz)   1365:(U, C models)   1479:ıodels)   1988:180W max. total
+ 2123 | 259:Phono MM   1028:0Ł0.5dB   1365:(R, T models)   1480:odels)   1986:200W max. total
+ 2165 | 208:Total Harmonic Distortion (20Hz-20kHz)   212:Total Harmonic Distortion (20Hz-   679:Hz—20kHz)   733:—20kHz)   800:<Hz)   1295:Dimensions (W X H x D)   1480:• (W ×HxD)
+ 2207 | 259:Phono MM to REC OUT, 3V   1060:0.01%   1339:Black Panel model   1480:nel model   1928:435 x 191 x 473mm
+ 2248 | 259:CD etc to PRE OUT (MAIN L/R), 1V   680:L/R), 1V   1041:0.005%   1810:(17-1/8" x 7-9/16" x 18-5/8")
+ 2290 | 259:MAIN IN to SP out (MAIN L/R, CENTER)   680:R, CENTER)   800:TER)   1340:Titanium & Gold Panel models   1480:& Gold Panel models   1899:473 x 191.5 x 473mm
+ 2330 | 285:55W/802   1041:0.005%   1810:(18-5/8" x 7-9/16" x 18-5/8")
+ 2373 | 212:Signal-to-Noise Ratio (IHF-A Network)   680:Vetwork)   1289:Weight
+ 2414 | 259:Phono MM (Input Shorted), 5mV   680:5mV   914:More   916:More than 86dB   1340:Black Panel model   1480:nel model   1899:23.0kg (50 Ibs. 11 oz)
+ 2456 | 259:CD etc (Input Shorted), 150mV   680:mV   913:More than 96dB   914:More   1340:Titanium & Gold Panel models   1480:& Gold Panel models   1917:25.0kg (55 Ibs. 1 oz)
+ 2498 | 212:Residual Noise (IHF-A Network)   680:k)
+ 2526 | 1294:* Specifications subject to change without notice.   1295:* Specifications subject to change   1480:ons subject to change without notice.
+ 2541 | 256:MAIN U/R SP. out   1060:150шV
+ 2582 | 209:Channel Separation (Vol -30dB)   680:B)
+ 2614 | 259:Phono MM Input shorted   1326:...   1387:.. U. S. A model   1479:. A model   1818:G ..*   1820:G....   1822:G   1862:.•../   1902:... European model   1938:European model   1944:european model
+ 2655 | 277:1kHz/10kHz   827:More than 70dB/60dB   828:More than 7   1324:... Canadian model   1384:.. Canadian model   1404:Canadian model   1480:adian model   1819:R ...   1822:R   1864:....   1941:General model
+ 2691 | 1293:В ...•   1294:B   1323:.. British model   1340:......   1410:British model   1418:British modei   1480:sh model   1818:T ..   1822:T   1915:. China model   1934:China model
+ 2708 | 254:CD etc Input 5.1kD Terminated   256:CD etc Input 5.1kQ Terminated   680:ted
+ 2738 | 285:1kHz/10kHz   825:More than i   826:More than 70dB/60dB   1291:А ….   1324:... Australian model   1360:..... Australian model   1480:tralian model
+ 2802 | 209:Tone Control Characteristics   1292:Manufactured under license from DTS technology LLC. Additionally   1292:Manufactured under license from DTS t   1480:under license from DTS technology LLC. Additionally
+ 2845 | 256:Bass   1290:licensed under the following U. S. paten   1290:licensed under the following U. S. pater   1290:licensed under the following U. S. patent 5,451,942 and national patent   1480:the following U. S. patent 5,451,942 and national patent
+ 2882 | 285:Boost/Cut   944:‡10dB (50Hz)   945:‡10   1290:applications derived from PCT/US95/00959. Additional U. S. and foreign   1292:applications derived from PCT/US95/00   1480:erived from PCT/US95/00959. Additional U. S. and foreign
+ 2925 | 285:Turnover frequency   1057:350Hz   1292:patents pending "DTS" logos are trader   1292:patents pending "DTS" logos are trademarks of DTS technology LLC. All   1480:g "DTS" logos are trademarks of DTS technology LLC. All
+ 2956 | 256:Treble
+ 2974 | 1292:rights reserved.
+ 2998 | 285:Boost/Cut   926:+10dB (20kHz)   927:+10c
+ 3047 | 285:Turnover trequency   1049:3.5kHz   1292:Manufactured under license from Dolby Laboratories Licensing   1292:Manulactured under license from Dolby   1293:Manufactured under license from Dolby   1480:under license from Dolby Laboratories Licensing
+ 3092 | 209:Center Graphic Equalizer   1292:Corporation. "Dolby", "AC-3", "PRO LO!   1292:Corporation. "Dolby", "AC-3", "PRO LOGIC", and the double-D symboi   1480:olby", "AC-3", "PRO LOGIC", and the double-D symbol
+ 3128 | 258:Frequency   882:100/300/1k/3k/10k   884:100/300   1290:Du are trademarks of Dolby Laboratories Licensing Corporation.   1292:Du are trademarks of Dolby Laboratorie   1480:arks of Dolby Laboratories Licensing Corporation.
+ 3171 | 259:Boost/Cut   1073:+6dB   1292:Copyright 1992 Dolby Laboratories, inc.   1292:Copyright 1992 Dolby Laboratories, inc. All rights reserved.   1480:2 Dolby Laboratories, inc. All rights reserved.
+ 3207 | 256:Q   1107:0.7
+ 3274 | 138:3

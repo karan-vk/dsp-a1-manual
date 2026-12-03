@@ -1,0 +1,51 @@
+# OCR of PDF page 19 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  130 | 220:DSP-A1
+  246 | 55:DSP-A1
+  428 | 219:5. SPEAKERS SET
+  482 | 218:The input signal is automatically identified in th   220:The input signal is automatically identified in the priority order of AC-3 -> DTS -> PCM -> Anak   680:cally identified in the priority order of AC-3 -> DTS > PCM > Analog. The input L/R   800:entified in the priority order of AC-3 -> DTS -> PCM > Anal   1480:S -> PCM > Analog. The input L/R
+  528 | 217:signal is output through the specitied channels according to the sub-menu.   218:signal is output through the specified channels   680:specitied channels according to the sub-menu.
+  628 | 348:5. SPEAKERS SET   873:There a   874:There are 12 sub-menu items.
+  676 | 403:CENTER:LARGE   680:GE   871:The an   874:The analog switch settings for each sub-menu are as shown in the table below.   874:The analog switch settings for each sub-menu are as sh   1480:ub-menu are as shown in the table below.
+  862 | 670:ANALOG
+  875 | 1026:AVD
+  902 | 1005:AK5391
+  932 | 1292:AC3PLav
+  959 | 1298:YSS249   2200:UR
+  981 | 670:OPT(COAX)   1282:(AC-3 priority   1695:UR   1797:о"•о--   1818:-==0:   1864:O-   2009:DIA   2203:>0
+ 1010 | 1020:DIR2   1292:operation)   1985:AK4324
+ 1049 | 1002:YM3436   2116:C/LFE-U/R
+ 1073 | 2009:D/A   2203:>0
+ 1096 | 672:RF   769:DEM   1986:AK4324
+ 1113 | 667:o   1290:DTS DEC   1682:CDSP
+ 1130 | 753:PM4007   800:007   1672:YSS214
+ 1144 | 1282:DSPI56009   2119:FUFR-UR
+ 1168 | 1832:*•0-   1864:o-   2009:D/A   2205:>0
+ 1187 | 1983:AK4324
+ 1236 | 2114:RLRR LR
+ 1257 | 1847:- 0-   2006:D/A   2203:>0
+ 1278 | 1985:AK4324
+ 1341 | 1742:1М b   1742:ЛM bit
+ 1370 | 1740:SRAI
+ 1516 | 426:Sub menu   735:CENTER   800:TER   933:REAR   933:REA   1086:MAIN SP   1250:MAIN LVL LFE/BASS FRONT MIX   1253:MAIN LVL LFE/BASS   1253:MAIN LVL   1420:LFE/BASS   1480:/BASS   1601:FRONT MIX   1787:A. MUTE   1965:DSP OUT* (Internal)
+ 1565 | 335:CENTER LARGE   740:LARGE   800:RGE   921:LARGE   923:LARO   1099:LARGE   1298:OdB   1455:SWFR   1480:WFR   1653:7ch   1820:OFF   2024:CENTER
+ 1616 | 335:C:SMLL & B:SWFR   748:SM.   748:SMAL   748:SM   749:SMALL   800:AL   921:LARGE   923:LARO   1099:LARGE   1298:OdB   1455:SWFR   1480:WFR   1653:7ch   1821:OFF   2025:CENTER
+ 1666 | 335:C:SMLL & B:MAIN   740:SM   745:SMALI   749:SMALL   800:ALI   800:ALL   921:LARGE   922:LARO   1096:LARGE   1298:OdB   1464:MAIN   1468:MAT   1480:JAIN   1653:7ch   1821:OFF   2025:CENTER
+ 1716 | 335:C:NONE & AMT:OFF   735:NONE   756:NOI   756:NONEY   800:NE   801:NI   921:LARGE   922:LARO   1096:LARGE   1298:OdB   1298:vab   1454:SWFR   1454:SWFH   1480:WFR   1651:ren   1653:7ch   1821:OFF   2025:CENTER   2025:OENICH
+ 1765 | 334:C:NONE & AMT:ON   733:NONE   800:NE   920:LARGE   923:LARO   1096:LARGE   1294:•OdB   1298:OdB   1454:SWFR   1480:WFR   1651:7ch   1833:SIN   2022:CENTER
+ 1815 | 335:REAR:L & FRNT:7   746:LARGE   800:RGE   920:LARGE   923:LARO   1096:LARGE   1298:OdB   1454:SWFR   1480:WFR   1651:7ch   1821:OFF   1980:REAR, FRONT
+ 1865 | 335:REAR:S & FRNT:5   746:LARGE   800:RGE   921:SMALL   923:SMA   1099:LARGE   1298:0dB   1454:SWFR   1480:WFR   1653:5ch   1821:OFF   1980:REAR, FRONT
+ 1915 | 332:MAIN:LARGE OdB   746:LARGE   800:RGE   921:LARGE   922:LARO   1096:LARGE   1298:0dB   1455:SWFR   1480:WFR   1651:7ch   1821:OFF   2017:MAIN L/R
+ 1966 | 332:MAIN:SMALL OdB   746:LARGE   800:RGE   921:LARGE   922:LARO   1099:SM/   1099:SMALL   1167:LL   1298:0dB   1455:SWFR   1479:WER   1651:7ch   1821:OFF   2017:MAIN L/R
+ 2016 | 332:MAIN:LARGE -10   745:LARGE   800:RGE   921:LARGE   922:LARO   1096:LARGE   1282:-10dB   1287:-10đB   1296:10dB   1455:SWFR   1480:WFR   1651:7ch   1821:OFF   2019:MAIN L/R
+ 2065 | 335:LFE/BASS:SWFR   746:LARGE   800:RGE   921:LARGE   922:LARO   1096:LARGE   1298:0dB   1433:• SWFR   1455:SWFR   1480:WFR   1651:7ch   1821:OFF   2061:LFE
+ 2116 | 332:LFE/BASS:MAIN   745:LARGE   800:RGE   921:LARGE   922:LARO   1094:LARGE   1298:0dB   1457:MAIN   1480:IAIN   1651:7ch   1818:OFF   2017:MAIN L/R
+ 2260 | 298:LARGE   474:: Signals are output in all bandwidths.   680:output in all bandwidths.   799:all bandwidths.
+ 2311 | 298:SMALL   472:: Only signals lower than 90Hz are   476:: Only signals lower than 90Hz are mixed in the channel specified by LFE/BASS.   680:lower than 90Hz are mixed in the channel specified by LFE/BASS.   800:an 90Hz are mixed in the channel specified by LFE/BASS.   1480:LFE/BASS.
+ 2360 | 298:NONE   474:: The center contents are distributed to the MAIN L/R channels alter-3dB.   475:: The center contents are distribute   800:are distributed to the MAIN L/R channels after -3dB.   1479:-3dB.
+ 2409 | 296:C   473:: CENTER   475:: OENIER
+ 2458 | 473:: BASS
+ 2510 | 298:SWFR   473:: SUBWOOFER   475:• UCLYYY   680:ER
+ 2558 | 298:AMT   473:: AUDIO MUTE   680:E
+ 2607 | 298:FRNT   473:: FRONT
+ 2661 | 298:Signal output/muting is executed in the DSP section and switching of each filter ON/OFF or to gain is ex   298:Signal output/muting is executed in the DSP sec   680:ecuted in the DSP section and switching of each filter ON/OFF or to gain is executed in the function section.   800:1 the DSP section and switching of each filter ON/OFF or to gain is ex   1480:N/OFF or to gain is executed in the function section.
+ 3286 | 133:17

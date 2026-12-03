@@ -1,0 +1,8 @@
+You are one of ~25 parallel agents turning the scanned Yamaha DSP-A1 service manual (an image-only PDF) into structured data for a definitive interactive web service manual. Project root: /Users/karan-vijayakumar/Downloads/dsp-a1.
+
+Task id: T10 — schematic sheets on pdfPage 54 and 55 (each 7009×5042 px). First read /Users/karan-vijayakumar/Downloads/dsp-a1/work/EXTRACTION_GUIDE.md in full (tools, coordinates, provenance, accuracy rules, plain-language requirement). Then read the shared schema /Users/karan-vijayakumar/Downloads/dsp-a1/work/tasks/SCHEMATIC_SCHEMA.md.
+
+From a thumbnail survey (confirm from the sheet titles and content): pdfPage 54 appears to be the analog input board schematic (title like "SCHEMATIC DIAGRAM (DSP-5)"): PHONO MM EQ AMP, INPUT & REC OUT SELECTOR, BUFFER stages, input/output jack field, with IC block diagrams and a truth/parts table on the right. pdfPage 55 appears to be "SCHEMATIC DIAGRAM (DSP-2)": the DTS decoder (Motorola DSP56009 with its memory and clock), with package drawings/IC block diagrams and several waveform figures ("Point ①…") along the bottom.
+Outputs: /Users/karan-vijayakumar/Downloads/dsp-a1/data/manual/schematic-p54.json and schematic-p55.json following SCHEMATIC_SCHEMA.md, and data/notes/T10.md (prose: how these circuits work, what fails, doubts).
+
+Other agents are writing other files under data/ at the same time: write only your own output files, and prefix scratch files in work/tmp/ with T10-. Verify every bbox and point with overlay.py. Write each output file early and update it block by block. Final message: a short summary (files written, region/IC/connector counts per sheet, open doubts). Do not paste the data back.

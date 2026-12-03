@@ -1,0 +1,79 @@
+# OCR of PDF page 88 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  130 | 2134:DSP-A1
+  242 | 2409:DSP-A1
+  433 | 267:Lighting point
+  508 | 369:COVER   631:OPEN   984:COVER   1353:CLOSE
+  538 | 272:Key   378:SW 1   607:Don't care.   680:are.   887:Key   994:SW 1   1334:Don t care.   1336:Don't care.
+  565 | 272:No.   379:SW 3   607:Don't care.   680:are.   887:No.   994:SW 3   1336:Don't care.   1337:Don t care.
+  595 | 379:SW 2   545:А   654:B   994:SW 2   1337:Don't care.
+  626 | 285:1   327:TAPE   515:21,217   649:Z1   761:Z1   897:1   944:TAPE   1120:Z1 :O, Z13: O, Z14:O, Z16:O, Z15 :O   1480:5:0
+  656 | 285:2   327:CD   512:22, Z18   513:Z2, Z18   648:Z2   649:22   764:12   900:2   944:CD   1120:Z1 :O, Z13: O, Z14 : O, Z16:O, Z15:O   1480:5:O
+  686 | 285:3   327:TUNER   515:Z3,Z19   651:Z3   764:Z3   900:3   944:TUNER   946:TUNE   1120:Z3 :O,Z13:O, Z14:O,Z16:0   1121:Z3 :O, Z13:O, Z14:O, Z16:C
+  716 | 285:4   327:VCR 1   536:Z4   630:24,217   680:17   764:Z4   897:4   944:VCR 1   945:VCR   1120:Z4:O, Z13 : K28-B, Z14 ; K29-B, Z16 : K30-B, Z15 : K31-B   1122:Z4 :O, Z13 : K28-B, Z14: K29-B,   1423:3, Z16 : K30-B, Z15 : K31-B   1480:: K30-B, Z15 : K31-B
+  746 | 285:5   327:LD   536:Z5   625:Z5, 218   680:18   764:Z5   900:5   944:LD   1119:Z5:O, Z13:O, Z14:O, Z16:O, Z15 :O   1125:25:0,213:0.214:0   1355:,216:0,215:0
+  776 | 285:6   327:TV/DBS   536:Z6   625:26,219   628:Z6, Z19   680:19   764:26   900:6   944:TV/DBS   946:TV/DI   1120:Z6 :O, Z13: K44-B, Z14: K45-B, Z16 :K46-B   1481:: K46-B
+  807 | 285:7   323:VCH 2   324:VCR 2   536:Z7   539:LI   648:LI   649:Z7   743:Z7,Z17   746:L1,<11   800:7   895:7   944:VCR 2   946:VCR:   948:VOR.   1120:Z7 :O, Z13 : K28-C, Z14: K29-C, Z16 : K30-C, 215 : K31-C   1121:2/.0,20.N200, 214.50, 210.006, 60.no0   1483:: K30-C, Z15 : K31-C   1483:¡nou-v, cio ino.u
+  836 | 285:8   327:DVD/VCR 3   536:Z8   649:28   651:Z8   743:28,218   800:8   897:8   944:DVD/VCR 3   948:DVD/   1120:28 :O, Z13 : K36-C, Z14 : K37-C, Z16 : K38-C, Z15 : K39-C   1484:: K38-C, Z15 : K39-C
+  866 | 285:9   327:V-AUX   536:29   649:29   653:Z9   738:Z9, 219   800:9   900:9   944:V-AUX   946:V-AU:   1120:Z9 :O, Z13 : K44-C, Z14: K45-C, Z16 : K46-C   1480:: K46-C.   1486:: K46-C
+  896 | 277:10   327:TAPE2 MONEXIDEO   328:TAPE 2 MONEXTDEO   531:210   532:Z10   646:210   647:Z10   759:Z10   895:10   944:TAPE 2 MONEXTDEC   945:TAPE 2   1120:Z10 :O
+  925 | 279:†1   280:11   327:PHONO   531:211   533:Z11   644:211   647:Z11   759:Z11   759:211   895:11   944:PHONO   948:PHOI   1120:Z11:O
+  955 | 277:12   327:EFFECT   531:212   532:Z12   642:Z12   759:Z12   760:212   895:12   944:EFFECT   946:EFFE   1120:Z12 :O   1121:Z12:O
+  985 | 277:28   327:PLAY   513:Z1,217   631:Z4,Z17   680:17   740:27,217   800:7   895:17   947:^ PLAY ^   948:^ P   949:^ PI   1122:Same as the case of pushing the mode key of current mode.   1480:key of current mode.
+ 1014 | 275:29   327:DD   513:21,217   630:24,217   740:27,217   800:7   892:18   945:+ DE   945:+ DEY +   947:+DDY+   1122:(In case of having set the mode TAPE, the lighting is same   1479:the lighting is same
+ 1045 | 275:30   512:21,217   628:Z4,Z17   740:27,217   800:7   892:19   949:- ка -   1120:as the case of pushing TAPE key.)
+ 1075 | 275:31   327:STOP   513:21,217   628:24,217   680:17   740:27,217   800:7   892:20   947:V PAUSE/STOP V   948:V PAI
+ 1110 | 277:32   327:A/B   513:21,217   629:Z4,Z17   630:24,217   740:27,217   800:7   878:Detail : O-   878:Detail :   879:Detail : O - --   1098:•   1120:Lighting on.
+ 1141 | 275:33   327:REC/PAUSE   513:21,217   628:24,217   740:27,Z17   800:7   944:K×Х-Y   947:KXX-Y--   948:KX>   1120:Lighting on if the key, that is key No. X Xand SW2-Y,   1480:x and SW2-Y,
+ 1164 | 280:34   327:DIR A   515:Z1, 217   631:24,217   680:17   743:27,217   800:7
+ 1180 | 1120:has been learned.
+ 1195 | 277:35   327:DIR B   513:Z1, Z17   628:Z4,Z17   738:27,217   800:7
+ 1225 | 275:36   324:PLAY   513:22,218   625:Z5, Z18   680:18   737:Z8, Z18   800:8
+ 1255 | 275:37   327:DEY   512:22,218   625:Z5, Z18   628:25, Z18   738:28,218   800:8
+ 1285 | 275:38   513:22, 218   625:25, 218   628:Z5, Z18   680:18   738:28, 218   741:Z8, Z18   801:8
+ 1315 | 275:39   327:PAUSE/STOP   513:Z2,218   625:25, Z18   738:Z8, 218   801:8
+ 1345 | 277:40   324:DISC   513:22,218   514:Z2,218   625:25,218   628:Z5, Z18   738:Z8, Z18   801:8
+ 1376 | 277:41   324:STOP   513:22, Z18   625:25, 218   628:Z5, Z18   680:18   738:Z8, 218
+ 1405 | 277:42   327:DD   513:22, 218   625:Z5, Z18   737:Z8,Z18   738:28,218   801:8
+ 1435 | 277:43   512:Z2, Z18   625:Z5, Z18   738:Z8, Z18   800:8
+ 1466 | 277:44   327:A/B/C/D/E   513:23, 219   625:Z6, 219   740:29,219   741:Z9, Z19   800:9
+ 1496 | 275:45   324:PRESET +   512:23, 219   625:Z6, Z19   738:Z9, Z19   801:9
+ 1526 | 277:46   327:PRESET -   513:23, 219   514:Z3, Z19   625:Z6, Z19   680:19   740:29,219   800:9
+ 1704 | 264:Control transmission
+ 1758 | 263:The unit transmits the code of the mode set by pu   264:The unit transmits the code of the mode set by pushing one of 4 keys (OPERA-   680:of the mode set by pushing one of 4 keys (OPERA-   800:ode set by pushing one of 4 keys (OPERA-
+ 1806 | 264:TION CONTROL keys) shown below.   680:vn below.
+ 1858 | 263:The codes of every mode are the code setting key   264:The codes of every mode are the code setting key No. shown below.   680:e the code setting key No. shown below.   800:de setting key No. shown below.
+ 1908 | 263:(The code is fixed code or learned signal in case   264:(The code is fixed code or learned signal in case of finishing learning. If the key   680:arned signal in case of finishing learning. If the key   800:ignal in case of finishing learning. If the key
+ 1958 | 263:has no code and no learning, the unit transmits no   264:has no code and no learning, the unit transmits no code.)   680:, the unit transmits no code.)   800:t transmits no code.)
+ 2040 | 269:Key   351:NAME   518:TAPE   620:CD   693:TONER   695:TUNER   790:VCR 1   800:/CR 1   897:LD   965:TV/DBS   968:TVI   1060:VCR 2   1138:DVD/VCR3   1143:DYDIVCR 3   1245:V-AUX
+ 2056 | 268:No.
+ 2084 | 275:17   330:^ PLAY ^   347:. PLAY .   515:K28-A   610:K36-A   701:K44-A   790:K28-B   800:28-B   882:K36-B   973:K44-B   975:K4   1062:K28-0   1064:K28-C   1156:K36-C   1243:K44-C   1243:K44-0
+ 2114 | 275:18   323:+ DE4 +   327:+DDI +   515:K29-A   610:K37-А   701:K45-A   790:K29-B   800:129-B   882:K37-B   973:K45-B   974:K4   1060:K29-C   1135:К37-С   1156:K37-C   1243:K45-C
+ 2144 | 275:19   324:-ка -   343:K -   515:К30-A   519:K30-A   610:К38-А   613:K38-A   701:K46-A   703:K46-А   790:К30-B   882:K38-B   973:K46-B   974:K4   1062:К30-C   1154:K38-C   1243:K46-C
+ 2175 | 277:20   330:V PAUSE/STOP V   515:K31-А   519:K31-A   610:K39-A   793:K31-B   800:<31-B   882:K39-B   1062:K31-C   1154:K39-C
+ 2220 | 264:Detail : K X x- Y   266:Detail : K X X- Y
+ 2269 | 327:Key No. The position of SW2
+ 2406 | 263:Ап кеу liguting   264:All key lighting   1258:MACRO transmission   1480:smission   1480:piztzı
+ 2462 | 262:If the LIGHT key (Key No. 62) is pushed, the LED lights   680:2) is pushed, the LED lights   800:hed, the LED lights   1258:Transmission code of initial setting is shown below. (key No.)   1258:Transmission code of initial setting is   1480:ode of initial setting is shown below. (key No.)
+ 2511 | 261:as shown below.   265:as srown perow.   1258:Each transmission code is the fixed   1258:Each transmission code is the fixed or learning code.   1480:sion code is the fixed or learning code.   1660:Satar Fa
+ 2565 | 262:If the LIGHT key (Key No. 62) is pushed again during   263:If the LIGHT key (Key No. 62) is pushed again   680:52) is pushed again during   800:shed again during
+ 2588 | 1515:COVER   1810:CLOSE
+ 2616 | 261:lighting of the LED, the LED turns off.   680:turns ofi.   1525:SW 1   1797:Don't care.
+ 2647 | 1418:Key   1525:SW 2   1797:Don't care.
+ 2676 | 1417:No.   1525:SW 3   1766:QU   1766:QUICK or SLOW
+ 2706 | 458:COVER   610:OPEN   732:CLOSE   1483:MACRO order   1661:1   1722:2 ął   1724:2   1771:3   1831:4   1894:5   1954:6   2009:7
+ 2738 | 598:Z1 219 21 ~ 216   1431:1   1463:АTАРЕ   1470:TAPЕ   1470:TAPE   1480:АРЕ   1651:K13   1711:K1 K28   1716:K1 K28-A   1716:K1   1755:K28-A   1755:1K28   1758:K28   1761:K28-А
+ 2762 | 434:Lighting LED   596:Z1 ~ 219   600:Z1 ~ Z19   680:9 | Z1 ~ 216   680:9   703:Z1 ~ 216   717:Z1 ~Z16   725:Z1 ~ Z16   800:16   1431:2   1470:CD   1473:GD   1649:K13   1716:K2   1716:K2 K36   1748:IK36   1753:1K36-А   1762:K36-
+ 2798 | 1428:3   1470:TUNER   1480:UNER   1651:K13   1716:КЗ   1779:-   1838:-
+ 2828 | 1431:4   1468:VCR 1   1480:/CR 1   1651:K13   1714:K4 K28   1714:K4   1753:|K28   1761:K28-B   1762:K28   1896:-
+ 2859 | 1431:5   1468:LD   1648:K13   1716:K5   1753:K36   1763:К36   1763:K36-B
+ 2890 | 1431:6   1470:TV/DBS   1480:*V/DBS   1648:K13   1716:К6   1779:-
+ 2919 | 1431:7   1470:VCR 2   1480:/CR 2   1649:K13   1716:K7   1752:1 K28-C   1761:K28   1763:K28-C
+ 2949 | 1431:8   1470:DVD/VCR 3   1480:VD/VCR 3   1651:K13   1716:K8   1762:K36-   1762:K36-C   1763:K36   1763:К36-С   1894:-
+ 2980 | 1433:9   1470:V-AUX   1480:-AUX   1651:K13   1716:K9
+ 3010 | 1423:10   1470:TAPE 2 MONIEXTDEC   1470:TAPE 2 MON/EXTDEC   1480:АPЕ 2 MON/EXTDEC   1651:K13   1708:K10
+ 3039 | 1423:11   1470:PHONO   1480:HONO   1651:K13   1708:K11   1893:-   1955:-
+ 3069 | 1423:13   1424:13 SYSTEM POWER   1457:SYSTEM POWER   1465:SYSTEM POWER K13   1650:K13   1706:K15   1768:K16   1769:K1
+ 3097 | 1425:14 POWER OFF   1426:14   1457:POWER OFF   1480:OWER OFF   1651:K14
+ 3150 | 1426:Detail : K XX- Y   1479:I:K XX-Y
+ 3195 | 1480:Key No. The pasition of 5W2   1491:Key No. The position of SW2   1491:Key No.   1577:The position of SW2
+ 3284 | 2313:102

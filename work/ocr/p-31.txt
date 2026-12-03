@@ -1,0 +1,61 @@
+# OCR of PDF page 31 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  132 | 220:DSP-A1
+  248 | 60:DSP-A1
+  432 | 554:IC2 : YSS214 (P.C.B. DSP)   680:SS214 (P.C.B. DSP)   800:. (P.C.B. DSP)
+  477 | 557:CDSP
+  554 | 573:No.   709:NAME   874:I/0   1339:FUNCTION
+  604 | 581:77   719:N.C.   994:Unconnected
+  655 | 581:78   717:VDD   884:-   994:+5V power supply
+  704 | 581:79   717:VDD   994:+5V power supply
+  754 | 581:80   719:N.C.   994:Unconnected
+  806 | 581:81   719:N.C.   722:N.U.   994:Unconnected   996:pıvennlbvloa
+  855 | 581:82   719:N.C.   884:-   994:Unconnected
+  904 | 581:83   719:N.C.   887:-   994:Unconnected
+  954 | 581:84   721:D12   853:Is+/O   994:External RAM data
+ 1004 | 581:85   688:• D11   722:D11   853:Is+/O   994:External RAM data
+ 1054 | 586:86   722:D10   853:Is+/O   994:External RAM data
+ 1103 | 581:87   733:D9   852:Is+/O   994:External RAM data
+ 1154 | 581:88   733:D8   852:Is+/O   856:İs+/O   994:External RAM data
+ 1203 | 581:89   733:D7   852:Is+/O   994:External RAM data
+ 1254 | 581:90   733:D6   852:Is+/O   994:External RAM data
+ 1304 | 581:91   733:D5   853:Is+/O   994:External RAM data
+ 1354 | 581:92   733:D4   853:Is+/O   994:External RAM data
+ 1404 | 581:93   733:D3   853:Is+/O   994:External RAM data
+ 1454 | 581:94   730:D2   853:Is+/O   994:External RAM data
+ 1506 | 581:95   730:D1   853:Is+/O   853:ISt/O   994:External RAM data   997:Cлlcllial nnıvi uala
+ 1554 | 581:96   730:DO   853:IS+/O   856:Is+/O   994:External RAM data
+ 1604 | 581:97 .   586:97   730:AO   994:External RAM address   998:cлlcпlial плv auuicоо
+ 1654 | 581:98   730:A1 .   733:A1   994:External RAM address
+ 1706 | 581:99   730:A2   732:• 1-   994:External RAM address
+ 1753 | 576:100   733:АЗ   994:External RAM address
+ 1800 | 576:101   730:A4   994:External RAM address   996:Глл D іі
+ 1852 | 576:102   730:A5   994:External RAM address
+ 1902 | 576:103   730:А6   994:External RAM address
+ 1951 | 576:104   730:A7   994:External RAM address   994:External RAM   1217:address
+ 2002 | 576:105   730:A8   994:External RAM address
+ 2053 | 576:106   730:A9   994:External RAM address
+ 2102 | 576:107   722:A10   882:•   992:External RAM address
+ 2154 | 576:108   717:N.C.   992:Unconnected
+ 2204 | 576:109   714:VDD   992:+5V power supply
+ 2254 | 576:110   714:VDD   992:+5V power supply
+ 2304 | 576:111   717:N.C.   881:-   992:Unconnected
+ 2352 | 576:112   717:VSS   994:Ground
+ 2404 | 576:113   717:VSS   719:voo   994:Ground
+ 2453 | 576:114   717:N.C.   994:Unconnected
+ 2504 | 576:115   717:N.C.   994:Unconnected
+ 2554 | 574:116   717:N.C.   992:Unconnected
+ 2604 | 576:117   717:N.C.   991:Unconnected
+ 2652 | 576:118   719:A11   994:External RAM address
+ 2703 | 576:119   722:A12   882:•   994:External RAM address
+ 2754 | 576:120   722:A13   992:External RAM address
+ 2804 | 576:121   719:A14   994:External RAM address
+ 2854 | 576:122   719:A15   994:External RAM address
+ 2904 | 576:123   719:A16   994:External RAM address
+ 2954 | 576:124   722:A17   994:External RAM address
+ 3004 | 576:125   691:A18/LHS   992:External RAM address/L/H word clock   1480:d clock
+ 3055 | 576:126   727:/IC   879:Is   989:Initial clear
+ 3104 | 576:127   704:/MWE   871:IS+   992:Write enable input from CPU
+ 3155 | 576:128   706:/MOE   869:IS+   872:Is+   992:Output enable input from CPU
+ 3216 | 538:I: Input   714:O: Output   800:utput   949:+:   952:+: Built-in pull-up resistor   1473:s: Schmidt input
+ 3265 | 539:OD: Open drain   680:n drain   952:N.C.: Non-connect (unconnected)   953:N.C
+ 3289 | 133:20   133:29

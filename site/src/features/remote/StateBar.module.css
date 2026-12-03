@@ -1,0 +1,16 @@
+.bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: var(--sp-4) var(--sp-5);
+  padding: var(--sp-4);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+.field { display: flex; flex-direction: column; gap: var(--sp-2); min-width: 0; }
+.sw { color: var(--text-3); margin-left: 4px; }
+.hint { margin: 0; font-size: var(--fs-small); color: var(--text-3); }
+.hint.off { color: var(--text-4); font-style: italic; }
+.where { grid-column: 1 / -1; font-size: var(--fs-small); color: var(--text-2); }
+.where summary { cursor: pointer; min-height: 32px; display: flex; align-items: center; color: var(--text-2); }
+.where ul { margin: var(--sp-2) 0 0; padding-left: 18px; display: grid; gap: var(--sp-1); }

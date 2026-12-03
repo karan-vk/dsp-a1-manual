@@ -1,0 +1,49 @@
+# OCR of PDF page 18 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  134 | 2148:DSP-A1
+  248 | 2422:DSP-A1
+  429 | 277:4. PRO LOGIC
+  485 | 276:The input data is automatically identified in tl   277:The input data is automatically identified in the priority order of AC-3 -> PCM -> Analog. DTSi   680:tically identified in the priority order of AC-3 -> PCM -> Analog. DTS is inhibited. The sub-   800:dentified in the priority order of AC-3 -> PCM > Analog. DTS i   1480:M > Analog. DTS is inhibited. The sub-
+  530 | 279:menu items include selection of Pro-logic (1   280:menu items include selection of Pro-logic (The auto input balance is OFF) and EFFECT OFF   680:ction of Pro-logic (The auto input balance is OFF) and EFFECT OFF.   1480:) and EFFECT OFF.
+  718 | 277:CENTER LARGE
+  773 | 276:When the center mode uses the analog, PC   277:When the center mode uses the analog, PCM audio or AC-3 2/0 mode, L, R, C, S signals ar   680:uses the analog, PCM audio or AC-3 2/0 mode, L, R, C, S signals are pro-logic decoded   800:e analog, PCM audio or AC-3 2/0 mode, L, R, C, S signals ar   1480:., R, C, S signals are pro-logic decoded
+  818 | 271:and output. When the AC-3 mode other tha   275:and output. When the AC-3 mode other thar   275:and output. When the AC-3 mode other than 2/0 is used, the pro logic function does not work   680:C-3 mode other than 2/0 is used, the pro logic function does not work and the signals are   800:de other than 2/0 is used, the pro logic function does not work   1480:ction does not work and the signals are
+  860 | 275:AC-3 reproduced.
+  956 | 408:‡„   410:4 PRO LOGIC   491:PRO LOGIC   680:GIC
+ 1007 | 463:CENTER LARGE   680:ARGE
+ 1171 | 727:ANALOG   800:)G   1081:AVD   1635:UR   2255:VR
+ 1188 | 727:•   2061:D/A
+ 1202 | 1060:AK5391   1060:АK5391   2258:>0
+ 1215 | 2040:AK4324
+ 1233 | 1345:AC3PLav
+ 1264 | 1350:YSS249   1635:C   2171:C/LFE=C/0
+ 1279 | 724:OPT(COAX)   800:OAX)   1334:(AC-3 priority   2064:D/A
+ 1312 | 1073:DIR2   1347:operation)   1795:CDSP   2040:AK4324
+ 1343 | 1056:YM3436   1784:YSS214   1787:Y
+ 1370 | 2063:D/A
+ 1395 | 725:RF   824:DEM   2040:АK4324
+ 1430 | 806:PM4007
+ 1454 | 1342:DTS DEC   1634:S   2061:D/A   2190:RURR-S
+ 1472 | 2258:30
+ 1487 | 1334:OSPI56009   2038:AK4324
+ 1569 | 387:CD ANALOG IN   387:CD ANALOG IN : 1kHz, - 30dBV   659:1kHz, - 30dBV   800:dBV   1792:1M bit
+ 1603 | 387:VOLUME   390:tLJIYIL   662:MAX   663:IYIFtr   680:IAX   1792:SRAM   1795:SHAM
+ 1634 | 387:PRE OUT   626::   662:MAIN L   680:IAIN L   855:- 44dBV
+ 1668 | 661:MAIN R •   662:MAIN R   680:IAIN R   680:AIN R   855:-45dBV
+ 1702 | 662:CENTER   680:ENTER   855:- 14dBV
+ 1735 | 662:REAR WR   680:EAR UR   855:- 48dBV
+ 1770 | 662:FRONT U/R   861:- 00   861:-00
+ 1918 | 1193:The shaded square means that the eleme   1195:The shaded square means that the element included in it does not operate.   1480:means that the element included in it does not operate.
+ 2187 | 269:EFFECT OFF
+ 2241 | 266:The L/R signal is output through MAIN BYP/   267:The L/R signal is output through MAIN BYPASS when in the analog mode and through CDSI   680:through MAIN BYPASS when in the analog mode and through CDSP when in the digital   812:MAIN BYPASS when in the analog mode and through CDSI   1480:and through CDSP when in the digital
+ 2281 | 266:mode.
+ 2418 | 398:4ø   510:PRO LOGIC   680:GIC
+ 2468 | 508:EFFECT OFF   698:OFF
+ 2653 | 398:CD ANALOG IN :   398:CD ANALOG IN : 1kHz, - 30dBV   680:IkНz, — 30dBV   799:JdBV
+ 2683 | 395:VOLUME   633:: MAX   670:MAX   680:ЛАХ
+ 2719 | 398:PRE OUT   664:MAIN L   863:- 13.4dBV
+ 2754 | 670:MAIN R   863:- 13.4dBV
+ 2787 | 670:CENTER   864:-00   869:- 00
+ 2820 | 670:REAR L/R   864:- 00   869:-00
+ 2853 | 654:FRONT L/R - 00   670:FRONT L/R   800:R   869:-00
+ 3028 | 67:-..
+ 3292 | 2320:16

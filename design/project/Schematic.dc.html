@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DSP-A1 Service Manual — Schematic explorer</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0;background:#0D0F11}
+a{color:inherit;text-decoration:none}a:hover{color:#FFB224}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #0D0F11; color: #ECEAE4; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 14px; line-height: 1.5">
+
+<nav aria-label="Sections" style="flex: 1 1 232px; max-width: 100%; box-sizing: border-box; padding: 24px 16px; border-right: 1px solid #262B31; display: flex; flex-direction: column; gap: 24px">
+<a href="Main.dc.html" style="display: flex; flex-direction: column; gap: 2px; padding: 0 8px">
+<span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em">DSP-A1</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #A9AFB6">Service manual · rebuilt</span>
+</a>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Diagnose</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Bench</a>
+<a href="Troubleshoot.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Troubleshooter</a>
+<a href="Troubleshoot.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Protection messages</a>
+<a href="Diag.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">DIAG mode</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Understand</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">How it works</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Signal flow</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Glossary</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Reference</span>
+<a href="Schematic.dc.html" style="padding: 8px; border-radius: 6px; background: #1A1E22; color: #FFB224; font-weight: 500">Schematics</a>
+<a href="Schematic.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Circuit boards</a>
+<a href="Parts.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">IC pinouts</a>
+<a href="Parts.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Parts</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Specifications</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Remote control</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Procedures</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Safety first</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Disassembly</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Adjustments</a>
+<a href="Refurbish.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Refurbish</a>
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px 24px; border-bottom: 1px solid #262B31">
+<button style="min-height: 44px; padding: 0 14px; background: #14171A; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4; font-weight: 600">MAIN — power amplifiers ▾</button>
+<div role="group" aria-label="Layers" style="display: flex; flex-wrap: wrap; gap: 6px">
+<button onClick="{{ tBlocks }}" style="min-height: 44px; padding: 0 12px; background: #14171A; border-radius: 8px; border: 1px solid {{ bBlocks }}; color: {{ cBlocks }}">Blocks</button>
+<button onClick="{{ tParts }}" style="min-height: 44px; padding: 0 12px; background: #14171A; border-radius: 8px; border: 1px solid {{ bParts }}; color: {{ cParts }}">Components</button>
+<button onClick="{{ tVolts }}" style="min-height: 44px; padding: 0 12px; background: #14171A; border-radius: 8px; border: 1px solid {{ bVolts }}; color: {{ cVolts }}">Voltages</button>
+<button onClick="{{ tPath }}" style="min-height: 44px; padding: 0 12px; background: #14171A; border-radius: 8px; border: 1px solid {{ bPath }}; color: {{ cPath }}">Signal path</button>
+</div>
+<label style="flex: 1 1 200px; display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; background: #14171A; border: 1px solid #262B31; border-radius: 8px">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#A9AFB6" stroke-width="1.5"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
+<input type="search" value="Q382C" aria-label="Find a part on this sheet" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: 0; color: #ECEAE4; font-family: 'IBM Plex Mono', monospace; font-size: 14px">
+<span style="font-size: 12px; color: #A9AFB6">1 of 1</span>
+</label>
+<button onClick="{{ tPaper }}" style="min-height: 44px; padding: 0 14px; background: transparent; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">{{ paperLabel }}</button>
+</header>
+
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; flex: 1">
+
+<section aria-label="Schematic viewer" style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column">
+<div style="position: relative; background: {{ viewerBg }}; overflow: hidden">
+<img src="/_blob/6e0fa37fd46d96207c7741631a3f850f" alt="Schematic of the center channel power amplifier output stage" style="display: block; width: 100%; height: auto; filter: {{ imgFilter }}; mix-blend-mode: {{ imgBlend }}">
+
+<sc-if value="{{ showBlocks }}" hint-placeholder-val="{{ true }}">
+<div style="position: absolute; left: 0.6%; top: 0.8%; width: 83.4%; height: 66.4%; border: 2px solid #5CCFE6; background: rgba(92, 207, 230, 0.06); border-radius: 6px; pointer-events: none"></div>
+<span style="position: absolute; left: 1.4%; top: 61.4%; padding: 3px 9px; background: #10262B; border: 1px solid #5CCFE6; border-radius: 4px; color: #5CCFE6; font-size: 12px; font-weight: 600">Center power amplifier</span>
+<span style="position: absolute; left: 1.4%; top: 70%; padding: 3px 9px; background: #14171A; border: 1px dashed #5A6570; border-radius: 4px; color: #C9CDD2; font-size: 12px">[NEXT CHANNEL BLOCK]</span>
+</sc-if>
+
+<sc-if value="{{ showVolts }}" hint-placeholder-val="{{ true }}">
+<span aria-hidden="true" style="position: absolute; left: 66.3%; top: 6.3%; width: 3.6%; height: 2.8%; border: 1.5px solid #5CCFE6; border-radius: 3px"></span>
+<span aria-hidden="true" style="position: absolute; left: 60.3%; top: 3.7%; width: 2.6%; height: 2.6%; border: 1.5px solid #5CCFE6; border-radius: 3px"></span>
+<span aria-hidden="true" style="position: absolute; left: 67.3%; top: 52.2%; width: 4%; height: 2.8%; border: 1.5px solid #5CCFE6; border-radius: 3px"></span>
+</sc-if>
+
+<sc-if value="{{ showPath }}" hint-placeholder-val="{{ false }}">
+<span style="position: absolute; left: 38.6%; top: 9%; width: 24px; height: 24px; margin: -12px 0 0 -12px; border-radius: 50%; background: #5CCFE6; color: #0D0F11; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center">1</span>
+<span style="position: absolute; left: 51.4%; top: 9%; width: 24px; height: 24px; margin: -12px 0 0 -12px; border-radius: 50%; background: #5CCFE6; color: #0D0F11; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center">2</span>
+<span style="position: absolute; left: 66.4%; top: 26%; width: 24px; height: 24px; margin: -12px 0 0 -12px; border-radius: 50%; background: #5CCFE6; color: #0D0F11; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center">3</span>
+</sc-if>
+
+<sc-if value="{{ showParts }}" hint-placeholder-val="{{ true }}">
+<span aria-hidden="true" style="position: absolute; left: 62.3%; top: 6.9%; width: 5.8%; aspect-ratio: 1; border: 3px solid #FFB224; border-radius: 50%; box-sizing: border-box"></span>
+<span style="position: absolute; left: 69.4%; top: 12.2%; padding: 3px 9px; background: #FFB224; border-radius: 4px; color: #14171A; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600">Q382C · selected</span>
+<span aria-hidden="true" style="position: absolute; left: 20.6%; top: 34.6%; width: 6.6%; height: 9.4%; border: 1.5px dashed #FFB224; border-radius: 4px"></span>
+<span style="position: absolute; left: 20.6%; top: 44.8%; padding: 2px 8px; background: #14171A; border: 1px solid #FFB224; border-radius: 4px; color: #FFB224; font-family: 'IBM Plex Mono', monospace; font-size: 12px">VR305 · idling adj.</span>
+</sc-if>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 10px 24px; border-top: 1px solid #262B31; border-bottom: 1px solid #262B31; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #A9AFB6">
+<span>Sheet MAIN · PDF page 61</span>
+<span>100%</span>
+<div role="group" aria-label="Zoom" style="display: flex; gap: 4px">
+<button aria-label="Zoom out" style="width: 44px; height: 44px; background: #14171A; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">−</button>
+<button aria-label="Zoom in" style="width: 44px; height: 44px; background: #14171A; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">+</button>
+<button style="min-height: 44px; padding: 0 12px; background: #14171A; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">Fit sheet</button>
+</div>
+<span style="display: flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 12px; height: 12px; border: 2px solid #FFB224; border-radius: 50%; box-sizing: border-box"></span>selected part</span>
+<span style="display: flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 12px; height: 12px; border: 2px solid #5CCFE6; border-radius: 2px; box-sizing: border-box"></span>block / printed voltage</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 16px 24px 32px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 600">Center power amplifier — in plain words</h2>
+<p style="margin: 0; max-width: 72ch; font-size: 16px; color: #C9CDD2">This block takes the small center-channel signal and makes it strong enough to move a speaker. The last pair of transistors, Q382C and Q382A, do the heavy lifting: one pushes current into the speaker, the other pulls it back. VR305 sets how much current they share at rest.</p>
+<span style="align-self: flex-start; font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 2px 8px; border: 1px dashed #5CCFE6; border-radius: 999px; color: #5CCFE6">derived from schematic</span>
+</div>
+</section>
+
+<aside aria-label="Selected part" style="flex: 1 1 320px; min-width: 0; box-sizing: border-box; padding: 20px 24px 32px; border-left: 1px solid #262B31; background: #14171A; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">MAIN P.C.B. · Center power amplifier</span>
+<h2 style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 28px; font-weight: 500; color: #FFB224">Q382C</h2>
+<p style="margin: 0; font-size: 16px">Output transistor for the center channel, positive side.</p>
+</div>
+
+<p style="margin: 0; color: #C9CDD2">It works as a pair with <a href="Schematic.dc.html" style="font-family: 'IBM Plex Mono', monospace; color: #5CCFE6">Q382A</a>. If either one fails short, the amplifier shuts itself down the moment it is switched on.</p>
+
+<dl style="margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 16px; padding: 14px 0; border-top: 1px solid #262B31; border-bottom: 1px solid #262B31">
+<dt style="color: #A9AFB6">Marked</dt><dd style="margin: 0; font-family: 'IBM Plex Mono', monospace">C5200 = 2SC5200</dd>
+<dt style="color: #A9AFB6">Kind</dt><dd style="margin: 0">NPN power transistor</dd>
+<dt style="color: #A9AFB6">Part no.</dt><dd style="margin: 0; font-family: 'IBM Plex Mono', monospace">[PART NO.]</dd>
+<dt style="color: #A9AFB6">Partner</dt><dd style="margin: 0; font-family: 'IBM Plex Mono', monospace">Q382A · A1943</dd>
+<dt style="color: #A9AFB6">Driven by</dt><dd style="margin: 0; font-family: 'IBM Plex Mono', monospace">Q381C · C4793</dd>
+<dt style="color: #A9AFB6">Emitter resistor</dt><dd style="margin: 0; font-family: 'IBM Plex Mono', monospace">R445 · 0.22 Ω × 2</dd>
+</dl>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px">
+<h3 style="margin: 0; font-size: 14px; font-weight: 600">Voltages printed beside it</h3>
+<a href="Parts.dc.html" style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px solid #A9AFB6; border-radius: 999px; white-space: nowrap">manual · sheet MAIN</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; font-family: 'IBM Plex Mono', monospace">
+<div style="padding: 8px 10px; background: #10262B; border-radius: 6px"><span style="display: block; font-size: 11px; color: #A9AFB6">collector</span><span style="color: #5CCFE6">47.7 V</span></div>
+<div style="padding: 8px 10px; background: #10262B; border-radius: 6px"><span style="display: block; font-size: 11px; color: #A9AFB6">base</span><span style="color: #5CCFE6">0.5 V</span></div>
+<div style="padding: 8px 10px; background: #10262B; border-radius: 6px"><span style="display: block; font-size: 11px; color: #A9AFB6">emitter</span><span style="color: #5CCFE6">0 V</span></div>
+</div>
+<span style="font-size: 12px; color: #A9AFB6">Pin labels are our reading of the drawing, not printed text.</span>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 14px; font-weight: 600">When this part is the problem</h3>
+<div style="display: flex; gap: 10px; align-items: flex-start"><span style="flex: 1; color: #C9CDD2">Display history shows I PROTECTION or DC PRT</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px dashed #5CCFE6; border-radius: 999px; color: #5CCFE6; white-space: nowrap">derived</span></div>
+<div style="display: flex; gap: 10px; align-items: flex-start"><span style="flex: 1; color: #C9CDD2">Idling current for CENTER cannot be set to 2.5–6 mV with VR305</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px solid #A9AFB6; border-radius: 999px; white-space: nowrap">manual p.8</span></div>
+<div style="display: flex; gap: 10px; align-items: flex-start"><span style="flex: 1; color: #C9CDD2">Availability and substitutes: [EXTERNAL NOTE]</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px dotted #C9CDD2; border-radius: 999px; color: #C9CDD2; white-space: nowrap">external ↗</span></div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
+<a href="Schematic.dc.html" style="flex: 1 1 130px; display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 14px; background: #FFB224; color: #14171A; border-radius: 8px; font-weight: 600">Show on board</a>
+<a href="Parts.dc.html" style="flex: 1 1 130px; display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 14px; border: 1px solid #343A42; border-radius: 8px">Open in parts</a>
+</div>
+</aside>
+
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+renderVals() {
+var s = this.state || {};
+var self = this;
+var on = function (k, d) { return s[k] === undefined ? d : s[k]; };
+var blocks = on('blocks', true), parts = on('parts', true), volts = on('volts', true), path = on('path', false), paper = on('paper', false);
+var flip = function (k, d) { return function () { var n = {}; n[k] = !on(k, d); self.setState(n); }; };
+var b = function (v) { return v ? '#5CCFE6' : '#343A42'; };
+var c = function (v) { return v ? '#5CCFE6' : '#C9CDD2'; };
+return {
+showBlocks: blocks, showParts: parts, showVolts: volts, showPath: path,
+tBlocks: flip('blocks', true), tParts: flip('parts', true), tVolts: flip('volts', true), tPath: flip('path', false), tPaper: flip('paper', false),
+bBlocks: b(blocks), cBlocks: c(blocks), bParts: b(parts), cParts: c(parts), bVolts: b(volts), cVolts: c(volts), bPath: b(path), cPath: c(path),
+paperLabel: paper ? 'View: paper' : 'View: dark',
+viewerBg: paper ? '#F6F5F1' : '#0D0F11',
+imgFilter: paper ? 'none' : 'invert(1) hue-rotate(180deg)',
+imgBlend: paper ? 'multiply' : 'screen'
+};
+}
+}
+</script>
+</body>
+</html>

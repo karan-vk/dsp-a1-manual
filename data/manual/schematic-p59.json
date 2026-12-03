@@ -1,0 +1,5774 @@
+{
+  "_doc": "Schematic sheet pdfPage 59, printed sheet code E-71/J-69 (export manual page 71 / Japanese manual page 69): 'SCHEMATIC DIAGRAM (TONE CON)'. Shape follows work/tasks/SCHEMATIC_SCHEMA.md (sheet, summary, regions, ics, transistors, connectors, jacks, trimmers, switches, tables, notes, symbols, signalPaths, crossSheet). Coordinates are page pixels of work/pages/full/p-59.png (7009x4946), bbox=[x,y,w,h], at=[cx,cy]. Fields added beyond the schema: sheet.sheetCode; sheet.boardOutlines (frame of each of the seven TONECON P.C.B.s as drawn); regions[].nets (connections traced on the sheet); resistorLadders (REC OUT selector ladder with the DIAG value of every position); diodes; insets (IC pin-out drawings printed on the sheet, transcribed); potentiometers are listed under 'trimmers' with kind='front-panel control' because the schema has no separate list (they are user controls, not service adjustments). A printed 'O' beside an IC or transistor pin is the DC reading 0 V and is recorded as value '0'. Text in 'beginner'/'plain' is a rewrite for readers without electronics background; everything marked kind='derived' is this task's reasoning from the sheet and from the cross-checked pages named in 'basis'. Passive parts are listed only where they matter to the explanation (a later pass locates every R/C).",
+  "_task": "T13",
+  "_pages": [
+    59
+  ],
+  "sheet": {
+    "pdfPage": 59,
+    "manualPage": "71",
+    "sheetCode": "E-71/J-69",
+    "title": "SCHEMATIC DIAGRAM (TONE CON)",
+    "size": [
+      7009,
+      4946
+    ],
+    "boards": [
+      "TONECON (1)",
+      "TONECON (2)",
+      "TONECON (3)",
+      "TONECON (4)",
+      "TONECON (5)",
+      "TONECON (6)",
+      "TONECON (7)"
+    ],
+    "boardOutlines": [
+      {
+        "board": "TONECON (1)",
+        "bbox": [
+          505,
+          565,
+          3305,
+          3243
+        ],
+        "note": "L-shaped chain-line frame: full height on the left (x 505-2050), and from y 1860 down across to x 3810. Printed label at [3526,3726,250,58]. Caption words on the sheet: TONE AMP, BUFFER, AUDIO MUTE, H.P. MUTE, H.P. AMP / PHONES AMP."
+      },
+      {
+        "board": "TONECON (2)",
+        "bbox": [
+          2175,
+          505,
+          1145,
+          1137
+        ],
+        "note": "caption TONE CONTROL; label at [3020,1565,268,58]"
+      },
+      {
+        "board": "TONECON (3)",
+        "bbox": [
+          3332,
+          505,
+          430,
+          1137
+        ],
+        "note": "caption RECOUT SEL.; label at [3500,1565,248,58]"
+      },
+      {
+        "board": "TONECON (4)",
+        "bbox": [
+          4925,
+          2182,
+          1000,
+          1625
+        ],
+        "note": "captions VOL., MOTOR DRIVE, INPUT SEL.; label at [4945,3733,270,58]"
+      },
+      {
+        "board": "TONECON (5)",
+        "bbox": [
+          3810,
+          783,
+          1158,
+          855
+        ],
+        "note": "no caption (interconnect board); label at [4680,1518,262,52]"
+      },
+      {
+        "board": "TONECON (6)",
+        "bbox": [
+          5022,
+          505,
+          606,
+          1540
+        ],
+        "note": "caption VIDEO-AUX; label at [5083,1962,258,58]"
+      },
+      {
+        "board": "TONECON (7)",
+        "bbox": [
+          4070,
+          2567,
+          484,
+          835
+        ],
+        "note": "caption PHONES; label at [4094,3328,268,55]"
+      }
+    ],
+    "designatorSeries": "TONECON (1), (2), (3), (6), (7): 800-series (IC801-804, Q801-804, D801-802, VR801-803, SW801, SW803, R801-R872, C801-C858, CB801-805, W801-805, PJ801, JK801-802, J881-884). TONECON (4): 300-series (IC302, SW301, D302, C302-C305, CB301-302). TONECON (5): 500-series connectors only (CB501, CB502, CB504, CB505).",
+    "gridRefs": {
+      "cols": "A-L",
+      "rows": "1-8",
+      "colEdges": [
+        90,
+        607,
+        1195,
+        1782,
+        2370,
+        2955,
+        3542,
+        4131,
+        4716,
+        5306,
+        5898,
+        6486
+      ],
+      "rowEdges": [
+        93,
+        581,
+        1170,
+        1758,
+        2348,
+        2940,
+        3529,
+        4118,
+        4712
+      ],
+      "note": "Letters A-L along the top edge, numbers 1-8 down the left edge; edges measured from the tick marks (the L column runs off the right edge of the scan). Cross-check: the FUNCTION sheet (pdfPage 57) points to CB801 as 'P-E71/J69 A-4' and to CB301 as 'P-E71/J69 I-6'; both land in those cells."
+    },
+    "src": {
+      "pdfPage": 59,
+      "manualPage": "71",
+      "bbox": [
+        190,
+        225,
+        1470,
+        80
+      ]
+    }
+  },
+  "summary": {
+    "beginner": "This sheet covers seven small boards that sit behind the lower part of the front panel. Together they do the 'hands-on' audio jobs: the BASS, TREBLE and BALANCE knobs and the BASS EXTENSION switch for the front left/right and centre speakers; the headphone amplifier and PHONES socket; the REC OUT selector knob; the INPUT SELECTOR knob; the chip that turns the motor of the big volume knob when you use the remote; and the VIDEO AUX sockets on the front. Sound for the front left, front right and centre channels arrives from the main signal board, is shaped by the tone controls, and goes back again - so a fault here affects those three channels (and the headphones) but not the rear or effect speakers. Typical age-related troubles are crackling or drop-outs when a knob is turned, one channel quieter than the other, no sound in the headphones, an input knob that skips, or a volume knob that no longer follows the remote.",
+    "technician": "TONECON (1): tone amplifiers IC801 (NJM2068LD, L = pins 5/6/7, R = 3/2/1) and half of IC803 (C = 3/2/1), non-inverting, with their feedback dividers closed through the pots on TONECON (2) (nodes L-/R-/C-; 150 k DC feedback, 1 uF to a 4.7 k foot). Output via 47 uF to TONECON (2): VR801 16 k x3 (bass: series R//0.1 uF in the feedback arm for boost, in the output arm for cut), VR802 20 k x3 centre-tapped (treble: 0.022 uF + 560 ohm from wiper to ground), VR803 30 k MN balance (L/R only), SW801 BASS EXTENSION (C801/C802 0.047 uF + R802 18 k bootstrapped high-pass ahead of the tone amp, L/R only; spec +6 dB at 70 Hz). Return to unity-gain buffers IC802 (uPC4570HA; L pins 4/3/2, R 6/7/8) -> TOL/TOR to FUNCTION; centre returns to the second half of IC803 (gain 1 + 3.3 k/1.5 k = 3.2) -> TOC. Headphone branch from the buffer outputs: 10 uF, 1 k series, AUDIO MUTE Q801/Q802 (2SD1915F shunt through 110 ohm = -20 dB, control AMT), H.P. MUTE Q803/Q804 (direct shunt, control HMT), 33 uF, IC804 NJM4556AL non-inverting x8.5 on +/-11.8 V (R852/R859 220 ohm + D801/D802), 100 ohm series to W804A -> TONECON (7) JK802 with plug-detect contact /HPI. TONECON (3): SW803 REC OUT selector as a 7-step resistor ladder (0 to 14.9 k) on the REC A/D line. TONECON (4): IC302 LB1641 bridge driver for the motorised volume (IN = VUP/VDN, OUT = VUO/VDO, +10 V), SW301 EC16B rotary encoder (IPA/IPB) as INPUT SELECTOR. TONECON (5): passive interconnect between DSP (5) and VIDEO (4) for the audio of LD/TV/VCR1-3 (play and rec). TONECON (6): front VIDEO AUX jacks (audio L/R, composite, S-video) with 470 ohm/47 k/470 pF and 75 ohm terminations. Supplies +/-15 V, +5D1, +5D2, -5 V arrive from VIDEO (3) on W805 and are passed on to FUNCTION through CB801."
+  },
+  "regions": [
+    {
+      "id": "tc1-power-and-function-connectors",
+      "name": "Supply input (W805) and FUNCTION board connector (CB801)",
+      "bbox": [
+        460,
+        1370,
+        400,
+        1150
+      ],
+      "board": "TONECON (1)",
+      "category": "connector-field",
+      "beginner": "Two plugs on the left edge. The small 5-wire plug W805 brings the supply voltages (+15 V, -15 V, +5 V twice and -5 V) from the video board. The long 19-wire plug CB801 goes to the FUNCTION board, which holds the main computer and the main signal switching: it sends the left, right and centre sound here (TIL, TIR, TIC), takes the tone-controlled sound back (TOL, TOR, TOC), carries the mute and headphone-detect control wires and the REC OUT knob position, and passes the supply voltages on. Two tiny 3.3-ohm resistors (R838, R839) feed +15 V and -15 V into this board. They are flame-proof (fire-proof carbon film) series resistors: they will not catch fire if overloaded, and a fault can make one open, but they are not specified as fuses. If one opens, the tone section loses one supply rail and the front left, right and centre channels distort or go silent.",
+      "technician": "W805 (DA140KR, 5-pin; pin 1 = +15): +15, -15, -5V, +5D2, +5D1 from VIDEO (3) (#85, P-E72/J70 J-5). All five rails go straight through to CB801 pins 15-19 for FUNCTION. On this board +/-15 V are taken through R838 3.3 ohm (-15) and R839 3.3 ohm (+15), both fire-proof carbon film (half-filled-square mark), and read +14.4 / -14.3 V at the op-amp pins. Parts list (pdfPage 78): both HV453330, R.CAR.FP 3.3 Ω 1/4 W - ordinary fire-proof carbon film series drops, listed separately from fusible resistors (R.FUS); no fusing action is specified. CB801 (52044, 19-pin, #8 to FUNCTION P-E69/J67 K-2; mate FUNCTION CB8 52045): 1 REC, 2 /HPI, 3 /HMT, 4 G, 5 AMT, 6 E, 7 TOC, 8 TOR, 9 TOL, 10 E, 11 TIC, 12 TIR, 13 TIL, 14 E, 15 -5V, 16 +5D2, 17 +5D1, 18 -15, 19 +15. E = audio earth, G = control/digital ground. -5V, +5D1 and +5D2 are not used on TONECON (1); they are only routed through.",
+      "keyComponents": [
+        {
+          "ref": "W805",
+          "type": "DA140KR 5-pin",
+          "role": "supply input from VIDEO (3)",
+          "at": [
+            504,
+            1462
+          ]
+        },
+        {
+          "ref": "CB801",
+          "type": "52044 19-pin",
+          "role": "to FUNCTION CB8",
+          "at": [
+            504,
+            2202
+          ]
+        },
+        {
+          "ref": "R838",
+          "type": "3.3 ohm fire-proof carbon film (HV453330)",
+          "role": "-15 V series feed resistor (flame-proof, not a specified fuse)",
+          "at": [
+            1099,
+            2441
+          ],
+          "note": "drawn just right of this region's box, inside the TONE AMP caption area"
+        },
+        {
+          "ref": "R839",
+          "type": "3.3 ohm fire-proof carbon film (HV453330)",
+          "role": "+15 V series feed resistor (flame-proof, not a specified fuse)",
+          "at": [
+            1099,
+            2473
+          ],
+          "note": "drawn just right of this region's box, inside the TONE AMP caption area"
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "+15, -15, +5D1, +5D2, -5V",
+          "from": "W805 (VIDEO (3))"
+        },
+        {
+          "name": "TIL, TIR, TIC (line-level front L/R and centre audio)",
+          "from": "CB801 (FUNCTION)"
+        },
+        {
+          "name": "AMT, /HMT (mute controls)",
+          "from": "CB801 (FUNCTION CPU)"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "TOL, TOR, TOC (tone-controlled audio)",
+          "to": "CB801 (FUNCTION)"
+        },
+        {
+          "name": "REC (REC OUT selector position, analogue level)",
+          "to": "CB801 (FUNCTION CPU A/D)"
+        },
+        {
+          "name": "/HPI (headphones plugged in)",
+          "to": "CB801 (FUNCTION CPU)"
+        },
+        {
+          "name": "supply rails passed on",
+          "to": "CB801 (FUNCTION)"
+        }
+      ],
+      "supplies": [
+        "+15",
+        "-15",
+        "+5D1",
+        "+5D2",
+        "-5V"
+      ],
+      "voltages": [],
+      "nets": [
+        "W805 +15 -> R839 -> +15 bus of IC801/802/803 and R852 (phones amp)",
+        "W805 -15 -> R838 -> -15 bus",
+        "W805 +5D1/+5D2/-5V -> CB801 only (pass-through)"
+      ],
+      "failureModes": [
+        {
+          "symptom": "Front L, R and centre distorted, weak or silent; rear/effect speakers normal",
+          "suspects": [
+            "R838",
+            "R839",
+            "W805",
+            "CB801"
+          ],
+          "why": "R838/R839 are 3.3 ohm flame-proof series feeds; an op-amp short on this board can overheat one until it opens, and the whole tone section loses a rail. Replace with HV453330.",
+          "check": "Measure +15/-15 V at W805 and at IC801 pin 8 / pin 4: expect about +14.4 / -14.3 V. Full rail at W805 but none at the IC = open R838/R839 (then look for the shorted part that caused it).",
+          "kind": "derived",
+          "confidence": "high"
+        },
+        {
+          "symptom": "Intermittent loss of front channels or tone, crackle when the front panel is tapped",
+          "suspects": [
+            "CB801",
+            "W805"
+          ],
+          "why": "Cracked solder joints on the board-to-board connectors are common in 25-year-old sets.",
+          "check": "Reflow CB801/W805 pins; check continuity of the TIL/TIR/TIC paths pin to pin.",
+          "kind": "derived",
+          "confidence": "medium"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          460,
+          1370,
+          400,
+          1150
+        ]
+      }
+    },
+    {
+      "id": "tc1-tone-amp-l",
+      "name": "Tone amplifier, front LEFT (IC801 L half)",
+      "printedLabel": "TONE AMP / MAIN (L ch)",
+      "bbox": [
+        860,
+        2260,
+        580,
+        640
+      ],
+      "board": "TONECON (1)",
+      "category": "tone",
+      "channel": "FRONT L",
+      "beginner": "The left-channel sound enters here and is amplified by one half of the dual op-amp IC801 (an op-amp is a small amplifier chip). The amplifier's own feedback path is routed out to the BASS and TREBLE knobs on the next board, so turning those knobs changes how much the amplifier boosts or cuts low and high notes. The output goes through a large coupling capacitor to the knobs and then on to the buffer. If this stage fails the front left speaker is silent, distorted or has a crackle that changes with the bass/treble knobs.",
+      "technician": "TIL -> C807 3.3 uF/50 V -> R804 100 k to E (input bias) -> CB802 L+1 -> BASS EXTENSION switch on TONECON (2) -> back on L+2 -> R803 560 k (to E) -> C803 1 uF/50 V -> R801 390 k (bias to E) -> IC801 pin 5 (+). Non-inverting stage: pin 6 (-) to pin 7 through R811 150 k // C809 22 pF (DC feedback, HF roll-off); pin 6 also via C810 1 uF -> node L- with R813 4.7 k to E. Node L- goes to TONECON (2), where VR801/VR802 add frequency-dependent feedback between the output and L-. Flat gain about 1 + 3.3 k/(4.7 k // ~10 k) before the passive loss of the network (derived). Output pin 7 -> C808 47 uF/16 V -> LO1 -> TONECON (2). DC: pin 8 = +14.4 V, pins 5/6/7 read 0 V.",
+      "keyComponents": [
+        {
+          "ref": "IC801",
+          "type": "NJM2068LD (half L: pins 5/6/7)",
+          "role": "tone amplifier L",
+          "at": [
+            1246,
+            2680
+          ]
+        },
+        {
+          "ref": "C807",
+          "type": "3.3/50 electrolytic",
+          "role": "input coupling",
+          "at": [
+            906,
+            2291
+          ]
+        },
+        {
+          "ref": "C803",
+          "type": "1/50 electrolytic",
+          "role": "coupling after bass extension",
+          "at": [
+            1090,
+            2657
+          ]
+        },
+        {
+          "ref": "R811",
+          "type": "150K",
+          "role": "DC feedback",
+          "at": [
+            1290,
+            2733
+          ]
+        },
+        {
+          "ref": "C810",
+          "type": "1/50 electrolytic",
+          "role": "feedback foot coupling to node L-",
+          "at": [
+            1198,
+            2785
+          ]
+        },
+        {
+          "ref": "R813",
+          "type": "4.7K",
+          "role": "feedback foot to E (node L-)",
+          "at": [
+            1198,
+            2860
+          ]
+        },
+        {
+          "ref": "C808",
+          "type": "47/16 electrolytic",
+          "role": "output coupling to LO1",
+          "at": [
+            1365,
+            2675
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "TIL",
+          "from": "tc1-power-and-function-connectors"
+        },
+        {
+          "name": "L+2 (after BASS EXTENSION)",
+          "from": "tc2-bass-extension"
+        },
+        {
+          "name": "L- (tone network feedback)",
+          "from": "tc2-tone-network-lr"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "L+1 (to BASS EXTENSION)",
+          "to": "tc2-bass-extension"
+        },
+        {
+          "name": "LO1 (amp output)",
+          "to": "tc2-tone-network-lr"
+        }
+      ],
+      "supplies": [
+        "+15",
+        "-15"
+      ],
+      "voltages": [
+        {
+          "where": "IC801 pin 8 (+VCC)",
+          "value": "14.4",
+          "unit": "V",
+          "at": [
+            1265,
+            2610
+          ]
+        },
+        {
+          "where": "IC801 pins 5, 6, 7",
+          "value": "0",
+          "unit": "V",
+          "at": [
+            1246,
+            2640
+          ],
+          "note": "printed 'O' beside each pin"
+        }
+      ],
+      "failureModes": [
+        {
+          "symptom": "Left channel thin/no bass, or level drifts; crackle when BASS/TREBLE turned",
+          "suspects": [
+            "C807",
+            "C803",
+            "C808",
+            "C810"
+          ],
+          "why": "Dried or leaky electrolytic coupling caps lose low frequencies; leakage puts DC on the pots, which then crackle as they move.",
+          "check": "Check for DC across VR801/VR802 (should be 0 V); measure ESR/capacitance of C803, C807, C808, C810.",
+          "kind": "derived",
+          "confidence": "high"
+        },
+        {
+          "symptom": "Left about 6 dB lower than right and BASS/TREBLE do nothing on the left",
+          "suspects": [
+            "C810",
+            "R813",
+            "CB802 L- pin"
+          ],
+          "why": "With C810 open the stage drops to unity gain and the feedback network no longer has a reference.",
+          "check": "Compare L and R signal at LO1 with a test tone; check C810 and the L- connection.",
+          "kind": "derived",
+          "confidence": "medium"
+        },
+        {
+          "symptom": "Left channel distorted or with DC offset",
+          "suspects": [
+            "IC801"
+          ],
+          "why": "Failed op-amp half.",
+          "check": "Pin 7 should sit at 0 V DC with signal symmetrical; replace IC801 (NJM2068 or equivalent low-noise dual).",
+          "kind": "derived",
+          "confidence": "medium"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          860,
+          2260,
+          580,
+          640
+        ]
+      }
+    },
+    {
+      "id": "tc1-tone-amp-r",
+      "name": "Tone amplifier, front RIGHT (IC801 R half)",
+      "bbox": [
+        860,
+        2900,
+        580,
+        340
+      ],
+      "board": "TONECON (1)",
+      "category": "tone",
+      "channel": "FRONT R",
+      "beginner": "The same circuit as the left tone amplifier, for the right channel (other half of IC801).",
+      "technician": "Identical topology to tc1-tone-amp-l: TIR -> C829 3.3/50 -> R805 100 k -> R+1/R+2 (BASS EXTENSION) -> R807 560 k -> C806 1/50 -> R808 390 k -> IC801 pin 3 (+); pin 2 (-) via R816 150 k // C811 22 pF to pin 1; C812 1/50 + R814 4.7 k -> node R-; output pin 1 -> C813 47/16 -> RO1. Pin 4 = -14.3 V.",
+      "keyComponents": [
+        {
+          "ref": "IC801",
+          "type": "NJM2068LD (half R: pins 3/2/1)",
+          "role": "tone amplifier R",
+          "at": [
+            1255,
+            3149
+          ]
+        },
+        {
+          "ref": "C829",
+          "type": "3.3/50",
+          "role": "input coupling",
+          "at": [
+            909,
+            3166
+          ]
+        },
+        {
+          "ref": "C806",
+          "type": "1/50",
+          "role": "coupling",
+          "at": [
+            1091,
+            3164
+          ]
+        },
+        {
+          "ref": "R816",
+          "type": "150K",
+          "role": "DC feedback",
+          "at": [
+            1290,
+            3085
+          ]
+        },
+        {
+          "ref": "C812",
+          "type": "1/50",
+          "role": "feedback foot coupling (R-)",
+          "at": [
+            1198,
+            3040
+          ]
+        },
+        {
+          "ref": "R814",
+          "type": "4.7K",
+          "role": "feedback foot",
+          "at": [
+            1198,
+            2950
+          ]
+        },
+        {
+          "ref": "C813",
+          "type": "47/16",
+          "role": "output coupling to RO1",
+          "at": [
+            1377,
+            3144
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "TIR",
+          "from": "tc1-power-and-function-connectors"
+        },
+        {
+          "name": "R+2",
+          "from": "tc2-bass-extension"
+        },
+        {
+          "name": "R-",
+          "from": "tc2-tone-network-lr"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "R+1",
+          "to": "tc2-bass-extension"
+        },
+        {
+          "name": "RO1",
+          "to": "tc2-tone-network-lr"
+        }
+      ],
+      "supplies": [
+        "+15",
+        "-15"
+      ],
+      "voltages": [
+        {
+          "where": "IC801 pin 4 (-VCC)",
+          "value": "-14.3",
+          "unit": "V",
+          "at": [
+            1290,
+            3182
+          ]
+        },
+        {
+          "where": "IC801 pins 1, 2, 3",
+          "value": "0",
+          "unit": "V",
+          "at": [
+            1250,
+            3120
+          ],
+          "note": "printed 'O'"
+        }
+      ],
+      "failureModes": [
+        {
+          "symptom": "Right channel thin, weak or crackly with tone knobs",
+          "suspects": [
+            "C829",
+            "C806",
+            "C813",
+            "C812",
+            "IC801"
+          ],
+          "why": "Same mechanisms as the left channel.",
+          "check": "As for the left channel; compare L and R side by side.",
+          "kind": "derived",
+          "confidence": "high"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          860,
+          2900,
+          580,
+          340
+        ]
+      }
+    },
+    {
+      "id": "tc1-tone-amp-center",
+      "name": "Tone amplifier, CENTER (IC803 first half)",
+      "printedLabel": "CENTER",
+      "bbox": [
+        860,
+        3380,
+        580,
+        360
+      ],
+      "board": "TONECON (1)",
+      "category": "tone",
+      "channel": "CENTER",
+      "beginner": "The centre-speaker sound gets its own tone amplifier, built the same way as left and right, so the BASS and TREBLE knobs also act on the centre channel. (The balance knob does not.)",
+      "technician": "TIC is DC-coupled (no input capacitor drawn) to IC803 pin 3 (+), R809 180 k to E. Pin 2 (-) via R817 150 k // C815 22 pF to pin 1; C816 1/50 + R819 4.7 k -> node C- (to TONECON (2)). Output pin 1 -> C814 47/16 -> CO1. No BASS EXTENSION in the centre path (spec: bass extension L/R only). Pin 8 = +14.4 V.",
+      "keyComponents": [
+        {
+          "ref": "IC803",
+          "type": "NJM2068LD (half: pins 3/2/1)",
+          "role": "centre tone amplifier",
+          "at": [
+            1255,
+            3502
+          ]
+        },
+        {
+          "ref": "R809",
+          "type": "180K",
+          "role": "input bias",
+          "at": [
+            1160,
+            3565
+          ]
+        },
+        {
+          "ref": "R817",
+          "type": "150K",
+          "role": "DC feedback",
+          "at": [
+            1300,
+            3555
+          ]
+        },
+        {
+          "ref": "C816",
+          "type": "1/50",
+          "role": "feedback foot coupling (C-)",
+          "at": [
+            1210,
+            3620
+          ]
+        },
+        {
+          "ref": "R819",
+          "type": "4.7K",
+          "role": "feedback foot",
+          "at": [
+            1210,
+            3690
+          ]
+        },
+        {
+          "ref": "C814",
+          "type": "47/16",
+          "role": "output coupling to CO1",
+          "at": [
+            1373,
+            3498
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "TIC",
+          "from": "tc1-power-and-function-connectors"
+        },
+        {
+          "name": "C-",
+          "from": "tc2-tone-network-center"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "CO1",
+          "to": "tc2-tone-network-center"
+        }
+      ],
+      "supplies": [
+        "+15",
+        "-15"
+      ],
+      "voltages": [
+        {
+          "where": "IC803 pin 8 (+VCC)",
+          "value": "14.4",
+          "unit": "V",
+          "at": [
+            1280,
+            3415
+          ]
+        },
+        {
+          "where": "IC803 pins 1, 2, 3",
+          "value": "0",
+          "unit": "V",
+          "at": [
+            1250,
+            3470
+          ],
+          "note": "printed 'O'"
+        }
+      ],
+      "failureModes": [
+        {
+          "symptom": "Centre channel weak, thin or distorted while L/R are fine",
+          "suspects": [
+            "C814",
+            "C816",
+            "IC803"
+          ],
+          "why": "Coupling/feedback electrolytics or the op-amp.",
+          "check": "Signal trace TIC -> pin 1 -> CO1 with a test tone; check DC at pin 1 (0 V).",
+          "kind": "derived",
+          "confidence": "medium"
+        },
+        {
+          "symptom": "Centre channel has DC offset / thump",
+          "suspects": [
+            "IC803",
+            "source on FUNCTION"
+          ],
+          "why": "TIC is DC-coupled into pin 3, so any DC from the FUNCTION board is amplified here (output is capacitor-coupled by C814, so the next stage is protected).",
+          "check": "Measure DC at TIC (CB801 pin 11): should be close to 0 V.",
+          "kind": "derived",
+          "confidence": "low"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          860,
+          3380,
+          580,
+          360
+        ]
+      }
+    },
+    {
+      "id": "tc1-buffer-lr",
+      "name": "Output buffers, front L and R (IC802)",
+      "printedLabel": "BUFFER",
+      "bbox": [
+        1930,
+        2520,
+        370,
+        760
+      ],
+      "board": "TONECON (1)",
+      "category": "tone",
+      "beginner": "After the knobs, the left and right sound comes back to this board and passes through a 'buffer': an amplifier with a gain of exactly one that can drive the cable back to the FUNCTION board without being affected by it. The same buffered signal also feeds the headphone amplifier.",
+      "technician": "LO2 (from balance pot) -> C824 10 uF/16 V -> R836 47 k to E with C825 100 pF -> IC802 pin 4 (+); pin 3 (-) tied to pin 2 output (voltage follower). R: RO2 -> C827 10/16 -> R837 47 k, C826 100 pF -> pin 6 (+); pin 7 tied to pin 8. Supply pins 1 and 9 = +14.4 V, pin 5 = -14.3 V; C832/C833 22 uF/25 V decoupling. Outputs DC-coupled to TOL (pin 2) and TOR (pin 8) -> CB801, and via C831/C834 to the headphone branch.",
+      "keyComponents": [
+        {
+          "ref": "IC802",
+          "type": "uPC4570HA (SIP-9)",
+          "role": "unity-gain buffers L (pins 4/3/2) and R (pins 6/7/8)",
+          "at": [
+            2170,
+            2900
+          ]
+        },
+        {
+          "ref": "C824",
+          "type": "10/16",
+          "role": "input coupling L",
+          "at": [
+            1958,
+            2602
+          ]
+        },
+        {
+          "ref": "R836",
+          "type": "47K",
+          "role": "input bias L",
+          "at": [
+            2010,
+            2740
+          ]
+        },
+        {
+          "ref": "C827",
+          "type": "10/16",
+          "role": "input coupling R",
+          "at": [
+            1960,
+            3201
+          ]
+        },
+        {
+          "ref": "R837",
+          "type": "47K",
+          "role": "input bias R",
+          "at": [
+            2010,
+            3040
+          ]
+        },
+        {
+          "ref": "C832",
+          "type": "22/25",
+          "role": "supply decoupling",
+          "at": [
+            2245,
+            2865
+          ]
+        },
+        {
+          "ref": "C833",
+          "type": "22/25",
+          "role": "supply decoupling",
+          "at": [
+            2275,
+            2865
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "LO2, RO2 (after balance)",
+          "from": "tc2-balance"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "TOL, TOR",
+          "to": "CB801 (FUNCTION)"
+        },
+        {
+          "name": "L/R to headphone branch",
+          "to": "tc1-audio-mute"
+        }
+      ],
+      "supplies": [
+        "+15",
+        "-15"
+      ],
+      "voltages": [
+        {
+          "where": "IC802 pins 1, 9 (Vcc)",
+          "value": "14.4",
+          "unit": "V",
+          "at": [
+            2262,
+            2550
+          ]
+        },
+        {
+          "where": "IC802 pin 5 (VEE)",
+          "value": "-14.3",
+          "unit": "V",
+          "at": [
+            2190,
+            3245
+          ]
+        }
+      ],
+      "failureModes": [
+        {
+          "symptom": "Front L or R missing from speakers AND headphones while centre works",
+          "suspects": [
+            "IC802",
+            "C824",
+            "C827",
+            "VR803"
+          ],
+          "why": "Everything after the balance pot passes through IC802.",
+          "check": "Signal at LO2/RO2 present but not at TOL/TOR -> IC802 or its coupling caps.",
+          "kind": "derived",
+          "confidence": "medium"
+        },
+        {
+          "symptom": "Faint DC offset / thump at TOL/TOR",
+          "suspects": [
+            "C824",
+            "C827",
+            "IC802"
+          ],
+          "why": "Outputs are DC-coupled to FUNCTION; a leaky C824/C827 or failing IC802 shifts the output.",
+          "check": "TOL/TOR should read about 0 V DC.",
+          "kind": "derived",
+          "confidence": "medium"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          1930,
+          2520,
+          370,
+          760
+        ]
+      }
+    },
+    {
+      "id": "tc1-center-post-amp",
+      "name": "Centre output amplifier (IC803 second half)",
+      "bbox": [
+        1930,
+        3380,
+        330,
+        330
+      ],
+      "board": "TONECON (1)",
+      "category": "tone",
+      "channel": "CENTER",
+      "beginner": "The centre signal comes back from the knobs and is amplified about three times by the second half of IC803 before going back to the FUNCTION board. (The left and right channels use buffers with no gain instead; the manual does not say why the centre is treated differently.)",
+      "technician": "CO2 -> C821 10/16 -> R834 47 k to E, C830 100 pF -> IC803 pin 5 (+). Feedback pin 7 -> R871 3.3 k // C854 22 pF -> pin 6, R872 1.5 k + C853 47/16 to E: gain 1 + 3.3/1.5 = 3.2 (about +10 dB) at audio, unity at DC. Pin 7 -> TOC (DC-coupled) -> CB801 pin 7. Pin 4 = -14.3 V. The extra gain presumably makes up for the centre network (VR801/VR802 C gangs + R833 5.1 k) having more loss than the L/R path (derived, low confidence).",
+      "keyComponents": [
+        {
+          "ref": "IC803",
+          "type": "NJM2068LD (half: pins 5/6/7)",
+          "role": "centre post-amplifier x3.2",
+          "at": [
+            2165,
+            3489
+          ]
+        },
+        {
+          "ref": "C821",
+          "type": "10/16",
+          "role": "input coupling",
+          "at": [
+            1960,
+            3465
+          ]
+        },
+        {
+          "ref": "R871",
+          "type": "3.3K",
+          "role": "feedback",
+          "at": [
+            2202,
+            3555
+          ]
+        },
+        {
+          "ref": "R872",
+          "type": "1.5K",
+          "role": "feedback foot",
+          "at": [
+            2107,
+            3605
+          ]
+        },
+        {
+          "ref": "C853",
+          "type": "47/16",
+          "role": "feedback foot DC block",
+          "at": [
+            2107,
+            3667
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "CO2",
+          "from": "tc2-tone-network-center"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "TOC",
+          "to": "CB801 (FUNCTION)"
+        }
+      ],
+      "supplies": [
+        "+15",
+        "-15"
+      ],
+      "voltages": [
+        {
+          "where": "IC803 pin 4 (-VCC)",
+          "value": "-14.3",
+          "unit": "V",
+          "at": [
+            2215,
+            3410
+          ]
+        }
+      ],
+      "failureModes": [
+        {
+          "symptom": "Centre channel much too quiet (about 10 dB down)",
+          "suspects": [
+            "C853",
+            "R872"
+          ],
+          "why": "An open C853 removes the gain-setting foot, so the stage falls to unity gain.",
+          "check": "Compare level at CO2 and TOC: should rise about 3x.",
+          "kind": "derived",
+          "confidence": "medium"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          1930,
+          3380,
+          330,
+          330
+        ]
+      }
+    },
+    {
+      "id": "tc1-audio-mute",
+      "name": "Audio mute and headphone feed (Q801, Q802)",
+      "printedLabel": "AUDIO MUTE",
+      "bbox": [
+        2270,
+        2560,
+        450,
+        830
+      ],
+      "board": "TONECON (1)",
+      "category": "muting",
+      "beginner": "The headphone signal is taken from the buffers. Two transistors here can turn the headphone level down by about 20 dB on command from the main computer ('AUDIO MUTE', as on the remote's MUTE key). They do this by connecting the signal to ground through a small resistor.",
+      "technician": "From IC802 outputs: C831 (L) / C834 (R) 10 uF/16 V, R840/R841 100 k to E, R843/R846 1 k series. Q801/Q802 (2SD1915F, marked 'D1915F(S/T)') shunt the node to E through R844/R845 110 ohm: 110/(1000+110) = -20 dB, matching the spec 'AUDIO MUTING -20dB'. Bases driven from AMT via R848/R849 10 k. Printed base voltage -13.8 V = transistors held off (not muted) in the measured state; collectors/emitters read 0 V. This mute acts only on the headphone branch on this sheet (speaker muting of TOL/TOR is done elsewhere; derived).",
+      "keyComponents": [
+        {
+          "ref": "Q801",
+          "type": "2SD1915F",
+          "role": "audio mute shunt L",
+          "at": [
+            2607,
+            2837
+          ]
+        },
+        {
+          "ref": "Q802",
+          "type": "2SD1915F",
+          "role": "audio mute shunt R",
+          "at": [
+            2607,
+            2966
+          ]
+        },
+        {
+          "ref": "C831",
+          "type": "10/16",
+          "role": "coupling L",
+          "at": [
+            2289,
+            2621
+          ]
+        },
+        {
+          "ref": "C834",
+          "type": "10/16",
+          "role": "coupling R",
+          "at": [
+            2295,
+            3177
+          ]
+        },
+        {
+          "ref": "R843",
+          "type": "1K",
+          "role": "series L",
+          "at": [
+            2499,
+            2714
+          ]
+        },
+        {
+          "ref": "R846",
+          "type": "1K",
+          "role": "series R",
+          "at": [
+            2499,
+            3100
+          ]
+        },
+        {
+          "ref": "R844",
+          "type": "110",
+          "role": "mute attenuator L",
+          "at": [
+            2591,
+            2765
+          ]
+        },
+        {
+          "ref": "R845",
+          "type": "110",
+          "role": "mute attenuator R",
+          "at": [
+            2591,
+            3044
+          ]
+        },
+        {
+          "ref": "R848",
+          "type": "10K",
+          "role": "base resistor L",
+          "at": [
+            2691,
+            2834
+          ]
+        },
+        {
+          "ref": "R849",
+          "type": "10K",
+          "role": "base resistor R",
+          "at": [
+            2691,
+            2967
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "L/R from buffers",
+          "from": "tc1-buffer-lr"
+        },
+        {
+          "name": "AMT",
+          "from": "CB801 pin 5 (FUNCTION CPU)"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "L/R headphone signal",
+          "to": "tc1-hp-mute"
+        }
+      ],
+      "supplies": [
+        "-15"
+      ],
+      "voltages": [
+        {
+          "where": "Q801 base",
+          "value": "-13.8",
+          "unit": "V",
+          "at": [
+            2655,
+            2815
+          ]
+        },
+        {
+          "where": "Q802 base",
+          "value": "-13.8",
+          "unit": "V",
+          "at": [
+            2660,
+            2990
+          ]
+        }
+      ],
+      "failureModes": [
+        {
+          "symptom": "Headphones always quiet (about 20 dB down)",
+          "suspects": [
+            "Q801",
+            "Q802",
+            "AMT line"
+          ],
+          "why": "A leaky/shorted mute transistor or AMT stuck in the mute state.",
+          "check": "Base should be about -13.8 V when not muted; check transistor C-E for leakage.",
+          "kind": "derived",
+          "confidence": "medium"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          2270,
+          2560,
+          450,
+          830
+        ]
+      }
+    },
+    {
+      "id": "tc1-hp-mute",
+      "name": "Headphone mute (Q803, Q804)",
+      "printedLabel": "H.P. MUTE",
+      "bbox": [
+        2720,
+        2560,
+        260,
+        830
+      ],
+      "board": "TONECON (1)",
+      "category": "muting",
+      "beginner": "A second pair of transistors shorts the headphone signal to ground completely. The main computer uses this to silence the headphones at switch-on, switch-off and while changing settings, so you do not hear thumps.",
+      "technician": "Q803/Q804 (2SD1915F) collectors on the headphone signal node after R843/R846, emitters to E, bases from /HMT via R847/R850 10 k with R851 100 k to -15 (pull-down keeps them off when the line floats low). C835/C836 33 uF/16 V couple on to IC804. Printed base 0.7 V = transistors conducting (headphones muted) in the measured state - the voltages were evidently taken without headphones playing (derived).",
+      "keyComponents": [
+        {
+          "ref": "Q803",
+          "type": "2SD1915F",
+          "role": "headphone mute shunt L",
+          "at": [
+            2862,
+            2804
+          ]
+        },
+        {
+          "ref": "Q804",
+          "type": "2SD1915F",
+          "role": "headphone mute shunt R",
+          "at": [
+            2862,
+            3008
+          ]
+        },
+        {
+          "ref": "R847",
+          "type": "10K",
+          "role": "base L",
+          "at": [
+            2934,
+            2804
+          ]
+        },
+        {
+          "ref": "R850",
+          "type": "10K",
+          "role": "base R",
+          "at": [
+            2934,
+            3007
+          ]
+        },
+        {
+          "ref": "R851",
+          "type": "100K",
+          "role": "base pull-down to -15",
+          "at": [
+            2989,
+            3146
+          ]
+        },
+        {
+          "ref": "C835",
+          "type": "33/16",
+          "role": "coupling L to phones amp",
+          "at": [
+            2923,
+            2712
+          ]
+        },
+        {
+          "ref": "C836",
+          "type": "33/16",
+          "role": "coupling R",
+          "at": [
+            2923,
+            3099
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "/HMT",
+          "from": "CB801 pin 3 (FUNCTION CPU)"
+        },
+        {
+          "name": "L/R",
+          "from": "tc1-audio-mute"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "L/R",
+          "to": "tc1-phones-amp"
+        }
+      ],
+      "supplies": [
+        "-15"
+      ],
+      "voltages": [
+        {
+          "where": "Q803 base",
+          "value": "0.7",
+          "unit": "V",
+          "at": [
+            2900,
+            2785
+          ],
+          "note": "conducting = muted in the measured state"
+        },
+        {
+          "where": "Q804 base",
+          "value": "0.7",
+          "unit": "V",
+          "at": [
+            2900,
+            3023
+          ]
+        }
+      ],
+      "failureModes": [
+        {
+          "symptom": "No sound in headphones although speakers work",
+          "suspects": [
+            "Q803",
+            "Q804",
+            "/HMT line",
+            "R851"
+          ],
+          "why": "If /HMT never releases (CPU sees no headphone plug, or line fault) or a transistor is shorted C-E, the headphone signal is held at ground.",
+          "check": "With headphones playing the bases should drop to about 0 V or negative; 0.7 V means still muted. Check /HPI plug detect first (tc7-phones-jack).",
+          "kind": "derived",
+          "confidence": "high"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          2720,
+          2560,
+          260,
+          830
+        ]
+      }
+    },
+    {
+      "id": "tc1-phones-amp",
+      "name": "Headphone amplifier (IC804)",
+      "printedLabel": "PHONES AMP / H.P. AMP",
+      "bbox": [
+        2990,
+        2440,
+        840,
+        950
+      ],
+      "board": "TONECON (1)",
+      "category": "headphone",
+      "beginner": "A dual op-amp chip (IC804) boosts the left and right signal about 8.5 times so that it can drive headphones. It runs on slightly reduced supply voltages made by resistors and diodes, and each output has a 100-ohm resistor in series to protect the chip and set the headphone output impedance. The signal then goes by a 4-wire cable to the PHONES socket board.",
+      "technician": "IC804 NJM4556AL (high-current dual op-amp), both halves non-inverting: + input with C855/C856 100 pF and R855/R856 15 k to E; feedback R853/R858 15 k // C837/C842 22 pF; foot R854/R857 2 k + C839/C840 100 uF/6.3 V to E: gain 1 + 15/2 = 8.5 (18.6 dB). C838/C841 100 pF between the inputs. Supplies: +15 -> R852 220 ohm (fire-proof) -> 12.5 V -> D801 1SR139-400 -> 11.8 V; -15 -> R859 220 ohm -> -12.4 V -> D802 -> -11.7 V; reservoirs C843/C857 (+) and C844/C858 (-) 470 uF/16 V. Outputs via R860/R861 100 ohm (fire-proof) -> HL/HR -> W804A. Spec: output impedance 100 ohm; 0.2 V into 8 ohm for 50 mV CD input. Pin numbers of IC804 are not printed on the symbol; inputs/outputs read 0 V. A small mark read as 'l5' / 't5' is printed above D801 and D802 (meaning not given).",
+      "keyComponents": [
+        {
+          "ref": "IC804",
+          "type": "NJM4556AL",
+          "role": "headphone amplifier L/R",
+          "at": [
+            3270,
+            2900
+          ]
+        },
+        {
+          "ref": "R852",
+          "type": "220 fire-proof carbon film (HV455220)",
+          "role": "+ supply dropper (flame-proof, not a specified fuse)",
+          "at": [
+            3053,
+            2600
+          ]
+        },
+        {
+          "ref": "R859",
+          "type": "220 fire-proof carbon film (HV455220)",
+          "role": "- supply dropper (flame-proof, not a specified fuse)",
+          "at": [
+            3053,
+            3210
+          ]
+        },
+        {
+          "ref": "D801",
+          "type": "1SR139-400T32",
+          "role": "+ supply diode",
+          "at": [
+            3162,
+            2599
+          ]
+        },
+        {
+          "ref": "D802",
+          "type": "1SR139-400T32",
+          "role": "- supply diode",
+          "at": [
+            3162,
+            3207
+          ]
+        },
+        {
+          "ref": "R853",
+          "type": "15K",
+          "role": "feedback L",
+          "at": [
+            3291,
+            2794
+          ]
+        },
+        {
+          "ref": "R854",
+          "type": "2K",
+          "role": "feedback foot L",
+          "at": [
+            3157,
+            2797
+          ]
+        },
+        {
+          "ref": "C843",
+          "type": "470/16",
+          "role": "+ reservoir",
+          "at": [
+            3447,
+            2852
+          ]
+        },
+        {
+          "ref": "C844",
+          "type": "470/16",
+          "role": "- reservoir",
+          "at": [
+            3447,
+            2960
+          ]
+        },
+        {
+          "ref": "C857",
+          "type": "470/16",
+          "role": "+ reservoir",
+          "at": [
+            3519,
+            2852
+          ]
+        },
+        {
+          "ref": "C858",
+          "type": "470/16",
+          "role": "- reservoir",
+          "at": [
+            3519,
+            2960
+          ]
+        },
+        {
+          "ref": "R860",
+          "type": "100 fire-proof",
+          "role": "output series L",
+          "at": [
+            3543,
+            2732
+          ]
+        },
+        {
+          "ref": "R861",
+          "type": "100 fire-proof",
+          "role": "output series R",
+          "at": [
+            3543,
+            3077
+          ]
+        },
+        {
+          "ref": "W804A",
+          "type": "DA100KR 4-pin",
+          "role": "to TONECON (7) CB805",
+          "at": [
+            3804,
+            2920
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "L/R",
+          "from": "tc1-hp-mute"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "HL, HR, HE",
+          "to": "W804A -> tc7-phones-jack"
+        },
+        {
+          "name": "/HPI (passes through)",
+          "to": "CB801 pin 2"
+        }
+      ],
+      "supplies": [
+        "+15",
+        "-15"
+      ],
+      "voltages": [
+        {
+          "where": "R852/D801 junction",
+          "value": "12.5",
+          "unit": "V",
+          "at": [
+            3105,
+            2586
+          ]
+        },
+        {
+          "where": "IC804 + supply (after D801)",
+          "value": "11.8",
+          "unit": "V",
+          "at": [
+            3295,
+            2670
+          ]
+        },
+        {
+          "where": "R859/D802 junction",
+          "value": "-12.4",
+          "unit": "V",
+          "at": [
+            3110,
+            3197
+          ]
+        },
+        {
+          "where": "IC804 - supply (after D802)",
+          "value": "-11.7",
+          "unit": "V",
+          "at": [
+            3305,
+            3135
+          ]
+        }
+      ],
+      "nets": [
+        "W804A: 1 /HPI, 2 HR, 3 HE, 4 HL (pin order on the symbol from bottom: /HPI, HR, HE, HL) -> #84 -> CB805"
+      ],
+      "failureModes": [
+        {
+          "symptom": "No headphone sound at all, speakers fine",
+          "suspects": [
+            "R852",
+            "R859",
+            "D801",
+            "D802",
+            "IC804"
+          ],
+          "why": "The fire-proof 220 ohm droppers open if IC804 shorts; then IC804 has no supply.",
+          "check": "Measure 11.8 V / -11.7 V at the IC; 15 V before R852 but 0 after = open dropper.",
+          "kind": "derived",
+          "confidence": "high"
+        },
+        {
+          "symptom": "Headphones work on one side only",
+          "suspects": [
+            "R860",
+            "R861",
+            "IC804",
+            "W804A",
+            "JK802"
+          ],
+          "why": "Open output resistor (often after a shorted plug), one dead op-amp half or a cracked joint.",
+          "check": "Signal before and after R860/R861; then continuity through W804A/CB805 to JK802.",
+          "kind": "derived",
+          "confidence": "high"
+        },
+        {
+          "symptom": "Headphone hum or distortion at high level",
+          "suspects": [
+            "C843",
+            "C844",
+            "C857",
+            "C858",
+            "C839",
+            "C840"
+          ],
+          "why": "Dried reservoir or feedback-foot electrolytics.",
+          "check": "Check ripple on the 11.8 V rails and ESR of the 470 uF and 100 uF caps.",
+          "kind": "derived",
+          "confidence": "medium"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          2990,
+          2440,
+          840,
+          950
+        ]
+      }
+    },
+    {
+      "id": "tc2-board-link",
+      "name": "Board-to-board link TONECON (1) <-> (2) (CB802 / CB803)",
+      "bbox": [
+        2020,
+        770,
+        190,
+        580
+      ],
+      "board": "TONECON (1) / TONECON (2)",
+      "category": "connector-field",
+      "beginner": "An 18-pin plug-and-socket pair joins the amplifier board to the board that carries the knobs. All the tone-control signals for left, right and centre cross here, so a bad contact causes crackles or a channel that comes and goes.",
+      "technician": "CB802 (53290, on TONECON (1)) mates CB803 (52418, on TONECON (2)). Pins (pin 18 at top .. pin 1 = G at bottom, double circle): L+2, L+1, L-, LO1, LO2, E, R+1, R+2, R-, RO1, RO2, E, C-, CO1, CO2, E, REC, G. REC and G continue via jumpers J883/J884 to the REC OUT selector on TONECON (3).",
+      "keyComponents": [
+        {
+          "ref": "CB802",
+          "type": "53290 18-pin",
+          "role": "TONECON (1) side",
+          "at": [
+            2050,
+            1056
+          ]
+        },
+        {
+          "ref": "CB803",
+          "type": "52418 18-pin",
+          "role": "TONECON (2) side",
+          "at": [
+            2177,
+            1056
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "L+1, R+1, LO1, RO1, CO1",
+          "from": "TONECON (1) tone amps"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "L+2, R+2, L-, R-, C-, LO2, RO2, CO2, REC",
+          "to": "TONECON (1)"
+        }
+      ],
+      "supplies": [],
+      "voltages": [],
+      "failureModes": [
+        {
+          "symptom": "Crackle or a channel cutting in and out, worse when the front panel is touched",
+          "suspects": [
+            "CB802",
+            "CB803"
+          ],
+          "why": "Oxidised or cracked joints on the inter-board connector.",
+          "check": "Reflow both rows; wiggle test while listening.",
+          "kind": "derived",
+          "confidence": "medium"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          2020,
+          770,
+          190,
+          580
+        ]
+      }
+    },
+    {
+      "id": "tc2-bass-extension",
+      "name": "BASS EXTENSION switch (SW801)",
+      "printedLabel": "BASS EXTENSION",
+      "bbox": [
+        2310,
+        600,
+        340,
+        500
+      ],
+      "board": "TONECON (2)",
+      "category": "tone",
+      "beginner": "The BASS EXTENSION button adds extra deep bass (about +6 dB at 70 Hz, per the specifications) to the front left and right channels only. When it is off the signal still passes through the switch contacts, so a dirty switch can cause crackles or drop-outs even if you never use the feature.",
+      "technician": "SW801 (2-pole) sits in the L+1 -> L+2 and R+1 -> R+2 path ahead of the tone amp's coupling cap. Drawn position (OFF/bypass): contacts short L+1 to L+2. ON: the signal goes through C801 0.047 uF + C802 0.047 uF in series, with R802 18 k from their junction to L- (the tone-amp feedback node) - a bootstrapped second-order high-pass/resonant network that peaks the response near 70 Hz (derived from topology; spec p5: '+6dB (70Hz)'). R ch: C804, C805, R806 18 k to R-.",
+      "keyComponents": [
+        {
+          "ref": "SW801",
+          "type": "push switch, 2 pole",
+          "role": "BASS EXTENSION on/off",
+          "at": [
+            2545,
+            790
+          ]
+        },
+        {
+          "ref": "C801",
+          "type": "0.047",
+          "role": "series C L",
+          "at": [
+            2492,
+            704
+          ]
+        },
+        {
+          "ref": "C802",
+          "type": "0.047",
+          "role": "series C L",
+          "at": [
+            2594,
+            704
+          ]
+        },
+        {
+          "ref": "R802",
+          "type": "18K",
+          "role": "bootstrap to L-",
+          "at": [
+            2552,
+            751
+          ]
+        },
+        {
+          "ref": "C804",
+          "type": "0.047",
+          "role": "series C R",
+          "at": [
+            2493,
+            1007
+          ]
+        },
+        {
+          "ref": "C805",
+          "type": "0.047",
+          "role": "series C R",
+          "at": [
+            2594,
+            1007
+          ]
+        },
+        {
+          "ref": "R806",
+          "type": "18K",
+          "role": "bootstrap to R-",
+          "at": [
+            2552,
+            1059
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "L+1, R+1",
+          "from": "tc1-tone-amp-l / tc1-tone-amp-r"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "L+2, R+2",
+          "to": "tc1-tone-amp-l / tc1-tone-amp-r"
+        }
+      ],
+      "supplies": [],
+      "voltages": [],
+      "failureModes": [
+        {
+          "symptom": "Left or right drops out or crackles (even with BASS EXTENSION off)",
+          "suspects": [
+            "SW801"
+          ],
+          "why": "Signal passes through the switch contacts in the OFF position; oxidised contacts become intermittent.",
+          "check": "Press the button several times / clean with contact cleaner; continuity L+1 to L+2 when OFF.",
+          "kind": "derived",
+          "confidence": "high"
+        },
+        {
+          "symptom": "BASS EXTENSION has no effect on one channel",
+          "suspects": [
+            "C801",
+            "C802",
+            "C804",
+            "C805",
+            "R802",
+            "R806"
+          ],
+          "why": "Open component in the network.",
+          "check": "Measure the parts; compare L and R.",
+          "kind": "derived",
+          "confidence": "low"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          2310,
+          600,
+          340,
+          500
+        ]
+      }
+    },
+    {
+      "id": "tc2-tone-network-lr",
+      "name": "BASS and TREBLE controls, front L and R (VR801, VR802)",
+      "printedLabel": "TONE CONTROL / BASS / TREBLE",
+      "bbox": [
+        2650,
+        580,
+        520,
+        520
+      ],
+      "board": "TONECON (2)",
+      "category": "tone",
+      "channel": "FRONT L/R",
+      "beginner": "The BASS knob (VR801) and the TREBLE knob (VR802) are stacked potentiometers with three sections each - one for left, one for right, one for centre - so a single knob adjusts all three channels together. They sit in the feedback loop of the tone amplifiers: in one direction they make the amplifier boost low or high notes, in the other direction they cut them. Worn tracks give crackling or a channel that fades when the knob is moved.",
+      "technician": "VR801 '16KSX3' (16 k, 3 gangs, S-taper; each gang drawn as two half-resistive / half-conductive elements). Left element -> R812 3.3 k -> L- (feedback arm: boost); right element -> output node (cut); C817 0.1 uF across the element; R826 3.3 k from the element to the output node LO1. VR802 '20KSX3' (20 k, 3 gangs, centre-tapped, with 'MIN' marked): ends between output node and L-, centre tap to E, wiper -> C818 0.022 uF + R828 560 ohm to E (shelving treble boost/cut). R827 6.2 k from the output node to E. Same for R: R815, C820, R831, C819, R829, R830. Spec p5: BASS +/-10 dB at 50 Hz (turnover 350 Hz), TREBLE +/-10 dB at 20 kHz (turnover 3.5 kHz). Node after this network = input of balance pot. Internal pot construction is inferred from the symbols (doubt).",
+      "keyComponents": [
+        {
+          "ref": "VR801",
+          "type": "16KSX3 (L gang)",
+          "role": "BASS L",
+          "at": [
+            2758,
+            648
+          ]
+        },
+        {
+          "ref": "VR801",
+          "type": "16KSX3 (R gang)",
+          "role": "BASS R",
+          "at": [
+            2758,
+            965
+          ]
+        },
+        {
+          "ref": "VR802",
+          "type": "20KSX3 (L gang)",
+          "role": "TREBLE L",
+          "at": [
+            3000,
+            639
+          ]
+        },
+        {
+          "ref": "VR802",
+          "type": "20KSX3 (R gang)",
+          "role": "TREBLE R",
+          "at": [
+            3000,
+            979
+          ]
+        },
+        {
+          "ref": "R812",
+          "type": "3.3K",
+          "role": "bass boost arm L",
+          "at": [
+            2758,
+            746
+          ]
+        },
+        {
+          "ref": "R815",
+          "type": "3.3K",
+          "role": "bass boost arm R",
+          "at": [
+            2758,
+            1077
+          ]
+        },
+        {
+          "ref": "C817",
+          "type": "0.1",
+          "role": "bass L",
+          "at": [
+            2860,
+            653
+          ]
+        },
+        {
+          "ref": "C820",
+          "type": "0.1",
+          "role": "bass R",
+          "at": [
+            2860,
+            984
+          ]
+        },
+        {
+          "ref": "R826",
+          "type": "3.3K",
+          "role": "bass cut arm L",
+          "at": [
+            2926,
+            590
+          ]
+        },
+        {
+          "ref": "R831",
+          "type": "3.3K",
+          "role": "bass cut arm R",
+          "at": [
+            2926,
+            928
+          ]
+        },
+        {
+          "ref": "C818",
+          "type": "0.022",
+          "role": "treble L",
+          "at": [
+            2940,
+            690
+          ]
+        },
+        {
+          "ref": "R828",
+          "type": "560",
+          "role": "treble L",
+          "at": [
+            2940,
+            751
+          ]
+        },
+        {
+          "ref": "C819",
+          "type": "0.022",
+          "role": "treble R",
+          "at": [
+            2940,
+            1021
+          ]
+        },
+        {
+          "ref": "R829",
+          "type": "560",
+          "role": "treble R",
+          "at": [
+            2940,
+            1087
+          ]
+        },
+        {
+          "ref": "R827",
+          "type": "6.2K",
+          "role": "output node load L",
+          "at": [
+            3114,
+            746
+          ]
+        },
+        {
+          "ref": "R830",
+          "type": "6.2K",
+          "role": "output node load R",
+          "at": [
+            3114,
+            1077
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "LO1, RO1",
+          "from": "tc1-tone-amp-l / -r"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "L-, R- (feedback)",
+          "to": "tc1-tone-amp-l / -r"
+        },
+        {
+          "name": "to balance pot",
+          "to": "tc2-balance"
+        }
+      ],
+      "supplies": [],
+      "voltages": [],
+      "failureModes": [
+        {
+          "symptom": "Crackling or scratching when BASS or TREBLE is turned",
+          "suspects": [
+            "VR801",
+            "VR802",
+            "C803",
+            "C806",
+            "C808",
+            "C813"
+          ],
+          "why": "Worn/dirty carbon tracks; made much worse by DC on the track from leaky coupling caps.",
+          "check": "First check for 0 V DC across the pots; then clean (contact cleaner through the gaps) or replace. Original types 16KSX3 / 20KSX3 are special centre-flat pots - a plain linear pot will not give a flat centre position.",
+          "kind": "derived",
+          "confidence": "high"
+        },
+        {
+          "symptom": "Tone control works on one channel only",
+          "suspects": [
+            "VR801/VR802 gang",
+            "R812",
+            "R826",
+            "C817"
+          ],
+          "why": "One gang worn open or a network part open.",
+          "check": "Measure each gang's end-to-end resistance with the set unplugged and parts lifted.",
+          "kind": "derived",
+          "confidence": "medium"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          2650,
+          580,
+          520,
+          520
+        ]
+      }
+    },
+    {
+      "id": "tc2-tone-network-center",
+      "name": "BASS and TREBLE, CENTER gangs (VR801, VR802)",
+      "bbox": [
+        2650,
+        1100,
+        520,
+        450
+      ],
+      "board": "TONECON (2)",
+      "category": "tone",
+      "channel": "CENTER",
+      "beginner": "The third section of each tone knob does the same job for the centre channel.",
+      "technician": "Same network: VR801 C gang (2758,1288) with R818 3.3 k to C-, C822 0.1 uF, R832 3.3 k to the output node; VR802 C gang (3000,1302) with C823 0.022 uF + R835 560 ohm to E; R833 5.1 k node load (6.2 k in L/R). The node after R832 is CO2 directly (no balance gang for the centre).",
+      "keyComponents": [
+        {
+          "ref": "VR801",
+          "type": "16KSX3 (C gang)",
+          "role": "BASS C",
+          "at": [
+            2758,
+            1288
+          ]
+        },
+        {
+          "ref": "VR802",
+          "type": "20KSX3 (C gang)",
+          "role": "TREBLE C",
+          "at": [
+            3000,
+            1302
+          ]
+        },
+        {
+          "ref": "R818",
+          "type": "3.3K",
+          "role": "bass boost arm C",
+          "at": [
+            2758,
+            1409
+          ]
+        },
+        {
+          "ref": "C822",
+          "type": "0.1",
+          "role": "bass C",
+          "at": [
+            2860,
+            1302
+          ]
+        },
+        {
+          "ref": "R832",
+          "type": "3.3K",
+          "role": "bass cut arm C",
+          "at": [
+            2926,
+            1247
+          ]
+        },
+        {
+          "ref": "C823",
+          "type": "0.022",
+          "role": "treble C",
+          "at": [
+            2940,
+            1348
+          ]
+        },
+        {
+          "ref": "R835",
+          "type": "560",
+          "role": "treble C",
+          "at": [
+            2940,
+            1404
+          ]
+        },
+        {
+          "ref": "R833",
+          "type": "5.1K",
+          "role": "output node load C",
+          "at": [
+            3075,
+            1390
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "CO1",
+          "from": "tc1-tone-amp-center"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "C-",
+          "to": "tc1-tone-amp-center"
+        },
+        {
+          "name": "CO2",
+          "to": "tc1-center-post-amp"
+        }
+      ],
+      "supplies": [],
+      "voltages": [],
+      "failureModes": [
+        {
+          "symptom": "Centre crackles with BASS/TREBLE",
+          "suspects": [
+            "VR801 C gang",
+            "VR802 C gang",
+            "C814"
+          ],
+          "why": "As for L/R.",
+          "check": "As for L/R.",
+          "kind": "derived",
+          "confidence": "medium"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          2650,
+          1100,
+          520,
+          450
+        ]
+      }
+    },
+    {
+      "id": "tc2-balance",
+      "name": "BALANCE control (VR803)",
+      "printedLabel": "BALLANCE (sic)",
+      "bbox": [
+        3150,
+        760,
+        140,
+        370
+      ],
+      "board": "TONECON (2)",
+      "category": "tone",
+      "beginner": "The BALANCE knob shifts the sound between the front left and front right speakers. It does not affect the centre channel. It is printed 'BALLANCE' (sic) on the sheet.",
+      "technician": "VR803 '30KMN' (30 k, 2 gangs, MN = special balance taper: one gang flat over half its travel, the other attenuating; derived from type code, medium confidence). L gang wiper -> LO2, R gang -> RO2 -> back through CB803 to the buffers.",
+      "keyComponents": [
+        {
+          "ref": "VR803",
+          "type": "30KMN (L gang)",
+          "role": "BALANCE L",
+          "at": [
+            3198,
+            825
+          ]
+        },
+        {
+          "ref": "VR803",
+          "type": "30KMN (R gang)",
+          "role": "BALANCE R",
+          "at": [
+            3198,
+            937
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "L/R tone network outputs",
+          "from": "tc2-tone-network-lr"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "LO2, RO2",
+          "to": "tc1-buffer-lr"
+        }
+      ],
+      "supplies": [],
+      "voltages": [],
+      "failureModes": [
+        {
+          "symptom": "One front speaker fades or crackles when BALANCE is touched",
+          "suspects": [
+            "VR803"
+          ],
+          "why": "Worn track/wiper.",
+          "check": "Clean or replace with a 30 k MN balance pot.",
+          "kind": "derived",
+          "confidence": "high"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          3150,
+          760,
+          140,
+          370
+        ]
+      }
+    },
+    {
+      "id": "tc3-recout-selector",
+      "name": "REC OUT selector (SW803) resistor ladder",
+      "printedLabel": "RECOUT SEL.",
+      "bbox": [
+        3290,
+        760,
+        470,
+        820
+      ],
+      "board": "TONECON (3)",
+      "category": "input-select",
+      "beginner": "The REC OUT knob chooses which source is sent to the recorder outputs. It does not switch audio itself: it is a rotary switch that picks a point on a chain of resistors, so each position gives a different voltage on the REC wire. The main computer reads that voltage and switches the audio accordingly. A worn switch makes the recording source jump or not follow the knob.",
+      "technician": "SW803 wiper to G (via J881/J882); positions VIDEO AUX, DVD/VCR3, VCR2, TV/DBS, LD, SOURCE, CD, DUMMY (crossed out) tap a ladder R825 1.2 k, R824 1.2 k, R823 1.8 k, R822 2.7 k, R821 3.3 k, R820 4.7 k to the REC line (via J883/J884 -> CB803/CB802 -> CB801 pin 1 -> FUNCTION; 10 k pull-up there). REC-to-G resistance 0 / 1.2 / 2.4 / 4.2 / 6.9 / 10.2 / 14.9 k -> 0 / 10.7 / 19.4 / 29.6 / 40.8 / 50.5 / 59.8 % of the pull-up supply, matching the DIAG 'Standard value of REC OUT position' (pdfPage 21): V-AUX 0, VCR3/DVD 10, VCR2 20, TV/DBS 30, LD 40, SOURCE 50, TAPE1-CD 60. See resistorLadders.",
+      "keyComponents": [
+        {
+          "ref": "SW803",
+          "type": "rotary switch",
+          "role": "REC OUT selector",
+          "at": [
+            3612,
+            1320
+          ]
+        },
+        {
+          "ref": "R820",
+          "type": "4.7K",
+          "role": "ladder (CD)",
+          "at": [
+            3682,
+            808
+          ]
+        },
+        {
+          "ref": "R821",
+          "type": "3.3K",
+          "role": "ladder",
+          "at": [
+            3640,
+            884
+          ]
+        },
+        {
+          "ref": "R822",
+          "type": "2.7K",
+          "role": "ladder",
+          "at": [
+            3610,
+            952
+          ]
+        },
+        {
+          "ref": "R823",
+          "type": "1.8K",
+          "role": "ladder",
+          "at": [
+            3580,
+            1024
+          ]
+        },
+        {
+          "ref": "R824",
+          "type": "1.2K",
+          "role": "ladder",
+          "at": [
+            3550,
+            1096
+          ]
+        },
+        {
+          "ref": "R825",
+          "type": "1.2K",
+          "role": "ladder",
+          "at": [
+            3520,
+            1160
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "G",
+          "from": "CB803 pin 1 via J881/J882"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "REC",
+          "to": "CB803 -> CB801 pin 1 -> FUNCTION CPU A/D"
+        }
+      ],
+      "supplies": [],
+      "voltages": [],
+      "nets": [
+        "J883/J884: REC ladder end <-> CB803 REC",
+        "J881/J882: SW803 wiper <-> CB803 G"
+      ],
+      "failureModes": [
+        {
+          "symptom": "REC OUT source jumps, or DIAG REC value is not on a step (0/10/20/.../60)",
+          "suspects": [
+            "SW803",
+            "J881-J884",
+            "ladder resistors"
+          ],
+          "why": "Oxidised rotary contacts add resistance and shift the voltage between steps.",
+          "check": "Use DIAG (pdfPage 21) to read the REC value at each knob position; clean or replace SW803.",
+          "kind": "derived",
+          "confidence": "high"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          3290,
+          760,
+          470,
+          820
+        ]
+      }
+    },
+    {
+      "id": "tc5-interconnect",
+      "name": "Video-source audio interconnect (TONECON (5))",
+      "bbox": [
+        3810,
+        560,
+        1160,
+        1300
+      ],
+      "board": "TONECON (5)",
+      "category": "connector-field",
+      "beginner": "A small board with no parts except four plugs. It carries the audio of the video sources (LD, TV, VCR1, VCR2, VCR3 - both playback and record) between the DSP board and the video board. If a joint cracks, one video source loses sound on one side.",
+      "technician": "CB504 (52418, 10-pin, -> DSP (5) P-E66/J64 D-8): E, V3RL, V2RL, V3L, V2L, V1L, LDL, TVL, V1RL, E. CB501 (-> DSP (5) E-8): E, V3RR, V2RR, V3R, V2R, V1R, LDR, V1RR, TVR, E. CB505 (-> VIDEO (4) P-E72/J70 J-9): E, V3RL, V3RR, V2RL, V2RR, V3L, V2L, V1L, LDL, E. CB502 (-> VIDEO (4) K-9): E, V1RL, V1RR, V3R, V2R, V1R, LDR, TVL, TVR, E. Suffix L/R = channel; 'R' after the source number (V1R L) = record output (derived from naming). Straight-through tracks with a common E bus at y~1077.",
+      "keyComponents": [
+        {
+          "ref": "CB504",
+          "type": "52418 10-pin",
+          "role": "to DSP (5)",
+          "at": [
+            4091,
+            783
+          ]
+        },
+        {
+          "ref": "CB501",
+          "type": "10-pin",
+          "role": "to DSP (5)",
+          "at": [
+            4517,
+            783
+          ]
+        },
+        {
+          "ref": "CB505",
+          "type": "10-pin",
+          "role": "to VIDEO (4)",
+          "at": [
+            4031,
+            1636
+          ]
+        },
+        {
+          "ref": "CB502",
+          "type": "10-pin",
+          "role": "to VIDEO (4)",
+          "at": [
+            4518,
+            1636
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "video-source play audio",
+          "from": "VIDEO (4)"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "video-source play/rec audio",
+          "to": "DSP (5)"
+        }
+      ],
+      "supplies": [],
+      "voltages": [],
+      "failureModes": [
+        {
+          "symptom": "One video source (e.g. VCR2) has no sound on one channel",
+          "suspects": [
+            "CB501",
+            "CB502",
+            "CB504",
+            "CB505"
+          ],
+          "why": "Cracked connector joint or open track on the passive board.",
+          "check": "Continuity pin to pin with the plugs removed.",
+          "kind": "derived",
+          "confidence": "medium"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          3810,
+          560,
+          1160,
+          1300
+        ]
+      }
+    },
+    {
+      "id": "tc6-video-aux-jacks",
+      "name": "Front VIDEO AUX jacks (TONECON (6))",
+      "printedLabel": "VIDEO-AUX",
+      "bbox": [
+        5022,
+        505,
+        606,
+        1560
+      ],
+      "board": "TONECON (6)",
+      "category": "connector-field",
+      "beginner": "The sockets behind the front-panel door: left and right audio, composite video and S-video. Small resistors and capacitors protect the inputs from static and radio interference; 75-ohm resistors terminate the video lines correctly.",
+      "technician": "PJ801 (YKC21 series 3-way RCA): L and R audio via R862/R865 470 ohm series, R863/R864 47 k to AXE, C845/C846 470 pF shunt -> AXL/AXR on W803 (-> DSP (5) #83 E-1). Composite V -> AXV with R866 75 ohm to VE -> W802 (#82 VIDEO (2) B-2). JK801 S-video (YKF51-53XX): Y and C with R867/R868 75 ohm to VE -> W801 AXY/AXC (#81 VIDEO (1) C-6). C848 0.01 uF AXE -> chassis, C849 0.01 uF VE -> chassis. W801 PH6002SYE (1 AXC, 2 VE, 3 AXY); W802 PH6501SYE (1 VE, 2 AXV); W803 PH7002SRE (1 AXR, 2 AXE, 3 AXL).",
+      "keyComponents": [
+        {
+          "ref": "PJ801",
+          "type": "YKC21 3-way RCA",
+          "role": "VIDEO AUX L / R / V",
+          "at": [
+            5626,
+            1392
+          ]
+        },
+        {
+          "ref": "JK801",
+          "type": "YKF51-53XX",
+          "role": "VIDEO AUX S-video",
+          "at": [
+            5628,
+            1817
+          ]
+        },
+        {
+          "ref": "R862",
+          "type": "470",
+          "role": "series L",
+          "at": [
+            5440,
+            1189
+          ]
+        },
+        {
+          "ref": "R863",
+          "type": "47K",
+          "role": "bias L",
+          "at": [
+            5386,
+            1228
+          ]
+        },
+        {
+          "ref": "C845",
+          "type": "470P",
+          "role": "RF shunt L",
+          "at": [
+            5320,
+            1235
+          ]
+        },
+        {
+          "ref": "R865",
+          "type": "470",
+          "role": "series R",
+          "at": [
+            5439,
+            1392
+          ]
+        },
+        {
+          "ref": "R864",
+          "type": "47K",
+          "role": "bias R",
+          "at": [
+            5383,
+            1342
+          ]
+        },
+        {
+          "ref": "C846",
+          "type": "470P",
+          "role": "RF shunt R",
+          "at": [
+            5323,
+            1342
+          ]
+        },
+        {
+          "ref": "R866",
+          "type": "75",
+          "role": "composite termination",
+          "at": [
+            5514,
+            1629
+          ]
+        },
+        {
+          "ref": "R867",
+          "type": "75",
+          "role": "S-video Y termination",
+          "at": [
+            5454,
+            1813
+          ]
+        },
+        {
+          "ref": "R868",
+          "type": "75",
+          "role": "S-video C termination",
+          "at": [
+            5495,
+            1821
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "front AUX audio/video",
+          "from": "user equipment"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "AXL, AXR",
+          "to": "W803 -> DSP (5)"
+        },
+        {
+          "name": "AXV",
+          "to": "W802 -> VIDEO (2)"
+        },
+        {
+          "name": "AXY, AXC",
+          "to": "W801 -> VIDEO (1)"
+        }
+      ],
+      "supplies": [],
+      "voltages": [],
+      "failureModes": [
+        {
+          "symptom": "Front AUX input crackles or one side missing",
+          "suspects": [
+            "PJ801",
+            "R862",
+            "R865"
+          ],
+          "why": "Worn sockets, cracked joints from plugging; series resistors can open after a static discharge.",
+          "check": "Continuity jack -> W803; resistor values.",
+          "kind": "derived",
+          "confidence": "medium"
+        },
+        {
+          "symptom": "S-video picture too bright / washed out or dark",
+          "suspects": [
+            "R867",
+            "R868",
+            "R866"
+          ],
+          "why": "Missing or wrong 75 ohm termination.",
+          "check": "Measure 75 ohm from each video pin to VE.",
+          "kind": "derived",
+          "confidence": "low"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          5022,
+          505,
+          606,
+          1560
+        ]
+      }
+    },
+    {
+      "id": "tc7-phones-jack",
+      "name": "PHONES jack (TONECON (7))",
+      "printedLabel": "PHONES",
+      "bbox": [
+        4060,
+        2560,
+        500,
+        850
+      ],
+      "board": "TONECON (7)",
+      "category": "headphone",
+      "beginner": "The headphone socket. Apart from the left, right and ground contacts it has a switch contact that tells the main computer when headphones are plugged in (wire /HPI); the computer then mutes the speakers and un-mutes the headphone amplifier.",
+      "technician": "CB805 (4-pin, printed 'PHI', pin 1 /HPI) receives /HPI, HR, HE, HL from W804A (#84). JK802 HLJ5307-01-4160 stereo jack: HL tip, HR ring, HE sleeve, plus a switch contact on /HPI. RF bypass to chassis: C850 1000 pF (HL), C847 1000 pF (HR), C851 1000 pF (/HPI), C852 0.01 uF (HE). Plug-detect polarity (whether inserting the plug opens or closes /HPI to HE) cannot be read from the symbol (doubt).",
+      "keyComponents": [
+        {
+          "ref": "JK802",
+          "type": "HLJ5307-01-4160",
+          "role": "PHONES jack with plug-detect switch",
+          "at": [
+            4520,
+            2955
+          ]
+        },
+        {
+          "ref": "CB805",
+          "type": "4-pin 'PHI'",
+          "role": "from W804A",
+          "at": [
+            4073,
+            2920
+          ]
+        },
+        {
+          "ref": "C847",
+          "type": "1000P",
+          "role": "RF bypass HR",
+          "at": [
+            4207,
+            3127
+          ]
+        },
+        {
+          "ref": "C850",
+          "type": "1000P",
+          "role": "RF bypass HL",
+          "at": [
+            4279,
+            3127
+          ]
+        },
+        {
+          "ref": "C851",
+          "type": "1000P",
+          "role": "RF bypass /HPI",
+          "at": [
+            4350,
+            3127
+          ]
+        },
+        {
+          "ref": "C852",
+          "type": "0.01/16",
+          "role": "HE to chassis",
+          "at": [
+            4411,
+            3127
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "HL, HR, HE",
+          "from": "tc1-phones-amp"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "/HPI",
+          "to": "CB805 -> W804A -> CB801 pin 2 -> FUNCTION CPU"
+        }
+      ],
+      "supplies": [],
+      "voltages": [],
+      "failureModes": [
+        {
+          "symptom": "Speakers do not mute when headphones are plugged in, or headphones stay silent",
+          "suspects": [
+            "JK802 switch contact",
+            "/HPI wiring",
+            "C851"
+          ],
+          "why": "Dirty or bent detect contact; the CPU never sees the plug, keeps H.P. MUTE on and the speakers on.",
+          "check": "Measure /HPI with and without a plug: it must change state.",
+          "kind": "derived",
+          "confidence": "high"
+        },
+        {
+          "symptom": "Crackle or one side missing in headphones; changes when the plug is twisted",
+          "suspects": [
+            "JK802",
+            "CB805"
+          ],
+          "why": "Worn jack contacts or cracked solder joints.",
+          "check": "Clean/replace JK802; reflow.",
+          "kind": "derived",
+          "confidence": "high"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          4060,
+          2560,
+          500,
+          850
+        ]
+      }
+    },
+    {
+      "id": "tc4-motor-drive",
+      "name": "Motorised volume driver (IC302 LB1641)",
+      "printedLabel": "VOL. / MOTOR DRIVE",
+      "bbox": [
+        4900,
+        2182,
+        700,
+        800
+      ],
+      "board": "TONECON (4)",
+      "category": "volume",
+      "beginner": "The big VOLUME knob has a small motor so it can turn by itself when you use the remote control. This chip is the motor driver: two control wires from the main computer (VUP = turn up, VDN = turn down) make it push current through the motor one way or the other.",
+      "technician": "IC302 LB1641 (bidirectional motor driver, 10-pin SIP; pinout inset on the sheet): IN1 pin 5 <- VUP, IN2 pin 6 <- VDN, OUT1 pin 2 -> VUO, OUT2 pin 10 -> VDO, VCC1/VCC2 pins 7/8 <- +10 (9.1 V measured), pin 1 GND, VZ pin 4 -> D302 MTZJ5.1B zener to G (sets the output voltage ~ motor speed), P1 pin 3 / P2 pin 9 linked by C303 0.1 uF. C302 0.1 uF supply decoupling, C305 0.1 uF across the outputs (semiconductive ceramic). Motor is not on this sheet: VUO/VDO go back through CB301 to FUNCTION and on to the volume pot motor. CB302 (4-pin 'PHL', #23 -> VIDEO (3) P-E72/J70 J-5): 1 PRV2, 2 +10, 3 G, 4 +5V. Printed DC at idle: pins 5/6 4.4 V, outputs 0.5 V, pins 3/4/9 0.7 V.",
+      "keyComponents": [
+        {
+          "ref": "IC302",
+          "type": "LB1641",
+          "role": "volume motor bridge driver",
+          "at": [
+            5350,
+            2500
+          ]
+        },
+        {
+          "ref": "D302",
+          "type": "MTZJ5.1B",
+          "role": "output-level zener on VZ",
+          "at": [
+            5503,
+            2588
+          ]
+        },
+        {
+          "ref": "C303",
+          "type": "0.1/25 semiconductive ceramic",
+          "role": "P1-P2",
+          "at": [
+            5472,
+            2487
+          ]
+        },
+        {
+          "ref": "C305",
+          "type": "0.1/25",
+          "role": "across motor outputs",
+          "at": [
+            5502,
+            2947
+          ]
+        },
+        {
+          "ref": "C302",
+          "type": "0.1/25",
+          "role": "+10 decoupling",
+          "at": [
+            5034,
+            2699
+          ]
+        },
+        {
+          "ref": "CB302",
+          "type": "4-pin 'PHL'",
+          "role": "supply from VIDEO (3)",
+          "at": [
+            4923,
+            2858
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "VUP, VDN",
+          "from": "CB301 (FUNCTION CPU)"
+        },
+        {
+          "name": "+10, +5V, PRV2",
+          "from": "CB302 (VIDEO (3))"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "VUO, VDO (motor)",
+          "to": "CB301 -> FUNCTION -> volume motor"
+        }
+      ],
+      "supplies": [
+        "+10",
+        "+5V"
+      ],
+      "voltages": [
+        {
+          "where": "IC302 pin 10 (OUT2)",
+          "value": "0.5",
+          "unit": "V",
+          "at": [
+            5404,
+            2346
+          ]
+        },
+        {
+          "where": "IC302 pin 9 (P2)",
+          "value": "0.7",
+          "unit": "V",
+          "at": [
+            5404,
+            2380
+          ]
+        },
+        {
+          "where": "IC302 pin 8 (VCC2)",
+          "value": "9.1",
+          "unit": "V",
+          "at": [
+            5404,
+            2408
+          ]
+        },
+        {
+          "where": "IC302 pin 7 (VCC1)",
+          "value": "9.1",
+          "unit": "V",
+          "at": [
+            5404,
+            2438
+          ]
+        },
+        {
+          "where": "IC302 pin 6 (IN2)",
+          "value": "4.4",
+          "unit": "V",
+          "at": [
+            5404,
+            2470
+          ]
+        },
+        {
+          "where": "IC302 pin 5 (IN1)",
+          "value": "4.4",
+          "unit": "V",
+          "at": [
+            5404,
+            2500
+          ]
+        },
+        {
+          "where": "IC302 pin 4 (VZ)",
+          "value": "0.7",
+          "unit": "V",
+          "at": [
+            5404,
+            2531
+          ]
+        },
+        {
+          "where": "IC302 pin 3 (P1)",
+          "value": "0.7",
+          "unit": "V",
+          "at": [
+            5404,
+            2557
+          ]
+        },
+        {
+          "where": "IC302 pin 2 (OUT1)",
+          "value": "0.5",
+          "unit": "V",
+          "at": [
+            5404,
+            2591
+          ]
+        },
+        {
+          "where": "IC302 pin 1 (GND)",
+          "value": "0",
+          "unit": "V",
+          "at": [
+            5404,
+            2625
+          ]
+        }
+      ],
+      "failureModes": [
+        {
+          "symptom": "Volume knob does not turn from the remote (front-panel volume works)",
+          "suspects": [
+            "IC302",
+            "+10 supply",
+            "D302",
+            "C303",
+            "motor"
+          ],
+          "why": "Driver dead, no +10 V, or a seized motor; also check the remote/CPU side.",
+          "check": "With a VOL+ command one of IN1/IN2 must change and VUO-VDO should show several volts; 9.1 V on pins 7/8.",
+          "kind": "derived",
+          "confidence": "high"
+        },
+        {
+          "symptom": "Volume runs on by itself or moves only one way",
+          "suspects": [
+            "IC302",
+            "VUP/VDN lines"
+          ],
+          "why": "One input stuck or driver half failed.",
+          "check": "Watch IN1/IN2 while pressing the remote keys.",
+          "kind": "derived",
+          "confidence": "medium"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          4900,
+          2182,
+          700,
+          800
+        ]
+      }
+    },
+    {
+      "id": "tc4-input-selector",
+      "name": "INPUT SELECTOR encoder (SW301) and FUNCTION connector CB301",
+      "printedLabel": "INPUT SEL.",
+      "bbox": [
+        4900,
+        3000,
+        1020,
+        800
+      ],
+      "board": "TONECON (4)",
+      "category": "input-select",
+      "beginner": "The INPUT SELECTOR knob is a rotary encoder: it has no end stops and gives two on/off pulse trains (A and B) as it turns. From their order the main computer knows the direction and steps through the inputs printed beside it (PHONO, CD, TUNER, MD/TAPE1, LD, TV/DBS, VCR1, VCR2, DVD/VCR3, V-AUX). Worn encoders cause skipped or reversed steps.",
+      "technician": "SW301 'EC16B12202' rotary encoder: A -> IPA, B -> IPB (pulled up on FUNCTION; 4.9 V printed at rest), COM -> G (0 V). CB301 (52044, 10-pin, #3 -> FUNCTION P-E69/J67 A-5, mate CB3): 1 +5V, 2 VDO, 3 VUO, 4 VDN, 5 VUP, 6 G, 7 PRV2, 8 IPA, 9 IPB, 10 +10. The mating symbol is drawn with only 9 rows (doubt). +5V and PRV2 pass straight through from CB302. As drawn, CB301 G connects only to SW301 COM and CB302 G only to IC302/C302/D302 (no junction drawn between them; doubt).",
+      "keyComponents": [
+        {
+          "ref": "SW301",
+          "type": "EC16B12202 rotary encoder",
+          "role": "INPUT SELECTOR",
+          "at": [
+            5678,
+            3508
+          ]
+        },
+        {
+          "ref": "CB301",
+          "type": "52044 10-pin",
+          "role": "to FUNCTION CB3",
+          "at": [
+            4925,
+            3272
+          ]
+        }
+      ],
+      "signalsIn": [
+        {
+          "name": "knob rotation",
+          "from": "user"
+        }
+      ],
+      "signalsOut": [
+        {
+          "name": "IPA, IPB",
+          "to": "CB301 -> FUNCTION CPU"
+        }
+      ],
+      "supplies": [
+        "+5V"
+      ],
+      "voltages": [
+        {
+          "where": "SW301 A (IPA)",
+          "value": "4.9",
+          "unit": "V",
+          "at": [
+            5602,
+            3462
+          ]
+        },
+        {
+          "where": "SW301 B (IPB)",
+          "value": "4.9",
+          "unit": "V",
+          "at": [
+            5606,
+            3494
+          ]
+        },
+        {
+          "where": "SW301 COM",
+          "value": "0",
+          "unit": "V",
+          "at": [
+            5616,
+            3526
+          ]
+        }
+      ],
+      "failureModes": [
+        {
+          "symptom": "INPUT SELECTOR skips, jumps back or needs several clicks",
+          "suspects": [
+            "SW301"
+          ],
+          "why": "Worn/dirty encoder contacts produce bounce.",
+          "check": "Scope IPA/IPB while turning: clean 0/4.9 V square waves in quadrature; replace with an equivalent EC16 type.",
+          "kind": "derived",
+          "confidence": "high"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          4900,
+          3000,
+          1020,
+          800
+        ]
+      }
+    }
+  ],
+  "ics": [
+    {
+      "ref": "IC801",
+      "type": "NJM2068LD",
+      "function": "dual low-noise op-amp: tone amplifiers front L (pins 5/6/7) and front R (pins 3/2/1)",
+      "package": "SIP-8 (8-pin single-in-line; the sheet's pin-out inset 'IC801, 803 : NJM2068L' draws contacts 1-8 in one row)",
+      "bbox": [
+        1195,
+        2600,
+        160,
+        620
+      ],
+      "region": "tc1-tone-amp-l",
+      "units": [
+        {
+          "unit": "L",
+          "pins": "5/6/7",
+          "at": [
+            1246,
+            2680
+          ],
+          "region": "tc1-tone-amp-l"
+        },
+        {
+          "unit": "R",
+          "pins": "3/2/1",
+          "at": [
+            1255,
+            3149
+          ],
+          "region": "tc1-tone-amp-r"
+        }
+      ],
+      "pins": [
+        {
+          "pin": 1,
+          "label": "OUT1",
+          "net": "R tone-amp output -> C813 -> RO1",
+          "voltage": "0"
+        },
+        {
+          "pin": 2,
+          "label": "-IN1",
+          "net": "R816/C811 feedback, C812 -> R-",
+          "voltage": "0"
+        },
+        {
+          "pin": 3,
+          "label": "+IN1",
+          "net": "R808 390k bias, from C806 (R+2 path)",
+          "voltage": "0"
+        },
+        {
+          "pin": 4,
+          "label": "-VCC",
+          "net": "-15 via R838",
+          "voltage": "-14.3"
+        },
+        {
+          "pin": 5,
+          "label": "+IN2",
+          "net": "R801 390k bias, from C803 (L+2 path)",
+          "voltage": "0"
+        },
+        {
+          "pin": 6,
+          "label": "-IN2",
+          "net": "R811/C809 feedback, C810 -> L-",
+          "voltage": "0"
+        },
+        {
+          "pin": 7,
+          "label": "OUT2",
+          "net": "L tone-amp output -> C808 -> LO1",
+          "voltage": "0"
+        },
+        {
+          "pin": 8,
+          "label": "+VCC",
+          "net": "+15 via R839",
+          "voltage": "14.4"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          1195,
+          2600,
+          160,
+          620
+        ]
+      }
+    },
+    {
+      "ref": "IC803",
+      "type": "NJM2068LD",
+      "function": "dual op-amp: centre tone amplifier (pins 3/2/1) and centre post-amplifier x3.2 (pins 5/6/7)",
+      "package": "SIP-8 (8-pin single-in-line, same NJM2068L inset as IC801)",
+      "bbox": [
+        1200,
+        3440,
+        140,
+        110
+      ],
+      "region": "tc1-tone-amp-center",
+      "units": [
+        {
+          "unit": "centre tone amp",
+          "pins": "3/2/1",
+          "at": [
+            1255,
+            3502
+          ],
+          "region": "tc1-tone-amp-center"
+        },
+        {
+          "unit": "centre post-amp",
+          "pins": "5/6/7",
+          "at": [
+            2165,
+            3489
+          ],
+          "region": "tc1-center-post-amp"
+        }
+      ],
+      "pins": [
+        {
+          "pin": 1,
+          "label": "OUT1",
+          "net": "C814 -> CO1",
+          "voltage": "0"
+        },
+        {
+          "pin": 2,
+          "label": "-IN1",
+          "net": "R817/C815, C816 -> C-",
+          "voltage": "0"
+        },
+        {
+          "pin": 3,
+          "label": "+IN1",
+          "net": "TIC (DC-coupled), R809 180k to E",
+          "voltage": "0"
+        },
+        {
+          "pin": 4,
+          "label": "-VCC",
+          "net": "-15",
+          "voltage": "-14.3"
+        },
+        {
+          "pin": 5,
+          "label": "+IN2",
+          "net": "CO2 via C821, R834 47k"
+        },
+        {
+          "pin": 6,
+          "label": "-IN2",
+          "net": "R871 3.3k // C854 to pin 7; R872 1.5k + C853 to E"
+        },
+        {
+          "pin": 7,
+          "label": "OUT2",
+          "net": "TOC (CB801 pin 7)"
+        },
+        {
+          "pin": 8,
+          "label": "+VCC",
+          "net": "+15",
+          "voltage": "14.4"
+        }
+      ],
+      "note": "bbox is the first (tone-amp) unit; the second unit is drawn at about (2165,3489).",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          1200,
+          3440,
+          140,
+          110
+        ]
+      }
+    },
+    {
+      "ref": "IC802",
+      "type": "uPC4570HA",
+      "function": "dual op-amp as unity-gain buffers L (4/3/2) and R (6/7/8)",
+      "package": "SIP-9 (pin-out inset on sheet)",
+      "bbox": [
+        2120,
+        2560,
+        130,
+        680
+      ],
+      "region": "tc1-buffer-lr",
+      "units": [
+        {
+          "unit": "L",
+          "pins": "4/3/2",
+          "at": [
+            2165,
+            2622
+          ]
+        },
+        {
+          "unit": "R",
+          "pins": "6/7/8",
+          "at": [
+            2178,
+            3175
+          ]
+        }
+      ],
+      "pins": [
+        {
+          "pin": 1,
+          "label": "Vcc",
+          "net": "+15",
+          "voltage": "14.4"
+        },
+        {
+          "pin": 2,
+          "label": "Vo1",
+          "net": "TOL; to pin 3; C831 to headphone branch"
+        },
+        {
+          "pin": 3,
+          "label": "-Vin1",
+          "net": "pin 2 (follower)"
+        },
+        {
+          "pin": 4,
+          "label": "+Vin1",
+          "net": "LO2 via C824, R836 47k"
+        },
+        {
+          "pin": 5,
+          "label": "VEE",
+          "net": "-15",
+          "voltage": "-14.3"
+        },
+        {
+          "pin": 6,
+          "label": "+Vin2",
+          "net": "RO2 via C827, R837 47k"
+        },
+        {
+          "pin": 7,
+          "label": "-Vin2",
+          "net": "pin 8 (follower)"
+        },
+        {
+          "pin": 8,
+          "label": "Vo2",
+          "net": "TOR; C834 to headphone branch"
+        },
+        {
+          "pin": 9,
+          "label": "Vcc",
+          "net": "+15",
+          "voltage": "14.4"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          2120,
+          2560,
+          130,
+          680
+        ]
+      }
+    },
+    {
+      "ref": "IC804",
+      "type": "NJM4556AL",
+      "function": "dual high-current op-amp: headphone amplifier L/R, gain 8.5",
+      "package": "SIP-8 per the inset title 'NJM4556AL' (inset shows the 8-pin dual op-amp pin-out shared with NJM2068L)",
+      "bbox": [
+        3200,
+        2680,
+        140,
+        460
+      ],
+      "region": "tc1-phones-amp",
+      "units": [
+        {
+          "unit": "L",
+          "at": [
+            3270,
+            2735
+          ]
+        },
+        {
+          "unit": "R",
+          "at": [
+            3270,
+            3080
+          ]
+        }
+      ],
+      "pins": [],
+      "note": "Pin numbers are not printed at the IC804 symbols; inputs and outputs are marked 'O' (0 V). Supply +11.8 V / -11.7 V.",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          3200,
+          2680,
+          140,
+          460
+        ]
+      }
+    },
+    {
+      "ref": "IC302",
+      "type": "LB1641",
+      "function": "bidirectional DC motor driver for the motorised VOLUME pot",
+      "package": "SIP-10",
+      "bbox": [
+        5319,
+        2352,
+        62,
+        296
+      ],
+      "region": "tc4-motor-drive",
+      "pins": [
+        {
+          "pin": 1,
+          "label": "GND",
+          "net": "G",
+          "voltage": "0"
+        },
+        {
+          "pin": 2,
+          "label": "OUT1",
+          "net": "VUO",
+          "voltage": "0.5"
+        },
+        {
+          "pin": 3,
+          "label": "P1",
+          "net": "C303 to pin 9",
+          "voltage": "0.7"
+        },
+        {
+          "pin": 4,
+          "label": "VZ",
+          "net": "D302 MTZJ5.1B to G",
+          "voltage": "0.7"
+        },
+        {
+          "pin": 5,
+          "label": "IN1",
+          "net": "VUP",
+          "voltage": "4.4"
+        },
+        {
+          "pin": 6,
+          "label": "IN2",
+          "net": "VDN",
+          "voltage": "4.4"
+        },
+        {
+          "pin": 7,
+          "label": "VCC1",
+          "net": "+10",
+          "voltage": "9.1"
+        },
+        {
+          "pin": 8,
+          "label": "VCC2",
+          "net": "+10",
+          "voltage": "9.1"
+        },
+        {
+          "pin": 9,
+          "label": "P2",
+          "net": "C303 to pin 3",
+          "voltage": "0.7"
+        },
+        {
+          "pin": 10,
+          "label": "OUT2",
+          "net": "VDO",
+          "voltage": "0.5"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          5319,
+          2352,
+          62,
+          296
+        ]
+      }
+    }
+  ],
+  "transistors": [
+    {
+      "ref": "Q801",
+      "type": "D1915F(S/T)",
+      "fullType": "2SD1915F",
+      "polarity": "NPN",
+      "role": "AUDIO MUTE shunt L (-20 dB via R844 110 ohm), base from AMT",
+      "at": [
+        2607,
+        2837
+      ],
+      "region": "tc1-audio-mute",
+      "voltages": {
+        "B": "-13.8",
+        "C": "0",
+        "E": "0"
+      },
+      "note": "'(S/T)' is the printed hFE rank (S or T acceptable). Polarity NPN from the 2SD prefix and the symbol."
+    },
+    {
+      "ref": "Q802",
+      "type": "D1915F(S/T)",
+      "fullType": "2SD1915F",
+      "polarity": "NPN",
+      "role": "AUDIO MUTE shunt R",
+      "at": [
+        2607,
+        2966
+      ],
+      "region": "tc1-audio-mute",
+      "voltages": {
+        "B": "-13.8",
+        "C": "0",
+        "E": "0"
+      },
+      "note": "'(S/T)' is the printed hFE rank (S or T acceptable). Polarity NPN from the 2SD prefix and the symbol."
+    },
+    {
+      "ref": "Q803",
+      "type": "D1915F(S/T)",
+      "fullType": "2SD1915F",
+      "polarity": "NPN",
+      "role": "H.P. MUTE shunt L, base from /HMT",
+      "at": [
+        2862,
+        2804
+      ],
+      "region": "tc1-hp-mute",
+      "voltages": {
+        "B": "0.7",
+        "C": "0",
+        "E": "0"
+      },
+      "note": "'(S/T)' is the printed hFE rank (S or T acceptable). Polarity NPN from the 2SD prefix and the symbol."
+    },
+    {
+      "ref": "Q804",
+      "type": "D1915F(S/T)",
+      "fullType": "2SD1915F",
+      "polarity": "NPN",
+      "role": "H.P. MUTE shunt R",
+      "at": [
+        2862,
+        3008
+      ],
+      "region": "tc1-hp-mute",
+      "voltages": {
+        "B": "0.7",
+        "C": "0",
+        "E": "0"
+      },
+      "note": "'(S/T)' is the printed hFE rank (S or T acceptable). Polarity NPN from the 2SD prefix and the symbol."
+    }
+  ],
+  "connectors": [
+    {
+      "ref": "W805",
+      "at": [
+        502,
+        1462
+      ],
+      "bbox": [
+        485,
+        1385,
+        40,
+        155
+      ],
+      "pinCount": 5,
+      "label": "DA140KR  #85  VIDEO(3) P-E72/J70 J-5",
+      "toBoard": "VIDEO (3)",
+      "toSheet": {
+        "pdfPage": 60,
+        "grid": "J-5"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "+15"
+        },
+        {
+          "pin": 2,
+          "signal": "-15"
+        },
+        {
+          "pin": 3,
+          "signal": "-5V"
+        },
+        {
+          "pin": 4,
+          "signal": "+5D2"
+        },
+        {
+          "pin": 5,
+          "signal": "+5D1"
+        }
+      ],
+      "region": "tc1-power-and-function-connectors",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          480,
+          1370,
+          120,
+          190
+        ]
+      }
+    },
+    {
+      "ref": "CB801",
+      "at": [
+        504,
+        2202
+      ],
+      "bbox": [
+        488,
+        1912,
+        33,
+        580
+      ],
+      "pinCount": 19,
+      "label": "52044  #8  FUNCTION P-E69/J67 K-2",
+      "toBoard": "FUNCTION",
+      "toRef": "CB8",
+      "toSheet": {
+        "pdfPage": 57,
+        "grid": "K-2"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "REC"
+        },
+        {
+          "pin": 2,
+          "signal": "/HPI"
+        },
+        {
+          "pin": 3,
+          "signal": "/HMT"
+        },
+        {
+          "pin": 4,
+          "signal": "G"
+        },
+        {
+          "pin": 5,
+          "signal": "AMT"
+        },
+        {
+          "pin": 6,
+          "signal": "E"
+        },
+        {
+          "pin": 7,
+          "signal": "TOC"
+        },
+        {
+          "pin": 8,
+          "signal": "TOR"
+        },
+        {
+          "pin": 9,
+          "signal": "TOL"
+        },
+        {
+          "pin": 10,
+          "signal": "E"
+        },
+        {
+          "pin": 11,
+          "signal": "TIC"
+        },
+        {
+          "pin": 12,
+          "signal": "TIR"
+        },
+        {
+          "pin": 13,
+          "signal": "TIL"
+        },
+        {
+          "pin": 14,
+          "signal": "E"
+        },
+        {
+          "pin": 15,
+          "signal": "-5V"
+        },
+        {
+          "pin": 16,
+          "signal": "+5D2"
+        },
+        {
+          "pin": 17,
+          "signal": "+5D1"
+        },
+        {
+          "pin": 18,
+          "signal": "-15"
+        },
+        {
+          "pin": 19,
+          "signal": "+15"
+        }
+      ],
+      "note": "Pin 1 (double circle) = REC at the top. The FUNCTION mate CB8 (52045) is numbered from the other end (its pin 1 = +15) and prints HMT without the slash.",
+      "region": "tc1-power-and-function-connectors",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          470,
+          1900,
+          120,
+          600
+        ]
+      }
+    },
+    {
+      "ref": "CB802",
+      "at": [
+        2050,
+        1056
+      ],
+      "bbox": [
+        2034,
+        780,
+        32,
+        552
+      ],
+      "pinCount": 18,
+      "label": "53290",
+      "toBoard": "TONECON (2)",
+      "toRef": "CB803",
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "G"
+        },
+        {
+          "pin": 2,
+          "signal": "REC"
+        },
+        {
+          "pin": 3,
+          "signal": "E"
+        },
+        {
+          "pin": 4,
+          "signal": "CO2"
+        },
+        {
+          "pin": 5,
+          "signal": "CO1"
+        },
+        {
+          "pin": 6,
+          "signal": "C-"
+        },
+        {
+          "pin": 7,
+          "signal": "E"
+        },
+        {
+          "pin": 8,
+          "signal": "RO2"
+        },
+        {
+          "pin": 9,
+          "signal": "RO1"
+        },
+        {
+          "pin": 10,
+          "signal": "R-"
+        },
+        {
+          "pin": 11,
+          "signal": "R+2"
+        },
+        {
+          "pin": 12,
+          "signal": "R+1"
+        },
+        {
+          "pin": 13,
+          "signal": "E"
+        },
+        {
+          "pin": 14,
+          "signal": "LO2"
+        },
+        {
+          "pin": 15,
+          "signal": "LO1"
+        },
+        {
+          "pin": 16,
+          "signal": "L-"
+        },
+        {
+          "pin": 17,
+          "signal": "L+1"
+        },
+        {
+          "pin": 18,
+          "signal": "L+2"
+        }
+      ],
+      "note": "pin 1 (double circle) = G at the bottom; pin 18 = L+2 at the top",
+      "region": "tc2-board-link",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          2000,
+          760,
+          80,
+          600
+        ]
+      }
+    },
+    {
+      "ref": "CB803",
+      "at": [
+        2177,
+        1056
+      ],
+      "bbox": [
+        2161,
+        780,
+        32,
+        552
+      ],
+      "pinCount": 18,
+      "label": "52418",
+      "toBoard": "TONECON (1)",
+      "toRef": "CB802",
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "G"
+        },
+        {
+          "pin": 2,
+          "signal": "REC"
+        },
+        {
+          "pin": 3,
+          "signal": "E"
+        },
+        {
+          "pin": 4,
+          "signal": "CO2"
+        },
+        {
+          "pin": 5,
+          "signal": "CO1"
+        },
+        {
+          "pin": 6,
+          "signal": "C-"
+        },
+        {
+          "pin": 7,
+          "signal": "E"
+        },
+        {
+          "pin": 8,
+          "signal": "RO2"
+        },
+        {
+          "pin": 9,
+          "signal": "RO1"
+        },
+        {
+          "pin": 10,
+          "signal": "R-"
+        },
+        {
+          "pin": 11,
+          "signal": "R+2"
+        },
+        {
+          "pin": 12,
+          "signal": "R+1"
+        },
+        {
+          "pin": 13,
+          "signal": "E"
+        },
+        {
+          "pin": 14,
+          "signal": "LO2"
+        },
+        {
+          "pin": 15,
+          "signal": "LO1"
+        },
+        {
+          "pin": 16,
+          "signal": "L-"
+        },
+        {
+          "pin": 17,
+          "signal": "L+1"
+        },
+        {
+          "pin": 18,
+          "signal": "L+2"
+        }
+      ],
+      "region": "tc2-board-link",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          2140,
+          760,
+          80,
+          600
+        ]
+      }
+    },
+    {
+      "ref": "W804A",
+      "at": [
+        3804,
+        2920
+      ],
+      "bbox": [
+        3788,
+        2860,
+        32,
+        120
+      ],
+      "pinCount": 4,
+      "label": "DA100KR  #84",
+      "toBoard": "TONECON (7)",
+      "toRef": "CB805",
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "/HPI"
+        },
+        {
+          "pin": 2,
+          "signal": "HR"
+        },
+        {
+          "pin": 3,
+          "signal": "HE"
+        },
+        {
+          "pin": 4,
+          "signal": "HL"
+        }
+      ],
+      "region": "tc1-phones-amp",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          3700,
+          2840,
+          140,
+          150
+        ]
+      }
+    },
+    {
+      "ref": "CB805",
+      "at": [
+        4073,
+        2920
+      ],
+      "bbox": [
+        4057,
+        2860,
+        32,
+        120
+      ],
+      "pinCount": 4,
+      "label": "PHI",
+      "toBoard": "TONECON (1)",
+      "toRef": "W804A",
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "/HPI"
+        },
+        {
+          "pin": 2,
+          "signal": "HR"
+        },
+        {
+          "pin": 3,
+          "signal": "HE"
+        },
+        {
+          "pin": 4,
+          "signal": "HL"
+        }
+      ],
+      "note": "type text printed as 'PHI' (reading uncertain; the TONECON (4) connector CB302 carries 'PHL')",
+      "uncertain": true,
+      "region": "tc7-phones-jack",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          4040,
+          2840,
+          80,
+          160
+        ]
+      }
+    },
+    {
+      "ref": "CB302",
+      "at": [
+        4923,
+        2858
+      ],
+      "bbox": [
+        4907,
+        2797,
+        32,
+        122
+      ],
+      "pinCount": 4,
+      "label": "PHL  #23  VIDEO(3) P-E72/J70 J-5",
+      "toBoard": "VIDEO (3)",
+      "toSheet": {
+        "pdfPage": 60,
+        "grid": "J-5"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "PRV2"
+        },
+        {
+          "pin": 2,
+          "signal": "+10"
+        },
+        {
+          "pin": 3,
+          "signal": "G"
+        },
+        {
+          "pin": 4,
+          "signal": "+5V"
+        }
+      ],
+      "region": "tc4-motor-drive",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          4740,
+          2700,
+          200,
+          240
+        ]
+      }
+    },
+    {
+      "ref": "CB301",
+      "at": [
+        4925,
+        3272
+      ],
+      "bbox": [
+        4909,
+        3120,
+        32,
+        305
+      ],
+      "pinCount": 10,
+      "label": "52044  #3  FUNCTION P-E69/J67 A-5",
+      "toBoard": "FUNCTION",
+      "toRef": "CB3",
+      "toSheet": {
+        "pdfPage": 57,
+        "grid": "A-5"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "+5V"
+        },
+        {
+          "pin": 2,
+          "signal": "VDO"
+        },
+        {
+          "pin": 3,
+          "signal": "VUO"
+        },
+        {
+          "pin": 4,
+          "signal": "VDN"
+        },
+        {
+          "pin": 5,
+          "signal": "VUP"
+        },
+        {
+          "pin": 6,
+          "signal": "G"
+        },
+        {
+          "pin": 7,
+          "signal": "PRV2"
+        },
+        {
+          "pin": 8,
+          "signal": "IPA"
+        },
+        {
+          "pin": 9,
+          "signal": "IPB"
+        },
+        {
+          "pin": 10,
+          "signal": "+10"
+        }
+      ],
+      "note": "The mating-cable symbol beside CB301 is drawn with only nine rows (numbered 9 at IPB .. 1 at +5V); the FUNCTION sheet shows CB3 with 10 pins, pin 1 = +10. Doubt recorded.",
+      "uncertain": true,
+      "region": "tc4-input-selector",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          4740,
+          3100,
+          200,
+          340
+        ]
+      }
+    },
+    {
+      "ref": "CB504",
+      "at": [
+        4091,
+        783
+      ],
+      "bbox": [
+        3937,
+        767,
+        308,
+        32
+      ],
+      "pinCount": 10,
+      "label": "52418  DSP(5) P-E66/J64 D-8",
+      "toBoard": "DSP (5)",
+      "toSheet": {
+        "pdfPage": 54,
+        "grid": "D-8"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "E"
+        },
+        {
+          "pin": 2,
+          "signal": "V3RL"
+        },
+        {
+          "pin": 3,
+          "signal": "V2RL"
+        },
+        {
+          "pin": 4,
+          "signal": "V3L"
+        },
+        {
+          "pin": 5,
+          "signal": "V2L"
+        },
+        {
+          "pin": 6,
+          "signal": "V1L"
+        },
+        {
+          "pin": 7,
+          "signal": "LDL"
+        },
+        {
+          "pin": 8,
+          "signal": "TVL"
+        },
+        {
+          "pin": 9,
+          "signal": "V1RL"
+        },
+        {
+          "pin": 10,
+          "signal": "E"
+        }
+      ],
+      "note": "pin 1 at the left end",
+      "region": "tc5-interconnect",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          3933,
+          583,
+          316,
+          220
+        ]
+      }
+    },
+    {
+      "ref": "CB501",
+      "at": [
+        4517,
+        783
+      ],
+      "bbox": [
+        4364,
+        767,
+        306,
+        32
+      ],
+      "pinCount": 10,
+      "label": "52418  DSP(5) P-E66/J64 E-8",
+      "toBoard": "DSP (5)",
+      "toSheet": {
+        "pdfPage": 54,
+        "grid": "E-8"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "E"
+        },
+        {
+          "pin": 2,
+          "signal": "V3RR"
+        },
+        {
+          "pin": 3,
+          "signal": "V2RR"
+        },
+        {
+          "pin": 4,
+          "signal": "V3R"
+        },
+        {
+          "pin": 5,
+          "signal": "V2R"
+        },
+        {
+          "pin": 6,
+          "signal": "V1R"
+        },
+        {
+          "pin": 7,
+          "signal": "LDR"
+        },
+        {
+          "pin": 8,
+          "signal": "V1RR"
+        },
+        {
+          "pin": 9,
+          "signal": "TVR"
+        },
+        {
+          "pin": 10,
+          "signal": "E"
+        }
+      ],
+      "note": "pin 1 at the left end",
+      "region": "tc5-interconnect",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          4360,
+          583,
+          314,
+          220
+        ]
+      }
+    },
+    {
+      "ref": "CB505",
+      "at": [
+        4031,
+        1636
+      ],
+      "bbox": [
+        3877,
+        1620,
+        308,
+        32
+      ],
+      "pinCount": 10,
+      "label": "52418  VIDEO(4) P-E72/J70 J-9",
+      "toBoard": "VIDEO (4)",
+      "toSheet": {
+        "pdfPage": 60,
+        "grid": "J-9"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "E"
+        },
+        {
+          "pin": 2,
+          "signal": "LDL"
+        },
+        {
+          "pin": 3,
+          "signal": "V1L"
+        },
+        {
+          "pin": 4,
+          "signal": "V2L"
+        },
+        {
+          "pin": 5,
+          "signal": "V3L"
+        },
+        {
+          "pin": 6,
+          "signal": "V2RR"
+        },
+        {
+          "pin": 7,
+          "signal": "V2RL"
+        },
+        {
+          "pin": 8,
+          "signal": "V3RR"
+        },
+        {
+          "pin": 9,
+          "signal": "V3RL"
+        },
+        {
+          "pin": 10,
+          "signal": "E"
+        }
+      ],
+      "note": "pin 1 at the right end",
+      "region": "tc5-interconnect",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          3873,
+          1616,
+          316,
+          220
+        ]
+      }
+    },
+    {
+      "ref": "CB502",
+      "at": [
+        4518,
+        1636
+      ],
+      "bbox": [
+        4366,
+        1620,
+        305,
+        32
+      ],
+      "pinCount": 10,
+      "label": "52418  VIDEO(4) P-E72/J70 K-9",
+      "toBoard": "VIDEO (4)",
+      "toSheet": {
+        "pdfPage": 60,
+        "grid": "K-9"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "E"
+        },
+        {
+          "pin": 2,
+          "signal": "TVR"
+        },
+        {
+          "pin": 3,
+          "signal": "TVL"
+        },
+        {
+          "pin": 4,
+          "signal": "LDR"
+        },
+        {
+          "pin": 5,
+          "signal": "V1R"
+        },
+        {
+          "pin": 6,
+          "signal": "V2R"
+        },
+        {
+          "pin": 7,
+          "signal": "V3R"
+        },
+        {
+          "pin": 8,
+          "signal": "V1RR"
+        },
+        {
+          "pin": 9,
+          "signal": "V1RL"
+        },
+        {
+          "pin": 10,
+          "signal": "E"
+        }
+      ],
+      "note": "pin 1 at the right end",
+      "region": "tc5-interconnect",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          4362,
+          1616,
+          313,
+          220
+        ]
+      }
+    },
+    {
+      "ref": "W801",
+      "at": [
+        5626,
+        722
+      ],
+      "bbox": [
+        5610,
+        676,
+        32,
+        92
+      ],
+      "pinCount": 3,
+      "label": "PH6002SYE  #81  VIDEO(1) P-E72/J70 C-6",
+      "toBoard": "VIDEO (1)",
+      "toSheet": {
+        "pdfPage": 60,
+        "grid": "C-6"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "AXC"
+        },
+        {
+          "pin": 2,
+          "signal": "VE"
+        },
+        {
+          "pin": 3,
+          "signal": "AXY"
+        }
+      ],
+      "region": "tc6-video-aux-jacks",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          5560,
+          660,
+          700,
+          120
+        ]
+      }
+    },
+    {
+      "ref": "W802",
+      "at": [
+        5626,
+        848
+      ],
+      "bbox": [
+        5610,
+        820,
+        32,
+        58
+      ],
+      "pinCount": 2,
+      "label": "PH6501SYE  #82  VIDEO(2) P-E72/J70 B-2",
+      "toBoard": "VIDEO (2)",
+      "toSheet": {
+        "pdfPage": 60,
+        "grid": "B-2"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "VE"
+        },
+        {
+          "pin": 2,
+          "signal": "AXV"
+        }
+      ],
+      "region": "tc6-video-aux-jacks",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          5560,
+          800,
+          700,
+          100
+        ]
+      }
+    },
+    {
+      "ref": "W803",
+      "at": [
+        5626,
+        975
+      ],
+      "bbox": [
+        5610,
+        930,
+        32,
+        92
+      ],
+      "pinCount": 3,
+      "label": "PH7002SRE  #83  DSP(5) P-E66/J64 E-1",
+      "toBoard": "DSP (5)",
+      "toSheet": {
+        "pdfPage": 54,
+        "grid": "E-1"
+      },
+      "pins": [
+        {
+          "pin": 1,
+          "signal": "AXR"
+        },
+        {
+          "pin": 2,
+          "signal": "AXE"
+        },
+        {
+          "pin": 3,
+          "signal": "AXL"
+        }
+      ],
+      "region": "tc6-video-aux-jacks",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          5560,
+          910,
+          700,
+          130
+        ]
+      }
+    },
+    {
+      "ref": "J881-J884",
+      "at": [
+        3318,
+        1312
+      ],
+      "bbox": [
+        3290,
+        1185,
+        60,
+        255
+      ],
+      "pinCount": 4,
+      "label": "J883, J884, J881, J882 (wire jumpers)",
+      "toBoard": "TONECON (3)",
+      "pins": [
+        {
+          "pin": "J883",
+          "signal": "REC"
+        },
+        {
+          "pin": "J884",
+          "signal": "REC"
+        },
+        {
+          "pin": "J881",
+          "signal": "G"
+        },
+        {
+          "pin": "J882",
+          "signal": "G"
+        }
+      ],
+      "note": "Jumper wires linking TONECON (2) to TONECON (3) (pairs in parallel).",
+      "region": "tc3-recout-selector",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          3290,
+          1185,
+          60,
+          255
+        ]
+      }
+    }
+  ],
+  "jacks": [
+    {
+      "ref": "PJ801",
+      "label": "VIDEO AUX L",
+      "type": "YKC21 series RCA (3-way)",
+      "at": [
+        5626,
+        1189
+      ],
+      "region": "tc6-video-aux-jacks"
+    },
+    {
+      "ref": "PJ801",
+      "label": "VIDEO AUX R",
+      "at": [
+        5626,
+        1392
+      ],
+      "region": "tc6-video-aux-jacks"
+    },
+    {
+      "ref": "PJ801",
+      "label": "VIDEO AUX V (composite)",
+      "at": [
+        5626,
+        1596
+      ],
+      "region": "tc6-video-aux-jacks"
+    },
+    {
+      "ref": "JK801",
+      "label": "VIDEO AUX S (S-video)",
+      "type": "YKF51-53XX",
+      "at": [
+        5628,
+        1817
+      ],
+      "region": "tc6-video-aux-jacks"
+    },
+    {
+      "ref": "JK802",
+      "label": "PHONES",
+      "type": "HLJ5307-01-4160",
+      "at": [
+        4520,
+        2955
+      ],
+      "region": "tc7-phones-jack",
+      "note": "tip HL, ring HR, sleeve HE, switch contact /HPI (plug detect)"
+    }
+  ],
+  "trimmers": [
+    {
+      "ref": "VR801",
+      "value": "16KSX3",
+      "kind": "front-panel control",
+      "purpose": "BASS (3 gangs: L, R, C)",
+      "at": [
+        2758,
+        965
+      ],
+      "gangs": [
+        {
+          "gang": "L",
+          "at": [
+            2758,
+            648
+          ]
+        },
+        {
+          "gang": "R",
+          "at": [
+            2758,
+            965
+          ]
+        },
+        {
+          "gang": "C",
+          "at": [
+            2758,
+            1288
+          ]
+        }
+      ],
+      "region": "tc2-tone-network-lr"
+    },
+    {
+      "ref": "VR802",
+      "value": "20KSX3",
+      "kind": "front-panel control",
+      "purpose": "TREBLE (3 gangs, centre-tapped; 'MIN' marked)",
+      "at": [
+        3000,
+        979
+      ],
+      "gangs": [
+        {
+          "gang": "L",
+          "at": [
+            3000,
+            639
+          ]
+        },
+        {
+          "gang": "R",
+          "at": [
+            3000,
+            979
+          ]
+        },
+        {
+          "gang": "C",
+          "at": [
+            3000,
+            1302
+          ]
+        }
+      ],
+      "region": "tc2-tone-network-lr"
+    },
+    {
+      "ref": "VR803",
+      "value": "30KMN",
+      "kind": "front-panel control",
+      "purpose": "BALANCE (printed 'BALLANCE'), L and R gangs",
+      "at": [
+        3198,
+        880
+      ],
+      "gangs": [
+        {
+          "gang": "L",
+          "at": [
+            3198,
+            825
+          ]
+        },
+        {
+          "gang": "R",
+          "at": [
+            3198,
+            937
+          ]
+        }
+      ],
+      "region": "tc2-balance"
+    }
+  ],
+  "switches": [
+    {
+      "ref": "SW801",
+      "type": "push switch, 2-pole",
+      "purpose": "BASS EXTENSION (drawn in the OFF / bypass position)",
+      "at": [
+        2545,
+        790
+      ],
+      "sections": [
+        {
+          "ch": "L",
+          "at": [
+            2551,
+            638
+          ]
+        },
+        {
+          "ch": "R",
+          "at": [
+            2538,
+            945
+          ]
+        }
+      ],
+      "region": "tc2-bass-extension"
+    },
+    {
+      "ref": "SW803",
+      "type": "rotary switch",
+      "purpose": "REC OUT selector (positions VIDEO AUX, DVD/VCR3, VCR2, TV/DBS, LD, SOURCE, CD; an eighth DUMMY position is crossed out)",
+      "at": [
+        3612,
+        1320
+      ],
+      "region": "tc3-recout-selector"
+    },
+    {
+      "ref": "SW301",
+      "type": "EC16B12202 rotary encoder",
+      "purpose": "INPUT SELECTOR (PHONO, CD, TUNER, MD/TAPE1, LD, TV/DBS, VCR1, VCR2, DVD/VCR3, V-AUX)",
+      "at": [
+        5678,
+        3508
+      ],
+      "region": "tc4-input-selector"
+    }
+  ],
+  "diodes": [
+    {
+      "ref": "D801",
+      "type": "1SR139-400T32",
+      "purpose": "+ supply diode for IC804 (12.5 V -> 11.8 V)",
+      "at": [
+        3162,
+        2599
+      ],
+      "region": "tc1-phones-amp"
+    },
+    {
+      "ref": "D802",
+      "type": "1SR139-400T32",
+      "purpose": "- supply diode for IC804 (-12.4 V -> -11.7 V)",
+      "at": [
+        3162,
+        3207
+      ],
+      "region": "tc1-phones-amp"
+    },
+    {
+      "ref": "D302",
+      "type": "MTZJ5.1B",
+      "purpose": "5.1 V zener on IC302 VZ pin (output voltage reference)",
+      "at": [
+        5503,
+        2588
+      ],
+      "region": "tc4-motor-drive"
+    }
+  ],
+  "resistorLadders": [
+    {
+      "id": "recout-ladder",
+      "switch": "SW803",
+      "line": "REC (CB801 pin 1)",
+      "pullUp": "10 k on FUNCTION (per the FUNCTION sheet, pdfPage 57)",
+      "positions": [
+        {
+          "position": "VIDEO AUX",
+          "rToG": "0",
+          "fraction": "0 %",
+          "diagValue": 0
+        },
+        {
+          "position": "DVD/VCR3",
+          "rToG": "1.2 k (R825)",
+          "fraction": "10.7 %",
+          "diagValue": 10
+        },
+        {
+          "position": "VCR2",
+          "rToG": "2.4 k (+R824)",
+          "fraction": "19.4 %",
+          "diagValue": 20
+        },
+        {
+          "position": "TV/DBS",
+          "rToG": "4.2 k (+R823)",
+          "fraction": "29.6 %",
+          "diagValue": 30
+        },
+        {
+          "position": "LD",
+          "rToG": "6.9 k (+R822)",
+          "fraction": "40.8 %",
+          "diagValue": 40
+        },
+        {
+          "position": "SOURCE",
+          "rToG": "10.2 k (+R821)",
+          "fraction": "50.5 %",
+          "diagValue": 50
+        },
+        {
+          "position": "CD",
+          "rToG": "14.9 k (+R820)",
+          "fraction": "59.8 %",
+          "diagValue": 60,
+          "note": "DIAG names this 'TAPE1-CD'"
+        },
+        {
+          "position": "DUMMY",
+          "rToG": "(crossed out on the sheet)",
+          "diagValue": null
+        }
+      ],
+      "kind": "derived",
+      "confidence": "high",
+      "basis": "ladder values read on this sheet; 'Standard value of REC OUT position' table in DIAG (pdfPage 21); 10 k pull-up on pdfPage 57. Fraction = R/(R+10k).",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          3290,
+          760,
+          470,
+          820
+        ]
+      }
+    }
+  ],
+  "insets": [
+    {
+      "id": "njm2068-njm4556-pinout",
+      "title": "IC801, 803 : NJM2068L / IC804 : NJM4556AL  Dual OP-Amp",
+      "bbox": [
+        870,
+        960,
+        480,
+        360
+      ],
+      "kind": "pin-out drawing",
+      "pins": [
+        {
+          "pin": 1,
+          "name": "OUT1"
+        },
+        {
+          "pin": 2,
+          "name": "-IN1"
+        },
+        {
+          "pin": 3,
+          "name": "+IN1"
+        },
+        {
+          "pin": 4,
+          "name": "-VCC"
+        },
+        {
+          "pin": 5,
+          "name": "+IN2"
+        },
+        {
+          "pin": 6,
+          "name": "-IN2"
+        },
+        {
+          "pin": 7,
+          "name": "OUT2"
+        },
+        {
+          "pin": 8,
+          "name": "+VCC"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          870,
+          960,
+          480,
+          360
+        ]
+      }
+    },
+    {
+      "id": "upc4570ha-pinout",
+      "title": "IC802 : uPC4570HA  Dual OP-Amp",
+      "bbox": [
+        870,
+        1370,
+        480,
+        300
+      ],
+      "kind": "pin-out drawing",
+      "pins": [
+        {
+          "pin": 1,
+          "name": "Vcc"
+        },
+        {
+          "pin": 2,
+          "name": "Vo1"
+        },
+        {
+          "pin": 3,
+          "name": "-Vin1"
+        },
+        {
+          "pin": 4,
+          "name": "+Vin1"
+        },
+        {
+          "pin": 5,
+          "name": "VEE"
+        },
+        {
+          "pin": 6,
+          "name": "+Vin2"
+        },
+        {
+          "pin": 7,
+          "name": "-Vin2"
+        },
+        {
+          "pin": 8,
+          "name": "Vo2"
+        },
+        {
+          "pin": 9,
+          "name": "Vcc"
+        }
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          870,
+          1370,
+          480,
+          300
+        ]
+      }
+    },
+    {
+      "id": "lb1641-pinout",
+      "title": "IC302 : LB1641  Motor Driver",
+      "bbox": [
+        5985,
+        1720,
+        560,
+        540
+      ],
+      "kind": "block diagram with pin-out",
+      "pins": [
+        {
+          "pin": 1,
+          "name": "GND"
+        },
+        {
+          "pin": 2,
+          "name": "OUT1"
+        },
+        {
+          "pin": 3,
+          "name": "P1"
+        },
+        {
+          "pin": 4,
+          "name": "VZ"
+        },
+        {
+          "pin": 5,
+          "name": "IN1"
+        },
+        {
+          "pin": 6,
+          "name": "IN2"
+        },
+        {
+          "pin": 7,
+          "name": "VCC1"
+        },
+        {
+          "pin": 8,
+          "name": "VCC2"
+        },
+        {
+          "pin": 9,
+          "name": "P2"
+        },
+        {
+          "pin": 10,
+          "name": "OUT2"
+        }
+      ],
+      "blocks": [
+        "PRE DRIVER",
+        "INPUT LOGIC"
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          5985,
+          1720,
+          560,
+          540
+        ]
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": "NOTICE (model)",
+      "bbox": [
+        6030,
+        2365,
+        340,
+        310
+      ],
+      "columns": [
+        "code",
+        "model"
+      ],
+      "rows": [
+        [
+          "(J)",
+          "JAPANESE"
+        ],
+        [
+          "(U)",
+          "U.S.A"
+        ],
+        [
+          "(C)",
+          "CANADIAN"
+        ],
+        [
+          "(R)",
+          "GENERAL"
+        ],
+        [
+          "(A)",
+          "AUSTRALIAN"
+        ],
+        [
+          "(B)",
+          "BRITISH"
+        ],
+        [
+          "(G)",
+          "EUROPEAN"
+        ],
+        [
+          "(T)",
+          "CHINA"
+        ],
+        [
+          "(L)",
+          "SINGAPORE"
+        ]
+      ],
+      "explains": "Market codes. No market-dependent part is marked on this sheet.",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          6030,
+          2365,
+          340,
+          310
+        ]
+      }
+    },
+    {
+      "title": "RESISTOR",
+      "bbox": [
+        6000,
+        2735,
+        675,
+        340
+      ],
+      "columns": [
+        "REMARKS",
+        "PARTS NAME"
+      ],
+      "rows": [
+        [
+          "NO MARK",
+          "CARBON FILM RESISTOR (P=5)"
+        ],
+        [
+          "square with diagonal line",
+          "CARBON FILM RESISTOR (P=10)"
+        ],
+        [
+          "open triangle",
+          "METAL OXIDE FILM RESISTOR"
+        ],
+        [
+          "hatched triangle",
+          "METAL FILM RESISTOR"
+        ],
+        [
+          "crossed square",
+          "METAL PLATE RESISTOR"
+        ],
+        [
+          "half-filled square",
+          "FIRE PROOF CARBON FILM RESISTOR"
+        ],
+        [
+          "open square",
+          "CEMENT MOLDED RESISTOR"
+        ],
+        [
+          "circle with diagonal line",
+          "SEMI VARIABLE RESISTOR"
+        ],
+        [
+          "filled square",
+          "CHIP RESISTOR"
+        ]
+      ],
+      "explains": "Legend for resistor marks. On this sheet the fire-proof mark appears on R838, R839 (3.3 ohm rail feeds), R852, R859 (220 ohm phones-amp supply) and R860, R861 (100 ohm phones outputs).",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          6000,
+          2735,
+          675,
+          340
+        ]
+      }
+    },
+    {
+      "title": "CAPACITOR",
+      "bbox": [
+        6005,
+        3190,
+        750,
+        330
+      ],
+      "columns": [
+        "REMARKS",
+        "PARTS NAME"
+      ],
+      "rows": [
+        [
+          "NO MARK",
+          "ELECTROLYTIC CAPACITOR"
+        ],
+        [
+          "circle with cross",
+          "TANTALUM CAPACITOR"
+        ],
+        [
+          "NO MARK",
+          "CERAMIC CAPACITOR"
+        ],
+        [
+          "circle with filled centre",
+          "CERAMIC TUBULAR CAPACITOR"
+        ],
+        [
+          "double circle",
+          "POLYESTER FILM CAPACITOR"
+        ],
+        [
+          "open circle",
+          "POLYSTYRENE FILM CAPACITOR"
+        ],
+        [
+          "circle with vertical line",
+          "MICA CAPACITOR"
+        ],
+        [
+          "circle with P",
+          "POLYPROPYLENE FILM CAPACITOR"
+        ],
+        [
+          "filled circle",
+          "SEMICONDUCTIVE CERAMIC CAPACITOR"
+        ]
+      ],
+      "explains": "Legend for capacitor marks (nine rows on this sheet; the POLYPHENYLENE SULFIDE row printed on pdfPage 58 is absent). The first two rows use the polarised symbol, the rest the plain symbol. The semiconductive-ceramic mark is used on C302, C303, C305 (TONECON (4)).",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          6005,
+          3190,
+          750,
+          330
+        ]
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": "All voltages are measured with a 10MΩ/DC electric volt meter.",
+      "plain": "Every voltage printed on this sheet was measured on the DC range of a meter with 10 MΩ input (a normal digital multimeter).",
+      "bbox": [
+        3880,
+        4600,
+        940,
+        40
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          3880,
+          4600,
+          940,
+          40
+        ]
+      }
+    },
+    {
+      "text": "Components having special characteristics are marked ⚠ and must be replaced with parts having specifications equal to those originally installed.",
+      "plain": "Parts marked with the warning triangle are safety-critical: replace them only with the exact original type. (No part on this sheet was seen to carry the triangle; the fire-proof resistors should still be replaced like for like.)",
+      "bbox": [
+        3880,
+        4630,
+        1110,
+        95
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          3880,
+          4630,
+          1110,
+          95
+        ]
+      }
+    },
+    {
+      "text": "Schematic diagram is subject to change without notice.",
+      "plain": "Yamaha may have changed the circuit during production; a real board can differ slightly.",
+      "bbox": [
+        3880,
+        4720,
+        940,
+        40
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          3880,
+          4720,
+          940,
+          40
+        ]
+      }
+    },
+    {
+      "text": "(Japanese text at [5590,4600,1200,180] repeats the three notes above.)",
+      "kind": "derived",
+      "bbox": [
+        5590,
+        4600,
+        1200,
+        180
+      ],
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71",
+        "bbox": [
+          5590,
+          4600,
+          1200,
+          180
+        ]
+      }
+    }
+  ],
+  "symbols": [
+    {
+      "symbol": "O beside a pin",
+      "meaning": "DC reading 0 V (recorded as '0')",
+      "kind": "derived",
+      "confidence": "high",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      }
+    },
+    {
+      "symbol": "double circle on a connector contact",
+      "meaning": "pin 1 of the connector",
+      "kind": "derived",
+      "confidence": "medium",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      }
+    },
+    {
+      "symbol": "#3, #8, #23, #81-#85",
+      "meaning": "cable/connection numbers, repeated at the other end of the cable on the mating sheet",
+      "kind": "derived",
+      "confidence": "medium",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      }
+    },
+    {
+      "symbol": "P-E69/J67, P-E66/J64, P-E72/J70 + boxed grid ref",
+      "meaning": "cross-reference to another sheet by printed sheet code (E-69 FUNCTION = pdfPage 57; E-66 DSP (5) = pdfPage 54; E-72 VIDEO = pdfPage 60) and the grid square there",
+      "kind": "derived",
+      "confidence": "high",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      }
+    },
+    {
+      "symbol": "grey shaded wide lines with arrows",
+      "meaning": "signal path of the front L (main) and CENTER channels, highlighted by the manual; arrows show direction",
+      "kind": "derived",
+      "confidence": "high",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      }
+    },
+    {
+      "symbol": "chain-dotted frames labelled TONECON (n)",
+      "meaning": "outline of each separate printed circuit board",
+      "kind": "derived",
+      "confidence": "high",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      }
+    },
+    {
+      "symbol": "E / G",
+      "meaning": "E = audio (signal) earth; G = control/digital ground",
+      "kind": "derived",
+      "confidence": "medium",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      }
+    },
+    {
+      "symbol": "'l5' / 't5' mark above D801 and D802",
+      "meaning": "not explained on the sheet (doubt)",
+      "uncertain": true,
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      }
+    }
+  ],
+  "signalPaths": [
+    {
+      "id": "front-l-audio",
+      "name": "Front left: FUNCTION -> tone controls -> FUNCTION",
+      "beginner": "The left sound comes from the FUNCTION board, goes through the bass-extension switch, gets amplified with the bass/treble knobs in the loop, passes the balance knob and a buffer, and returns to the FUNCTION board on its way to the power amplifier.",
+      "steps": [
+        {
+          "region": "tc1-power-and-function-connectors",
+          "what": "TIL in on CB801 pin 13",
+          "refs": [
+            "CB801"
+          ]
+        },
+        {
+          "region": "tc1-tone-amp-l",
+          "what": "C807 coupling, out on L+1",
+          "refs": [
+            "C807"
+          ]
+        },
+        {
+          "region": "tc2-bass-extension",
+          "what": "through SW801 (or the bass-extension network) back on L+2",
+          "refs": [
+            "SW801"
+          ]
+        },
+        {
+          "region": "tc1-tone-amp-l",
+          "what": "IC801 non-inverting amp, output via C808 on LO1",
+          "refs": [
+            "IC801"
+          ]
+        },
+        {
+          "region": "tc2-tone-network-lr",
+          "what": "VR801/VR802 in feedback (L-)",
+          "refs": [
+            "VR801",
+            "VR802"
+          ]
+        },
+        {
+          "region": "tc2-balance",
+          "what": "VR803 -> LO2",
+          "refs": [
+            "VR803"
+          ]
+        },
+        {
+          "region": "tc1-buffer-lr",
+          "what": "IC802 follower -> TOL on CB801 pin 9",
+          "refs": [
+            "IC802"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "front-r-audio",
+      "name": "Front right",
+      "beginner": "Same route as the left channel using the R sections of the same parts.",
+      "steps": [
+        {
+          "region": "tc1-tone-amp-r",
+          "what": "TIR -> IC801 (R) -> RO1",
+          "refs": [
+            "IC801"
+          ]
+        },
+        {
+          "region": "tc2-tone-network-lr",
+          "what": "R gangs",
+          "refs": [
+            "VR801",
+            "VR802"
+          ]
+        },
+        {
+          "region": "tc2-balance",
+          "what": "RO2",
+          "refs": [
+            "VR803"
+          ]
+        },
+        {
+          "region": "tc1-buffer-lr",
+          "what": "TOR",
+          "refs": [
+            "IC802"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "center-audio",
+      "name": "Centre: tone amp, tone network, x3.2 post-amp",
+      "beginner": "The centre sound gets bass and treble (but no balance or bass extension) and is amplified about three times before it returns.",
+      "steps": [
+        {
+          "region": "tc1-tone-amp-center",
+          "what": "TIC -> IC803 pin 3 -> CO1",
+          "refs": [
+            "IC803"
+          ]
+        },
+        {
+          "region": "tc2-tone-network-center",
+          "what": "C gangs of VR801/VR802 -> CO2",
+          "refs": [
+            "VR801",
+            "VR802"
+          ]
+        },
+        {
+          "region": "tc1-center-post-amp",
+          "what": "IC803 pins 5/6/7 -> TOC",
+          "refs": [
+            "IC803"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "headphones",
+      "name": "Headphones",
+      "beginner": "A copy of the buffered left/right sound goes through two mute stages to the headphone amplifier and the PHONES socket. A switch in the socket tells the computer a plug is in.",
+      "steps": [
+        {
+          "region": "tc1-buffer-lr",
+          "what": "tapped from IC802 outputs via C831/C834",
+          "refs": [
+            "C831",
+            "C834"
+          ]
+        },
+        {
+          "region": "tc1-audio-mute",
+          "what": "-20 dB mute Q801/Q802 (AMT)",
+          "refs": [
+            "Q801",
+            "Q802"
+          ]
+        },
+        {
+          "region": "tc1-hp-mute",
+          "what": "full mute Q803/Q804 (/HMT)",
+          "refs": [
+            "Q803",
+            "Q804"
+          ]
+        },
+        {
+          "region": "tc1-phones-amp",
+          "what": "IC804 x8.5, 100 ohm out -> W804A",
+          "refs": [
+            "IC804",
+            "R860",
+            "R861"
+          ]
+        },
+        {
+          "region": "tc7-phones-jack",
+          "what": "JK802; /HPI plug detect back to the CPU",
+          "refs": [
+            "JK802",
+            "CB805"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recout-sense",
+      "name": "REC OUT knob position",
+      "beginner": "The REC OUT knob sets a voltage that the main computer reads.",
+      "steps": [
+        {
+          "region": "tc3-recout-selector",
+          "what": "SW803 taps the ladder",
+          "refs": [
+            "SW803"
+          ]
+        },
+        {
+          "region": "tc2-board-link",
+          "what": "REC via J883/J884 and CB803/CB802",
+          "refs": [
+            "CB802"
+          ]
+        },
+        {
+          "region": "tc1-power-and-function-connectors",
+          "what": "CB801 pin 1 -> FUNCTION CPU",
+          "refs": [
+            "CB801"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "input-select",
+      "name": "INPUT SELECTOR knob",
+      "beginner": "Encoder pulses to the main computer.",
+      "steps": [
+        {
+          "region": "tc4-input-selector",
+          "what": "SW301 A/B -> IPA/IPB -> CB301",
+          "refs": [
+            "SW301",
+            "CB301"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volume-motor",
+      "name": "Remote volume motor",
+      "beginner": "The computer's up/down commands are turned into motor current.",
+      "steps": [
+        {
+          "region": "tc4-input-selector",
+          "what": "VUP/VDN in on CB301",
+          "refs": [
+            "CB301"
+          ]
+        },
+        {
+          "region": "tc4-motor-drive",
+          "what": "IC302 drives VUO/VDO back out through CB301 to the motor",
+          "refs": [
+            "IC302"
+          ]
+        }
+      ]
+    }
+  ],
+  "crossSheet": [
+    {
+      "signal": "TIL/TIR/TIC in, TOL/TOR/TOC out, REC, /HPI, /HMT, AMT, rails",
+      "leavesVia": "CB801",
+      "goesTo": "FUNCTION CB8 - FUNCTION sheet (pdfPage 57, E-69/J-67) grid K-2",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      },
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "connector labels printed on this sheet; FUNCTION mates checked on pdfPage 57"
+    },
+    {
+      "signal": "+15, -15, -5V, +5D1, +5D2",
+      "leavesVia": "W805 (#85)",
+      "goesTo": "VIDEO (3) - VIDEO sheet (pdfPage 60, E-72/J-70) grid J-5",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      },
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "connector labels printed on this sheet; FUNCTION mates checked on pdfPage 57"
+    },
+    {
+      "signal": "VUP, VDN, VUO, VDO, IPA, IPB, +10, +5V, PRV2, G",
+      "leavesVia": "CB301 (#3)",
+      "goesTo": "FUNCTION CB3 - pdfPage 57 grid A-5",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      },
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "connector labels printed on this sheet; FUNCTION mates checked on pdfPage 57"
+    },
+    {
+      "signal": "+10, +5V, PRV2, G",
+      "leavesVia": "CB302 (#23)",
+      "goesTo": "VIDEO (3) - pdfPage 60 grid J-5",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      },
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "connector labels printed on this sheet; FUNCTION mates checked on pdfPage 57"
+    },
+    {
+      "signal": "video-source play/rec audio (V1-V3, LD, TV)",
+      "leavesVia": "CB504, CB501",
+      "goesTo": "DSP (5) - pdfPage 54 (E-66/J-64) grids D-8, E-8",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      },
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "connector labels printed on this sheet; FUNCTION mates checked on pdfPage 57"
+    },
+    {
+      "signal": "video-source audio",
+      "leavesVia": "CB505, CB502",
+      "goesTo": "VIDEO (4) - pdfPage 60 grids J-9, K-9",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      },
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "connector labels printed on this sheet; FUNCTION mates checked on pdfPage 57"
+    },
+    {
+      "signal": "AXY, AXC (front S-video)",
+      "leavesVia": "W801 (#81)",
+      "goesTo": "VIDEO (1) - pdfPage 60 grid C-6",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      },
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "connector labels printed on this sheet; FUNCTION mates checked on pdfPage 57"
+    },
+    {
+      "signal": "AXV (front composite video)",
+      "leavesVia": "W802 (#82)",
+      "goesTo": "VIDEO (2) - pdfPage 60 grid B-2",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      },
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "connector labels printed on this sheet; FUNCTION mates checked on pdfPage 57"
+    },
+    {
+      "signal": "AXL, AXR (front AUX audio)",
+      "leavesVia": "W803 (#83)",
+      "goesTo": "DSP (5) - pdfPage 54 grid E-1",
+      "src": {
+        "pdfPage": 59,
+        "manualPage": "71"
+      },
+      "kind": "derived",
+      "confidence": "medium",
+      "basis": "connector labels printed on this sheet; FUNCTION mates checked on pdfPage 57"
+    }
+  ]
+}

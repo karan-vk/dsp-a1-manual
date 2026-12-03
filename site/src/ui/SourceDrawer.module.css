@@ -1,0 +1,6 @@
+.viewer { flex: 1; min-height: min(70dvh, 720px); display: flex; padding: var(--sp-3); }
+.viewer > * { flex: 1; }
+.foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-3); width: 100%; }
+.meta { display: flex; flex-direction: column; min-width: 0; flex: 1 1 260px; }
+.what { font-size: var(--fs-ui); }
+.page { font-family: var(--font-mono); font-size: var(--fs-label); color: var(--text-3); }

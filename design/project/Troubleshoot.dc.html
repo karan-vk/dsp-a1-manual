@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DSP-A1 Service Manual — Troubleshooter</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Doto:wght@700;900&display=swap">
+<style>
+body{margin:0;background:#0D0F11}
+a{color:inherit;text-decoration:none}a:hover{color:#FFB224}
+button{font:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #0D0F11; color: #ECEAE4; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 14px; line-height: 1.5">
+
+<nav aria-label="Sections" style="flex: 1 1 232px; max-width: 100%; box-sizing: border-box; padding: 24px 16px; border-right: 1px solid #262B31; display: flex; flex-direction: column; gap: 24px">
+<a href="Main.dc.html" style="display: flex; flex-direction: column; gap: 2px; padding: 0 8px">
+<span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em">DSP-A1</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #A9AFB6">Service manual · rebuilt</span>
+</a>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Diagnose</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Bench</a>
+<a href="Troubleshoot.dc.html" style="padding: 8px; border-radius: 6px; background: #1A1E22; color: #FFB224; font-weight: 500">Troubleshooter</a>
+<a href="Troubleshoot.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Protection messages</a>
+<a href="Diag.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">DIAG mode</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Understand</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">How it works</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Signal flow</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Glossary</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Reference</span>
+<a href="Schematic.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Schematics</a>
+<a href="Schematic.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Circuit boards</a>
+<a href="Parts.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">IC pinouts</a>
+<a href="Parts.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Parts</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Specifications</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Remote control</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="padding: 0 8px 6px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Procedures</span>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Safety first</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Disassembly</a>
+<a href="Main.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Adjustments</a>
+<a href="Refurbish.dc.html" style="padding: 8px; border-radius: 6px; color: #D5D8DC">Refurbish</a>
+</div>
+<div style="margin-top: auto; padding: 12px; border: 1px solid #262B31; border-radius: 8px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; color: #A9AFB6">Explain things for a</span>
+<div role="group" aria-label="Reading level" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; padding: 3px; background: #0D0F11; border-radius: 6px">
+<button onClick="{{ setBeginner }}" style="min-height: 44px; border: 0; border-radius: 4px; font-weight: 600; background: {{ begBg }}; color: {{ begFg }}">Beginner</button>
+<button onClick="{{ setTech }}" style="min-height: 44px; border: 0; border-radius: 4px; font-weight: 600; background: {{ techBg }}; color: {{ techFg }}">Technician</button>
+</div>
+</div>
+</nav>
+
+<main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 16px 32px; border-bottom: 1px solid #262B31">
+<label style="flex: 1 1 320px; display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px; background: #14171A; border: 1px solid #262B31; border-radius: 8px">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#A9AFB6" stroke-width="1.5"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg>
+<input type="search" placeholder="Search a part, a pin, a symptom" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: 0; color: #ECEAE4; font: inherit">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #8A929B">⌘K</span>
+</label>
+<button style="min-height: 44px; padding: 0 14px; background: #14171A; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4; font-family: 'IBM Plex Mono', monospace">My unit: U · U.S.A. ▾</button>
+<a href="Parts.dc.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid #343A42; border-radius: 8px">Original pages</a>
+</header>
+
+<div style="display: flex; flex-direction: column; gap: 28px; padding: 32px 32px 56px; max-width: 1180px; width: 100%; box-sizing: border-box">
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #A9AFB6"><a href="Main.dc.html">Bench</a> / Troubleshooter</span>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px">
+<h1 style="margin: 0; font-size: 28px; line-height: 1.2; font-weight: 600; letter-spacing: -0.01em">Turns on, then shuts off</h1>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #FFB224">Step 2 of 4</span>
+</div>
+<p style="margin: 0; max-width: 68ch; font-size: 16px; color: #C9CDD2">The amplifier is switching itself off to protect itself, and it remembers why. Step 2 reads that memory from the front display before anything is opened.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+
+<ol style="flex: 3 1 520px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
+
+<li style="display: flex; align-items: center; gap: 14px; padding: 14px 18px; border: 1px solid #262B31; border-radius: 10px; color: #A9AFB6">
+<span style="flex: none; width: 28px; height: 28px; border-radius: 50%; border: 1px solid #6FD39B; color: #6FD39B; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px">1</span>
+<span style="flex: 1">Disconnect every speaker and source, then note exactly when it shuts off</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #6FD39B">done</span>
+</li>
+
+<li style="display: flex; flex-direction: column; gap: 18px; padding: 22px; background: #14171A; border: 1px solid #FFB224; border-radius: 12px">
+<div style="display: flex; align-items: center; gap: 14px">
+<span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #FFB224; color: #14171A; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 600">2</span>
+<h2 style="flex: 1; margin: 0; font-size: 20px; font-weight: 600">Start the built-in self-test and read the display</h2>
+<a href="Parts.dc.html" style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 2px 8px; border: 1px solid #A9AFB6; border-radius: 999px">manual p.9</a>
+</div>
+
+<sc-if value="{{ isBeginner }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Do this</span>
+<ol style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 16px; max-width: 62ch">
+<li>Put the amplifier in standby (off).</li>
+<li>Open the door on the front panel. Find the two keys marked <strong>SET MENU +</strong> and <strong>NEXT</strong>.</li>
+<li>Hold both keys down and press <strong>POWER</strong> (STANDBY/ON). Let go.</li>
+</ol>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">What you should see</span>
+<p style="margin: 0; font-size: 16px; color: #C9CDD2; max-width: 62ch">For about 2 seconds the display shows a message. If the amp has shut itself down before, the second line names the reason. If it never has, it reads DIAGNOSTIC MODE.</p>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ isTech }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #C9CDD2">
+<span style="font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Procedure</span>
+<span>Enter DIAG: hold SET MENU + and NEXT (sealing panel), press POWER (STANDBY/ON).</span>
+<span>Read the 2 s opening message on the FL display: protection history, or DIAGNOSTIC MODE when none is stored.</span>
+<span>History is held in backup memory. It clears with DIAG menu 8 PRESET → RESERVED, or when backup data is erased.</span>
+</div>
+</sc-if>
+
+<div style="display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border: 1px solid #5A3A12; background: #1D1508; border-radius: 8px">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 22 22" fill="none" stroke="#FFB224" stroke-width="1.6" style="flex: none; margin-top: 2px"><path d="M11 2.5 20.5 19h-19L11 2.5Z"></path><path d="M11 9v5M11 16.2v.3"></path></svg>
+<p style="margin: 0; color: #F1E3C8">Nothing is opened in this step. Keep the cover on and the speakers disconnected.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-weight: 600">What did the second line say?</span>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<button aria-pressed="true" style="min-height: 56px; padding: 8px 14px; text-align: left; background: #2A1F08; border: 1px solid #FFB224; border-radius: 8px; color: #ECEAE4"><span style="display: block; font-family: 'IBM Plex Mono', monospace; color: #FFB224">I PROTECTION</span><span style="font-size: 13px; color: #C9CDD2">Too much current in a power amp</span></button>
+<button style="min-height: 56px; padding: 8px 14px; text-align: left; background: #1A1E22; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4"><span style="display: block; font-family: 'IBM Plex Mono', monospace">PS PRT : n%</span><span style="font-size: 13px; color: #C9CDD2">A supply voltage is wrong</span></button>
+<button style="min-height: 56px; padding: 8px 14px; text-align: left; background: #1A1E22; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4"><span style="display: block; font-family: 'IBM Plex Mono', monospace">DC PRT : n%</span><span style="font-size: 13px; color: #C9CDD2">DC on a speaker output</span></button>
+<button style="min-height: 56px; padding: 8px 14px; text-align: left; background: #1A1E22; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4"><span style="display: block; font-family: 'IBM Plex Mono', monospace">TMP PRT : n%</span><span style="font-size: 13px; color: #C9CDD2">Heat sink too hot</span></button>
+<button style="min-height: 56px; padding: 8px 14px; text-align: left; background: #1A1E22; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4"><span style="display: block; font-family: 'IBM Plex Mono', monospace">DIAGNOSTIC MODE</span><span style="font-size: 13px; color: #C9CDD2">No shutdown is stored</span></button>
+<button style="min-height: 56px; padding: 8px 14px; text-align: left; background: transparent; border: 1px dashed #343A42; border-radius: 8px; color: #ECEAE4"><span style="display: block">The display stayed dark</span><span style="font-size: 13px; color: #C9CDD2">Or it shut off before I could read it</span></button>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between">
+<button style="min-height: 44px; padding: 0 16px; background: transparent; border: 1px solid #343A42; border-radius: 8px; color: #ECEAE4">Back</button>
+<a href="Schematic.dc.html" style="display: flex; align-items: center; min-height: 44px; padding: 0 18px; background: #FFB224; color: #14171A; border-radius: 8px; font-weight: 600">Continue with I PROTECTION</a>
+</div>
+</li>
+
+<li style="display: flex; align-items: center; gap: 14px; padding: 14px 18px; border: 1px solid #262B31; border-radius: 10px; color: #A9AFB6">
+<span style="flex: none; width: 28px; height: 28px; border-radius: 50%; border: 1px solid #343A42; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px">3</span>
+<span style="flex: 1">Find which of the seven power amplifiers is drawing the current</span>
+</li>
+<li style="display: flex; align-items: center; gap: 14px; padding: 14px 18px; border: 1px solid #262B31; border-radius: 10px; color: #A9AFB6">
+<span style="flex: none; width: 28px; height: 28px; border-radius: 50%; border: 1px solid #343A42; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px">4</span>
+<span style="flex: 1">Confirm the repair, then clear the stored history</span>
+</li>
+</ol>
+
+<aside style="flex: 2 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 18px; background: #14171A; border: 1px solid #262B31; border-radius: 12px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A929B">Display, with your answer</span>
+<div role="img" aria-label="Fluorescent display reading DSP-A1 SUM:FD80, I PROTECTION" style="padding: 14px 16px; background: #060707; border: 1px solid #343A42; border-radius: 6px; font-family: 'Doto', 'IBM Plex Mono', monospace; font-weight: 900; font-size: 22px; line-height: 1.35; letter-spacing: 0.06em; color: #FFB224; white-space: pre">DSP-A1 SUM:FD80
+  I PROTECTION</div>
+<p style="margin: 0; font-size: 13px; color: #C9CDD2">The power turns off instantly with this fault. The message is the stored history, not a live reading.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 18px; background: #14171A; border: 1px solid #262B31; border-radius: 12px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 600">Where the manual says to look</h2>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; gap: 10px; align-items: flex-start"><span style="font-family: 'IBM Plex Mono', monospace; color: #8A929B">1</span><span style="flex: 1">Speaker wiring or the speaker setting</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px solid #A9AFB6; border-radius: 999px; white-space: nowrap">manual p.9</span></div>
+<div style="display: flex; gap: 10px; align-items: flex-start"><span style="font-family: 'IBM Plex Mono', monospace; color: #8A929B">2</span><span style="flex: 1">A power transistor passing abnormal current in one channel</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px solid #A9AFB6; border-radius: 999px; white-space: nowrap">manual p.9</span></div>
+<div style="display: flex; gap: 10px; align-items: flex-start"><span style="font-family: 'IBM Plex Mono', monospace; color: #8A929B">3</span><span style="flex: 1">A connector that has come off, or a fault around the CPU</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px solid #A9AFB6; border-radius: 999px; white-space: nowrap">manual p.9</span></div>
+<div style="display: flex; gap: 10px; align-items: flex-start"><span style="font-family: 'IBM Plex Mono', monospace; color: #8A929B">4</span><span style="flex: 1">The current-detect circuit itself reporting falsely</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding: 1px 8px; border: 1px dashed #5CCFE6; border-radius: 999px; color: #5CCFE6; white-space: nowrap">derived</span></div>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 18px; background: #14171A; border: 1px solid #262B31; border-radius: 12px">
+<h2 style="margin: 0; font-size: 15px; font-weight: 600">For the next step you will need</h2>
+<ul style="margin: 0; padding-left: 18px; color: #C9CDD2; display: flex; flex-direction: column; gap: 4px">
+<li>A multimeter that reads DC millivolts</li>
+<li>A cross-head screwdriver [SIZE]</li>
+<li>Ten minutes for the amp to discharge after unplugging [CONFIRM TIME]</li>
+</ul>
+</div>
+
+<a href="Schematic.dc.html" style="display: flex; flex-direction: column; gap: 10px; padding: 18px; background: #14171A; border: 1px solid #262B31; border-radius: 12px">
+<span style="font-weight: 600">Where these parts live</span>
+<div role="img" aria-label="Board locator placeholder" style="height: 120px; border: 1px dashed #343A42; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #8A929B">MAIN P.C.B. — board locator</div>
+<span style="font-size: 13px; color: #5CCFE6">Open the power amplifier schematic →</span>
+</a>
+</aside>
+
+</div>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1280}}'>
+class Component extends DCLogic {
+renderVals() {
+var tech = !!(this.state && this.state.level === 'tech');
+var self = this;
+return {
+isBeginner: !tech,
+isTech: tech,
+setBeginner: function () { self.setState({ level: 'beginner' }); },
+setTech: function () { self.setState({ level: 'tech' }); },
+begBg: tech ? 'transparent' : '#FFB224',
+begFg: tech ? '#D5D8DC' : '#14171A',
+techBg: tech ? '#FFB224' : 'transparent',
+techFg: tech ? '#14171A' : '#D5D8DC'
+};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+/* The home-page model: stage, poster drawing, hotspots, info card, toolbar. Tokens only. */
+
+.hero { display: flex; flex-direction: column; gap: var(--sp-3); min-width: 0; margin: 0; }
+
+.stage {
+  position: relative;
+  height: var(--stage-h, 440px);
+  overflow: hidden;
+  background: var(--surface);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-xl);
+  isolation: isolate;
+}
+@media (max-width: 599px) { .stage { --stage-h: 268px; } }
+.stageLive { cursor: grab; }
+.stageLive:active { cursor: grabbing; }
+
+/* ---------- poster ---------- */
+.poster {
+  position: absolute;
+  inset: 6% 5% 9%;
+  display: grid;
+  place-items: center;
+  container-type: size;
+  transition: opacity var(--dur-slow) var(--ease), visibility 0s linear 0s;
+}
+.posterGone { opacity: 0; visibility: hidden; transition: opacity var(--dur-slow) var(--ease), visibility 0s linear var(--dur-slow); }
+.posterFrame { position: relative; width: min(100cqw, calc(100cqh * 2.277)); aspect-ratio: 435 / 191; }
+.posterSvg { display: block; width: 100%; height: 100%; overflow: visible; }
+
+.pPanel { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 0.5; }
+.pFoot { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 0.4; }
+.pGroove { stroke: var(--line-strong); stroke-width: 0.5; }
+.pHair { stroke: var(--line-strong); stroke-width: 0.25; }
+.pText, .pTextInv { fill: var(--text-3); font-family: var(--font-sans); letter-spacing: 0.04em; }
+.pButton { fill: var(--surface); stroke: var(--control-line); stroke-width: 0.35; }
+.pGlass { fill: var(--fl-bg); stroke: var(--line-strong); stroke-width: 0.5; }
+.pSensor { fill: none; stroke: var(--text-4); stroke-width: 0.3; stroke-dasharray: 0.8 0.8; }
+.pVfd { fill: var(--signal); font-family: var(--font-mono); font-weight: 500; filter: drop-shadow(0 0 0.6px var(--signal)); }
+.pVfdDim { fill: var(--signal); opacity: 0.28; font-family: var(--font-sans); }
+.pRing { fill: none; stroke: var(--line-strong); stroke-width: 0.8; }
+.pKnob { fill: var(--surface); stroke: var(--control-line); stroke-width: 0.5; }
+.pKnobFace { fill: none; stroke: var(--line-strong); stroke-width: 0.3; }
+.pTick { fill: var(--text-4); }
+.pDoor { fill: none; stroke: var(--line-strong); stroke-width: 0.5; }
+.pRecess { fill: var(--surface); stroke: var(--line-strong); stroke-width: 0.4; }
+.pStrip { fill: var(--bg); stroke: var(--line-strong); stroke-width: 0.3; }
+.pSmallBtn, .pSmallKnob, .pJack { fill: var(--surface-2); stroke: var(--control-line); stroke-width: 0.35; }
+
+/* ---------- canvas ---------- */
+.canvasHost { position: absolute; inset: 0; opacity: 0; transition: opacity 420ms var(--ease); }
+.canvasOn { opacity: 1; }
+.canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; }
+
+.loading, .dragHint {
+  position: absolute;
+  right: var(--sp-3);
+  bottom: var(--sp-2);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--text-4);
+  pointer-events: none;
+}
+
+/* ---------- hotspots ---------- */
+.spot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--hit);
+  height: var(--hit);
+  margin: calc(var(--hit) / -2) 0 0 calc(var(--hit) / -2);
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+  z-index: 2;
+}
+.spot[data-shown='0'] { visibility: hidden; }
+.spotPoster { z-index: 2; }
+.spotDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent-fill);
+  border: 2px solid var(--accent-ink);
+  transition: transform var(--dur-fast) var(--ease);
+}
+.spot:hover .spotDot, .spotActive .spotDot { transform: scale(1.3); }
+.spotDanger .spotDot { background: var(--danger); }
+.spotChip { z-index: 3; }
+.spotChip .spotDot { width: 10px; height: 10px; }
+.spotLabel {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(9px, -50%);
+  white-space: nowrap;
+  padding: 2px 6px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.3;
+  color: var(--text);
+  background: var(--surface);
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+}
+.spotChip:hover .spotLabel, .spotChip.spotActive .spotLabel { border-color: var(--signal); color: var(--signal); }
+.spotDanger .spotLabel { border-color: var(--danger); }
+
+/* ---------- info card ---------- */
+.card {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: max-content;
+  max-width: min(270px, calc(100% - 12px));
+  padding: 10px 12px;
+  background: var(--surface);
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-pop);
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--dur-fast) var(--ease);
+}
+.cardOn { opacity: 1; visibility: visible; }
+.cardTitle { font-family: var(--font-mono); font-size: var(--fs-small); color: var(--accent); }
+.cardText { font-size: var(--fs-small); line-height: 1.45; color: var(--text-2); }
+.cardHint { display: inline-flex; align-items: center; gap: 4px; font-size: var(--fs-label); color: var(--text-4); }
+
+/* ---------- toolbar, hints, caption ---------- */
+.toolbar { display: flex; flex-wrap: wrap; gap: var(--sp-2); align-items: center; justify-content: space-between; }
+.toolbarGroup { display: flex; flex-wrap: wrap; gap: var(--sp-2); align-items: center; }
+.hint {
+  display: flex;
+  gap: var(--sp-2);
+  align-items: flex-start;
+  padding: var(--sp-2) var(--sp-3);
+  font-size: var(--fs-small);
+  color: var(--warn-text);
+  background: var(--warn-surface);
+  border: var(--hairline) solid var(--warn-line);
+  border-radius: var(--radius-md);
+}
+.hint a { color: var(--accent); }
+.hintIcon { flex: none; margin-top: 2px; color: var(--warn-icon); }
+.caption { display: flex; flex-wrap: wrap; gap: 4px var(--sp-3); font-size: var(--fs-label); color: var(--text-4); }
+
+@media print {
+  .canvasHost, .spot, .card { display: none; }
+  .poster { visibility: visible; opacity: 1; }
+}

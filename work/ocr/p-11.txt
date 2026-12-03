@@ -1,0 +1,61 @@
+# OCR of PDF page 11 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  138 | 209:DSP-A1
+  254 | 50:DSP-A1
+  323 | 208:• SELF DIAGNOSIS FUNCT   209:• SELF DIAGNOSIS FUNCTION   680:SIS FUNCTION   800:FUNCTION
+  432 | 209:This product has a built-in self diagnosis function   212:This product has a built-in self diagnosis function (DIAG) to facilitate inspection, measurement and   680:If diagnosis function (DIAG) to facilitate inspection, measurement and determination of   800:osis function (DIAG) to facilitate inspection, measurement and   1479:, measurement and determination of
+  484 | 209:a taulty item.
+  639 | 206:• Starting DIAG
+  690 | 208:Press the "POWER" (STANDBY/ON) key of the   212:Press the "POWER" (STANDBY/ON) key of the main unit while pressing the "SET MENU +" key   680:DBY/ON) key of the main unit while pressing the "SET MENU +" key and the "NEX   800:V) key of the main unit while pressing the "SET MENU +" key   1480:"SET MENU +" key and the "NEXT'
+  739 | 212:key located in the sealing panel of the main unit, and DIAG will start to function.   212:key located in the sealing panel of the main unit   680:nel of the main unit, and DIAG will start to function.   1480:on.
+  833 | 207:• Display at the start of DIAG   680:rt of DIAG   800:DIAG
+  890 | 211:The diagnostic menu appears on the monitor dis   212:The diagnostic menu appears on the monitor display. (It remains on display until it's canceled.) On   680:s on the monitor display. (It remains on display until it's canceled.) On the FL display of   800:e monitor display. (It remains on display until it's canceled.) On   1480:til it's canceled.) On the FL display of
+  937 | 209:the main unit, an opening message (or the history of the protection) appears for 2 seconds befo   209:the main unit, an opening message (or the histo   680:essage (or the history of the protection) appears for 2 seconds before the diagnostic   800:(or the history of the protection) appears for 2 seconds befo   1480:for 2 seconds before the diagnostic
+  986 | 214:menu No.1 MAIN BYPASS.
+ 1070 | 277:Opening message
+ 1125 | 688:Check sum of the main   800:sum of the main   1489:DIAGHOSTIC MEI
+ 1176 | 379:Model name   685:microprocessor   800:ocessor
+ 1200 | 1394:1.ANALOG_THR   1480:ALOG THR   1742:7.   1755:7.MAN IST
+ 1234 | 1392:<.DSP   1438:DSP THR   1480:P THR   1523:THR   1753:S‚   1757:B.PRESET
+ 1267 | 1392:3.AC3/DTS.   1422:.АCSADTS THR   1480:3/DTS THR   1614:THR   1752:9.AD DATA   1753:9
+ 1299 | 1394:4.PRO LOGIC   1480:O LOGIC   1755:10.STATUS   1756:10
+ 1333 | 455:DSP-A1 SUM:FD80   680:UM: FD80   800:180   1397:S.SPEAKERS   1438:SPEAKERS   1480:EPLEPL   1755:11.VER.VEX   1756:11
+ 1373 | 481:DIAGNOSTIC MODE   680:TIC MODE   800:10DE   1397:6.EFCT OFF/DISP   1435:EFCT OFFYDISP   1480:K† ÖFFZDISP
+ 1443 | 330:When there is no history of protection function   680:y of protection function   800:ection function
+ 1547 | 209:If the protection function works after DIAG has been started and the power turns OFF   211:If the protection function works after DIAG h   680:vorks after DIAG has been started and the power turns OFF   1479:wer turns OFF
+ 1594 | 212:When the protection function (*1) works, the his   214:When the protection function (*1) works, the history of the protection appears on display and the p   680:(*1) works, the history of the protection appears on display and the power turns OFF.   800:orks, the history of the protection appears on display and the p   1480:on display and the power turns OFF.
+ 1640 | 216:Repair the faulty parts according to the displaye   217:Repair the faulty parts according to the displayed history.   680:ding to the displayed history.   800:the displayed history.
+ 1730 | 206:*1) When an excess current or any other faulty   207:*1) When an excess current or any other faulty condition is found with the power source, DC, e   680:t or any other faulty condition is found with the power source, DC, etc., the power is   800:other faulty condition is found with the power source, DC, e   1480:ower source, DC, etc., the power is
+ 1777 | 269:forced to turn. OFF as a protection function.   680:orotection function.   800:on function.
+ 1893 | 1151:I PROTECTION display   1480:ay
+ 1938 | 455:DSP-A1 SUM:FD80   680:UM:FD80   800:080   1159:(The power turns OFF instantly, display is provided only to show the history.)   1159:(The power turns OFF instantly, display is provid   1480:stantly, display is provided only to show the history.)
+ 1983 | 513:I PROTECTION   680:ECTION   800:ON   1156:Cause: There is an abnormal current flow to the power amplifier.   1156:Cause: There is an abnormal current f   1480:abnormal current flow to the power amplifier.
+ 2016 | 1159:Supplementary information: As the current of the power transistor is   1159:Supplementary information: As the curr   1480:rmation: As the current of the power transistor is
+ 2059 | 1156:checked in each channel, it is possible to determine the abnormal channel   1156:checked in each channel, it is possible to de   1479:el, it is possible to determine the abnormal channel
+ 2100 | 1156:by checking the transistor where a current is detected.   1156:by checking the transistor where a current is   1480:stor where a current is detected.
+ 2161 | 458:DSP-A1 SUM:FD80   680:UM:FD80   800:80
+ 2186 | 1159:PS PRT display
+ 2216 | 513:PS PRT : 2%   513:PS PRT :   779:2⅖   811:2¾   1159:(The power turns OFF after 2 seconds. Display may not be provided, if   1159:(The power turns OFF after 2 seconds. Di   1480:F after 2 seconds. Display may not be provided, if
+ 2268 | 1156:there is an abnormality with the power supply for the display.)   1156:there is an abnormality with the power supp   1480:y with the power supply for the display.)
+ 2309 | 1159:Cause: There is an abnormality in the power supply section (voltage).   1159:Cause: There is an abnormality in the po   1480:abnormality in the power supply section (voltage).
+ 2350 | 1159:Supplementary information: As the power from following sources is   1159:Supplementary information: As the pov   1480:rmation: As the power from following sources is
+ 2390 | 458:DSP-A1 SUM:FD80   679:UM:FDE0   800:980   1159:detected, it is possible to determine where an abnormality exists.   1159:detected, it is possible to determine where a   1480:to determine where an abnormality exists.
+ 2436 | 513:DC PRT :   513:DC PRT : 0%
+ 2456 | 1274:Transformer secondary winding   1480:econdary winding
+ 2499 | 1334:VI X 2(CB104), YE x 2(CB202)   1480:104), YE × 2(CB202)
+ 2541 | 1276:Stabilizing power source   1480:ver source
+ 2593 | 458:DSP-A1 SUM:FD80   648:ЛI ЛEtE   680:UM:FD80   800:980   1332:+15, ‡5V, +5D1, +5D2, VP   1481:+5D1, +5D2, VP
+ 2660 | 487:TMP PRT : 5%   787:5%   1161:DC PRT display (The power turns OFF after about 3 seconds)   1161:DC PRT display (The power turns OFF afte   1480:power turns OFF after about 3 seconds)
+ 2704 | 1166:Cause: The DC output of the power amplifier is detected in each channel.   1167:Cause: The DC output of the power amplifi   1480:it of the power amplifier is detected in each channel.
+ 2790 | 1159:TMP PRT display
+ 2833 | 248:• Protection history   249:• Prot   280:Prote   1161:Cause: The temperature of the heat sink (J, U, C: D101 of the main P.C.B.   1161:Cause: The temperature of the heat sink (J,   1480:ire of the heat sink (J, U, C: D101 of the main P.C.B.
+ 2875 | 240:When the protection function works, its history will be stored in   242:When the protection function works, its history wil be s   243:Wne   680:irks, its history will be stored in   799:istory will be stored in   1052:aeia   1159:(3)) in the diode bridge or of the heat sink (R, T, A, B, G) in the power   1159:(3)) in the diode bridge or of the heat sink   1480:ge or of the heat sink (R, T, A, B, G) in the power
+ 2910 | 243:memor   246:memory with a backup. Even when no abnormality is noted while   247:memory with a backup. Even when no abnormality is note   756:abnormalhy is   800:iormality is noted while   944:noted while   1052:pile   1159:amplifier is detected. When the temperature rises and an abnormality is   1159:amplifier is detected. When the temperatur   1480:When the temperature rises and an abnormality is
+ 2945 | 242:the unit is being serviced, an abnormality which has o   242:the un   249:che ut   341:l Is be   536:aced aр   800:y which has occurred   854:nich   913:has occurred   981:occurred   1049:rea   1159:detected, the power supply will turn OFF.   1479:upply will turn OFF.
+ 2975 | 245:previously can   247:previously can be defined as long as the backup data hr   453:sie:   557:ed as   800:backup data has been   850:kup data has Deen   976:aas been   997:TS:   1028:Deen   1038:neel
+ 3010 | 241:stored. (For exampie, with I PROTECTION on display,   246:stored. (For e   246:storeo   246:stored. fror of   347:(For example, with I PROTECTION on display, I   510:e   542:with L   800:N on display, it is aiso   800:N on display, it is atso   955:y, It is also   968:, 1 is aiso   1041:aiso:
+ 3043 | 241:possible   242:possible that an abnormality exists in the user's speaker or   246:BOBSIbIC   358:tra   411:an abnormality e   418:an abnori   531:mality e   800:er's speaker or setting.)   884:ea   915:ker or setting.)   958:or setting.)   1161:Besides the above possible causes, the cause may exist in the connector   1161:Besides the above possible causes, the cal   1480:ssible causes, the cause may exist in the connector
+ 3077 | 241:The protection history is cleared when DIAG is canc   246:The protect   251:Ine protec   411:ton   481:istory is cl   505:tory 18 ci   672:ad wher   675:ad w   800:DIAG is canceled by   918:canceled by   1059:IDY   1159:which has come off or around CPU. PS PRT   1161:which has come off or around CPU. PS PRT and DC PRT displays include   1480:around CPU. PS PRT and DC PRT displays include
+ 3114 | 243:selecting RESERVED" (to in   243:selecting Be   245:selecting "RESERVED" (to initialize the memory) from the   468:RVED* (to in   649:lat   667:lizo tre m   800:emory) from the setting   963:me sering   1010:seming   1012:SEi   1159:the abnormal A/D value in %. For this value   1159:the abnormal A/D value in %. For this value, refer to the DIAG menu No.9   1480:ie in %. For this value, refer to the DIAG menu No.9
+ 3142 | 246:Items of the DIAG menu No.8 PR   247:items of the DIAG menu No.8 PRESET or when the backut   672:ESET or when the   800:vhen the backup data is   908:backup data is   970:up data iS   1004:dala is
+ 3177 | 246:erased,   1162:AD DATA CHK (on page 19).   1480:ge 19).   2465:•e cot
+ 3296 | 144:9

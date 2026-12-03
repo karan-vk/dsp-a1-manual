@@ -1,0 +1,166 @@
+# OCR of PDF page 8 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  139 | 2149:DSP-   2150:DSP-A1
+  252 | 2422:DSP-A1
+  329 | 287:• INTEI   337:INTERNAL VIEW   600:L VIEW   700:MEI
+  434 | 1120:4 5
+  642 | 1572:• P.C.B. VIDEO (6)   1680:B. VIDEO (6)   1750:VIDEO (6)
+  697 | 1572:2 P.C.B. MAIN (2)   1680:B. MAIN (2)   1750:MAIN (2)
+  750 | 1572:3 P.C.B. VIDEO (1)   1680:B. VIDEO (1)   1750:VIDEO (1)
+  804 | 1572:4 P.C.B. DSP (5)   1680:.B. DSP (5)   1750:DSP (5)
+  858 | 1572:5 P.C.B. DSP (1)   1680:.B. DSP (1)   1749:DSP (1)
+  910 | 1572:6 P.C.B. DSP (2)   1680:.B. DSP (2)   1749:DSP (2)
+  964 | 1572:• P.C.B. MAIN (3)   1680:.B. MAIN (3)   1749:VAIN (3)
+ 1015 | 1573:8 FAN
+ 1070 | 1573:9 P.C.B. VIDEO (5)   1573:9 P.C.B. VIDEO (5   1680:.B. VIDEO (5)   1750:VIDEO (5)
+ 1130 | 571:00   1572:10 P.C.B. VIDEO (3)   1680:.B. VIDEO (3)   1750:VIDEO (3)
+ 1181 | 1572:1 P.C.B. MAIN (1)   1680:•.B. MAIN (1)   1750:VAIN (1)
+ 1234 | 1575:12 P.C.B. FUNCTION   1680:.B. FUNCTION   1750:FUNCTION
+ 1276 | 1376:..
+ 1513 | 1413:..
+ 1837 | 277:• DISASSEMBLY PROCEDURES   281:• DISA   313:I DISASSEMBLY I   328:DISA   600:MBLY PROCEDURES (Remove   880:OCEDURES   1050:URES   1208:(Remove parts in the order as numbered.)   1233:(Remove parts in the   1400:parts in the order as numbere   1680:r as numbered.)   1750:numbered.)
+ 1946 | 274:1. Removal of Top Cover   275:1. Removal   350:emoval of Top Cover   600:• Cover   700:er   1659:Top Cover   1679:op Cover   1750:ver
+ 1986 | 271:a. Remove 8 screws ( 1 ). 2 sc   272:a. Remove 8 screws (O), 2 sc   273:a. Remove 8   274:a. Remove 8 screws (O), 2 screws (2 ) and 2 screws   349:emove 8 screws (O ), 2 screv   600:s ( 1). 2 screws (2 ) and 2 screws   600:s (O), 2 screws (Q) and 2 screws   700:), 2 screws (Q ) and 2 screw   950:0 ) and 2 screws   1049:1 2 screws   1200:S
+ 2032 | 320:(3 ) and   321:(3 ) and then remove the 1   321:(3 ) and then remove the Top Cover in Fig. 1.   350:3 ) and then remove the Top   600:emove the Top Cover in Fig. 1.   700:the Top Cover in Fig. 1.   880:over in Fig. 1.   1050:g. 1.   1846:2
+ 2124 | 272:2. Removal   272:2. Removal of Bottom Cover   350:emoval of Bottom Cover   600:tom Cover   699:Cover
+ 2170 | 272:a. Remove 12 screws (4 ) anc   273:a. Remove 1   274:a. Remove 12 screws ((4) ) and then remove the Bottom   350:emove 12 screws (4 ) and th   600:ws (4 ) and then remove the Bottom   700:) ) and then remove the Bottor   880:ı remove the Bottom   1050:he Bottom   1200:n
+ 2217 | 321:Cover in F   323:Cover in Fig. 1.   350:over in Fig. 1.   2117:Side Panel
+ 2310 | 272:3. Removal of Front Panel   273:3. Removal   350:emoval of Front Panel   600:nt Panel   697:nel
+ 2330 | 1351:Side Panel   1353:Sid   1400:e Panel
+ 2354 | 272:a. Remove 2 knobs in Fig. 1.   272:a. Remove 2   600:s in Fig. 1.   699:g. 1.
+ 2401 | 270:b. Remove 4 screws (5 ) an   272:b. Remove 4 screws (5) and then remove the Front   273:b. Remove 4   273:V. olevo 7 ovloNo У/ a   274:0. Remove 4 screws (5   350:emove 4 screws (S ) and tł   600:vs (5) and then remove the Front   698:• ) and tnen remove the Front   700:)) and then remove the Fron   880:n remove the Front   1054:the Front
+ 2446 | 323:Panel in F   323:Panel in Fig. 1.   350:anel in Fig. 1.
+ 2550 | 272:Black model   350:‹ model   1973:шина (г)
+ 2578 | 1410:5   1752:S
+ 2767 | 543:MUSÂA AAEя   585:REGES WOAL   599:TAНEСА   609:МАИКСЯ   622:S SCSARNCANA   2068:Bottom Cover
+ 2789 | 542:MAdstSECPR   577:*ота   597:ASASAL SCOSRECANO   664:WASETO   781:Oz
+ 2819 | 693:VAXUON   704:WRWА   707:AXSEFOR   719:0010X
+ 2855 | 567:Ана мłęłŘš   673:PE6R2   704:LИЗАТ PAWНЗУУ   705:1NG09   709:PРEGEАN PTECNA   734:ВЛЯВА   751:KLOEE   754:DE11009838   1862:MUANE
+ 2880 | 1893:HAARY
+ 2968 | 1495:(5)   1496:(5   1813:1201H   1829:- Jay   1830:_ JERSU
+ 3032 | 1659:4›
+ 3072 | 386:Top Cover   1455:Front Pane   1457:Front P   1716:4
+ 3100 | 1774:4   2145:Fig. 1
+ 3146 | 1881:4
+ 3191 | 1377:Titanium model (R, G only) & Gold mc   1378:Titanium model (R. G onlv) & Gold m   1380:Titanium model (R, G only) & Gold model (R, T only)   1381:Titanium moc   1381:Titanium r   1400:itanium model (R, G only) & G   1680:. c onivi x coic   1680:, G only) & Gold model (R, T only)   1750:only) & Gold model (R, T only)   1937:тосен. опу   1980:odel (R, T only)
+ 3294 | 2338:6
+
+# SIDEWAYS TEXT (rot=90 means text reads top-to-bottom... i.e. page must be rotated to read): x,y,w,h rot | text
+72,3027,15,29 r270 | -w..
+73,1708,14,25 r270 | --
+76,2191,22,46 r90 | _-.
+82,2192,14,33 r270 | _-..
+86,2192,8,30 r270 | - -..
+265,2284,59,53 r270 | 3..
+270,1963,530,33 r270 | a. Remove 8 screws ( (T) ). 2 sc
+272,1964,527,36 r90 | a. Remove 8 screws (1), 2 sc
+272,2147,944,44 r90 | a. Remove 12 screws (4 ) and then remove the Bottom
+272,2148,229,43 r270 | a. Remove 1:
+272,2151,435,40 r90 | a. Remove 12 screws ((4
+272,2377,527,47 r90 | b. Remove 4 screws (G ) an
+272,2379,947,40 r90 | b. Remove 4 screws (5 ) and then remove the Front
+272,2379,435,40 r90 | b. Remove 4 screws ( 5
+273,300,553,60 r90 | • INTERNAL VIEW
+273,2151,526,37 r90 | a. Remove 12 screws ((4) ) anc
+273,2383,527,36 r270 | b. Remove 4 screws ( 5) ) an‹
+274,1965,945,50 r270 | a. Remove 8 screws (1 ), 2 screws (2)) and 2 screws
+274,1967,944,44 r90 | a. Remove 8 screws (1 ), 2 screws (2 ) and 2 screws
+294,308,204,42 r90 | •INTEI
+306,1808,194,52 r270 | I DISA:
+320,1808,479,48 r90 | DISASSEMBLY I
+321,2009,480,46 r270 | (3 ) and then remove the T
+321,2014,805,40 r270 | (3) ) and then remove the Top Cover in Fig. 1.
+321,2151,179,34 r270 | Remove 1
+321,2289,179,34 r270 | Removal
+321,2380,179,34 r270 | Remove 4
+322,2012,477,41 r90 | ( 3 ) and then remove the T
+326,1809,872,47 r90 | DISASSEMBLY PROCEDURES
+335,306,165,44 r270 | INTEF
+349,304,465,49 r90 | NTERNAL VIEW
+349,1954,501,63 r90 | emove 8 screws (O), 2 screv
+350,1810,499,44 r90 | DISASSEMBLY PF
+350,2329,428,44 r90 | emove 2 knobs in Fig. 1.
+350,2537,127,27 r90 | < model
+351,2148,499,41 r270 | emove 12 screws (4) and th
+390,3060,109,31 r90 | Top Cov
+479,2400,321,16 r270 | 1I70 01000L
+567,1087,33,77 r270 | 000
+599,1924,136,34 r90 | Cover
+600,1809,597,47 r90 | MBLY PROCEDURES
+600,1965,620,35 r90 | s ( 1 ). 2 screws (2 ) and 2 screws
+600,2372,620,48 r90 | vs (S ) and then remove the Front
+601,1923,133,31 r270 | › Cover
+601,1965,618,49 r270 | s (O), 2 screws (2 ) and 2 screws
+601,2377,617,40 r270 | vs (5 ) and then remove the Front
+699,1958,500,55 r90 | ), 2 screws (@ ) and 2 screw
+699,2107,96,35 r270 | cover
+700,306,117,44 r90 | TEW
+700,1811,499,42 r90 | LY PROCEDURES
+700,1960,500,52 r270 | ), 2 screws (2 ) and 2 screw
+700,2149,500,43 r270 | ) ) and then remove the Botton
+707,2153,509,35 r90 | ) and then remove the Bottom
+707,2377,512,42 r90 | ) and then remove the Front
+719,507,81,37 r270 | d d
+802,752,9,9 r270 | =
+819,790,16,25 r90 | 0 0
+879,2009,246,47 r90 | Cover in Fig. 1.
+880,1970,340,35 r90 | ( (2) ) and 2 screws
+880,2153,337,33 r90 | 1 remove the Bottom
+882,1970,337,37 r270 | (2) ) and 2 screws
+954,1976,263,23 r90 | ) and < screws
+1050,1811,146,41 r90 | JRES
+1121,744,4,14 r90 | Sata Fat
+1214,651,12,60 r90 | ====
+1233,1817,167,43 r90 | (Remove
+1237,1823,313,39 r90 | (Remove parts in t
+1352,2316,48,27 r270 | Sid‹
+1379,3162,621,60 r90 | Titanium model (R, G only) & Gold ml
+1380,3174,620,24 r270 | Titanium model (R. G onlv) & Gold mc
+1381,3176,481,24 r90 | Titanium model (R. G onlv) &
+1382,3175,168,27 r270 | Titanium n
+1400,3154,501,70 r270 | Ịitanium model (R, G only) & G
+1401,1823,499,33 r270 | oarts in the order as numbere
+1404,2568,23,59 r270 | 3 (cn
+1406,2565,30,67 r90 | =0 (0
+1456,3058,159,32 r90 | Front Panel
+1569,938,330,51 r270 | P.C.B. MAIN (3)
+1571,1154,321,51 r270 | 1) P.C.B. MAIN (1)
+1571,1155,323,51 r90 | 11 P.C.B. MAIN (1)
+1571,1207,330,53 r270 | 12 P.C.B. FUNCTIC
+1573,1101,327,48 r90 | 10 P.C.B. VIDEO (3
+1573,1208,327,52 r90 | 12 P.C.B. FUNCTIO
+1574,669,325,55 r90 | 1 P.C.B. MAIN (2)
+1574,724,344,51 r270 | 3 P.С.В. VIDEO (1)
+1574,829,307,56 r90 | 6 P.C.B. DSP (1)
+1575,724,343,51 r90 | З P.С.В. VIDEO (1)
+1575,939,322,52 r90 | 7 P.C.B. MAIN (3)
+1576,616,345,50 r90 | O P.C.B. VIDEO (6)
+1577,618,343,47 r270 | 1 P.C.B. VIDEO (6)
+1607,730,309,37 r270 | P.C.B. VIDEO (1)
+1607,891,269,37 r270 | P.C.B. DSP (2)
+1608,1050,309,42 r270 | P.C.B. VIDEO (5)
+1609,1000,90,30 r270 | FAN
+1615,2120,10,9 r270 | P
+1620,786,255,14 r90 | DAD N0N01
+1622,784,255,37 r270 | P.C.B. DSP (5)
+1622,838,255,36 r270 | P.C.B. DSP (1)
+1626,623,291,36 r270 | P.C.B. VIDEO (6)
+1680,623,238,38 r90 | C.B. VIDEO (6)
+1680,678,214,37 r90 | S.B. MAIN (2)
+1680,730,238,38 r90 | .B. VIDEO (1)
+1680,786,195,14 r90 | •D NONC
+1680,838,198,37 r90 | •.B. DSP (1)
+1680,1163,213,36 r90 | .B. MAIN (1)
+1680,1214,256,41 r90 | G.B. FUNCTION
+1680,1815,265,50 r270 | as numbered.)
+1680,3180,264,20 r90 | . c on vi x coio
+1681,623,236,38 r270 | .B. VIDEO (6)
+1681,677,213,37 r270 | .B. MAIN (2)
+1681,945,212,36 r270 | •.B. MAIN (3)
+1685,3162,262,37 r270 | G onlvi & Gold
+1750,678,145,37 r90 | VAIN (2)
+1750,1214,184,34 r90 | -UNCTION
+1863,3177,136,23 r90 | Gold mc
+1936,3179,312,21 r90 | тodei IR. T on v
+1944,3176,302,23 r270 | model /R. T onlv)
+1979,3171,266,45 r90 | iodel (R, T only)
+2118,2206,132,26 r90 | Side Pane

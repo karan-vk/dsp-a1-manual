@@ -1,0 +1,272 @@
+.page { gap: var(--sp-5); }
+.page :where(select, input) {
+  background: var(--surface);
+  color: var(--text);
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  min-height: var(--hit);
+  padding: var(--sp-2) var(--sp-3);
+  width: 100%;
+  min-width: 0;
+  font: inherit;
+}
+.page :where(label) { display: grid; gap: var(--sp-1); min-width: 0; }
+.page :where(h2, h3, p) { overflow-wrap: anywhere; }
+.page :where(h3) { font-size: var(--fs-body); }
+
+.tabs {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  padding: var(--sp-1);
+  gap: var(--sp-1);
+  background: var(--surface);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-lg);
+}
+.tabs a {
+  padding: var(--sp-2) var(--sp-4);
+  min-height: var(--hit);
+  display: grid;
+  place-items: center;
+  color: var(--text-2);
+  border: var(--hairline) solid transparent;
+  border-radius: var(--radius-md);
+  font-weight: 500;
+}
+.tabs a:hover { color: var(--signal); }
+.tabs a[aria-current] {
+  color: var(--bg);
+  background: var(--signal);
+  border-color: var(--signal);
+  text-decoration: none;
+  font-weight: 600;
+}
+:global([data-theme='light']) .tabs a[aria-current] { color: var(--surface); }
+
+.pickers, .presets, .toolbar, .actions, .stripHead, .legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+}
+.pickers label {
+  flex: 1 1 175px;
+  max-width: 360px;
+  background: var(--surface);
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  padding: var(--sp-2) var(--sp-3) var(--sp-1);
+}
+.pickers select { border: 0; padding: 0 var(--sp-1) 0 0; font-weight: 600; }
+.presets { align-items: end; }
+.presets label { flex: 0 1 350px; max-width: 100%; }
+.presets select, .toolbar select { text-overflow: ellipsis; }
+
+.pathStrip, .probeCard, .panel, .diagramPanel {
+  min-width: 0;
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+}
+.pathStrip, .panel, .probeCard { display: grid; gap: var(--sp-3); padding: var(--sp-4); }
+.stripHead { justify-content: space-between; }
+.stripHead > strong { min-width: 0; overflow-wrap: anywhere; }
+.stripHead > strong span { color: var(--signal); }
+.mono { font-family: var(--font-mono); font-size: var(--fs-small); }
+.muted, .legend, .stageStatus, .figureEmpty { color: var(--text-3); font-size: var(--fs-small); }
+.stages {
+  list-style: none;
+  display: flex;
+  position: relative;
+  overflow-x: auto;
+  padding: var(--sp-1) var(--sp-1) var(--sp-2);
+  margin: 0;
+  max-width: 100%;
+}
+.stages > li { display: flex; align-items: stretch; flex: 1 0 140px; }
+.stageButton {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-1);
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--bg);
+  color: var(--text);
+  text-align: left;
+  padding: var(--sp-2) var(--sp-3);
+  min-height: 112px;
+  min-width: 140px;
+  flex: 1;
+}
+.stageButton > * { overflow-wrap: anywhere; }
+.stageButton:hover, .stageButton[aria-pressed='true'] { border-color: var(--signal); }
+.stageButton[aria-pressed='true'] { box-shadow: inset 0 0 0 1px var(--signal); }
+.stageButton[data-state='next'] { border: 2px solid var(--accent); background: var(--accent-surface); }
+.stageButton[data-state='next'] .stageStatus { color: var(--accent); }
+.stageButton[data-state='cleared'] { border-color: var(--ok); }
+.stageButton[data-state='cleared'] .stageStatus { color: var(--ok); }
+.stageButton .stageStatus { margin-top: auto; padding-top: var(--sp-1); }
+.stageArrow { align-self: center; color: var(--signal); margin: 0 var(--sp-1); flex: none; }
+
+.traceGrid, .mapGrid { display: grid; align-items: start; gap: var(--sp-5); grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+.mapGrid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.probeCard {
+  background: var(--warn-surface);
+  border-color: var(--warn-line);
+  color: var(--warn-text);
+  padding: var(--sp-5);
+  gap: var(--sp-4);
+}
+.eyebrow, .facts dt {
+  font-size: var(--fs-label);
+  font-family: var(--font-mono);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+.eyebrow { color: var(--accent); }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3) var(--sp-4); }
+.facts dd { margin: var(--sp-1) 0 0; overflow-wrap: anywhere; }
+.facts dt { color: var(--text-3); }
+.why { border-top: var(--hairline) solid var(--warn-line); padding-top: var(--sp-3); font-size: var(--fs-small); }
+.answerRow { display: flex; gap: var(--sp-2); flex-wrap: wrap; }
+.answerRow > button { flex: 1 1 auto; }
+.answerRow .present { background: var(--ok-surface); color: var(--ok); border-color: var(--ok-line); }
+.answerRow .present:hover { border-color: var(--ok); color: var(--ok); background: var(--ok-surface); }
+.trail, .detailList, .cables, .windings, .powerPath { list-style: none; margin: 0; padding: 0; }
+.trail li { border-top: var(--hairline) solid var(--warn-line); }
+.trail button { max-width: 100%; white-space: normal; text-align: left; padding-inline: var(--sp-2); }
+.context { display: grid; min-width: 0; gap: var(--sp-4); }
+.panelHead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-2); }
+.panelHead h2, .probeCard h2 { font-size: var(--fs-section); line-height: var(--lh-snug); }
+.figureEmpty { display: grid; place-items: center; min-height: 108px; background: var(--bg); border: var(--hairline) dashed var(--muted-line); border-radius: var(--radius-md); padding: var(--sp-3); text-align: center; }
+.detailList > li { border-top: var(--hairline) solid var(--line); padding-block: var(--sp-2); }
+.detailList a { overflow-wrap: anywhere; }
+.parts { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin-top: var(--sp-2); }
+.check summary { color: var(--accent); text-decoration: underline dashed; text-underline-offset: 3px; }
+.check p { font-size: var(--fs-small); color: var(--text-2); padding-bottom: var(--sp-2); }
+.check summary, .disclosure summary { min-height: var(--hit); padding-block: var(--sp-2); cursor: pointer; }
+.disclosure { border-top: var(--hairline) solid var(--line); }
+.disclosure > p { margin-block: var(--sp-2); }
+.measurement { display: flex; flex-wrap: wrap; gap: var(--sp-2); align-items: end; }
+.measurement label { flex: 0 1 118px; }
+.measurement small { width: 100%; color: var(--ok); }
+
+.toolbar { align-items: end; padding: var(--sp-3); }
+.toolbar label { flex: 1 1 125px; max-width: 244px; }
+.toolbar label:has(input) { flex: 2 1 165px; }
+.diagramPanel .legend { border-top: var(--hairline) solid var(--line); padding: var(--sp-3); }
+.diagramCanvas {
+  border-top: var(--hairline) solid var(--line);
+  overflow: auto;
+  height: min(68vh, 640px);
+  background: var(--bg);
+  overscroll-behavior: contain;
+}
+.diagramCanvas svg { display: block; max-width: none; }
+.region { fill: var(--surface); stroke: var(--line-strong); }
+.regionLabel { fill: var(--text-3); font: 16px var(--font-mono); }
+.wire { fill: none; stroke: var(--muted-line); stroke-width: 1.2px; }
+.wire.active { stroke: var(--signal); stroke-width: 2.8px; }
+.wire.control { stroke: var(--text-4); }
+.wire.power { stroke: var(--accent); }
+.diagramCanvas marker .normal { fill: var(--muted-line); }
+.diagramCanvas marker .active { fill: var(--signal); }
+.diagramCanvas marker .control { fill: var(--text-4); }
+.diagramCanvas marker .power { fill: var(--accent); }
+.blockNode rect { fill: var(--surface-2); stroke: var(--control-line); }
+.blockNode text { font: 600 13px var(--font-sans); fill: var(--text); }
+.blockNode .nodeMeta { font: 11px var(--font-mono); fill: var(--text-3); }
+.blockNode:hover rect, .blockNode:focus-visible rect { stroke: var(--accent); stroke-width: 3px; }
+.blockActive rect { fill: var(--signal-surface); stroke: var(--signal); stroke-width: 2px; }
+.faded { opacity: 0.45; }
+.faded:hover, .faded:focus-visible { opacity: 1; }
+.diagramList { margin-block: var(--sp-3); }
+.diagramList li > a { display: inline-flex; align-items: center; min-height: var(--hit); }
+
+.powerPath, .powerPath li { display: flex; gap: var(--sp-2); align-items: center; flex-wrap: wrap; }
+.powerPath li > span, .boardNode { border: var(--hairline) solid var(--line-strong); border-radius: var(--radius-md); background: var(--surface-2); padding: var(--sp-2); }
+.powerPath svg, .windings svg { color: var(--signal); flex: none; }
+.powerBranch, .detect { display: grid; gap: var(--sp-2); justify-items: start; width: 100%; }
+.windings li, .feed { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); padding-block: var(--sp-2); border-top: var(--hairline) solid var(--line); }
+.feed[data-dashed='true'] { border-top-style: dashed; }
+.railGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(126px, 1fr)); gap: var(--sp-2); }
+.railGrid button {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  text-align: left;
+  padding: var(--sp-2);
+  min-height: 70px;
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+}
+.railGrid button[aria-pressed='true'] { background: var(--signal-surface); border-color: var(--signal); box-shadow: inset 0 0 0 1px var(--signal); }
+.railGrid button > span { font-size: var(--fs-label); color: var(--text-3); }
+.railGrid button > span:has(svg) { display: flex; align-items: center; gap: var(--sp-1); color: var(--ok); }
+
+.cables { display: grid; gap: var(--sp-2); max-height: 700px; overflow: auto; padding: var(--sp-1); overscroll-behavior: contain; }
+.cable {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(70px, 1fr) minmax(110px, 1.25fr) minmax(70px, 1fr);
+  align-items: center;
+  min-height: 68px;
+  padding: var(--sp-1);
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+}
+.cable:hover, .railGrid button:hover { border-color: var(--signal); }
+.cable[aria-pressed='true'] { background: var(--signal-surface); border-color: var(--signal); box-shadow: inset 0 0 0 1px var(--signal); }
+.cableWire { position: relative; display: grid; justify-items: center; color: var(--signal); font: var(--fs-label) var(--font-mono); }
+.cableWire::before { content: ''; position: absolute; inset: auto 0 8px; border-bottom: 2px solid var(--signal-line); }
+.cable[data-uncertain='true'] .cableWire::before { border-bottom-style: dashed; }
+.wireLabel, .boardNode { overflow-wrap: anywhere; }
+.boardNode { font-size: var(--fs-small); }
+.tableScroll { overflow-x: auto; }
+.pins { width: 100%; border-collapse: collapse; font-size: var(--fs-small); text-align: left; }
+.pins :is(th, td) { border-bottom: var(--hairline) solid var(--line); padding: var(--sp-2); vertical-align: top; }
+.pins th, .pins td:nth-child(2) { font-family: var(--font-mono); }
+.pins td:last-child { overflow-wrap: anywhere; }
+.pins :is(th, td):first-child { padding-inline-start: 0; }
+
+@media (max-width: 1050px) {
+  .traceGrid, .mapGrid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .pickers label { max-width: none; flex-basis: 100%; }
+  .probeCard, .panel, .pathStrip { padding: var(--sp-3); }
+  .facts { grid-template-columns: minmax(0, 1fr); }
+  .answerRow > button { flex-basis: 100%; }
+  .toolbar label { max-width: 100%; }
+}
+
+@media (max-width: 600px) {
+  .cables { max-height: 42vh; }
+}
+
+.network { height: min(52vh, 570px); border: var(--hairline) solid var(--line); border-radius: var(--radius-md); }
+.network [role='button'] { cursor: pointer; }
+.networkEdge:hover .wire, .networkEdge:focus-visible .wire { stroke: var(--signal); stroke-width: 3px; }
+.edgeTarget { fill: none; stroke: transparent; stroke-width: 16px; }
+
+/* ---- generated by scripts/dev/pane-css.py: split-view pane twins of the max-width rules above ---- */
+@container pane (max-width: 818px) {
+  .traceGrid, .mapGrid { grid-template-columns: minmax(0, 1fr); }
+}
+@container pane (max-width: 368px) {
+  .pickers label { max-width: none; flex-basis: 100%; }
+  .probeCard, .panel, .pathStrip { padding: var(--sp-3); }
+  .facts { grid-template-columns: minmax(0, 1fr); }
+  .answerRow > button { flex-basis: 100%; }
+  .toolbar label { max-width: 100%; }
+}
+@container pane (max-width: 368px) {
+  .cables { max-height: 42vh; }
+}

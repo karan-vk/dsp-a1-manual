@@ -1,0 +1,33 @@
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  min-height: 24px;
+  padding: 0 6px;
+  border: var(--hairline) dashed var(--warn-line);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--warn-text);
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+.check:hover { background: var(--warn-surface); }
+
+.measure { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); }
+.measureLabel { display: contents; }
+.measureInput {
+  width: 120px;
+  height: 36px;
+  padding: 0 var(--sp-3);
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+}
+.measureCompact .measureInput { width: 76px; }
+.measureInput:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }

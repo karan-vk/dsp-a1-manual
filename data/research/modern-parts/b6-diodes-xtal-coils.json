@@ -1,0 +1,1253 @@
+{
+  "_doc": "Modern replacement research for batch b6: zener, bridge and signal/Schottky diodes, quartz crystals and an optical receiver, and inductors (35 specs). Built from data/research/semiconductors.json where it covers a part. Each option lists a maker MPN and distributor links; linkVerified true means the product page was opened and checked for the MPN and key ratings on 2026-12-03. Price and stock appear only where seen on the page. Bridge rectifiers (safety:true) have no modern equivalent that matches every safety characteristic, so they point to the Yamaha part or a qualified technician. Items with unresolved:true were not settled and must not be ordered from this file alone.",
+  "batch": "b6-diodes-xtal-coils",
+  "accessed": "2026-12-03",
+  "items": [
+    {
+      "specId": "s0032",
+      "type": "DIODE",
+      "desc": "1SS355",
+      "partNos": [
+        "VT332900"
+      ],
+      "plain": "Small-signal silicon switching diode, 80 V reverse, 100 mA average, surface-mount UMD2 (SC-90 / SOD-323F) package. Original is ROHM 1SS355 (UMD2 / SC-90A), NRND.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "ROHM",
+          "mpn": "1SS355VMTE-17",
+          "series": "1SS355VM",
+          "specs": "80 V Vr (DC), 100 mA Io, trr 4 ns, UMD2 / SC-90 / SOD-323F, Active",
+          "why": "Same package (UMD2 / SC-90) and same 80 V / 100 mA / 4 ns ratings as the original 1SS355; the maker (ROHM) names it as the manufacturer-suggested substitute for 1SS355TE-17 (same pinout, per the research file).",
+          "fitNotes": "Surface-mount, same footprint as the original. Fit with the cathode mark matching the ROHM package drawing (original polarity). Pinout checked against the research file's manufacturer statement, not re-measured.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/rohm-semiconductor/1SS355VMTE-17/2673502",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.20000",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "1,254,858 in stock (cut tape)"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Stock and price are from the DigiKey US page as fetched; they differ by regional DigiKey site. Original 1SS355TE-17 is NRND per ROHM."
+    },
+    {
+      "specId": "s0033",
+      "type": "DIODE.ZENR",
+      "desc": "UDZ 6.8BTE-17 6.8V",
+      "partNos": [
+        "VU172200"
+      ],
+      "plain": "6.8 volt zener diode, small surface-mount SOD-323 (UMD2) package, 200 mW. Two-terminal; cathode bar marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Diodes Incorporated",
+          "mpn": "UDZ6V8B-7",
+          "series": "UDZ",
+          "specs": "6.79 V nominal, ±2.06%, 200 mW, SOD-323, Active (DigiKey page)",
+          "why": "Same 6.8 V class and SMD package size; ROHM legacy rank 6.65–6.93 V at 5 mA sits inside the Diodes ±2% band. 200 mW, same as UDZ.",
+          "fitNotes": "SMD SOD-323 (UMD2 class), 200 mW: same footprint class as the ROHM UDZ, but the board pad rating (200 mW) is the limit; check the cathode bar against the PCB silkscreen/pad orientation before fitting.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com.au/en/products/detail/diodes-incorporated/UDZ6V8B-7/7725217",
+              "linkVerified": true,
+              "price": "0.49",
+              "currency": "AUD",
+              "qty": 1,
+              "stock": "1,019 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Legacy ROHM UDZ 6.8B (VZ 6.65–6.93 V at 5 mA, 200 mW class) has no ROHM-listed replacement in the source file. Discontinuation of the ROHM UDZ 6.8 was not verified; the Diodes part is a same-class alternative, not a ROHM cross. The leaded Vishay BZX55B6V8 (DO-35) is listed for s0198 but is not a SOD-323 fit here. Verify the pinout drawing for the specific board footprint."
+    },
+    {
+      "specId": "s0034",
+      "type": "DIODE.ZENR",
+      "desc": "UDZ 4.7BTE-17 4.7V",
+      "partNos": [
+        "VU171800"
+      ],
+      "plain": "4.7 volt zener diode, SOD-323 (UMD2) surface-mount, 200 mW. Two-terminal; cathode bar marks polarity. Two positions.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Diodes Incorporated",
+          "mpn": "UDZ4V7B-7",
+          "series": "UDZ",
+          "specs": "4.7 V nominal, ±2%, 200 mW, SOD-323, Active (DigiKey page); 100 Ω max zener impedance per listing",
+          "why": "Same nominal voltage and SMD package class; ROHM legacy rank 4.550–4.750 V at 5 mA is within ±2% of 4.7 V.",
+          "fitNotes": "SMD SOD-323 (UMD2 class), 200 mW: same footprint class as the ROHM UDZ, but the board pad rating (200 mW) is the limit; check the cathode bar against the PCB silkscreen/pad orientation before fitting.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/diodes-incorporated/UDZ4V7B-7/4567812",
+              "linkVerified": true,
+              "price": "0.25",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "2 in stock (page figure; low, check before ordering)",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Two positions on the board. Low stock figure seen on the DigiKey page (2 units at snapshot); other DigiKey regional pages showed larger stock, so check availability. Discontinuation of the ROHM UDZ 4.7 not verified. Zener impedance 100 Ω max on the Diodes listing vs legacy ROHM value not checked; confirm test current/Zzt against the datasheet if the stage is sensitive."
+    },
+    {
+      "specId": "s0035",
+      "type": "DIODE.ZENR",
+      "desc": "UDZ 5.1BTE-17 5.1V",
+      "partNos": [
+        "VU171900"
+      ],
+      "plain": "5.1 volt zener diode, SOD-323 (UMD2) surface-mount, 200 mW. Two-terminal; cathode bar marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Diodes Incorporated",
+          "mpn": "UDZ5V1B-7",
+          "series": "UDZ",
+          "specs": "5.1 V nominal, ±2%, 200 mW, SOD-323, Active (DigiKey page)",
+          "why": "Same 5.1 V nominal and SMD package class; ROHM legacy rank 4.980–5.200 V at 5 mA is within the ±2% band.",
+          "fitNotes": "SMD SOD-323 (UMD2 class), 200 mW: same footprint class as the ROHM UDZ, but the board pad rating (200 mW) is the limit; check the cathode bar against the PCB silkscreen/pad orientation before fitting.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/diodes-incorporated/UDZ5V1B-7/2181123",
+              "linkVerified": true,
+              "price": "0.40",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "74,735 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Discontinuation of the ROHM UDZ 5.1 not verified. A search result showed a RS listing for a different ROHM UDZ (5.6 V) as unavailable, which is not this part. Confirm cathode orientation against the board footprint."
+    },
+    {
+      "specId": "s0095",
+      "type": "DIODE.BRG",
+      "desc": "RBV1306(UC)",
+      "partNos": [
+        "V2261600"
+      ],
+      "plain": "Single-phase bridge rectifier, 600 V repetitive reverse, 13 A with heat sink, 4-pin RBV-package bridge (Sanken). Mains/power-path part at MAIN:D101 (U/C variants).",
+      "safety": true,
+      "safetyNote": "Safety-critical mains rectifier. No exact-spec replacement was verified. Required match: VRRM 600 V, IO 13 A with heat sink, IFSM about 80 A, 4-pin RBV package, identical terminal order (+, -, two AC) and mounting. None of these was confirmed on an in-production part. Do not substitute a generic 600 V bridge in a different package. Use the Yamaha part V2261600 or have a qualified technician source and verify the part.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Searches returned only aggregator listings. Sanken RBV-1306 is shown as obsolete (13 A, 600 V). The RBV package outline and pinout could not be confirmed from a Sanken datasheet. A Sanken RBV-606H appeared in a findchips search but was not checked against this package or pinout, so it is not offered as a candidate. Mouser/DigiKey/RS results for the RBV family were not confirmed."
+    },
+    {
+      "specId": "s0096",
+      "type": "DIODE.BRG",
+      "desc": "D15XB20(RTABG)",
+      "partNos": [
+        "VZ755200"
+      ],
+      "plain": "Single-phase bridge rectifier, 200 V, 15 A with heat sink, 4-pin single-in-line (SIL) bridge (Shindengen). Mains part at MAIN:D101 (R/T/A/B/G variants).",
+      "safety": true,
+      "safetyNote": "Safety-critical mains rectifier. Required match: VRRM 200 V, IO 15 A at TC 100 °C with heat sink, IFSM about 200 A, 4-pin SIL package, identical terminal order and mounting. The closest candidate found (Shindengen D15XBN20-7000) differs in suffix (XBN vs XB), and its pinout and full ratings were not confirmed on a datasheet. It is not an exact match. Use the Yamaha part VZ755200 or a qualified technician.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Findchips/TME/Rutronik aggregator listings show Shindengen D15XBN20-7000 and -7001 as 200 V 15 A parts (stock and prices are snapshots, not verified on a distributor page). A distributor page showed a Shindengen 4-pin SIP for a related 800 V part (pins 1-2 anodes, 3-4 cathodes), which is not the same part. D15XB20 itself did not appear on DigiKey or Mouser in the search results. Candidate status: open lead only, pending datasheet and pinout check."
+    },
+    {
+      "specId": "s0097",
+      "type": "DIODE.BRG",
+      "desc": "D3SBA20 4A 200V",
+      "partNos": [
+        "VN011300"
+      ],
+      "plain": "Single-phase bridge rectifier, 200 V, 4 A, thin single-in-line 4-pin package (Shindengen). Mains part at MAIN:D102.",
+      "safety": true,
+      "safetyNote": "Safety-critical mains rectifier. Required match: VRRM 200 V, IO 4 A at TC 108 °C with heat sink, IFSM about 80 A, 4-pin SIP package, identical terminal order and mounting. No in-production part was verified against all of these. Use the Yamaha part VN011300 or a qualified technician. Do not substitute the D3SB20 (2.3 A, discontinued per one distributor).",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Search results gave a Shindengen D3SBA20 datasheet (200 V, 4 A, 80 A IFSM per EEWorld parametric data) and a Mouser-hosted datasheet, but its fetch timed out, so the ratings table and terminal order were not confirmed on a current page. No DigiKey or Mouser product page for D3SBA20 was opened. Other 4 A 200 V 4-pin SIL bridges that appeared (Vishay G3SBA20 family) were not checked against this pinout and are not offered."
+    },
+    {
+      "specId": "s0098",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ27B 27V",
+      "partNos": [
+        "VG442900"
+      ],
+      "plain": "27 volt zener diode, DO-34 glass axial, 500 mW class. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B27-TAP",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "27 V nominal, ±2%, 500 mW, DO-204AH (DO-35) axial, Active (DigiKey page); impedance ~80 Ω per listing",
+          "why": "Same 27 V nominal, 500 mW rating; legacy rank 24.97–26.26 V at 5 mA is within the ±2% band of 27 V.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B27-TAP/4826043",
+              "linkVerified": true,
+              "price": "0.80",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "25,357 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "ROHM MTZJ27B is legacy; no ROHM-listed replacement in the source. A RS listing for the BZX55B27-TR packaging was marked unavailable and discontinued at RS; the TAP variant on DigiKey shows active. Pinout: cathode = band end. Confirm the -TAP (tape/box, bulk-ammo style) suits the hand-insertion process; the -TR variant is tape/reel."
+    },
+    {
+      "specId": "s0099",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ30D 30V",
+      "partNos": [
+        "VG443500"
+      ],
+      "plain": "30 volt zener diode, DO-34 glass axial, 500 mW class. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B30-TR",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "30 V nominal, ±2%, 500 mW, DO-204AH (DO-35) axial, Active (DigiKey page)",
+          "why": "Same 30 V nominal, 500 mW rating; legacy rank 29.02–30.51 V at 5 mA sits inside the ±2% band.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.co.uk/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B30-TR/4828157",
+              "linkVerified": true,
+              "price": "0.40",
+              "currency": "GBP",
+              "qty": 1,
+              "stock": "28,930 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Legacy ROHM MTZJ30D: 'D' rank suffix is not decoded in the source; I matched on 30 V nominal and the source rank range. A RS listing for the BZX55B30-TR packaging was shown as currently unavailable; DigiKey UK page shows active. The DigiKey link is the UK storefront (price in GBP), the US storefront was not fetched."
+    },
+    {
+      "specId": "s0100",
+      "type": "DIODE",
+      "desc": "1SS133",
+      "partNos": [
+        "iF004600"
+      ],
+      "plain": "Small-signal silicon switching diode, 80 V reverse (VRM 90 V), 130 mA average, 4 ns, DO-34 glass axial. Used for signal switching, clamps and relay flyback (MAIN D301-D314).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "onsemi",
+          "mpn": "1N4148TR",
+          "series": "1N4148",
+          "specs": "100 V Vr (DC), 200 mA Io, trr 4 ns, DO-35 / DO-204AH axial glass, Active",
+          "why": "Ratings equal or better than 1SS133 (100 V vs 80 V, 200 mA vs 130 mA, trr 4 ns vs 4 ns). Standard glass axial with cathode band, the usual drop-in for DO-34 small-signal parts in THT boards.",
+          "fitNotes": "Package is DO-35 (larger glass body than DO-34). Check lead spacing and body clearance on the board; leads are the same axial format. Cathode band marks cathode, same as original.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/onsemi/1N4148TR/9356376",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.10000",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "707,581 in stock (cut tape); page also shows manufacturer lead time 56 weeks, which conflicts with stock"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Vishay 1N4148TR (the research file's evaluation candidate) was checked on DigiKey CA (part 3104054) and is NOT a full match: Vr max 75 V (below 1SS133's 80 V), Io 300 mA, trr 8 ns (above 4 ns). Not listed as an option for that reason. Relay-flyback duty should still be checked at the actual pulse, as the research file notes."
+    },
+    {
+      "specId": "s0101",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ15B 15V",
+      "partNos": [
+        "VG440800"
+      ],
+      "plain": "15 volt zener diode, DO-34 glass axial, 500 mW class. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B15-TAP",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "15 V nominal, ±2%, 500 mW, DO-204AH (DO-35) axial, Active (DigiKey page); impedance 30 Ω, AEC-Q101 qualified",
+          "why": "Same 15 V nominal and 500 mW; legacy rank 13.89–14.62 V at 5 mA is within the ±2% band of 15 V.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B15-TAP/8564508",
+              "linkVerified": true,
+              "price": "0.54",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "35,105 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Legacy ROHM MTZJ15B status unverified. Note the Vishay part is AEC-Q101 (automotive-grade), which is a stricter spec than the legacy part needs; not a problem for fit or rating."
+    },
+    {
+      "specId": "s0102",
+      "type": "DIODE.SHOT",
+      "desc": "RB441Q-40 T-77",
+      "partNos": [
+        "VU647200"
+      ],
+      "plain": "Small-signal Schottky diode, 40 V, 100 mA, DO-34 glass axial (ROHM RB441Q-40 T-77 through-hole packing).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "No verified in-production through-hole equivalent found. Possible lead, not verified at a distributor: Micro Commercial Components RB441Q (datasheet describes a 40 V, 0.1 A Schottky in a DO-35 glass case, with VF about 0.45-0.55 V at 100 mA). No DigiKey or Mouser listing was found for it, so it is not offered as an option. The ROHM RB441Q-40 T-77 is reported as obsolete in search snippets (not verified on a page). Surface-mount 40 V / 100 mA Schottkys (SOD-523, SOD-323, UMD2) exist but are not drop-in and would need a board change. Check the MCC part's package and distributor availability before any substitution."
+    },
+    {
+      "specId": "s0103",
+      "type": "DIODE",
+      "desc": "MA185",
+      "partNos": [
+        "VC398400"
+      ],
+      "plain": "Small-signal silicon switching diode, 200 V reverse, 200 mA average, DO-34-A1 glass axial (Panasonic MA2C185 / MA185).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BAV21-TR",
+          "series": "BAV21",
+          "specs": "200 V Vr (DC), 250 mA Io, trr 50 ns, DO-35 / DO-204AH axial glass, Active",
+          "why": "Same 200 V reverse rating and higher average current (250 mA vs 200 mA) than MA185. Axial glass with cathode band.",
+          "fitNotes": "Package is DO-35, larger than DO-34-A1. Check lead spacing and body clearance. trr 50 ns is not stated for MA185 in the research file, so confirm MA185 switching speed is acceptable for the circuit (MAIN D324-D335). Cathode band marks cathode.",
+          "links": [
+            {
+              "distributor": "DigiKey (Canada site)",
+              "url": "https://www.digikey.ca/en/products/detail/vishay-general-semiconductor-diodes-division/BAV21-TR/3104129",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.58",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "60,845 in stock (cut tape); page also shows manufacturer lead time 28 weeks, which conflicts with stock"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Panjit BAV21-AY-00001 (DO-35, 200 V, 200 mA, 50 ns) was checked on DigiKey Mexico but its page states the product is no longer carried by DigiKey, so it is not offered. The 1N4148 family fails the 200 V requirement (100 V max)."
+    },
+    {
+      "specId": "s0104",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ2.0B 2.0V",
+      "partNos": [
+        "VG435100"
+      ],
+      "plain": "2.0 volt zener diode, DO-34 glass axial, 500 mW class. Six positions. Two-terminal; cathode band marks polarity. Very low voltage zener, so bias drift and leakage matter more than for 5 V parts.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Central Semiconductor",
+          "mpn": "1N4679 BK TIN/LEAD (1N4679)",
+          "series": "1N4679 (1N4678-series low-voltage)",
+          "specs": "2 V nominal, ±5%, 500 mW, DO-204AH (DO-35) axial, Active on the DigiKey page; 8-week lead, 'Available To Order'",
+          "why": "Only 2 V DO-35 500 mW part found at a distributor; same voltage class and power. Legacy ROHM rank is 2.02–2.20 V at 5 mA, which overlaps the 1N4679 ±5% band (1.90–2.10 V) only at the lower end.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part. Only ~a ±5% tolerance vs legacy rank; check bias margin in the VIDEO and MAIN circuits before relying on it.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com.mx/en/products/detail/central-semiconductor-corp/1N4679-BK-TIN-LEAD/25956394",
+              "linkVerified": true,
+              "price": "1.06968",
+              "currency": "USD",
+              "qty": 2500,
+              "stock": "stock not shown (available to order)",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Six positions (MAIN D336-D340, VIDEO D6). The 1N4679 is a single-source candidate found in one search; the DigiKey storefront shown is Mexico (price in USD), the US page was not fetched. Only the 2 V DO-35 part was found; a 2.0 V 500 mW equivalent with a tighter band was not located. Verify with the original test current and bias circuit before ordering six; the Vishay BZX55 series has no 2 V member found in search."
+    },
+    {
+      "specId": "s0108",
+      "type": "COIL",
+      "desc": "0.95µH",
+      "partNos": [
+        "VC664100"
+      ],
+      "plain": "0.95 microhenry inductor (coil), MAIN board L301-L303; type, shielding, current and size of the original are not stated in the parts list",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Bourns",
+          "mpn": "8250-1R0K-RC",
+          "series": "8250",
+          "specs": "1.0 µH ±10%, shielded ferrite-core axial RF choke, 2.08 A rated and saturation current, 54 mΩ max DCR, SRF 156 MHz min, -55 to +105 °C (per Bourns 8250 series datasheet)",
+          "why": "Nearest standard value to 0.95 µH (no standard 0.95 µH part exists); shielded axial with current rating well above typical filter needs",
+          "fitNotes": "Axial, leaded; body size not confirmed for this exact MPN (other 8250 sizes are about 4.2 mm dia x 11.4 mm long); check the original coil's footprint and lead spacing. 1.0 µH vs 0.95 µH is a 5% difference, confirm the circuit tolerates it.",
+          "links": [],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No distributor product page for 8250-1R0K-RC could be found or opened in this run (searches returned only the datasheet and aggregators); links left empty rather than guessing URLs. Original coil type (shielded or not, radial or axial) and current rating are not known from the parts list; the 0.95 µH value is not a standard value, so the 1.0 µH choice needs circuit confirmation. Board drawings not consulted."
+    },
+    {
+      "specId": "s0109",
+      "type": "COIL",
+      "desc": "1.5µH",
+      "partNos": [
+        "VU751000"
+      ],
+      "plain": "1.5 microhenry inductor (coil), MAIN board L304-L307; type, shielding, current and size of the original are not stated in the parts list",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Bourns",
+          "mpn": "4604-RC",
+          "series": "4604",
+          "specs": "1.5 µH ±10%, unshielded wirewound axial, 1.8 A rated current, 93 mΩ max DCR, 6.86 mm dia x 19.05 mm long; DigiKey CAD price 3.09 at qty 1, 8,781 in stock",
+          "why": "Same value, higher current than many 1.5 µH axials, leaded axial like many through-hole chokes",
+          "fitNotes": "Unshielded: check stray-field coupling if the original is shielded. Body 6.86 mm dia x 19.05 mm long; verify against the board footprint and lead spacing.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/bourns-inc/4604-RC/3193271",
+              "linkVerified": true,
+              "price": "3.09",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "8,781 in stock"
+            }
+          ],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "Bourns",
+          "mpn": "8250-1R5K-RC",
+          "series": "8250",
+          "specs": "1.5 µH ±10%, shielded ferrite-core axial, 1.56 A rated and saturation current, 96 mΩ DCR, D4.2 x L11.4 mm",
+          "why": "Same value, shielded, leaded axial of similar size to many original coils",
+          "fitNotes": "Shielding was given in one source and not stated on the LCSC page: confirm in the Bourns datasheet. Verify lead spacing against the board.",
+          "links": [
+            {
+              "distributor": "LCSC",
+              "url": "https://lcsc.com/product-detail/Color-Ring-Inductors-Through-Hole-Inductors_BOURNS-8250-1R5K-RC_C1334855.html",
+              "linkVerified": true
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Original coil type and current rating are not known from the parts list; the choice of 1.5 µH value is from the parts list. Current needs circuit confirmation for the power path. LCSC page showed no stock or price. Board drawings not consulted."
+    },
+    {
+      "specId": "s0154",
+      "type": "L.DTCT",
+      "desc": "1P TORX178A",
+      "partNos": [
+        "VT620100"
+      ],
+      "plain": "Fibre-optic (TOSLINK-style) digital audio receiver module, 5 pieces (DSP:CB1/CB2/CB4/CB5/CB6). Exact TORX178A datasheet not found; closest found is Toshiba TORX178S (EIAJ CP-1201 digital audio receiver, fixed pins 4 and 5 soldered to PCB, do not tie output to supply or ground).",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "CLIFF Electronic Components",
+          "mpn": "FCR684215R",
+          "series": "Optical jack receiver ORJ-10",
+          "specs": "Fibre-optic receiver for digital audio, 16 Mbps, 2.7 V to 5.5 V supply, 10 mA, min receive power -24 dBm; connector type and pin layout not stated on the DigiKey page",
+          "why": "Active, in stock digital-audio optical receiver; the only receiver found with a DigiKey listing and stock",
+          "fitNotes": "Connector (TOSLINK vs other jack), pin count and footprint NOT confirmed: the datasheet was not readable in this pass. Must check it against the TORX178A footprint and optical connector before ordering. Original supply/output logic of TORX178A is also not confirmed.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/cliff-electronic-components-ltd/FCR684215R/25672013",
+              "linkVerified": true,
+              "price": "5.66",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "89 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "low"
+        },
+        {
+          "rank": 2,
+          "maker": "Toshiba",
+          "mpn": "TORX1951A(F)",
+          "series": "TOSLINK general-purpose optical receiving module",
+          "specs": "TOSLINK receiver, JIS F05 connector, up to 6 Mb/s NRZ, 4.75 V to 5.25 V, -40 to 85 °C, through-hole; page comments say 'Renewal products'",
+          "why": "Same maker family as TORX178 (TOSLINK receivers, same supply class), in the Toshiba product catalogue",
+          "fitNotes": "Maker page only; no distributor link verified, so not a direct buy link. Data rate is 6 Mb/s (audio fine), but pin-out and footprint are not confirmed against TORX178A. Production status not stated on the maker page.",
+          "links": [
+            {
+              "distributor": "Toshiba (maker product page)",
+              "url": "https://toshiba.semicon-storage.com/us/semiconductor/product/optoelectronics/detail.TORX1951A(F).html",
+              "linkVerified": true,
+              "price": null,
+              "currency": null,
+              "qty": null,
+              "stock": null,
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Identity of TORX178A not confirmed: the 'TORX178S' datasheet copy was dated 2001 and the search found no TORX178 (no suffix) or 'TORX178A' datasheet. '1P' not decoded from sources; possibly a one-piece / one-port packaging code, unconfirmed. Toshiba lists TORX178S as the closest; TOTX178 is the transmitter (not a replacement). Status of TORX178A in production: unverified. Board-level check of connector, pitch and pin count needed before ordering 5 pieces."
+    },
+    {
+      "specId": "s0197",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ5.1B 5.1V",
+      "partNos": [
+        "VG437400"
+      ],
+      "plain": "5.1 volt zener diode, DO-34 glass axial, 500 mW class. Two positions. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B5V1-TAP",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "5.1 V nominal, ±2% per the TR listing (tolerance not printed on the TAP page), 500 mW, DO-204AH (DO-35) axial, Active",
+          "why": "Same 5.1 V nominal, 500 mW; legacy rank 4.94–5.20 V at 5 mA is within ±2%.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B5V1-TAP/4810510",
+              "linkVerified": true,
+              "price": "0.80",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "43,470 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Two positions (DSP D901, TONE CONTROL D302). The TAP page does not print tolerance; the -TR listing (digikey.ca 4832840) and Octopart show ±2%. Price/stock taken from the TAP page. Legacy ROHM MTZJ5.1B status unverified."
+    },
+    {
+      "specId": "s0198",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ6.8B 6.8V",
+      "partNos": [
+        "VG438300"
+      ],
+      "plain": "6.8 volt zener diode, DO-34 glass axial, 500 mW class. One position. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B6V8-TR",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "6.8 V nominal, ±2%, 500 mW, DO-204AH (DO-35) axial, Active (DigiKey page)",
+          "why": "Same 6.8 V nominal, 500 mW; legacy rank 6.49–6.83 V at 5 mA is within ±2%.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.de/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B6V8-TR/4828175",
+              "linkVerified": true,
+              "price": "0.48",
+              "currency": "EUR",
+              "qty": 1,
+              "stock": "10,626 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Price/stock from the DigiKey Germany storefront (EUR). Legacy ROHM MTZJ6.8B status unverified. Diodes UDZ6V8B-7 (s0033 option) is the SMD alternative if the board is SOD-323-based; this leaded part is for the DO-34 footprint only."
+    },
+    {
+      "specId": "s0223",
+      "type": "COIL",
+      "desc": "68µH",
+      "partNos": [
+        "GE901970"
+      ],
+      "plain": "68 microhenry inductor (coil), DSP board L1-L6 (6 positions); type, current and size of the original are not stated in the parts list",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Sumida",
+          "mpn": "CDRH125NP-680MC",
+          "series": "CDRH125NP",
+          "specs": "68 µH ±20%, shielded SMD (nonstandard case), 12.0 x 12.0 x 6.0 mm, 1.5 A rated current, 120 mΩ max DCR, -40 to +100 °C; DigiKey UK shows 9,883 in stock and GBP 0.87 at qty 1",
+          "why": "Same value, shielded, 1.5 A rated; suitable for a DC or audio-band filter at the stated current",
+          "fitNotes": "This is an SMD part; the original is not known to be SMD. If the DSP board coils are leaded, an SMD part does not fit as-is. Original size unknown; check the board footprint. Manufacturer standard lead time 26 weeks.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.co.uk/en/products/detail/sumida-america-inc/CDRH125NP-680MC/700548",
+              "linkVerified": true,
+              "price": "0.87",
+              "currency": "GBP",
+              "qty": 1,
+              "stock": "9,883 in stock"
+            }
+          ],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "Signal Transformer",
+          "mpn": "SCRH104R-680",
+          "series": "SCRH104R",
+          "specs": "68 µH ±30%, shielded SMD, 10.50 x 10.30 x 4.00 mm, 1.42 A rated, 1.5 A saturation, 265 mΩ max DCR; DigiKey US shows 1,239 in stock and USD 0.97 at qty 1",
+          "why": "Same value, shielded, smaller footprint than option 1 at a somewhat lower current rating",
+          "fitNotes": "SMD, same mounting caveat as option 1. Tolerance is looser (±30%). Original size unknown.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/product-detail/en/signal-transformer/SCRH104R-680/595-1415-1-ND/2771452",
+              "linkVerified": true,
+              "price": "0.97",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "1,239 in stock"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Current needs circuit confirmation: the 1.42-1.5 A ratings are suitable only if the DC or audio-band current through each coil is below this. Original coil type unknown. Board drawings not consulted."
+    },
+    {
+      "specId": "s0225",
+      "type": "COIL",
+      "desc": "220µH",
+      "partNos": [
+        "VB056900"
+      ],
+      "plain": "220 microhenry inductor (coil), DSP board L401/L402; type, current and size of the original are not stated in the parts list",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Coilcraft",
+          "mpn": "RFS1317-224KL",
+          "series": "RFS1317",
+          "specs": "220 µH ±10%, shielded ferrite radial leaded, 0.239 Ω max DCR; datasheet lists Irms and Isat ratings varying by temperature-rise threshold (search snippets gave 1.5 A to 2.05 A)",
+          "why": "Same value, shielded, radial leaded; a candidate if the original is a leaded radial shielded coil",
+          "fitNotes": "Dimensions not confirmed in this run; check against the board footprint. Current rating must be read from the Coilcraft datasheet.",
+          "links": [],
+          "confidence": "low"
+        },
+        {
+          "rank": 2,
+          "maker": "Fastron",
+          "mpn": "11PHC-221K-50",
+          "series": "11PHC",
+          "specs": "220 µH ±10%, shielded radial, 10.5 x 15 mm, 1 A max DC current, 370 mΩ DCR, 1.68 A saturation (search snippet only)",
+          "why": "Same value, shielded, radial leaded",
+          "fitNotes": "Dimensions per snippet; verify footprint. 1 A rating needs circuit confirmation.",
+          "links": [],
+          "confidence": "low"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "No distributor product page for either option could be opened in this run (Mouser page timed out, DigiKey search returned no match for RFS1317-224KL, Fastron page not found); links left empty rather than guessing URLs. Original type and current rating are unknown; the DSP L401/L402 coils may be a different family. Board drawings not consulted. Needs a fetch retry before ordering."
+    },
+    {
+      "specId": "s0234",
+      "type": "L.DTCT",
+      "desc": "SPS-424-1",
+      "partNos": [
+        "VR023400"
+      ],
+      "plain": "Unidentified optical/photo detector (DSP:U901). Marking SPS-424-1 could not be matched to any manufacturer part in searches.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "notes": "Searches for 'SPS-424-1' (optical receiver, Sony/Yamaha marking, TOSLINK) returned nothing matching. Only an onsemi 'SPS424' aggregator listing (no datasheet) and an Optoway SPS-9380VW-1RG (different part, SMPTE 297 receiver) appeared; neither is confirmed as the original. Identification needs the device's physical marking/package, the U901 position on the DSP board, or the Yamaha parts catalogue. Do not order a substitute until identified.",
+      "unresolved": true
+    },
+    {
+      "specId": "s0236",
+      "type": "RSNR.CRYS",
+      "desc": "10.0MHz",
+      "partNos": [
+        "VM651900"
+      ],
+      "plain": "10.000 MHz quartz crystal resonator, through-hole HC-49 can (DSP:XL2)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "ECS Inc.",
+          "mpn": "ECS-100-20-4X-DU",
+          "series": "ECS-100 HC-49/US",
+          "specs": "10 MHz, ±30 ppm (stability ±100 ppm), 20 pF load, 60 Ω ESR, HC-49/US through-hole",
+          "why": "Same frequency, through-hole HC-49 can, in production with stock",
+          "fitNotes": "Original load capacitance unknown from parts list: check the original footprint / board before ordering. 20 pF is only a guess for a DSP clock. ESR 60 Ω is high; check the oscillator circuit's start-up margin.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/ecs-inc/ECS-100-20-4X-DU/2781928",
+              "linkVerified": true,
+              "price": "0.85",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "277 in stock (CAD site)",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Load capacitance not known; use the board-level check before ordering. Abracon AB-10.000MHZ-B2 exists but is 18 pF, so not chosen."
+    },
+    {
+      "specId": "s0237",
+      "type": "RSNR.CRYS",
+      "desc": "12.288MHz",
+      "partNos": [
+        "Vi552000"
+      ],
+      "plain": "12.288 MHz quartz crystal resonator, through-hole HC-49 can (DSP:XL3)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Fox Electronics",
+          "mpn": "FC4STCBMF12.288",
+          "series": "FC4S HC-49/US",
+          "specs": "12.288 MHz, ±30 ppm (stability ±50 ppm), 20 pF load, 60 Ω ESR, HC-49/US through-hole, 3.60 mm seated height",
+          "why": "Same frequency, through-hole HC-49 can, low profile, in production with stock",
+          "fitNotes": "Original load capacitance unknown from parts list: check the original footprint / board before ordering. Lead pitch for HC-49 is 4.88 mm; confirm against the board. Low 3.6 mm height is useful if the can must sit flat.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com.mx/en/products/detail/fox-electronics/FC4STCBMF12-288/2075022",
+              "linkVerified": true,
+              "price": "0.65",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "1,228 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Other HC-49 candidates seen in search (Abracon ABL-12.288MHZ-B2, Würth/IQD 830003286B, TXC 9B-12.288MAAJ-B) were not opened, so they are not listed. Load capacitance unknown."
+    },
+    {
+      "specId": "s0238",
+      "type": "RSNR.CRYS",
+      "desc": "18.432MHz",
+      "partNos": [
+        "VT928600"
+      ],
+      "plain": "18.432 MHz quartz crystal resonator, through-hole HC-49 can (DSP:XL4)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "ECS Inc.",
+          "mpn": "ECS-184-20-1X",
+          "series": "ECS-184 HC-49/U",
+          "specs": "18.432 MHz, ±30 ppm (stability ±50 ppm), 20 pF load, 20 Ω ESR, HC-49/U through-hole",
+          "why": "Same frequency, through-hole HC-49 can, low ESR, in production with stock",
+          "fitNotes": "Original load capacitance unknown from parts list: check the original footprint / board before ordering. ECS-184-18-4X (18 pF) also exists if the board needs 18 pF. Do not use ECS-184-18-5PX-TR (SMD).",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/ecs-inc/ECS-184-20-1X/827528",
+              "linkVerified": true,
+              "price": "0.97",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "983 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Load capacitance unknown. The 18 pF variant is a different part; choose after board check."
+    },
+    {
+      "specId": "s0269",
+      "type": "DIODE.BRG",
+      "desc": "S1NB20 1.0A 200V",
+      "partNos": [
+        "VR253700"
+      ],
+      "plain": "Single-phase bridge rectifier, 200 V, 1.0 A, 4-pin DIL package with 5 mm pitch (Shindengen). Used in VIDEO board at D101 and D201 (count 2).",
+      "safety": true,
+      "safetyNote": "Safety-relevant power-path rectifier (count 2). Required match: VRRM 200 V, IO 1 A at the stated board condition, 4-pin DIL, 5 mm pitch, identical terminal order and mounting. No in-production DIL S1NB20 was found. The TME Shindengen listing is SMT-only. The S1NB80 DIL is 800 V and was not checked for pinout or current, so it is not proposed. Use the Yamaha part VR253700 or a qualified technician.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Datasheet copies (2000-era) show 200 V 1 A DIL 4-pin, 5 mm pitch, and the S1WB20 SMT sibling is a different package. An aggregator listed S1NB80 as 4-pin DIL on Mouser, but that is a different voltage and was not verified. The S1NB20 part number itself was not found on DigiKey, Mouser, or TME. Sierra IC lists sibling S1YB20 as requires quote."
+    },
+    {
+      "specId": "s0270",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ11B 11V",
+      "partNos": [
+        "VG439900"
+      ],
+      "plain": "11 volt zener diode, DO-34 glass axial, 500 mW class. One position. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B11-TAP",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "11 V nominal, ±2%, 500 mW, DO-204AH (DO-35) axial, Active (DigiKey page); impedance 20 Ω per listing",
+          "why": "Same 11 V nominal, 500 mW; legacy rank 10.50–11.05 V at 5 mA is within ±2%.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B11-TAP/4826034",
+              "linkVerified": true,
+              "price": "0.80",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "37,474 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Price/stock from DigiKey Canada (CAD). A RS UK listing for an 11 V DO-35 (8128597) could not be fetched (HTTP 403), so it is not cited. Legacy ROHM MTZJ11B status unverified."
+    },
+    {
+      "specId": "s0271",
+      "type": "DIODE.BRG",
+      "desc": "RBA-406B 4.0A 60V",
+      "partNos": [
+        "VM705800"
+      ],
+      "plain": "Single-phase Schottky bridge rectifier, 60 V, 4 A with heat sink, 4-pin Schottky bridge package (Sanken). Used in VIDEO board at D202.",
+      "safety": true,
+      "safetyNote": "Safety-relevant rectifier. Required match: VRRM 60 V, IO 4 A, IFSM about 40 A, Schottky construction, 4-pin package, identical terminal order and mounting. The part number RBA-406B could not be confirmed. The nearest listing is RBV-406B, which is listed as obsolete and is not confirmed to match the pinout. Use the Yamaha part VM705800 or a qualified technician.",
+      "options": [],
+      "noModernEquivalent": true,
+      "notes": "Sanken datasheet file for RBA-406B had garbled text. Aggregators list RBV-406B as 60 V 4 A Schottky, obsolete/discontinued. The RBA vs RBV naming was not resolved, so the Sanken part number needs checking against the board marking before any sourcing. Modern 60 V 4 A 4-pin Schottky bridges (for example, Diodes Inc listings seen on RS) were not checked for pinout and are not offered."
+    },
+    {
+      "specId": "s0272",
+      "type": "DIODE.SHOT",
+      "desc": "AK04 WK",
+      "partNos": [
+        "VU391800"
+      ],
+      "plain": "Schottky diode, 40 V, 1 A average, small axial body (2.4 x 2.9 mm, Sanken AK04). Sanken lists AK04 as obsolete. Used in VIDEO D204/D205.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "SMC Diode Solutions",
+          "mpn": "SB140",
+          "series": "SB140",
+          "specs": "40 V Vr (DC), 1 A Io, 550 mV max at 1 A, Schottky, DO-41 (DO-204AL) axial, Active",
+          "why": "Matches the AK04 ratings where stated (40 V, 1 A, 0.55 V max at 1 A) and is a Schottky in the same functional class.",
+          "fitNotes": "DO-41 body is much larger than the AK04 (2.4 x 2.9 mm). It is a through-hole axial with the same lead style, but check lead spacing and body clearance on VIDEO D204/D205 before fitting. Cathode band marks cathode.",
+          "links": [
+            {
+              "distributor": "DigiKey (Canada site)",
+              "url": "https://www.digikey.ca/en/products/detail/smc-diode-solutions/SB140/6022604",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.48",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "37,597 in stock (cut tape); page shows manufacturer lead time 8 weeks"
+            }
+          ],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "Vishay",
+          "mpn": "1N5819-E3/73",
+          "series": "1N5819",
+          "specs": "40 V DC Vr, 1 A average, Schottky, DO-204AL (DO-41) axial, Active",
+          "why": "Same 40 V / 1 A Schottky class. Widely available.",
+          "fitNotes": "Same DO-41 body size issue as SB140. Repetitive peak reverse voltage is not shown on the page (only DC Vr 40 V). Cathode band marks cathode.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N5819-E3-73/4764824",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.78000",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "15,376 in stock (cut tape); manufacturer lead time 15 weeks"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Both options are axial DO-41 parts, much larger than the 2.4 x 2.9 mm AK04. If the board cannot take DO-41, no verified smaller 40 V / 1 A axial Schottky was found; check the board before ordering. Currency on the DigiKey .com page is assumed USD from the displayed $ sign."
+    },
+    {
+      "specId": "s0273",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ12C 12V",
+      "partNos": [
+        "VG440300"
+      ],
+      "plain": "12 volt zener diode, DO-34 glass axial, 500 mW class. One position. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B12-TAP",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "12 V nominal, ±2%, 500 mW, DO-204AH (DO-35) axial, Active (DigiKey page); impedance 20 Ω per listing",
+          "why": "Same 12 V nominal, 500 mW; legacy rank 11.74–12.35 V at 5 mA is within the ±2% band.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com.br/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B12-TAP/4826035",
+              "linkVerified": true,
+              "price": "0.54",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "23,045 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Legacy ROHM MTZJ12C suffix C may imply a different tolerance class; the Vishay B (±2%) part is tighter than the legacy band, so it satisfies the rank range. Price/stock from DigiKey Brazil page (USD shown). Legacy ROHM MTZJ12C status unverified."
+    },
+    {
+      "specId": "s0274",
+      "type": "DIODE",
+      "desc": "1SS270A",
+      "partNos": [
+        "VN008700"
+      ],
+      "plain": "Small-signal silicon switching diode, 60 V reverse, 150 mA average, glass axial (Hitachi 1SS270A, MHD glass; one source says DO-34 glass). Used in VIDEO D302-D305.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "onsemi",
+          "mpn": "1N4148TR",
+          "series": "1N4148",
+          "specs": "100 V Vr (DC), 200 mA Io, trr 4 ns, DO-35 / DO-204AH axial glass, Active",
+          "why": "Ratings equal or better than 1SS270A (100 V vs 60 V, 200 mA vs 150 mA). Standard glass axial with cathode band.",
+          "fitNotes": "Package is DO-35, which is a different body from the MHD glass original. Check lead spacing and clearance on the VIDEO board. Cathode band marks cathode.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/onsemi/1N4148TR/9356376",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.10000",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "707,581 in stock (cut tape); page also shows manufacturer lead time 56 weeks, which conflicts with stock"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Vishay 1N4148TR (research-file evaluation candidate) checked on DigiKey CA: 75 V / 300 mA / 8 ns, active. Its 75 V rating is above 60 V so it would pass the voltage rating here, but it is not the preferred choice; onsemi is listed for consistency with 1SS133."
+    },
+    {
+      "specId": "s0290",
+      "type": "COIL",
+      "desc": "15µH",
+      "partNos": [
+        "VM703900"
+      ],
+      "plain": "15 microhenry inductor (coil), VIDEO board L1; type, current and size of the original are not stated in the parts list",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Bourns",
+          "mpn": "9250A-153-RC",
+          "series": "9250A",
+          "specs": "15 µH ±10%, shielded molded axial, 315 mA rated, 250 mA saturation, 800 mΩ max DCR, 4.11 mm dia x 10.41 mm long; DigiKey UK shows 1,671 in stock and GBP 2.56 at qty 1",
+          "why": "Same value, shielded, leaded axial; current well above typical video-board coil needs",
+          "fitNotes": "Axial, 4.11 x 10.41 mm body; verify lead spacing against the board. Manufacturer standard lead time 16 weeks.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.co.uk/en/products/detail/bourns-inc/9250A-153-RC/969826",
+              "linkVerified": true,
+              "price": "2.56",
+              "currency": "GBP",
+              "qty": 1,
+              "stock": "1,671 in stock"
+            }
+          ],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "API Delevan",
+          "mpn": "1641R-153K",
+          "series": "1641R",
+          "specs": "15 µH ±10%, shielded axial, 325 mA rated, 250 mA saturation, 800 mΩ max DCR, 0.162 in dia x 0.410 in long (about 4.1 x 10.4 mm); DigiKey US shows 1 in stock and USD 7.02 at qty 1",
+          "why": "Same value, shielded axial, same body size as option 1",
+          "fitNotes": "Same dimensions as option 1; stock is very low.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/api-delevan-inc/1641R-153K/1115263",
+              "linkVerified": true,
+              "price": "7.02",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "1 in stock"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Original type and size unknown from the parts list; axial shielded parts are assumed to match because the search was limited to axial shielded results. Board drawings not consulted."
+    },
+    {
+      "specId": "s0318",
+      "type": "RSNR.CRYS",
+      "desc": "14.3181MHz",
+      "partNos": [
+        "VD980900"
+      ],
+      "plain": "14.31818 MHz quartz crystal resonator (NTSC colour subcarrier x4), through-hole HC-49 can (VIDEO:XL1)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "ECS Inc.",
+          "mpn": "ECS-143-20-4X",
+          "series": "ECS-143 HC-49/US",
+          "specs": "14.31818 MHz, ±30 ppm (stability ±50 ppm), 20 pF load, 40 Ω ESR, HC-49/US through-hole",
+          "why": "Exact 14.31818 MHz (4 x 3.579545 MHz NTSC subcarrier), through-hole HC-49 can, in production with large stock",
+          "fitNotes": "Original load capacitance unknown from parts list: check the original footprint / board before ordering. Yamaha label says 14.3181 MHz (truncated); the exact NTSC frequency is 14.31818 MHz, which is what this part is. Accepting 14.3181 vs 14.31818 only with this note: a 0.00008 MHz (5.6 ppm) difference is inside tolerance, but a colour-decoder reference should be exact.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/ecs-inc/ECS-143-20-4X/827572",
+              "linkVerified": true,
+              "price": "0.65",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "10,890 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        },
+        {
+          "rank": 2,
+          "maker": "Abracon",
+          "mpn": "AB-14.31818MHZ-B2",
+          "series": "AB HC-49/U",
+          "specs": "14.31818 MHz, ±20 ppm (stability ±100 ppm), 18 pF load, 25 Ω ESR, HC-49/U through-hole, 13.46 mm height",
+          "why": "Exact 14.31818 MHz, tighter tolerance and lower ESR than rank 1, through-hole",
+          "fitNotes": "Original load capacitance unknown. 18 pF vs 20 pF is a real difference for the oscillator: check the board before choosing. Lead time listed as 10 weeks by maker.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/abracon-llc/AB-14-31818MHZ-B2/675199",
+              "linkVerified": true,
+              "price": "1.44",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "647 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Pair with s0319: 14.31818 MHz is 4 x NTSC subcarrier, 17.734475 MHz is 4 x PAL subcarrier (4 x 4.43361875 MHz). Likely the same VIDEO:XL1 footprint is populated with one or the other (NTSC/PAL select, or a regional variant); the two Yamaha numbers VD980900 and VV949900 are different, so they are probably alternate builds. Confirm with the board or the service-manual variant list."
+    },
+    {
+      "specId": "s0319",
+      "type": "RSNR.CRYS",
+      "desc": "17.734475MHz",
+      "partNos": [
+        "VV949900"
+      ],
+      "plain": "17.734475 MHz quartz crystal resonator (PAL colour subcarrier x4), through-hole HC-49 can (VIDEO:XL1)",
+      "safety": false,
+      "safetyNote": null,
+      "options": [],
+      "noModernEquivalent": false,
+      "notes": "No in-production exact 17.734475 MHz HC-49 part confirmed in this pass. TXC 9B-17.734475MBBK-B (DigiKey 887-2042-ND, 20 pF, 30 Ω, ±50 ppm, through-hole, 299 in stock) was opened but DigiKey marks it Obsolete (will not be restocked), so it is not recommended. Würth/IQD 830003298B is 17.73447 MHz (5 Hz off, not exact), 30 pF, ±20 ppm, not opened, so not listed. Needs a follow-up search for a current 17.734475 MHz part or a board-level decision on NTSC/PAL. Load capacitance unknown.",
+      "unresolved": true
+    },
+    {
+      "specId": "s0327",
+      "type": "DIODE",
+      "desc": "1SR139-400",
+      "partNos": [
+        "VU264100"
+      ],
+      "plain": "General-purpose silicon rectifier, 400 V repetitive, 1 A average, axial leaded (ROHM 1SR139-400). Used in TONE CONTROL D801/D802.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Diodes Incorporated",
+          "mpn": "1N4004G-T",
+          "series": "1N4004",
+          "specs": "400 V Vr (DC), 1 A Io, DO-41 (DO-204AL) axial, Active. VRRM not shown on page.",
+          "why": "Same 400 V / 1 A class as 1SR139-400, same axial package class (1N4004-class general-purpose rectifier), and a standard drop-in duty for a tone-control rectifier position.",
+          "fitNotes": "DO-41 body is larger than the original's axial body; check the board. The original's 40 A surge rating is not verified here; confirm surge against the 1N4004 datasheet if turn-on surge matters. Cathode band marks cathode.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/diodes-incorporated/1N4004G-T/111820",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.30",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "70,232 in stock (cut tape); manufacturer lead time 12 weeks"
+            }
+          ],
+          "confidence": "high"
+        },
+        {
+          "rank": 2,
+          "maker": "Vishay",
+          "mpn": "1N4004-E3/54",
+          "series": "1N4004",
+          "specs": "400 V Vr (DC), 1 A Io, DO-41 (DO-204AL) axial, Active. VRRM not shown on page.",
+          "why": "Same 400 V / 1 A rating class as the original, from a major maker.",
+          "fitNotes": "Same DO-41 body note as rank 1. The page's linked datasheet appears to be a different 1N400x file, so verify against the Vishay 1N4004 datasheet.",
+          "links": [
+            {
+              "distributor": "DigiKey (Canada site)",
+              "url": "https://www.digikey.ca/en/products/detail/vishay-general-semiconductor-diodes-division/1N4004-E3-54/754810",
+              "linkVerified": true,
+              "accessed": "2026-12-03",
+              "price": "0.83000",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "103,012 in stock (cut tape)"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Plain 1N4004-class is used, not a fast-recovery part, because the research file gives no trr for the original and a fast-recovery diode changes the rectifier's behaviour. Onsemi UF4004 (DigiKey 1048957) was seen but is out of stock on the CA page and was not used. Check the tone-control circuit's duty before substituting."
+    }
+  ]
+}

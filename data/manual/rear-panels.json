@@ -1,0 +1,4292 @@
+{
+  "_doc": "The six rear-panel drawings on manual pages 1–2 (pdf pages 3–4) and the IMPEDANCE SELECTOR warning box. `panels` has one entry per drawing. The R, T drawing (pdf page 3) is the only one that shows the whole panel, so its `features` list every labelled jack group, terminal, switch and outlet: `label` is the legend as printed (rows and section names joined with '; '; text in round brackets and lower case is my description of something unlabelled), `group` the printed section heading, `at` the centre of the group and `jacks[]` the centre of each individual jack/terminal, `type`, `direction` (in/out as seen from the amplifier), `what` (technician one-liner) and `beginner` (plain one-liner; not printed in the manual; see `beginnerSrc`). The five drawings on pdf page 4 are cropped to the right-hand part of the panel; their `features` list what differs or is market-specific plus the visible speaker/coupler blocks, and `differences` says in words how each variant differs. IMPORTANT legibility note: the drawings are small 1-bit line art whose lettering is only 6–9 px high in the 300-dpi scan. Every feature therefore carries `read`: 'clear' (legible), 'partial' (legible with care at 4–6× enlargement, confirmed by context such as the front-panel input names) or 'poor' (read from word shapes only → also `uncertain: true` with a `note`). `ratingPlate.lines` is the rating legend as drawn. `impedanceSelector` holds the two minimum-impedance tables printed beside the switch (uncertain digits flagged). `impedanceSelectorWarning` is the WARNING box on manual page 2, verbatim, with its figure. Each panel also has `captionBbox` (the printed '▼ X model' caption), `coverage` (how much of the panel the drawing shows) and `ratingPlate`; each feature has `src` whose bbox is the feature's own `bbox` when it has one, otherwise a box drawn around its jack points (a locating region, not a printed frame). `marketSummary` restates the variant differences as a table (derived). Coordinates are page pixels; bbox = [x, y, w, h], at = [cx, cy].",
+  "_task": "T01",
+  "_pages": [
+    3,
+    4
+  ],
+  "heading": {
+    "text": "REAR PANELS",
+    "src": {
+      "pdfPage": 3,
+      "manualPage": "1",
+      "bbox": [
+        215,
+        1985,
+        495,
+        56
+      ]
+    }
+  },
+  "orientation": {
+    "note": "All drawings show the amplifier from behind, so the RIGHT-channel jacks and terminals are drawn on the LEFT of each pair (legends read 'R … L').",
+    "kind": "derived",
+    "basis": "R/L markers over the jack columns and beside the speaker terminals",
+    "confidence": "high"
+  },
+  "panels": [
+    {
+      "id": "RT",
+      "models": [
+        "R",
+        "T"
+      ],
+      "caption": "▼ R, T models",
+      "captionBbox": [
+        222,
+        2105,
+        296,
+        53
+      ],
+      "pdfPage": 3,
+      "manualPage": "1",
+      "bbox": [
+        222,
+        2195,
+        1990,
+        845
+      ],
+      "coverage": "Complete rear panel: the only drawing that shows every jack.",
+      "differences": "General (R) and China (T) models. Multi-voltage: a rotary VOLTAGE SELECTOR (110/120/220/240 V) sits to the left of the AC outlets, no other model has one. Three flat-blade AC OUTLETS: two SWITCHED (100W MAX. TOTAL) and one UNSWITCHED (200 W per the specification page). A PAL/NTSC slide switch beside the video jacks (these models handle both TV standards). Rating legend '110/120/220/240 VOLTS … 50/60Hz' with the double-insulation symbol. No safety-agency caution labels and no interference-compliance notice. The power cord is not marked 'MAINS'.",
+      "differencesSrc": {
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "comparison of the six rear-panel drawings with each other and with the Power Supply / AC Outlets lines of the specification page"
+      },
+      "ratingPlate": {
+        "lines": [
+          "YAMAHA  MODEL NO. DSP-A1",
+          "110/120/220/240 VOLTS",
+          "450 WATTS  50/60Hz ~",
+          "YAMAHA CORPORATION",
+          "MADE IN JAPAN"
+        ],
+        "symbols": [
+          "square-in-square (Class II, double insulation)"
+        ],
+        "bbox": [
+          1675,
+          2507,
+          290,
+          108
+        ],
+        "uncertain": true,
+        "note": "Wattage reads '4?0 WATTS' (first digit a 4; middle digit 5, 6 or 8; best reading 450). The specification page gives 500W for this model: unresolved discrepancy between the drawing and the table. The model number is drawn as 'DSP-A' with the final character lost."
+      },
+      "features": [
+        {
+          "id": "rf-ld",
+          "label": "[DD] DIGITAL RF SIGNAL: LD",
+          "group": "DOLBY DIGITAL RF SIGNAL",
+          "at": [
+            334,
+            2321
+          ],
+          "type": "RCA jack",
+          "direction": "in",
+          "what": "Dolby Digital (AC-3) RF input for a LaserDisc player's AC-3 RF output; feeds the AC-3 RF demodulator.",
+          "beginner": "A special input for LaserDisc players. LaserDiscs carried Dolby Digital sound as a radio-frequency signal, so it needs its own jack and its own decoder circuit inside the amplifier.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "labelNote": "Heading is the Dolby double-D symbol followed by 'DIGITAL' over 'RF SIGNAL'; the jack is marked LD.",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              300,
+              2287,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "coax-cd",
+          "label": "CD (COAXIAL)",
+          "group": "DIGITAL SIGNAL / COAXIAL",
+          "at": [
+            334,
+            2386
+          ],
+          "type": "RCA jack",
+          "direction": "in",
+          "what": "Coaxial digital audio input assigned to CD.",
+          "beginner": "Digital sound input from a CD player, over an ordinary single RCA cable (the sound travels as numbers, not as an analogue wave).",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              300,
+              2352,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "coax-tvdbs",
+          "label": "TV/DBS (COAXIAL)",
+          "group": "DIGITAL SIGNAL / COAXIAL",
+          "at": [
+            334,
+            2450
+          ],
+          "type": "RCA jack",
+          "direction": "in",
+          "what": "Coaxial digital audio input assigned to TV/DBS.",
+          "beginner": "Digital sound input from a TV or satellite tuner, over a single RCA cable.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              300,
+              2416,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "coax-dvd",
+          "label": "DVD/VCR 3 (COAXIAL)",
+          "group": "DIGITAL SIGNAL / COAXIAL",
+          "at": [
+            334,
+            2514
+          ],
+          "type": "RCA jack",
+          "direction": "in",
+          "what": "Coaxial digital audio input assigned to DVD/VCR 3.",
+          "beginner": "Digital sound input from a DVD player, over a single RCA cable. This is the usual way Dolby Digital or DTS film sound gets into the amplifier.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "labelNote": "The word COAXIAL is printed under these three jacks and OPTICAL directly below it, with a dividing line between the two groups.",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              300,
+              2480,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "opt-cd",
+          "label": "CD (OPTICAL)",
+          "group": "DIGITAL SIGNAL / OPTICAL",
+          "at": [
+            337,
+            2579
+          ],
+          "type": "optical (square) jack",
+          "direction": "in",
+          "what": "Optical digital audio input assigned to CD.",
+          "beginner": "Digital sound input from a CD player over an optical (light-pipe) cable.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              303,
+              2545,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "opt-md-play",
+          "label": "MD/TAPE 1: PLAY (OPTICAL)",
+          "group": "DIGITAL SIGNAL / OPTICAL",
+          "at": [
+            337,
+            2643
+          ],
+          "type": "optical (square) jack",
+          "direction": "in",
+          "what": "Optical digital input from an MD (or other digital) recorder's output.",
+          "beginner": "Digital sound coming back from a MiniDisc recorder when you play a disc.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              303,
+              2609,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "opt-md-rec",
+          "label": "MD/TAPE 1: REC (OPTICAL)",
+          "group": "DIGITAL SIGNAL / OPTICAL",
+          "at": [
+            337,
+            2707
+          ],
+          "type": "optical (square) jack",
+          "direction": "out",
+          "what": "Optical digital output to an MD (or other digital) recorder's input.",
+          "beginner": "The one digital OUTPUT here: sends digital sound to a MiniDisc recorder for recording.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              303,
+              2673,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "opt-ld",
+          "label": "LD (OPTICAL)",
+          "group": "DIGITAL SIGNAL / OPTICAL",
+          "at": [
+            337,
+            2772
+          ],
+          "type": "optical (square) jack",
+          "direction": "in",
+          "what": "Optical digital audio input assigned to LD.",
+          "beginner": "Digital (PCM) sound input from a LaserDisc player over an optical cable.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              303,
+              2738,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "opt-tvdbs",
+          "label": "TV/DBS (OPTICAL)",
+          "group": "DIGITAL SIGNAL / OPTICAL",
+          "at": [
+            338,
+            2836
+          ],
+          "type": "optical (square) jack",
+          "direction": "in",
+          "what": "Optical digital audio input assigned to TV/DBS.",
+          "beginner": "Digital sound input from a TV or satellite tuner over an optical cable.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              304,
+              2802,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "opt-dvd",
+          "label": "DVD/VCR 3 (OPTICAL)",
+          "group": "DIGITAL SIGNAL / OPTICAL",
+          "at": [
+            338,
+            2900
+          ],
+          "type": "optical (square) jack",
+          "direction": "in",
+          "what": "Optical digital audio input assigned to DVD/VCR 3.",
+          "beginner": "Digital sound input from a DVD player over an optical cable.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              304,
+              2866,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "lbl-digital",
+          "label": "DIGITAL SIGNAL",
+          "group": "DIGITAL SIGNAL",
+          "at": [
+            357,
+            2959
+          ],
+          "type": "section label",
+          "direction": null,
+          "what": "Label printed under the whole digital-jack block (coaxial + optical).",
+          "beginner": "Names the left-hand block of jacks: everything in it carries digital sound.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              323,
+              2925,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "gnd",
+          "label": "GND",
+          "group": "AUDIO SIGNAL",
+          "at": [
+            439,
+            2321
+          ],
+          "type": "screw terminal",
+          "direction": null,
+          "what": "Ground terminal for the turntable's earth lead.",
+          "beginner": "A screw for the thin earth wire that comes with a record player. Connecting it stops the loud hum a turntable otherwise makes.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              405,
+              2287,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "phono",
+          "label": "PHONO",
+          "group": "AUDIO SIGNAL",
+          "at": [
+            573,
+            2321
+          ],
+          "type": "RCA jack pair (R, L)",
+          "direction": "in",
+          "what": "Phono MM input (2.5 mV / 47 kΩ per the specification page) to the RIAA equaliser.",
+          "beginner": "Input for a record player with a moving-magnet cartridge. It is about 60 times as sensitive as an ordinary line input (2.5 mV against 150 mV for full output, per the specification page), never plug a CD player in here.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "R",
+              "at": [
+                541,
+                2321
+              ]
+            },
+            {
+              "signal": "L",
+              "at": [
+                605,
+                2321
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              507,
+              2287,
+              132,
+              68
+            ]
+          }
+        },
+        {
+          "id": "cd",
+          "label": "[1] CD",
+          "group": "AUDIO SIGNAL",
+          "at": [
+            573,
+            2385
+          ],
+          "type": "RCA jack pair (R, L)",
+          "direction": "in",
+          "what": "Analogue line input, CD (150 mV / 47 kΩ).",
+          "beginner": "Ordinary stereo sound input from a CD player.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "R",
+              "at": [
+                541,
+                2385
+              ]
+            },
+            {
+              "signal": "L",
+              "at": [
+                605,
+                2385
+              ]
+            }
+          ],
+          "labelNote": "The boxed numbers 1–4 beside the audio jacks are Yamaha's connection-guide numbers (matching numbers on its other components).",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              507,
+              2351,
+              132,
+              68
+            ]
+          }
+        },
+        {
+          "id": "tuner",
+          "label": "[2] TUNER",
+          "group": "AUDIO SIGNAL",
+          "at": [
+            573,
+            2450
+          ],
+          "type": "RCA jack pair (R, L)",
+          "direction": "in",
+          "what": "Analogue line input, TUNER.",
+          "beginner": "Stereo sound input from a radio tuner.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "R",
+              "at": [
+                541,
+                2450
+              ]
+            },
+            {
+              "signal": "L",
+              "at": [
+                605,
+                2450
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              507,
+              2416,
+              132,
+              68
+            ]
+          }
+        },
+        {
+          "id": "md-play",
+          "label": "[3] PLAY: MD/TAPE 1",
+          "group": "AUDIO SIGNAL",
+          "at": [
+            573,
+            2514
+          ],
+          "type": "RCA jack pair (R, L)",
+          "direction": "in",
+          "what": "Analogue line input from recorder 1 (MD/TAPE 1) playback.",
+          "beginner": "Sound coming back from the first tape deck or MiniDisc recorder when it plays.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "R",
+              "at": [
+                541,
+                2514
+              ]
+            },
+            {
+              "signal": "L",
+              "at": [
+                605,
+                2514
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              507,
+              2480,
+              132,
+              68
+            ]
+          }
+        },
+        {
+          "id": "md-rec",
+          "label": "[4] REC: MD/TAPE 1",
+          "group": "AUDIO SIGNAL",
+          "at": [
+            573,
+            2577
+          ],
+          "type": "RCA jack pair (R, L)",
+          "direction": "out",
+          "what": "Analogue REC OUT to recorder 1 (150 mV / 1 kΩ).",
+          "beginner": "Sound sent out to the first tape deck or MiniDisc recorder for recording.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "R",
+              "at": [
+                541,
+                2577
+              ]
+            },
+            {
+              "signal": "L",
+              "at": [
+                605,
+                2577
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              507,
+              2543,
+              132,
+              68
+            ]
+          }
+        },
+        {
+          "id": "tape2-play",
+          "label": "[3] PLAY: TAPE 2",
+          "group": "AUDIO SIGNAL",
+          "at": [
+            573,
+            2642
+          ],
+          "type": "RCA jack pair (R, L)",
+          "direction": "in",
+          "what": "Analogue line input from recorder 2 (TAPE 2) playback; selected with the TAPE 2 MON button.",
+          "beginner": "Sound coming back from a second tape deck. The front-panel TAPE 2 MON button lets you listen to it.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "R",
+              "at": [
+                541,
+                2642
+              ]
+            },
+            {
+              "signal": "L",
+              "at": [
+                605,
+                2642
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              507,
+              2608,
+              132,
+              68
+            ]
+          }
+        },
+        {
+          "id": "tape2-rec",
+          "label": "[4] REC: TAPE 2",
+          "group": "AUDIO SIGNAL",
+          "at": [
+            573,
+            2706
+          ],
+          "type": "RCA jack pair (R, L)",
+          "direction": "out",
+          "what": "Analogue REC OUT to recorder 2.",
+          "beginner": "Sound sent out to the second tape deck for recording.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "R",
+              "at": [
+                541,
+                2706
+              ]
+            },
+            {
+              "signal": "L",
+              "at": [
+                605,
+                2706
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              507,
+              2672,
+              132,
+              68
+            ]
+          }
+        },
+        {
+          "id": "ext-main",
+          "label": "EXTERNAL DECODER INPUT: MAIN",
+          "group": "EXTERNAL DECODER INPUT",
+          "at": [
+            574,
+            2771
+          ],
+          "type": "RCA jack pair (R, L)",
+          "direction": "in",
+          "what": "Discrete 6-channel input: main L/R.",
+          "beginner": "Part of a six-jack input for an outboard surround decoder: here its main left and right outputs. Selected with the TAPE 2 MON / EXT. DECODER button.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "jacks": [
+            {
+              "signal": "R",
+              "at": [
+                542,
+                2771
+              ]
+            },
+            {
+              "signal": "L",
+              "at": [
+                607,
+                2771
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              508,
+              2737,
+              133,
+              68
+            ]
+          }
+        },
+        {
+          "id": "ext-sub",
+          "label": "EXTERNAL DECODER INPUT: SUB WOOFER",
+          "group": "EXTERNAL DECODER INPUT",
+          "at": [
+            542,
+            2835
+          ],
+          "type": "RCA jack",
+          "direction": "in",
+          "what": "Discrete 6-channel input: subwoofer (LFE).",
+          "beginner": "The external decoder's subwoofer (deep bass) output goes here.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              508,
+              2801,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "ext-center",
+          "label": "EXTERNAL DECODER INPUT: CENTER",
+          "group": "EXTERNAL DECODER INPUT",
+          "at": [
+            607,
+            2835
+          ],
+          "type": "RCA jack",
+          "direction": "in",
+          "what": "Discrete 6-channel input: center.",
+          "beginner": "The external decoder's center-speaker output goes here.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              573,
+              2801,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "ext-surround",
+          "label": "EXTERNAL DECODER INPUT: SURROUND",
+          "group": "EXTERNAL DECODER INPUT",
+          "at": [
+            574,
+            2899
+          ],
+          "type": "RCA jack pair (R, L)",
+          "direction": "in",
+          "what": "Discrete 6-channel input: surround L/R.",
+          "beginner": "The external decoder's two surround (rear) outputs go here.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "poor",
+          "jacks": [
+            {
+              "signal": "R",
+              "at": [
+                542,
+                2899
+              ]
+            },
+            {
+              "signal": "L",
+              "at": [
+                607,
+                2899
+              ]
+            }
+          ],
+          "uncertain": true,
+          "note": "The word beside this pair is printed white-on-black and is too filled-in to read with certainty; 'SURROUND' fits its length and the layout (MAIN / SUB WOOFER + CENTER / surround).",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              508,
+              2865,
+              133,
+              68
+            ]
+          }
+        },
+        {
+          "id": "av-ld",
+          "label": "LD",
+          "group": "AUDIO SIGNAL + VIDEO SIGNAL",
+          "at": [
+            800,
+            2321
+          ],
+          "type": "RCA pair + video + S-video",
+          "direction": "in",
+          "what": "LaserDisc input: analogue audio R/L, composite video, S-video.",
+          "beginner": "Picture and sound input from a LaserDisc player. Each video source has four jacks in a row: right and left sound, ordinary (composite) video and the higher-quality S-video.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "audio R",
+              "at": [
+                680,
+                2321
+              ]
+            },
+            {
+              "signal": "audio L",
+              "at": [
+                742,
+                2321
+              ]
+            },
+            {
+              "signal": "video (composite)",
+              "at": [
+                859,
+                2321
+              ]
+            },
+            {
+              "signal": "S video",
+              "at": [
+                937,
+                2321
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              646,
+              2287,
+              325,
+              68
+            ]
+          }
+        },
+        {
+          "id": "av-tvdbs",
+          "label": "TV/DBS",
+          "group": "AUDIO SIGNAL + VIDEO SIGNAL",
+          "at": [
+            800,
+            2385
+          ],
+          "type": "RCA pair + video + S-video",
+          "direction": "in",
+          "what": "TV / satellite input: audio R/L, composite video, S-video.",
+          "beginner": "Picture and sound input from a TV tuner or satellite receiver.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "audio R",
+              "at": [
+                680,
+                2385
+              ]
+            },
+            {
+              "signal": "audio L",
+              "at": [
+                742,
+                2385
+              ]
+            },
+            {
+              "signal": "video (composite)",
+              "at": [
+                859,
+                2385
+              ]
+            },
+            {
+              "signal": "S video",
+              "at": [
+                937,
+                2385
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              646,
+              2351,
+              325,
+              68
+            ]
+          }
+        },
+        {
+          "id": "av-vcr1-in",
+          "label": "VCR 1: IN",
+          "group": "AUDIO SIGNAL + VIDEO SIGNAL",
+          "at": [
+            800,
+            2450
+          ],
+          "type": "RCA pair + video + S-video",
+          "direction": "in",
+          "what": "VCR 1 playback input.",
+          "beginner": "Picture and sound coming from the first video recorder.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "audio R",
+              "at": [
+                680,
+                2450
+              ]
+            },
+            {
+              "signal": "audio L",
+              "at": [
+                742,
+                2450
+              ]
+            },
+            {
+              "signal": "video (composite)",
+              "at": [
+                859,
+                2450
+              ]
+            },
+            {
+              "signal": "S video",
+              "at": [
+                937,
+                2450
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              646,
+              2416,
+              325,
+              68
+            ]
+          }
+        },
+        {
+          "id": "av-vcr1-out",
+          "label": "VCR 1: OUT",
+          "group": "AUDIO SIGNAL + VIDEO SIGNAL",
+          "at": [
+            800,
+            2514
+          ],
+          "type": "RCA pair + video + S-video",
+          "direction": "out",
+          "what": "VCR 1 record output.",
+          "beginner": "Picture and sound sent to the first video recorder for recording.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "audio R",
+              "at": [
+                680,
+                2514
+              ]
+            },
+            {
+              "signal": "audio L",
+              "at": [
+                742,
+                2514
+              ]
+            },
+            {
+              "signal": "video (composite)",
+              "at": [
+                859,
+                2514
+              ]
+            },
+            {
+              "signal": "S video",
+              "at": [
+                937,
+                2514
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              646,
+              2480,
+              325,
+              68
+            ]
+          }
+        },
+        {
+          "id": "av-vcr2-in",
+          "label": "VCR 2: IN",
+          "group": "AUDIO SIGNAL + VIDEO SIGNAL",
+          "at": [
+            800,
+            2577
+          ],
+          "type": "RCA pair + video + S-video",
+          "direction": "in",
+          "what": "VCR 2 playback input.",
+          "beginner": "Picture and sound coming from the second video recorder.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "audio R",
+              "at": [
+                680,
+                2577
+              ]
+            },
+            {
+              "signal": "audio L",
+              "at": [
+                742,
+                2577
+              ]
+            },
+            {
+              "signal": "video (composite)",
+              "at": [
+                859,
+                2577
+              ]
+            },
+            {
+              "signal": "S video",
+              "at": [
+                937,
+                2577
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              646,
+              2543,
+              325,
+              68
+            ]
+          }
+        },
+        {
+          "id": "av-vcr2-out",
+          "label": "VCR 2: OUT",
+          "group": "AUDIO SIGNAL + VIDEO SIGNAL",
+          "at": [
+            800,
+            2642
+          ],
+          "type": "RCA pair + video + S-video",
+          "direction": "out",
+          "what": "VCR 2 record output.",
+          "beginner": "Picture and sound sent to the second video recorder for recording.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "audio R",
+              "at": [
+                680,
+                2642
+              ]
+            },
+            {
+              "signal": "audio L",
+              "at": [
+                742,
+                2642
+              ]
+            },
+            {
+              "signal": "video (composite)",
+              "at": [
+                859,
+                2642
+              ]
+            },
+            {
+              "signal": "S video",
+              "at": [
+                937,
+                2642
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              646,
+              2608,
+              325,
+              68
+            ]
+          }
+        },
+        {
+          "id": "av-dvd-in",
+          "label": "DVD/VCR 3: IN",
+          "group": "AUDIO SIGNAL + VIDEO SIGNAL",
+          "at": [
+            800,
+            2706
+          ],
+          "type": "RCA pair + video + S-video",
+          "direction": "in",
+          "what": "DVD player / VCR 3 input.",
+          "beginner": "Picture and sound coming from a DVD player (or a third video recorder).",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "audio R",
+              "at": [
+                680,
+                2706
+              ]
+            },
+            {
+              "signal": "audio L",
+              "at": [
+                742,
+                2706
+              ]
+            },
+            {
+              "signal": "video (composite)",
+              "at": [
+                859,
+                2706
+              ]
+            },
+            {
+              "signal": "S video",
+              "at": [
+                937,
+                2706
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              646,
+              2672,
+              325,
+              68
+            ]
+          }
+        },
+        {
+          "id": "av-dvd-out",
+          "label": "DVD/VCR 3: OUT",
+          "group": "AUDIO SIGNAL + VIDEO SIGNAL",
+          "at": [
+            800,
+            2771
+          ],
+          "type": "RCA pair + video + S-video",
+          "direction": "out",
+          "what": "VCR 3 record output; its video jacks can be re-assigned as a second monitor output (SET MENU 10, VCR3 VIDEO OUT).",
+          "beginner": "Picture and sound sent to a third video recorder, or, if you choose so in the SET MENU, a second picture output for another TV.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "audio R",
+              "at": [
+                680,
+                2771
+              ]
+            },
+            {
+              "signal": "audio L",
+              "at": [
+                742,
+                2771
+              ]
+            },
+            {
+              "signal": "video (composite)",
+              "at": [
+                859,
+                2771
+              ]
+            },
+            {
+              "signal": "S video",
+              "at": [
+                937,
+                2771
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              646,
+              2737,
+              325,
+              68
+            ]
+          }
+        },
+        {
+          "id": "monitor-out",
+          "label": "MONITOR OUT",
+          "group": "VIDEO SIGNAL",
+          "at": [
+            898,
+            2835
+          ],
+          "type": "video + S-video",
+          "direction": "out",
+          "what": "Monitor output to the TV: composite video and S-video (1 Vp-p / 75 Ω).",
+          "beginner": "The picture output that goes to your television. If there is no picture from any source, this path and the video board are where to look.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "video (composite)",
+              "at": [
+                860,
+                2835
+              ]
+            },
+            {
+              "signal": "S video",
+              "at": [
+                937,
+                2835
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              826,
+              2801,
+              145,
+              68
+            ]
+          }
+        },
+        {
+          "id": "note-vcr3",
+          "label": "DVD / VCR 3 OUT CAN BE USED AS A SECOND MONITOR OUT, IF SELECTED BY SET MENU.",
+          "group": "VIDEO SIGNAL",
+          "at": [
+            1049,
+            2770
+          ],
+          "type": "printed note box",
+          "direction": null,
+          "what": "Note box joined by a line to the DVD/VCR 3 OUT video jacks; refers to SET MENU item 10 (VCR3 VIDEO OUT: REC OUT / MONITOR).",
+          "beginner": "A reminder printed on the panel: the DVD/VCR 3 output can double as a second TV output; set in the SET MENU (item 10).",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "poor",
+          "uncertain": true,
+          "bbox": [
+            989,
+            2741,
+            121,
+            59
+          ],
+          "note": "Only the first line ('DVD / VCR 3 OUT') is clearly legible; the remaining three lines are read from word shapes and agree with SET MENU item 10 on manual page 5. Treat the exact wording as uncertain.",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              989,
+              2741,
+              121,
+              59
+            ]
+          }
+        },
+        {
+          "id": "pal-ntsc",
+          "label": "PAL / NTSC (switch)",
+          "group": "VIDEO SIGNAL",
+          "at": [
+            1029,
+            2868
+          ],
+          "type": "slide switch",
+          "direction": null,
+          "what": "TV-standard selector. Present on this R, T drawing; the specification page gives NTSC/PAL for R, T models only.",
+          "beginner": "Sets which television system the amplifier's on-screen display and video circuits work in: PAL or NTSC. Only the General and China models have it, because they are sold in countries using either system.",
+          "beginnerSrc": {
+            "kind": "derived",
+            "confidence": "medium",
+            "basis": "switch legend on the drawing + 'Video Signal Type (R, T models) NTSC/PAL' on the specification page"
+          },
+          "read": "poor",
+          "uncertain": true,
+          "note": "Two short words over a small slide switch; they read as 'PAL' and 'NTSC'. This part of the panel is not shown on the other models' (cropped) drawings.",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              995,
+              2834,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "spk-caution",
+          "label": "SPEAKERS, CAUTION: SEE INSTRUCTION MANUAL FOR CORRECT SETTING.",
+          "group": "SPEAKERS",
+          "at": [
+            1327,
+            2285
+          ],
+          "type": "printed caution",
+          "direction": null,
+          "what": "Caution line under the SPEAKERS heading, pointing the user to the impedance-selector instructions.",
+          "beginner": "A warning printed on the panel: read the instructions before connecting speakers, because the IMPEDANCE SELECTOR must suit them.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "poor",
+          "uncertain": true,
+          "bbox": [
+            1190,
+            2252,
+            280,
+            46
+          ],
+          "note": "'SPEAKERS' and 'CAUTION' are legible; the rest of the line is read from word shapes.",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1190,
+              2252,
+              280,
+              46
+            ]
+          }
+        },
+        {
+          "id": "spk-main",
+          "label": "MAIN (R, L)",
+          "group": "SPEAKERS",
+          "at": [
+            1116,
+            2410
+          ],
+          "type": "binding posts (+/–) ×2",
+          "direction": "out",
+          "what": "Main right and left speaker terminals (110 W + 110 W, 8 Ω).",
+          "beginner": "Screw terminals for the two main (front left and right) speakers. Red is +, black is –. A stray strand of wire bridging + and – here is one of the commonest causes of a blown output stage.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "R +",
+              "at": [
+                1060,
+                2366
+              ]
+            },
+            {
+              "signal": "R –",
+              "at": [
+                1060,
+                2455
+              ]
+            },
+            {
+              "signal": "L +",
+              "at": [
+                1174,
+                2366
+              ]
+            },
+            {
+              "signal": "L –",
+              "at": [
+                1174,
+                2455
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1026,
+              2332,
+              182,
+              157
+            ]
+          }
+        },
+        {
+          "id": "spk-center",
+          "label": "CENTER (A, B)",
+          "group": "SPEAKERS",
+          "at": [
+            1435,
+            2410
+          ],
+          "type": "binding posts (+/–) ×2",
+          "direction": "out",
+          "what": "Two sets of center-speaker terminals, A and B, fed from the single center amplifier (110 W) through the A+B / A OR B switch.",
+          "beginner": "Terminals for the center speaker (dialogue). There are two sets, A and B, so that two center speakers, for example one above and one below the screen, can be used.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "A +",
+              "at": [
+                1377,
+                2366
+              ]
+            },
+            {
+              "signal": "A –",
+              "at": [
+                1377,
+                2455
+              ]
+            },
+            {
+              "signal": "B +",
+              "at": [
+                1492,
+                2366
+              ]
+            },
+            {
+              "signal": "B –",
+              "at": [
+                1492,
+                2455
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1343,
+              2332,
+              183,
+              157
+            ]
+          }
+        },
+        {
+          "id": "spk-center-sw",
+          "label": "A+B / A OR B (center speaker switch)",
+          "group": "SPEAKERS",
+          "at": [
+            1576,
+            2365
+          ],
+          "type": "slide switch",
+          "direction": null,
+          "what": "Slide switch beside the CENTER terminals, positions marked 'A+B' and 'A OR B'.",
+          "beginner": "Tells the amplifier whether two center speakers (A+B) or just one (A or B) are connected.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1542,
+              2331,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "spk-front",
+          "label": "FRONT (R, L)",
+          "group": "SPEAKERS",
+          "at": [
+            1116,
+            2585
+          ],
+          "type": "binding posts (+/–) ×2",
+          "direction": "out",
+          "what": "Front-effect speaker terminals (35 W + 35 W, 8 Ω).",
+          "beginner": "Terminals for the two extra 'front effect' speakers that Yamaha's sound-field programs use. These channels are much less powerful (35 W) than the others.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "R +",
+              "at": [
+                1060,
+                2541
+              ]
+            },
+            {
+              "signal": "R –",
+              "at": [
+                1060,
+                2629
+              ]
+            },
+            {
+              "signal": "L +",
+              "at": [
+                1174,
+                2541
+              ]
+            },
+            {
+              "signal": "L –",
+              "at": [
+                1174,
+                2629
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1026,
+              2507,
+              182,
+              156
+            ]
+          }
+        },
+        {
+          "id": "spk-rear",
+          "label": "REAR (SURROUND) (R, L)",
+          "group": "SPEAKERS",
+          "at": [
+            1435,
+            2585
+          ],
+          "type": "binding posts (+/–) ×2",
+          "direction": "out",
+          "what": "Rear / surround speaker terminals (110 W + 110 W, 8 Ω). '(SURROUND)' is printed under the pair.",
+          "beginner": "Terminals for the two rear (surround) speakers.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "jacks": [
+            {
+              "signal": "R +",
+              "at": [
+                1377,
+                2541
+              ]
+            },
+            {
+              "signal": "R –",
+              "at": [
+                1377,
+                2629
+              ]
+            },
+            {
+              "signal": "L +",
+              "at": [
+                1492,
+                2541
+              ]
+            },
+            {
+              "signal": "L –",
+              "at": [
+                1492,
+                2629
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1343,
+              2507,
+              183,
+              156
+            ]
+          }
+        },
+        {
+          "id": "pre-main",
+          "label": "COUPLER, MAIN CH: PRE OUT / MAIN IN",
+          "group": "COUPLER",
+          "at": [
+            1262,
+            2797
+          ],
+          "type": "RCA jacks ×4 (L upper, R lower)",
+          "direction": "out + in",
+          "what": "Main-channel preamp outputs and power-amp inputs, normally bridged by U-shaped coupler bars. PRE OUT 1 V / 1.2 kΩ; MAIN IN 1.0 V / 47 kΩ (specification page).",
+          "beginner": "Two pairs of jacks joined by small metal jumpers. The jumpers carry the signal from the preamplifier half of the unit (PRE OUT) into its main power amplifiers (MAIN IN). If a jumper is missing or loose, that main channel is silent, a classic 'no sound' fault that needs no repair. For testing, pulling the jumpers lets you feed a signal straight into the power amplifier.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "jacks": [
+            {
+              "signal": "PRE OUT L",
+              "at": [
+                1231,
+                2764
+              ]
+            },
+            {
+              "signal": "PRE OUT R",
+              "at": [
+                1231,
+                2829
+              ]
+            },
+            {
+              "signal": "MAIN IN L",
+              "at": [
+                1294,
+                2764
+              ]
+            },
+            {
+              "signal": "MAIN IN R",
+              "at": [
+                1294,
+                2829
+              ]
+            }
+          ],
+          "note": "'COUPLER' is the heading printed above this block.",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1197,
+              2730,
+              131,
+              133
+            ]
+          }
+        },
+        {
+          "id": "pre-center",
+          "label": "CENTER: OUT / OUT + IN",
+          "group": "COUPLER",
+          "at": [
+            1378,
+            2797
+          ],
+          "type": "RCA jacks ×3",
+          "direction": "out + in",
+          "what": "Three jacks inside an L-shaped outline: an upper OUT (spare center pre-out) and a lower OUT/IN pair (center pre-out bridged to the center power-amp input). The block diagram (manual pages 40–41) confirms: Q307 → two CENTER output jacks in parallel, one of them coupled to the center power-amplifier input jack.",
+          "beginner": "The center channel has the same out-and-back-in jumper arrangement as the main channels (lower two jacks), plus one extra output jack (upper) for feeding another amplifier.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "jacks": [
+            {
+              "signal": "CENTER OUT (upper)",
+              "at": [
+                1357,
+                2764
+              ]
+            },
+            {
+              "signal": "CENTER OUT (lower, coupler)",
+              "at": [
+                1357,
+                2829
+              ]
+            },
+            {
+              "signal": "CENTER IN (lower, coupler)",
+              "at": [
+                1421,
+                2829
+              ]
+            }
+          ],
+          "whatSrc": {
+            "kind": "derived",
+            "confidence": "high",
+            "basis": "partition lines and OUT/IN legends on the drawing, cross-checked with the block diagram on pdf page 41 (CENTER: two output jacks from Q307, one linked to the power-amplifier input jack)"
+          },
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1323,
+              2730,
+              132,
+              133
+            ]
+          }
+        },
+        {
+          "id": "pre-sub",
+          "label": "SUBWOOFER: MONO / SPLIT",
+          "group": "COUPLER",
+          "at": [
+            1453,
+            2764
+          ],
+          "type": "RCA jacks ×3",
+          "direction": "out",
+          "what": "Subwoofer line outputs: one MONO jack (4.0 V / 1.2 kΩ) and a SPLIT L/R pair (2.0 V / 1.2 kΩ), low-pass filtered at 90 Hz, 24 dB/oct.",
+          "beginner": "Outputs for powered subwoofers: one combined (MONO) jack, or a left/right pair (SPLIT) if you run two subwoofers. There is no subwoofer power amplifier inside the DSP-A1.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "jacks": [
+            {
+              "signal": "MONO",
+              "at": [
+                1421,
+                2764
+              ]
+            },
+            {
+              "signal": "SPLIT L",
+              "at": [
+                1485,
+                2764
+              ]
+            },
+            {
+              "signal": "SPLIT R",
+              "at": [
+                1485,
+                2829
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1387,
+              2730,
+              132,
+              133
+            ]
+          }
+        },
+        {
+          "id": "pre-front",
+          "label": "FRONT (pre out)",
+          "group": "COUPLER",
+          "at": [
+            1550,
+            2797
+          ],
+          "type": "RCA jack pair (L upper, R lower)",
+          "direction": "out",
+          "what": "Front-effect channel pre-outs (1 V / 1.2 kΩ).",
+          "beginner": "Line outputs of the two front-effect channels, for an external amplifier.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "jacks": [
+            {
+              "signal": "L",
+              "at": [
+                1550,
+                2764
+              ]
+            },
+            {
+              "signal": "R",
+              "at": [
+                1550,
+                2829
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1516,
+              2730,
+              68,
+              133
+            ]
+          }
+        },
+        {
+          "id": "pre-rear",
+          "label": "REAR (SURROUND) (pre out)",
+          "group": "COUPLER",
+          "at": [
+            1615,
+            2797
+          ],
+          "type": "RCA jack pair (L upper, R lower)",
+          "direction": "out",
+          "what": "Rear/surround channel pre-outs (1 V / 1.2 kΩ).",
+          "beginner": "Line outputs of the two rear (surround) channels, for an external amplifier.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "jacks": [
+            {
+              "signal": "L",
+              "at": [
+                1615,
+                2764
+              ]
+            },
+            {
+              "signal": "R",
+              "at": [
+                1615,
+                2829
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1581,
+              2730,
+              68,
+              133
+            ]
+          }
+        },
+        {
+          "id": "lic-dts",
+          "label": "MANUFACTURED UNDER LICENSE FROM DTS TECHNOLOGY LLC. ...",
+          "group": "printed text",
+          "at": [
+            905,
+            2925
+          ],
+          "type": "printed licence text",
+          "direction": null,
+          "what": "Five-line DTS licence statement printed on the panel under the video jacks (same wording as on the specification page).",
+          "beginner": "Legal small print about the DTS decoder.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "poor",
+          "uncertain": true,
+          "bbox": [
+            718,
+            2888,
+            385,
+            76
+          ],
+          "note": "Legible only in outline; the first line and the words 'DTS' and 'LLC. ALL RIGHTS RESERVED.' can be made out. Full wording is on the specification page (specs.json → legal).",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              718,
+              2888,
+              385,
+              76
+            ]
+          }
+        },
+        {
+          "id": "lic-dolby",
+          "label": "MANUFACTURED UNDER LICENSE FROM DOLBY LABORATORIES LICENSING CORPORATION. ...",
+          "group": "printed text",
+          "at": [
+            1355,
+            2922
+          ],
+          "type": "printed licence text",
+          "direction": null,
+          "what": "Four-line Dolby licence statement printed under the COUPLER jacks.",
+          "beginner": "Legal small print about the Dolby decoders.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "poor",
+          "uncertain": true,
+          "bbox": [
+            1146,
+            2890,
+            420,
+            62
+          ],
+          "note": "Legible only in outline. Full wording is on the specification page (specs.json → legal).",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1146,
+              2890,
+              420,
+              62
+            ]
+          }
+        },
+        {
+          "id": "power-cord",
+          "label": "(power cord entry)",
+          "group": "mains",
+          "at": [
+            1775,
+            2305
+          ],
+          "type": "captive mains lead + strain relief",
+          "direction": "in",
+          "what": "Captive AC power cord and its strain-relief bushing; unlabelled on this drawing (marked 'MAINS' on the A, B and G drawings).",
+          "beginner": "Where the mains lead enters the amplifier. Everything connected to it inside is at mains voltage.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "clear",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1741,
+              2271,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "impedance-selector",
+          "label": "IMPEDANCE SELECTOR: SET BEFORE POWER ON",
+          "group": "IMPEDANCE SELECTOR",
+          "at": [
+            2027,
+            2297
+          ],
+          "type": "slide switch",
+          "direction": null,
+          "what": "Two-position slide switch that changes the power-amplifier operating condition for low- or normal-impedance speakers; two printed tables give the minimum speaker impedance for each position (see `impedanceSelector`).",
+          "beginner": "A switch that matches the amplifier to your speakers' impedance (how hard they are to drive). It must only be moved with the amplifier switched off; see the WARNING on manual page 2.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "bbox": [
+            1929,
+            2257,
+            213,
+            245
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1929,
+              2257,
+              213,
+              245
+            ]
+          }
+        },
+        {
+          "id": "rating-plate",
+          "label": "YAMAHA MODEL NO. DSP-A1 / 110/120/220/240 VOLTS / 450 WATTS 50/60Hz ~ / YAMAHA CORPORATION / MADE IN JAPAN",
+          "group": "mains",
+          "at": [
+            1797,
+            2560
+          ],
+          "type": "rating plate (printed)",
+          "direction": null,
+          "what": "Rating legend printed on the panel. A square-in-square (double-insulation, Class II) symbol is drawn to its right.",
+          "beginner": "The electrical rating: which mains voltages this version accepts and how much power it draws.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "bbox": [
+            1675,
+            2507,
+            290,
+            108
+          ],
+          "uncertain": true,
+          "note": "The wattage reads '4?0 WATTS': first digit clearly a 4, middle digit 5, 6 or 8 (best reading 450). This does NOT match the specification page, which gives 500W for the R, T models. The model number is drawn as 'DSP-A' with the last character lost.",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1675,
+              2507,
+              290,
+              108
+            ]
+          }
+        },
+        {
+          "id": "serial-plate",
+          "label": "(serial number plate)",
+          "group": "mains",
+          "at": [
+            2044,
+            2599
+          ],
+          "type": "hatched plate",
+          "direction": null,
+          "what": "Hatched rectangle with an illegible code (reads roughly 'V?91990-C R'), the position of the serial-number label.",
+          "beginner": "Where the serial-number label is stuck.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "poor",
+          "uncertain": true,
+          "bbox": [
+            1944,
+            2581,
+            201,
+            37
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1944,
+              2581,
+              201,
+              37
+            ]
+          }
+        },
+        {
+          "id": "voltage-selector",
+          "label": "VOLTAGE SELECTOR",
+          "group": "VOLTAGE SELECTOR",
+          "at": [
+            1774,
+            2732
+          ],
+          "type": "rotary voltage selector",
+          "direction": null,
+          "what": "Mains-voltage selector (110 / 120 / 220 / 240 V per the rating plate and specification page). R, T models only.",
+          "beginner": "Sets the amplifier for the local mains voltage. ALWAYS check it before plugging in a General or China model: set to 110/120 V and plugged into 220–240 V, the amplifier will be destroyed at once. Change it only with the mains plug pulled out.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "function of a mains voltage selector; voltages from the rating plate and specification page"
+          },
+          "read": "partial",
+          "note": "The heading 'VOLTAGE SELECTOR' is legible; the numbers on the selector itself are not.",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1740,
+              2698,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "id": "outlets-switched",
+          "label": "AC OUTLETS: SWITCHED (×2), 100W MAX. TOTAL",
+          "group": "AC OUTLETS",
+          "at": [
+            1956,
+            2732
+          ],
+          "type": "mains outlets, flat two-blade type ×2",
+          "direction": "out",
+          "what": "Two switched convenience outlets, 100 W max. total (matches the specification page for C, R, T models).",
+          "beginner": "Two mains sockets for other equipment that switch on and off with the amplifier. Together they may supply at most 100 W.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "partial",
+          "jacks": [
+            {
+              "signal": "switched outlet 1",
+              "at": [
+                1910,
+                2732
+              ]
+            },
+            {
+              "signal": "switched outlet 2",
+              "at": [
+                2002,
+                2732
+              ]
+            }
+          ],
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              1876,
+              2698,
+              160,
+              68
+            ]
+          }
+        },
+        {
+          "id": "outlet-unswitched",
+          "label": "AC OUTLETS: UNSWITCHED (×1), 200W MAX.",
+          "group": "AC OUTLETS",
+          "at": [
+            2095,
+            2732
+          ],
+          "type": "mains outlet, flat two-blade type",
+          "direction": "out",
+          "what": "One unswitched convenience outlet. The specification page gives 200W max. total for R, T models.",
+          "beginner": "A mains socket that is live whenever the amplifier is plugged in, even in standby.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high",
+            "basis": "the jack/terminal names printed on the drawing plus ordinary AV-amplifier practice; the service manual does not describe the jacks in words"
+          },
+          "read": "poor",
+          "uncertain": true,
+          "note": "The first digit of the wattage under this outlet is not legible on the drawing ('?00W MAX.'); 200 is taken from the specification page.",
+          "src": {
+            "pdfPage": 3,
+            "manualPage": "1",
+            "bbox": [
+              2061,
+              2698,
+              68,
+              68
+            ]
+          }
+        }
+      ],
+      "src": {
+        "pdfPage": 3,
+        "manualPage": "1",
+        "bbox": [
+          222,
+          2195,
+          1990,
+          845
+        ]
+      },
+      "technician": "Jack complement (analogue): PHONO (MM) + GND, CD, TUNER, MD/TAPE 1 PLAY/REC, TAPE 2 PLAY/REC; A/V: LD, TV/DBS, VCR 1 IN/OUT, VCR 2 IN/OUT, DVD/VCR 3 IN/OUT, MONITOR OUT, each with composite and S-video; 6-ch EXTERNAL DECODER INPUT. Digital: AC-3 RF (LD); coaxial CD, TV/DBS, DVD/VCR 3; optical CD, MD/TAPE 1 PLAY, MD/TAPE 1 REC (out), LD, TV/DBS, DVD/VCR 3. Speakers: MAIN L/R, CENTER A/B (A+B / A OR B switch), FRONT (effect) L/R, REAR L/R. Line level: MAIN PRE OUT/MAIN IN couplers, CENTER OUT + OUT/IN coupler, SUBWOOFER MONO + SPLIT L/R, FRONT and REAR pre-outs.",
+      "technicianSrc": {
+        "kind": "derived",
+        "confidence": "medium",
+        "basis": "labels read from the R, T drawing (see each feature's `read` grade)"
+      }
+    },
+    {
+      "id": "U",
+      "models": [
+        "U"
+      ],
+      "caption": "▼ U model",
+      "captionBbox": [
+        240,
+        399,
+        262,
+        46
+      ],
+      "pdfPage": 4,
+      "manualPage": "2",
+      "bbox": [
+        345,
+        478,
+        840,
+        745
+      ],
+      "coverage": "The left part of the panel (all signal jacks and the MAIN/FRONT speaker terminals) is cut off in this drawing; only the right-hand part is shown, from the CENTER/REAR speaker terminals and the COUPLER jacks to the right edge. The visible jacks are the same as on the R, T drawing.",
+      "differences": "U.S.A. model. Single voltage, 120 V 60 Hz: NO voltage selector. A 'CAUTION: RISK OF ELECTRIC SHOCK, DO NOT OPEN' label with lightning-flash and exclamation triangles under the power cord; French 'ATTENTION' and English 'WARNING' (rain or moisture) texts to the left of the outlets; a round approval mark (UL listing position) under the impedance selector. Three flat-blade AC OUTLETS marked 120V 60Hz: two SWITCHED, 120W MAX. TOTAL, and one UNSWITCHED, 180W MAX. An FCC Part 15 compliance notice is boxed under the outlets. Rating plate: 120 VOLTS, 500 WATTS, 60 Hz (no double-insulation symbol drawn).",
+      "differencesSrc": {
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "comparison of the six rear-panel drawings with each other and with the Power Supply / AC Outlets lines of the specification page"
+      },
+      "ratingPlate": {
+        "lines": [
+          "YAMAHA  MODEL NO. DSP-A1",
+          "120 VOLTS  500 WATTS",
+          "60 Hz",
+          "YAMAHA CORPORATION",
+          "MADE IN JAPAN"
+        ],
+        "bbox": [
+          729,
+          740,
+          201,
+          89
+        ],
+        "note": "Agrees with the specification page (AC 120V, 60Hz; 500W)."
+      },
+      "features": [
+        {
+          "label": "IMPEDANCE SELECTOR: SET BEFORE POWER ON",
+          "at": [
+            1030,
+            636
+          ],
+          "what": "Impedance selector switch and its two tables (same label as R, T).",
+          "read": "partial",
+          "bbox": [
+            942,
+            533,
+            176,
+            207
+          ],
+          "beginner": "The switch that matches the amplifier to the speakers' impedance. Move it only with the amplifier switched off.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              942,
+              533,
+              176,
+              207
+            ]
+          }
+        },
+        {
+          "label": "(power cord entry)",
+          "at": [
+            824,
+            558
+          ],
+          "what": "Captive mains lead; no 'MAINS' marking on this model.",
+          "read": "clear",
+          "beginner": "Where the mains lead enters the amplifier; everything connected to it inside is at mains voltage.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              790,
+              524,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "label": "CAUTION: RISK OF ELECTRIC SHOCK, DO NOT OPEN",
+          "at": [
+            845,
+            665
+          ],
+          "what": "Caution label: lightning-flash triangle and exclamation-mark triangle above the word CAUTION and two small lines.",
+          "read": "poor",
+          "beginner": "The standard North American shock warning: there are dangerous voltages inside and no parts a user should touch.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "uncertain": true,
+          "bbox": [
+            789,
+            615,
+            113,
+            100
+          ],
+          "note": "'CAUTION' is legible; the two small lines are read from word shapes (standard wording).",
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              789,
+              615,
+              113,
+              100
+            ]
+          }
+        },
+        {
+          "label": "ATTENTION: RISQUE DE CHOC ELECTRIQUE, NE PAS OUVRIR / WARNING: TO REDUCE THE RISK OF FIRE OR ELECTRIC SHOCK, DO NOT EXPOSE THIS APPLIANCE TO RAIN OR MOISTURE.",
+          "at": [
+            790,
+            942
+          ],
+          "what": "Block of warning text left of the outlets: a French ATTENTION paragraph followed by an English WARNING paragraph.",
+          "read": "poor",
+          "beginner": "Do not open (shock risk) and keep the amplifier away from rain and damp.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "uncertain": true,
+          "bbox": [
+            729,
+            886,
+            140,
+            112
+          ],
+          "note": "'ATTENTION', 'WARNING', 'TO REDUCE THE RISK', 'SHOCK', 'THIS APPLIANCE TO RAIN OR MOISTURE' are legible; the rest is read from word shapes.",
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              729,
+              886,
+              140,
+              112
+            ]
+          }
+        },
+        {
+          "label": "(approval mark)",
+          "at": [
+            993,
+            775
+          ],
+          "what": "Hatched round mark under the impedance selector: the position of the safety-listing (UL) mark.",
+          "read": "poor",
+          "uncertain": true,
+          "beginner": "Where the safety-approval symbols for this market are printed; they have no function in the circuit.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              959,
+              741,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "label": "(serial number plate)",
+          "at": [
+            1036,
+            821
+          ],
+          "what": "Hatched rectangle with an illegible code.",
+          "read": "poor",
+          "uncertain": true,
+          "bbox": [
+            955,
+            806,
+            163,
+            31
+          ],
+          "beginner": "Where the serial-number label is stuck; quote it when ordering parts.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              955,
+              806,
+              163,
+              31
+            ]
+          }
+        },
+        {
+          "label": "AC OUTLETS, SWITCHED (×2): 120V 60Hz, 120W MAX. TOTAL",
+          "at": [
+            963,
+            931
+          ],
+          "what": "Two switched flat-blade outlets.",
+          "read": "partial",
+          "beginner": "Two mains sockets that switch with the amplifier; 120 W in total.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "jacks": [
+            {
+              "signal": "switched outlet 1",
+              "at": [
+                925,
+                931
+              ]
+            },
+            {
+              "signal": "switched outlet 2",
+              "at": [
+                1001,
+                931
+              ]
+            }
+          ],
+          "note": "Wattage digits are small; '120W' agrees with the specification page (U model: 120W max. total).",
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              891,
+              897,
+              144,
+              68
+            ]
+          }
+        },
+        {
+          "label": "AC OUTLETS, UNSWITCHED (×1): 120V 60Hz, 180W MAX.",
+          "at": [
+            1078,
+            931
+          ],
+          "what": "One unswitched flat-blade outlet.",
+          "read": "partial",
+          "beginner": "A mains socket that is always live while the amplifier is plugged in; 180 W.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "note": "'180W' agrees with the specification page (U, C models: 180W max. total).",
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1044,
+              897,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "label": "THIS DEVICE COMPLIES WITH PART 15 OF THE FCC RULES. OPERATION IS SUBJECT TO THE FOLLOWING TWO CONDITIONS: (1) THIS DEVICE MAY NOT CAUSE HARMFUL INTERFERENCE, AND (2) THIS DEVICE MUST ACCEPT ANY INTERFERENCE RECEIVED, INCLUDING INTERFERENCE THAT MAY CAUSE UNDESIRED OPERATION.",
+          "at": [
+            975,
+            1060
+          ],
+          "what": "Boxed five-line FCC compliance statement under the outlets.",
+          "read": "poor",
+          "beginner": "A legal statement that the amplifier's digital circuits meet the U.S. radio-interference rules.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "uncertain": true,
+          "bbox": [
+            833,
+            1028,
+            283,
+            63
+          ],
+          "note": "Five lines, legible only in outline ('PART 15 OF THE FCC RULES', '(1)', '(2)' can be made out); the wording given is the standard FCC Part 15 statement that the word shapes fit.",
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              833,
+              1028,
+              283,
+              63
+            ]
+          }
+        },
+        {
+          "label": "SPEAKERS: CENTER A / B, REAR (SURROUND); A+B / A OR B switch",
+          "at": [
+            540,
+            700
+          ],
+          "what": "Center and rear speaker terminals and the center-speaker switch, as on R, T.",
+          "read": "partial",
+          "bbox": [
+            425,
+            560,
+            300,
+            330
+          ],
+          "beginner": "The screw terminals for the center and rear speakers, identical on every market version.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              425,
+              560,
+              300,
+              330
+            ]
+          }
+        },
+        {
+          "label": "COUPLER: MAIN CH PRE OUT / MAIN IN, CENTER OUT / OUT+IN, SUBWOOFER MONO / SPLIT, FRONT, REAR (SURROUND)",
+          "at": [
+            530,
+            965
+          ],
+          "what": "Pre-out / main-in jack block, as on R, T (left edge cut off).",
+          "read": "partial",
+          "bbox": [
+            345,
+            882,
+            380,
+            165
+          ],
+          "beginner": "The line-level output jacks and the jumper-linked PRE OUT / MAIN IN jacks, identical on every market version.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              345,
+              882,
+              380,
+              165
+            ]
+          }
+        }
+      ],
+      "src": {
+        "pdfPage": 4,
+        "manualPage": "2",
+        "bbox": [
+          345,
+          478,
+          840,
+          745
+        ]
+      }
+    },
+    {
+      "id": "B",
+      "models": [
+        "B"
+      ],
+      "caption": "▼ B model",
+      "captionBbox": [
+        1322,
+        406,
+        264,
+        46
+      ],
+      "pdfPage": 4,
+      "manualPage": "2",
+      "bbox": [
+        1425,
+        487,
+        815,
+        735
+      ],
+      "coverage": "The left part of the panel (all signal jacks and the MAIN/FRONT speaker terminals) is cut off in this drawing; only the right-hand part is shown, from the CENTER/REAR speaker terminals and the COUPLER jacks to the right edge. The visible jacks are the same as on the R, T drawing.",
+      "differences": "British model. Single voltage, 230 V 50 Hz: no voltage selector. Power cord marked 'MAINS'. Only ONE AC outlet, SWITCHED, 100W MAX., drawn as a stylised socket outline (two small rectangular slots either side of a larger one), in a large box headed 'AC OUTLET' (singular). The mechanical parts list gives this outlet for B as ref 13 VJ775000 AC OUTLET 2P (two-pole); the drawing does not establish a third (earth) contact or compatibility with a British mains plug. No unswitched outlet. One hatched round approval mark to the left of the outlet box. No caution triangles, no warning texts, no compliance notice. Rating plate: 230 VOLTS, 50 Hz, with the double-insulation symbol.",
+      "differencesSrc": {
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "comparison of the six rear-panel drawings with each other and with the Power Supply / AC Outlets lines of the specification page"
+      },
+      "ratingPlate": {
+        "lines": [
+          "YAMAHA  MODEL NO. DSP-A1",
+          "230 VOLTS  450 WATTS",
+          "50 Hz",
+          "YAMAHA CORPORATION",
+          "MADE IN JAPAN"
+        ],
+        "symbols": [
+          "square-in-square (Class II, double insulation)"
+        ],
+        "bbox": [
+          1792,
+          744,
+          240,
+          90
+        ],
+        "uncertain": true,
+        "note": "Wattage reads '4?0 WATTS' (first digit a 4; middle digit 5, 6 or 8; best reading 450). The specification page gives 500W for this model: unresolved discrepancy between the drawing and the table."
+      },
+      "features": [
+        {
+          "label": "IMPEDANCE SELECTOR: SET BEFORE POWER ON",
+          "at": [
+            2096,
+            640
+          ],
+          "what": "Impedance selector switch and its two tables (same label as R, T).",
+          "read": "partial",
+          "bbox": [
+            2007,
+            537,
+            180,
+            207
+          ],
+          "beginner": "The switch that matches the amplifier to the speakers' impedance. Move it only with the amplifier switched off.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              2007,
+              537,
+              180,
+              207
+            ]
+          }
+        },
+        {
+          "label": "MAINS",
+          "at": [
+            1878,
+            631
+          ],
+          "what": "Word printed under the power-cord entry.",
+          "read": "partial",
+          "beginner": "British/European wording for the mains (AC power) lead.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1844,
+              597,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "label": "(serial number plate)",
+          "at": [
+            2102,
+            825
+          ],
+          "what": "Hatched rectangle with an illegible code.",
+          "read": "poor",
+          "uncertain": true,
+          "bbox": [
+            2019,
+            810,
+            168,
+            31
+          ],
+          "beginner": "Where the serial-number label is stuck; quote it when ordering parts.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              2019,
+              810,
+              168,
+              31
+            ]
+          }
+        },
+        {
+          "label": "AC OUTLET, SWITCHED (×1): 100W MAX.",
+          "at": [
+            2051,
+            936
+          ],
+          "what": "Single switched two-pole convenience outlet (mechanical parts list ref 13, VJ775000 AC OUTLET 2P, (B)); 100 W maximum.",
+          "read": "partial",
+          "beginner": "One mains socket that switches with the amplifier; 100 W at most. Do not assume it is a standard British socket or that it has an earth contact.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "bbox": [
+            1951,
+            849,
+            235,
+            213
+          ],
+          "note": "'100W MAX.' agrees with the specification page (A, B, G models: 100W max. total). Outlet type from the mechanical parts list (pdfPage 82, ref 13: VJ775000 AC OUTLET 2P (B)); the stylised panel drawing shows no connector standard.",
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1951,
+              849,
+              235,
+              213
+            ]
+          }
+        },
+        {
+          "label": "(approval mark)",
+          "at": [
+            1869,
+            1031
+          ],
+          "what": "Hatched round mark between the COUPLER jacks and the outlet box.",
+          "read": "poor",
+          "uncertain": true,
+          "beginner": "Where the safety-approval symbols for this market are printed; they have no function in the circuit.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1835,
+              997,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "label": "SPEAKERS: CENTER A / B, REAR (SURROUND); A+B / A OR B switch",
+          "at": [
+            1600,
+            700
+          ],
+          "what": "Center and rear speaker terminals and the center-speaker switch, as on R, T.",
+          "read": "partial",
+          "bbox": [
+            1488,
+            560,
+            300,
+            330
+          ],
+          "beginner": "The screw terminals for the center and rear speakers, identical on every market version.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1488,
+              560,
+              300,
+              330
+            ]
+          }
+        },
+        {
+          "label": "COUPLER: MAIN CH PRE OUT / MAIN IN, CENTER OUT / OUT+IN, SUBWOOFER MONO / SPLIT, FRONT, REAR (SURROUND)",
+          "at": [
+            1600,
+            965
+          ],
+          "what": "Pre-out / main-in jack block, as on R, T (left edge cut off).",
+          "read": "partial",
+          "bbox": [
+            1428,
+            885,
+            360,
+            165
+          ],
+          "beginner": "The line-level output jacks and the jumper-linked PRE OUT / MAIN IN jacks, identical on every market version.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1428,
+              885,
+              360,
+              165
+            ]
+          }
+        }
+      ],
+      "src": {
+        "pdfPage": 4,
+        "manualPage": "2",
+        "bbox": [
+          1425,
+          487,
+          815,
+          735
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "models": [
+        "C"
+      ],
+      "caption": "▼ C model",
+      "captionBbox": [
+        234,
+        1308,
+        264,
+        46
+      ],
+      "pdfPage": 4,
+      "manualPage": "2",
+      "bbox": [
+        345,
+        1397,
+        838,
+        735
+      ],
+      "coverage": "The left part of the panel (all signal jacks and the MAIN/FRONT speaker terminals) is cut off in this drawing; only the right-hand part is shown, from the CENTER/REAR speaker terminals and the COUPLER jacks to the right edge. The visible jacks are the same as on the R, T drawing.",
+      "differences": "Canadian model. Like the U model (120 V 60 Hz, no voltage selector, caution triangles, ATTENTION/WARNING texts, three flat-blade outlets) but bilingual: the speaker caution line is printed in English and French ('ATTENTION …'), and 'SELECTEUR D'IMPEDANCE' is printed under the impedance-selector box. Rating plate adds a VA figure: 120 VOLTS, 500 WATTS, 650 VA, 60 Hz. Outlets: two SWITCHED, 100W MAX. TOTAL, and one UNSWITCHED, 180W MAX., each with a third line that appears to give a current limit. A round approval mark (CSA position) under the impedance selector. Instead of the FCC notice, a boxed bilingual Canadian 'Class B digital apparatus' interference notice.",
+      "differencesSrc": {
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "comparison of the six rear-panel drawings with each other and with the Power Supply / AC Outlets lines of the specification page"
+      },
+      "ratingPlate": {
+        "lines": [
+          "YAMAHA  MODEL NO. DSP-A1",
+          "120 VOLTS  500 WATTS",
+          "650 VA  60 Hz",
+          "YAMAHA CORPORATION",
+          "MADE IN JAPAN"
+        ],
+        "bbox": [
+          719,
+          1651,
+          200,
+          88
+        ],
+        "note": "Agrees with the specification page (AC 120V, 60Hz; 500W, 650VA)."
+      },
+      "features": [
+        {
+          "label": "IMPEDANCE SELECTOR: SET BEFORE POWER ON / SELECTEUR D'IMPEDANCE",
+          "at": [
+            1018,
+            1546
+          ],
+          "what": "Impedance selector switch and tables, with the French name printed under the box.",
+          "read": "partial",
+          "bbox": [
+            930,
+            1445,
+            176,
+            210
+          ],
+          "note": "'SELECTEUR D'IMPEDANCE' is legible under the box.",
+          "beginner": "The switch that matches the amplifier to the speakers' impedance. Move it only with the amplifier switched off.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              930,
+              1445,
+              176,
+              210
+            ]
+          }
+        },
+        {
+          "label": "CAUTION: SEE INSTRUCTION MANUAL … / ATTENTION: … (French)",
+          "at": [
+            476,
+            1464
+          ],
+          "what": "Bilingual speaker caution line under the SPEAKERS heading.",
+          "read": "poor",
+          "uncertain": true,
+          "bbox": [
+            346,
+            1455,
+            262,
+            20
+          ],
+          "note": "Only 'ATTENTION' is legible; the French sentence is not readable.",
+          "beginner": "The speaker caution line, here printed in both English and French: check the impedance selector before connecting speakers.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              346,
+              1455,
+              262,
+              20
+            ]
+          }
+        },
+        {
+          "label": "(power cord entry)",
+          "at": [
+            816,
+            1468
+          ],
+          "what": "Captive mains lead; no 'MAINS' marking.",
+          "read": "clear",
+          "beginner": "Where the mains lead enters the amplifier; everything connected to it inside is at mains voltage.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              782,
+              1434,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "label": "CAUTION: RISK OF ELECTRIC SHOCK, DO NOT OPEN",
+          "at": [
+            833,
+            1575
+          ],
+          "what": "Caution label with lightning-flash and exclamation triangles, as on the U model.",
+          "read": "poor",
+          "beginner": "The standard North American shock warning.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "uncertain": true,
+          "bbox": [
+            777,
+            1525,
+            113,
+            100
+          ],
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              777,
+              1525,
+              113,
+              100
+            ]
+          }
+        },
+        {
+          "label": "ATTENTION: RISQUE DE CHOC ELECTRIQUE, NE PAS OUVRIR / WARNING: TO REDUCE THE RISK OF FIRE OR ELECTRIC SHOCK, DO NOT EXPOSE THIS APPLIANCE TO RAIN OR MOISTURE.",
+          "at": [
+            786,
+            1850
+          ],
+          "what": "French ATTENTION and English WARNING texts left of the outlets, as on the U model.",
+          "read": "poor",
+          "beginner": "Do not open (shock risk) and keep the amplifier away from rain and damp.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "uncertain": true,
+          "bbox": [
+            719,
+            1794,
+            134,
+            113
+          ],
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              719,
+              1794,
+              134,
+              113
+            ]
+          }
+        },
+        {
+          "label": "(approval mark)",
+          "at": [
+            980,
+            1683
+          ],
+          "what": "Hatched round mark under the impedance selector: the position of the Canadian safety-approval (CSA) mark.",
+          "read": "poor",
+          "uncertain": true,
+          "beginner": "Where the safety-approval symbols for this market are printed; they have no function in the circuit.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              946,
+              1649,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "label": "(serial number plate)",
+          "at": [
+            1024,
+            1730
+          ],
+          "what": "Hatched rectangle with an illegible code.",
+          "read": "poor",
+          "uncertain": true,
+          "bbox": [
+            943,
+            1715,
+            162,
+            30
+          ],
+          "beginner": "Where the serial-number label is stuck; quote it when ordering parts.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              943,
+              1715,
+              162,
+              30
+            ]
+          }
+        },
+        {
+          "label": "AC OUTLETS, SWITCHED (×2): 120V 60Hz, 100W MAX. TOTAL (+ a third line, probably a current limit)",
+          "at": [
+            952,
+            1834
+          ],
+          "what": "Two switched flat-blade outlets with a three-line rating.",
+          "read": "poor",
+          "beginner": "Two mains sockets that switch with the amplifier; 100 W in total.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "uncertain": true,
+          "jacks": [
+            {
+              "signal": "switched outlet 1",
+              "at": [
+                914,
+                1834
+              ]
+            },
+            {
+              "signal": "switched outlet 2",
+              "at": [
+                990,
+                1834
+              ]
+            }
+          ],
+          "note": "Three tiny lines under the outlets; '100W MAX. TOTAL' is taken with the specification page (C, R, T models: 100W max. total). The third line is illegible (it has the shape of '?.?A MAX. TOTAL').",
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              880,
+              1800,
+              144,
+              68
+            ]
+          }
+        },
+        {
+          "label": "AC OUTLETS, UNSWITCHED (×1): 120V 60Hz, 180W MAX. (+ a third line, probably a current limit)",
+          "at": [
+            1066,
+            1834
+          ],
+          "what": "One unswitched flat-blade outlet with a three-line rating.",
+          "read": "poor",
+          "beginner": "A mains socket that is always live; 180 W.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "uncertain": true,
+          "note": "'180W' is taken with the specification page (U, C models: 180W max. total); the third line is illegible.",
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1032,
+              1800,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "label": "THIS CLASS B DIGITAL APPARATUS MEETS ALL REQUIREMENTS OF THE CANADIAN INTERFERENCE-CAUSING EQUIPMENT REGULATIONS. / CET APPAREIL NUMERIQUE DE LA CLASSE B RESPECTE TOUTES LES EXIGENCES DU REGLEMENT SUR LE MATERIEL BROUILLEUR DU CANADA.",
+          "at": [
+            919,
+            1971
+          ],
+          "what": "Boxed four-line bilingual Canadian interference notice under the outlets.",
+          "read": "poor",
+          "beginner": "A legal statement (English and French) that the amplifier meets Canada's radio-interference rules.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "uncertain": true,
+          "bbox": [
+            716,
+            1945,
+            407,
+            53
+          ],
+          "note": "Partly legible ('THIS CLASS B DIGITAL APPARATUS MEETS ALL REQUIREMENTS OF THE CANADIAN INTERFERENCE-CAUSING EQUIPMENT REGULATIONS.' and 'DU CANADA.' can be made out); the French lines are read from word shapes and are the standard wording.",
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              716,
+              1945,
+              407,
+              53
+            ]
+          }
+        },
+        {
+          "label": "SPEAKERS: CENTER A / B, REAR (SURROUND); A+B / A OR B switch",
+          "at": [
+            530,
+            1610
+          ],
+          "what": "Center and rear speaker terminals and the center-speaker switch, as on R, T.",
+          "read": "partial",
+          "bbox": [
+            415,
+            1470,
+            300,
+            330
+          ],
+          "beginner": "The screw terminals for the center and rear speakers, identical on every market version.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              415,
+              1470,
+              300,
+              330
+            ]
+          }
+        },
+        {
+          "label": "COUPLER: MAIN CH PRE OUT / MAIN IN, CENTER OUT / OUT+IN, SUBWOOFER MONO / SPLIT, FRONT, REAR (SURROUND)",
+          "at": [
+            530,
+            1873
+          ],
+          "what": "Pre-out / main-in jack block, as on R, T (left edge cut off).",
+          "read": "partial",
+          "bbox": [
+            345,
+            1792,
+            370,
+            170
+          ],
+          "beginner": "The line-level output jacks and the jumper-linked PRE OUT / MAIN IN jacks, identical on every market version.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              345,
+              1792,
+              370,
+              170
+            ]
+          }
+        }
+      ],
+      "src": {
+        "pdfPage": 4,
+        "manualPage": "2",
+        "bbox": [
+          345,
+          1397,
+          838,
+          735
+        ]
+      }
+    },
+    {
+      "id": "G",
+      "models": [
+        "G"
+      ],
+      "caption": "▼ G model",
+      "captionBbox": [
+        1316,
+        1312,
+        264,
+        46
+      ],
+      "pdfPage": 4,
+      "manualPage": "2",
+      "bbox": [
+        1405,
+        1400,
+        835,
+        735
+      ],
+      "coverage": "The left part of the panel (all signal jacks and the MAIN/FRONT speaker terminals) is cut off in this drawing; only the right-hand part is shown, from the CENTER/REAR speaker terminals and the COUPLER jacks to the right edge. The visible jacks are the same as on the R, T drawing.",
+      "differences": "European model. Single voltage, 230 V 50 Hz: no voltage selector. Power cord marked 'MAINS'. A wide cross-hatched label is drawn between the cord and the rating plate (its content is not legible). Only ONE AC outlet, SWITCHED, 100W MAX., drawn as a continental two-round-pin socket in a box headed 'AC OUTLET'. A cluster of hatched round approval marks left of the outlet box. No unswitched outlet, no warning texts, no compliance notice. Rating plate: 230 VOLTS, 50 Hz, with the double-insulation symbol.",
+      "differencesSrc": {
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "comparison of the six rear-panel drawings with each other and with the Power Supply / AC Outlets lines of the specification page"
+      },
+      "ratingPlate": {
+        "lines": [
+          "YAMAHA  MODEL NO. DSP-A1",
+          "230 VOLTS  450 WATTS",
+          "50 Hz",
+          "YAMAHA CORPORATION",
+          "MADE IN JAPAN"
+        ],
+        "symbols": [
+          "square-in-square (Class II, double insulation)"
+        ],
+        "bbox": [
+          1785,
+          1663,
+          240,
+          90
+        ],
+        "uncertain": true,
+        "note": "Wattage reads '4?0 WATTS' (first digit a 4; middle digit 5, 6 or 8; best reading 450). The specification page gives 500W for this model: unresolved discrepancy between the drawing and the table."
+      },
+      "features": [
+        {
+          "label": "IMPEDANCE SELECTOR: SET BEFORE POWER ON",
+          "at": [
+            2088,
+            1559
+          ],
+          "what": "Impedance selector switch and its two tables (same label as R, T).",
+          "read": "partial",
+          "bbox": [
+            1999,
+            1457,
+            180,
+            205
+          ],
+          "beginner": "The switch that matches the amplifier to the speakers' impedance. Move it only with the amplifier switched off.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1999,
+              1457,
+              180,
+              205
+            ]
+          }
+        },
+        {
+          "label": "MAINS",
+          "at": [
+            1937,
+            1479
+          ],
+          "what": "Word printed beside the power-cord entry.",
+          "read": "partial",
+          "beginner": "The mains (AC power) lead.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1903,
+              1445,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "label": "(cross-hatched label)",
+          "at": [
+            1888,
+            1576
+          ],
+          "what": "Wide cross-hatched rectangle under the power cord; some marking is drawn inside it but nothing can be read.",
+          "read": "poor",
+          "uncertain": true,
+          "bbox": [
+            1779,
+            1534,
+            218,
+            85
+          ],
+          "note": "Content illegible: possibly a caution/approval label specific to the European model.",
+          "beginner": "A label area whose wording cannot be read in the scan; it has no function in the circuit.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1779,
+              1534,
+              218,
+              85
+            ]
+          }
+        },
+        {
+          "label": "(serial number plate)",
+          "at": [
+            2094,
+            1741
+          ],
+          "what": "Hatched rectangle with an illegible code.",
+          "read": "poor",
+          "uncertain": true,
+          "bbox": [
+            2010,
+            1726,
+            170,
+            31
+          ],
+          "beginner": "Where the serial-number label is stuck; quote it when ordering parts.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              2010,
+              1726,
+              170,
+              31
+            ]
+          }
+        },
+        {
+          "label": "AC OUTLET, SWITCHED (×1): 100W MAX.",
+          "at": [
+            2043,
+            1851
+          ],
+          "what": "Single switched outlet, two round pins (continental European pattern).",
+          "read": "partial",
+          "beginner": "One mains socket that switches with the amplifier; 100 W at most.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "bbox": [
+            1942,
+            1766,
+            235,
+            215
+          ],
+          "note": "'100W MAX.' agrees with the specification page (A, B, G models: 100W max. total).",
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1942,
+              1766,
+              235,
+              215
+            ]
+          }
+        },
+        {
+          "label": "(approval marks)",
+          "at": [
+            1852,
+            1930
+          ],
+          "what": "Group of hatched round marks between the COUPLER jacks and the outlet box (positions of national safety-approval marks).",
+          "read": "poor",
+          "uncertain": true,
+          "bbox": [
+            1820,
+            1868,
+            66,
+            124
+          ],
+          "beginner": "Where the safety-approval symbols for this market are printed; they have no function in the circuit.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1820,
+              1868,
+              66,
+              124
+            ]
+          }
+        },
+        {
+          "label": "SPEAKERS: CENTER A / B, REAR (SURROUND); A+B / A OR B switch",
+          "at": [
+            1600,
+            1610
+          ],
+          "what": "Center and rear speaker terminals and the center-speaker switch, as on R, T.",
+          "read": "partial",
+          "bbox": [
+            1480,
+            1478,
+            300,
+            330
+          ],
+          "beginner": "The screw terminals for the center and rear speakers, identical on every market version.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1480,
+              1478,
+              300,
+              330
+            ]
+          }
+        },
+        {
+          "label": "COUPLER: MAIN CH PRE OUT / MAIN IN, CENTER OUT / OUT+IN, SUBWOOFER MONO / SPLIT, FRONT, REAR (SURROUND)",
+          "at": [
+            1595,
+            1885
+          ],
+          "what": "Pre-out / main-in jack block, as on R, T (left edge cut off).",
+          "read": "partial",
+          "bbox": [
+            1408,
+            1803,
+            370,
+            172
+          ],
+          "beginner": "The line-level output jacks and the jumper-linked PRE OUT / MAIN IN jacks, identical on every market version.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              1408,
+              1803,
+              370,
+              172
+            ]
+          }
+        }
+      ],
+      "src": {
+        "pdfPage": 4,
+        "manualPage": "2",
+        "bbox": [
+          1405,
+          1400,
+          835,
+          735
+        ]
+      }
+    },
+    {
+      "id": "A",
+      "models": [
+        "A"
+      ],
+      "caption": "▼ A model",
+      "captionBbox": [
+        234,
+        2240,
+        262,
+        46
+      ],
+      "pdfPage": 4,
+      "manualPage": "2",
+      "bbox": [
+        333,
+        2320,
+        840,
+        750
+      ],
+      "coverage": "The left part of the panel (all signal jacks and the MAIN/FRONT speaker terminals) is cut off in this drawing; only the right-hand part is shown, from the CENTER/REAR speaker terminals and the COUPLER jacks to the right edge. The visible jacks are the same as on the R, T drawing.",
+      "differences": "Australian model. Single voltage, 240 V 50 Hz: no voltage selector. Power cord marked 'MAINS'. Only ONE AC outlet, SWITCHED, 100W MAX., drawn as a large round Australian socket with two slanted flat pins, in a box headed 'AC OUTLET'. A small label with a tick-in-circle mark and 'N89' (Australian compliance mark and supplier code) sits left of the outlet; the serial-number plate is directly above it, under the rating plate. No unswitched outlet, no warning texts. Rating plate: 240 VOLTS, 50 Hz, with the double-insulation symbol.",
+      "differencesSrc": {
+        "kind": "derived",
+        "confidence": "high",
+        "basis": "comparison of the six rear-panel drawings with each other and with the Power Supply / AC Outlets lines of the specification page"
+      },
+      "ratingPlate": {
+        "lines": [
+          "YAMAHA  MODEL NO. DSP-A1",
+          "240 VOLTS  450 WATTS",
+          "50 Hz",
+          "YAMAHA CORPORATION",
+          "MADE IN JAPAN"
+        ],
+        "symbols": [
+          "square-in-square (Class II, double insulation)"
+        ],
+        "bbox": [
+          709,
+          2571,
+          235,
+          90
+        ],
+        "uncertain": true,
+        "note": "Wattage reads '4?0 WATTS' (first digit a 4; middle digit 5, 6 or 8; best reading 450). The specification page gives 500W for this model: unresolved discrepancy between the drawing and the table."
+      },
+      "features": [
+        {
+          "label": "IMPEDANCE SELECTOR: SET BEFORE POWER ON",
+          "at": [
+            1008,
+            2480
+          ],
+          "what": "Impedance selector switch and its two tables (same label as R, T).",
+          "read": "partial",
+          "bbox": [
+            921,
+            2376,
+            175,
+            208
+          ],
+          "beginner": "The switch that matches the amplifier to the speakers' impedance. Move it only with the amplifier switched off.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              921,
+              2376,
+              175,
+              208
+            ]
+          }
+        },
+        {
+          "label": "MAINS",
+          "at": [
+            794,
+            2471
+          ],
+          "what": "Word printed under the power-cord entry.",
+          "read": "partial",
+          "beginner": "The mains (AC power) lead.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              760,
+              2437,
+              68,
+              68
+            ]
+          }
+        },
+        {
+          "label": "(serial number plate)",
+          "at": [
+            783,
+            2683
+          ],
+          "what": "Hatched rectangle with an illegible code, under the rating plate.",
+          "read": "poor",
+          "uncertain": true,
+          "bbox": [
+            702,
+            2667,
+            163,
+            32
+          ],
+          "beginner": "Where the serial-number label is stuck; quote it when ordering parts.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              702,
+              2667,
+              163,
+              32
+            ]
+          }
+        },
+        {
+          "label": "N89 (compliance mark)",
+          "at": [
+            765,
+            2725
+          ],
+          "what": "Small framed label: a tick inside a circle followed by 'N89'.",
+          "read": "partial",
+          "beginner": "The Australian regulatory compliance mark with the supplier's code number.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "medium"
+          },
+          "bbox": [
+            721,
+            2706,
+            89,
+            40
+          ],
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              721,
+              2706,
+              89,
+              40
+            ]
+          }
+        },
+        {
+          "label": "AC OUTLET, SWITCHED (×1): 100W MAX.",
+          "at": [
+            966,
+            2771
+          ],
+          "what": "Single switched outlet, Australian pattern (two slanted flat pins drawn).",
+          "read": "partial",
+          "beginner": "One mains socket that switches with the amplifier; 100 W at most.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "bbox": [
+            866,
+            2655,
+            230,
+            247
+          ],
+          "note": "'100W MAX.' agrees with the specification page (A, B, G models: 100W max. total).",
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              866,
+              2655,
+              230,
+              247
+            ]
+          }
+        },
+        {
+          "label": "SPEAKERS: CENTER A / B, REAR (SURROUND); A+B / A OR B switch",
+          "at": [
+            520,
+            2530
+          ],
+          "what": "Center and rear speaker terminals and the center-speaker switch, as on R, T.",
+          "read": "partial",
+          "bbox": [
+            400,
+            2395,
+            300,
+            325
+          ],
+          "beginner": "The screw terminals for the center and rear speakers, identical on every market version.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              400,
+              2395,
+              300,
+              325
+            ]
+          }
+        },
+        {
+          "label": "COUPLER: MAIN CH PRE OUT / MAIN IN, CENTER OUT / OUT+IN, SUBWOOFER MONO / SPLIT, FRONT, REAR (SURROUND)",
+          "at": [
+            520,
+            2815
+          ],
+          "what": "Pre-out / main-in jack block, as on R, T (left edge cut off).",
+          "read": "partial",
+          "bbox": [
+            335,
+            2730,
+            365,
+            172
+          ],
+          "beginner": "The line-level output jacks and the jumper-linked PRE OUT / MAIN IN jacks, identical on every market version.",
+          "beginnerSrc": {
+            "kind": "general",
+            "confidence": "high"
+          },
+          "src": {
+            "pdfPage": 4,
+            "manualPage": "2",
+            "bbox": [
+              335,
+              2730,
+              365,
+              172
+            ]
+          }
+        }
+      ],
+      "src": {
+        "pdfPage": 4,
+        "manualPage": "2",
+        "bbox": [
+          333,
+          2320,
+          840,
+          750
+        ]
+      }
+    }
+  ],
+  "impedanceSelector": {
+    "label": "IMPEDANCE SELECTOR",
+    "sublabel": "SET BEFORE POWER ON",
+    "type": "two-position slide switch on the rear panel, top right (all models)",
+    "tables": [
+      {
+        "position": "left (first table, drawn directly under the switch)",
+        "bbox": [
+          1937,
+          2337,
+          168,
+          69
+        ],
+        "pdfPage": 3,
+        "rows": [
+          {
+            "channel": "MAIN",
+            "min": "4Ω",
+            "asRead": "MAIN : 4ΩMIN./SPEAKER"
+          },
+          {
+            "channel": "CENTER A+B",
+            "min": "4Ω",
+            "asRead": "CENTER A+B : 4ΩMIN./SPEAKER"
+          },
+          {
+            "channel": "CENTER A OR B",
+            "min": "4Ω",
+            "asRead": "A OR B : 4ΩMIN./SPEAKER"
+          },
+          {
+            "channel": "REAR",
+            "min": "4Ω",
+            "asRead": "REAR : 4ΩMIN./SPEAKER"
+          },
+          {
+            "channel": "FRONT EFFECT",
+            "min": "6Ω",
+            "asRead": "FRONT EFFECT : [6 or 8]ΩMIN./SPEAKER",
+            "scanUncertain": true,
+            "scanNote": "On the service-manual scan the first digit is a closed round shape (6 or 8), clearly different from the '4' of the four rows above; 6 and 8 cannot be told apart in this scan.",
+            "minResolvedBy": {
+              "kind": "external",
+              "url": "https://data.yamaha.com/files/download/other_assets/6/313916/DSP-A1.pdf#page=22",
+              "localCopy": "work/tmp/T22a-pages/om/DSP-A1_om.pdf",
+              "confidence": "high",
+              "text": "Yamaha's DSP-A1 owner's manual (printed page 20, impedance selector labels) prints FRONT EFFECT : 6ΩMIN. /SPEAKER for this switch position and 8ΩMIN. /SPEAKER for the other."
+            }
+          }
+        ],
+        "meaning": "The low-impedance position: main, center and rear speakers of 4 Ω or more may be used."
+      },
+      {
+        "position": "right (second table, joined to the switch by the longer line)",
+        "bbox": [
+          1964,
+          2419,
+          169,
+          69
+        ],
+        "pdfPage": 3,
+        "rows": [
+          {
+            "channel": "MAIN",
+            "min": "8Ω",
+            "asRead": "MAIN : 8ΩMIN./SPEAKER"
+          },
+          {
+            "channel": "CENTER A+B",
+            "min": "4Ω",
+            "asRead": "CENTER A+B : 4ΩMIN./SPEAKER"
+          },
+          {
+            "channel": "CENTER A OR B",
+            "min": "8Ω",
+            "asRead": "A OR B : 8ΩMIN./SPEAKER"
+          },
+          {
+            "channel": "REAR",
+            "min": "8Ω",
+            "asRead": "REAR : 8ΩMIN./SPEAKER"
+          },
+          {
+            "channel": "FRONT EFFECT",
+            "min": "8Ω",
+            "asRead": "FRONT EFFECT : 8ΩMIN./SPEAKER"
+          }
+        ],
+        "meaning": "The normal position: main, single-center, rear and front-effect speakers of 8 Ω or more."
+      }
+    ],
+    "uncertain": true,
+    "note": "The two tables are printed in lettering about 7 px high and are largely filled in by the 1-bit scan. What is certain: the row names (MAIN / CENTER A+B / A OR B / REAR / FRONT EFFECT), the form 'nΩMIN./SPEAKER', and, by the shape of the first digit, which rows start with a '4' (open, slanted top) and which with a closed round digit (6 or 8). The figures given here are that reading from the largest copy (R, T drawing, pdf page 3) at pixel level; the five other drawings carry the same label at lower resolution and do not contradict it. Treat every figure as needing confirmation against the label on a real unit or the owner's manual before relying on it. The one figure the scan could not settle (FRONT EFFECT in the left position, 6 or 8) is resolved as 6 Ω by Yamaha's owner's manual (printed page 20), which also confirms 8 Ω for the right position; the scan reading is kept in asRead / scanNote.",
+    "beginner": "Speakers are rated by impedance in ohms (Ω): the lower the number, the more current the amplifier must supply for the same loudness. This switch tells the amplifier which kind of speaker it is driving so that it stays within safe limits; with the wrong setting the amplifier can overheat or shut itself down to protect itself when played loud. The label gives the lowest impedance allowed for each speaker position in each switch position. 'CENTER A+B' applies when two center speakers are connected, 'A OR B' when only one is.",
+    "beginnerSrc": {
+      "kind": "general",
+      "confidence": "medium",
+      "basis": "general amplifier practice; the manual prints only the label and the WARNING"
+    },
+    "technician": "Changing the selector alters the power-amplifier supply/operating condition; it must not be switched with power applied (WARNING, manual page 2). For how the switch is wired see the main-amplifier/power-supply schematic.",
+    "technicianSrc": {
+      "kind": "derived",
+      "confidence": "low",
+      "basis": "function inferred from the label and the warning only; not traced on the schematic by this task"
+    },
+    "src": {
+      "pdfPage": 3,
+      "manualPage": "1",
+      "bbox": [
+        1929,
+        2257,
+        213,
+        245
+      ]
+    }
+  },
+  "impedanceSelectorWarning": {
+    "heading": "WARNING",
+    "text": "Do not change the IMPEDANCE SELECTOR switch setting while the power to this unit is on, otherwise this unit may be damaged.",
+    "plain": "Never move the IMPEDANCE SELECTOR switch while the amplifier is switched on. Doing so can damage the amplifier. Switch the amplifier off first (the label beside the switch says 'SET BEFORE POWER ON').",
+    "beginner": "The switch changes how the power amplifiers are supplied. Moving it with the power on makes that change while large currents are flowing, which can destroy output transistors or other parts. For a repairer: if a unit arrives with blown output stages, ask whether this switch was moved while it was playing, and always set it for the bench load before applying power.",
+    "beginnerSrc": {
+      "kind": "general",
+      "confidence": "medium",
+      "basis": "the warning text and the 'SET BEFORE POWER ON' label; the failure mechanism is general amplifier knowledge, not stated in the manual"
+    },
+    "bbox": [
+      1345,
+      2230,
+      950,
+      972
+    ],
+    "textBbox": [
+      1370,
+      2258,
+      905,
+      170
+    ],
+    "figure": {
+      "bbox": [
+        1575,
+        2478,
+        505,
+        655
+      ],
+      "description": "Enlarged corner of the rear panel (the R, T version: the '…/220/240 VOLTS' rating legend, the VOLTAGE SELECTOR and three AC outlets are visible) with a shaded circle highlighting the IMPEDANCE SELECTOR block at the top right, the slide switch, the 'SET BEFORE POWER ON' line and the two minimum-impedance tables. A leader line runs from the caption 'IMPEDANCE SELECTOR' to the circle.",
+      "callouts": [
+        {
+          "text": "IMPEDANCE SELECTOR",
+          "at": [
+            1867,
+            2501
+          ],
+          "bbox": [
+            1658,
+            2484,
+            418,
+            38
+          ],
+          "leaderEndsAt": [
+            1878,
+            2606
+          ],
+          "pointsTo": [
+            1858,
+            2699
+          ],
+          "pointsToWhat": "the IMPEDANCE SELECTOR slide switch inside the shaded circle"
+        }
+      ],
+      "highlight": {
+        "shape": "circle",
+        "center": [
+          1882,
+          2775
+        ],
+        "radius": 165
+      }
+    },
+    "src": {
+      "pdfPage": 4,
+      "manualPage": "2",
+      "bbox": [
+        1345,
+        2230,
+        950,
+        972
+      ]
+    }
+  },
+  "marketSummary": [
+    {
+      "models": [
+        "R",
+        "T"
+      ],
+      "voltageSelector": true,
+      "mains": "110/120/220/240 V, 50/60 Hz",
+      "outlets": "2 switched (100 W max. total) + 1 unswitched (200 W max.)",
+      "outletType": "flat two-blade",
+      "cordMarkedMains": false,
+      "palNtscSwitch": true,
+      "extraLabels": "none"
+    },
+    {
+      "models": [
+        "U"
+      ],
+      "voltageSelector": false,
+      "mains": "120 V, 60 Hz",
+      "outlets": "2 switched (120 W max. total) + 1 unswitched (180 W max.)",
+      "outletType": "flat two-blade",
+      "cordMarkedMains": false,
+      "palNtscSwitch": null,
+      "extraLabels": "CAUTION triangles, ATTENTION/WARNING texts, approval mark, FCC Part 15 notice"
+    },
+    {
+      "models": [
+        "C"
+      ],
+      "voltageSelector": false,
+      "mains": "120 V, 60 Hz (650 VA)",
+      "outlets": "2 switched (100 W max. total) + 1 unswitched (180 W max.)",
+      "outletType": "flat two-blade",
+      "cordMarkedMains": false,
+      "palNtscSwitch": null,
+      "extraLabels": "CAUTION triangles, ATTENTION/WARNING texts, bilingual speaker caution, SELECTEUR D'IMPEDANCE, approval mark, Canadian Class B notice"
+    },
+    {
+      "models": [
+        "A"
+      ],
+      "voltageSelector": false,
+      "mains": "240 V, 50 Hz",
+      "outlets": "1 switched (100 W max.)",
+      "outletType": "Australian (slanted flat pins)",
+      "cordMarkedMains": true,
+      "palNtscSwitch": null,
+      "extraLabels": "tick-mark 'N89' compliance label"
+    },
+    {
+      "models": [
+        "B"
+      ],
+      "voltageSelector": false,
+      "mains": "230 V, 50 Hz",
+      "outlets": "1 switched (100 W max.)",
+      "outletType": "two-pole AC OUTLET 2P, VJ775000 (mechanical parts list ref 13); connector standard not documented",
+      "cordMarkedMains": true,
+      "palNtscSwitch": null,
+      "extraLabels": "one round approval mark"
+    },
+    {
+      "models": [
+        "G"
+      ],
+      "voltageSelector": false,
+      "mains": "230 V, 50 Hz",
+      "outlets": "1 switched (100 W max.)",
+      "outletType": "continental European (two round pins)",
+      "cordMarkedMains": true,
+      "palNtscSwitch": null,
+      "extraLabels": "cross-hatched label under the cord, group of round approval marks"
+    }
+  ],
+  "marketSummaryNote": {
+    "text": "`palNtscSwitch: null` means that part of the panel is not shown on that model's cropped drawing, so the drawing neither confirms nor excludes the switch; the specification page lists a single TV standard for U, C (NTSC) and A, B, G (PAL), and NTSC/PAL only for R, T.",
+    "kind": "derived",
+    "confidence": "high",
+    "basis": "the six drawings + Power Supply, Video Signal Type and AC Outlets lines of the specification page"
+  },
+  "beginner": "How to use these drawings: first identify which market version is on the bench (the model code is on the rating plate and the carton; the mains voltage, the number and shape of the AC outlets and the presence of a voltage selector give it away at a glance). The version decides the power transformer, the mains wiring and the fuses, so it decides which parts you order. Then use the R, T drawing as the map of every jack when tracing a 'no sound from input X' or 'no output at jack Y' complaint.",
+  "beginnerSrc": {
+    "kind": "general",
+    "confidence": "high"
+  },
+  "_counts": {
+    "panels": 6,
+    "featuresRT": 54,
+    "featuresOther": 45,
+    "individualJackPointsRT": 84
+  }
+}

@@ -1,0 +1,568 @@
+[
+ {
+  "specId": "s0044",
+  "type": "TR",
+  "desc": "2SA933S Q,R",
+  "partNos": [
+   "iA093320"
+  ],
+  "count": 7,
+  "safety": false,
+  "refs": [
+   "FUNCTION:Q1",
+   "FUNCTION:Q4",
+   "FUNCTION:Q5",
+   "FUNCTION:Q6",
+   "FUNCTION:Q7",
+   "MAIN:Q336",
+   "MAIN:Q367"
+  ],
+  "refsTotal": 7
+ },
+ {
+  "specId": "s0045",
+  "type": "TR",
+  "desc": "2SC1740S R,S",
+  "partNos": [
+   "iC174020"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "FUNCTION:Q2",
+   "MAIN:Q361",
+   "VIDEO:Q102"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0046",
+  "type": "TR.DGT",
+  "desc": "DTC144ES",
+  "partNos": [
+   "VG722000"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "FUNCTION:Q3"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0047",
+  "type": "TR",
+  "desc": "2SD1915F S,T",
+  "partNos": [
+   "VK432900"
+  ],
+  "count": 21,
+  "safety": false,
+  "refs": [
+   "FUNCTION:Q105",
+   "FUNCTION:Q106",
+   "FUNCTION:Q107",
+   "FUNCTION:Q108",
+   "FUNCTION:Q109",
+   "MAIN:Q301",
+   "MAIN:Q302",
+   "MAIN:Q303",
+   "MAIN:Q304",
+   "MAIN:Q305",
+   "MAIN:Q306",
+   "MAIN:Q307"
+  ],
+  "refsTotal": 21
+ },
+ {
+  "specId": "s0112",
+  "type": "TR",
+  "desc": "2SBM",
+  "partNos": [
+   "VS548300"
+  ],
+  "count": 2,
+  "safety": true,
+  "refs": [
+   "MAIN:Q101",
+   "MAIN:Q103"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0113",
+  "type": "TR",
+  "desc": "2SC1815 Y",
+  "partNos": [
+   "iC1815C0"
+  ],
+  "count": 16,
+  "safety": false,
+  "refs": [
+   "MAIN:Q102",
+   "MAIN:Q315",
+   "MAIN:Q316",
+   "MAIN:Q317",
+   "MAIN:Q318",
+   "MAIN:Q319",
+   "MAIN:Q320",
+   "MAIN:Q333",
+   "MAIN:Q334",
+   "MAIN:Q338",
+   "MAIN:Q343",
+   "MAIN:Q344"
+  ],
+  "refsTotal": 16
+ },
+ {
+  "specId": "s0114",
+  "type": "TR",
+  "desc": "2SA970 GR,BL",
+  "partNos": [
+   "iA097000"
+  ],
+  "count": 15,
+  "safety": true,
+  "refs": [
+   "MAIN:Q311",
+   "MAIN:Q312",
+   "MAIN:Q313",
+   "MAIN:Q314",
+   "MAIN:Q331",
+   "MAIN:Q332",
+   "MAIN:Q335",
+   "MAIN:Q337",
+   "MAIN:Q341",
+   "MAIN:Q342",
+   "MAIN:Q356",
+   "VIDEO:Q301"
+  ],
+  "refsTotal": 15
+ },
+ {
+  "specId": "s0115",
+  "type": "TR",
+  "desc": "2SC2705 O,Y",
+  "partNos": [
+   "VE198800"
+  ],
+  "count": 12,
+  "safety": true,
+  "refs": [
+   "MAIN:Q321",
+   "MAIN:Q322",
+   "MAIN:Q329",
+   "MAIN:Q330",
+   "MAIN:Q346",
+   "MAIN:Q350",
+   "MAIN:Q353",
+   "MAIN:Q358",
+   "MAIN:Q360",
+   "MAIN:Q370",
+   "VIDEO:Q306",
+   "VIDEO:Q308"
+  ],
+  "refsTotal": 12
+ },
+ {
+  "specId": "s0116",
+  "type": "TR",
+  "desc": "2SA1145 O,Y",
+  "partNos": [
+   "VE198700"
+  ],
+  "count": 10,
+  "safety": false,
+  "refs": [
+   "MAIN:Q323",
+   "MAIN:Q324",
+   "MAIN:Q327",
+   "MAIN:Q328",
+   "MAIN:Q347",
+   "MAIN:Q349",
+   "MAIN:Q352",
+   "MAIN:Q357",
+   "MAIN:Q366",
+   "MAIN:Q373"
+  ],
+  "refsTotal": 10
+ },
+ {
+  "specId": "s0117",
+  "type": "TR",
+  "desc": "2SC1846 S",
+  "partNos": [
+   "VC398100"
+  ],
+  "count": 5,
+  "safety": false,
+  "refs": [
+   "MAIN:Q325",
+   "MAIN:Q326",
+   "MAIN:Q372",
+   "MAIN:Q390",
+   "MAIN:Q391"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0118",
+  "type": "TR",
+  "desc": "2SC2240 GR,BL",
+  "partNos": [
+   "iC224000",
+   "iC224030"
+  ],
+  "count": 11,
+  "safety": true,
+  "refs": [
+   "MAIN:Q339",
+   "MAIN:Q340",
+   "MAIN:Q355",
+   "MAIN:Q375",
+   "MAIN:Q376",
+   "VIDEO:Q13",
+   "VIDEO:Q14",
+   "VIDEO:Q305",
+   "VIDEO:Q307",
+   "VIDEO:Q317",
+   "VIDEO:Q318"
+  ],
+  "refsTotal": 11
+ },
+ {
+  "specId": "s0119",
+  "type": "TR.DGT",
+  "desc": "DTC143XS",
+  "partNos": [
+   "VD488500"
+  ],
+  "count": 3,
+  "safety": false,
+  "refs": [
+   "MAIN:Q362",
+   "MAIN:Q363",
+   "VIDEO:Q101"
+  ],
+  "refsTotal": 3
+ },
+ {
+  "specId": "s0120",
+  "type": "TR",
+  "desc": "2SA1837 O,Y",
+  "partNos": [
+   "iX632610"
+  ],
+  "count": 5,
+  "safety": true,
+  "refs": [
+   "MAIN:Q364A",
+   "MAIN:Q371A",
+   "MAIN:Q377A",
+   "MAIN:Q379A",
+   "MAIN:Q381A"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0121",
+  "type": "TR",
+  "desc": "2SC4793 O,Y",
+  "partNos": [
+   "iX632620"
+  ],
+  "count": 5,
+  "safety": true,
+  "refs": [
+   "MAIN:Q364C",
+   "MAIN:Q371C",
+   "MAIN:Q377C",
+   "MAIN:Q379C",
+   "MAIN:Q381C"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0122",
+  "type": "TR",
+  "desc": "2SA1943 O,R",
+  "partNos": [
+   "iX637430"
+  ],
+  "count": 5,
+  "safety": true,
+  "refs": [
+   "MAIN:Q369A",
+   "MAIN:Q374A",
+   "MAIN:Q378A",
+   "MAIN:Q380A",
+   "MAIN:Q382A"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0123",
+  "type": "TR",
+  "desc": "2SC5200 O,R",
+  "partNos": [
+   "iX637440"
+  ],
+  "count": 5,
+  "safety": true,
+  "refs": [
+   "MAIN:Q369C",
+   "MAIN:Q374C",
+   "MAIN:Q378C",
+   "MAIN:Q380C",
+   "MAIN:Q382C"
+  ],
+  "refsTotal": 5
+ },
+ {
+  "specId": "s0227",
+  "type": "TR.CHP",
+  "desc": "2SC2412K Q,R,S",
+  "partNos": [
+   "iC241200"
+  ],
+  "count": 11,
+  "safety": false,
+  "refs": [
+   "DSP:Q1",
+   "DSP:Q901",
+   "DSP:Q908",
+   "DSP:Q909",
+   "DSP:Q910",
+   "DSP:Q911",
+   "DSP:Q912",
+   "DSP:Q913",
+   "DSP:Q914",
+   "DSP:Q915",
+   "DSP:Q916"
+  ],
+  "refsTotal": 11
+ },
+ {
+  "specId": "s0228",
+  "type": "TR.CHP",
+  "desc": "2SA1037 Q,R,S",
+  "partNos": [
+   "iA103700"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "DSP:Q2"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0229",
+  "type": "TR.DGT",
+  "desc": "DTA144EK",
+  "partNos": [
+   "VC124000"
+  ],
+  "count": 8,
+  "safety": false,
+  "refs": [
+   "DSP:Q3",
+   "DSP:Q4",
+   "DSP:Q5",
+   "DSP:Q6",
+   "DSP:Q7",
+   "DSP:Q8",
+   "DSP:Q9",
+   "DSP:Q10"
+  ],
+  "refsTotal": 8
+ },
+ {
+  "specId": "s0230",
+  "type": "TR",
+  "desc": "2SC3326 A,B",
+  "partNos": [
+   "VD303700"
+  ],
+  "count": 8,
+  "safety": false,
+  "refs": [
+   "DSP:Q11",
+   "DSP:Q12",
+   "DSP:Q13",
+   "DSP:Q14",
+   "DSP:Q15",
+   "DSP:Q16",
+   "DSP:Q17",
+   "DSP:Q18"
+  ],
+  "refsTotal": 8
+ },
+ {
+  "specId": "s0292",
+  "type": "TR",
+  "desc": "2SC2603 E,F",
+  "partNos": [
+   "iC260320"
+  ],
+  "count": 10,
+  "safety": false,
+  "refs": [
+   "VIDEO:Q1",
+   "VIDEO:Q3",
+   "VIDEO:Q5",
+   "VIDEO:Q6",
+   "VIDEO:Q7",
+   "VIDEO:Q8",
+   "VIDEO:Q9",
+   "VIDEO:Q10",
+   "VIDEO:Q401",
+   "VIDEO:Q402"
+  ],
+  "refsTotal": 10
+ },
+ {
+  "specId": "s0293",
+  "type": "TR",
+  "desc": "2SC2878 A,B",
+  "partNos": [
+   "iC287820"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:Q2"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0294",
+  "type": "TR.DGT",
+  "desc": "DTA143ES",
+  "partNos": [
+   "VH964100"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:Q4"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0295",
+  "type": "TR.DGT",
+  "desc": "DTC114ES",
+  "partNos": [
+   "VD678700"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:Q11"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0296",
+  "type": "TR",
+  "desc": "2SA1015 Y",
+  "partNos": [
+   "iA101521"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:Q12"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0297",
+  "type": "TR",
+  "desc": "2SC535 A,B,C",
+  "partNos": [
+   "iC053540"
+  ],
+  "count": 1,
+  "safety": false,
+  "refs": [
+   "VIDEO:Q15"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0299",
+  "type": "TR",
+  "desc": "2SD2396 J,K",
+  "partNos": [
+   "VR510800"
+  ],
+  "count": 1,
+  "safety": true,
+  "refs": [
+   "VIDEO:Q104"
+  ],
+  "refsTotal": 1
+ },
+ {
+  "specId": "s0300",
+  "type": "TR",
+  "desc": "2SC4488 S,T",
+  "partNos": [
+   "VP872700"
+  ],
+  "count": 2,
+  "safety": true,
+  "refs": [
+   "VIDEO:Q309",
+   "VIDEO:Q313"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0301",
+  "type": "TR",
+  "desc": "2SA1694 O,P,Y",
+  "partNos": [
+   "iX615750"
+  ],
+  "count": 2,
+  "safety": true,
+  "refs": [
+   "VIDEO:Q310A",
+   "VIDEO:Q314A"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0302",
+  "type": "TR",
+  "desc": "2SC4467 O,P,Y",
+  "partNos": [
+   "iX615760"
+  ],
+  "count": 2,
+  "safety": true,
+  "refs": [
+   "VIDEO:Q310C",
+   "VIDEO:Q314C"
+  ],
+  "refsTotal": 2
+ },
+ {
+  "specId": "s0303",
+  "type": "TR",
+  "desc": "2SA1708 S,T",
+  "partNos": [
+   "VP872600"
+  ],
+  "count": 2,
+  "safety": true,
+  "refs": [
+   "VIDEO:Q312",
+   "VIDEO:Q316"
+  ],
+  "refsTotal": 2
+ }
+]

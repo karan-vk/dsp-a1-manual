@@ -1,0 +1,58 @@
+# OCR of PDF page 36 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  127 | 2155:DSP-A1
+  240 | 2428:DSP-A1
+  422 | 277:IC6 : PM4007A
+  472 | 282:АС-3 RF Demodulator
+  576 | 311:No.   444:Name   612:I/O   1339:Function
+  628 | 319:30   421:А6   719:External RAM address output. Address 6   721:External RAM addr   800:nal RAM address output. Address 6
+  677 | 319:31   421:A7   721:External RAM addr   722:External RAM address output. Address 7   800:nal RAM address output. Address 7
+  727 | 319:32   421:GND   719:Ground terminal (OV)   719:Ground terminal (0   800:nd terminal (OV)
+  777 | 319:33   421:VDD   716:+5V power supply   800:ower supply
+  827 | 319:34   421:A12   719:External RAM addr   719:External RAM address output. Address 12   800:nal RAM address output. Address 12
+  876 | 319:35   421:A14   719:External RAM addr   719:External RAM address output. Address 14 (MSB)
+  926 | 317:36   419:WEB   719:External RAM write   719:External RAM write enable signal, active at "L"
+  975 | 317:37   421:A13   719:External RAM addr   719:External RAM address output. Address 13
+ 1024 | 317:38   421:A8   719:External RAM addr   719:External RAM address output. Address 8
+ 1074 | 317:39   421:A9   719:External RAM addr   719:External RAM address output. Address 9
+ 1126 | 317:40   421:GND   712:Ground terminal (0   717:Ground terminal (OV)   800:id terminal (OV)
+ 1176 | 317:41   421:A11   719:External RAM addr   719:External RAM address output. Address 11   800:nal RAM address output. Address 11
+ 1226 | 317:42   421:OEB   717:External RAM outp   717:External RAM output enable signal, active at "L"
+ 1275 | 317:43   419:A10   717:External RAM address output. Address 10   718:External RAM addr
+ 1325 | 317:44   421:DB7   610:I/O   717:External RAM data terminal. Data bus 7   718:External RAM data
+ 1375 | 317:45   421:DB6   610:I/0   717:External RAM data terminal. Data bus 6   718:External RAM data
+ 1425 | 317:46   421:DB5   610:I/O   716:External RAM data   717:External RAM data terminal. Data bus 5
+ 1474 | 317:47   421:DB4   610:I/O   716:External RAM data   717:External RAM data terminal. Data bus 4
+ 1525 | 314:48   419:DB3   607:V/O   717:External RAM data terminal. Data bus 3   718:External RAM data
+ 1575 | 314:49   419:DB2   610:I/O   716:External RAM data   717:External RAM data terminal. Data bus 2
+ 1624 | 317:50   419:DB1   607:V/O   716:External RAM data   717:External RAM data terminal. Data bus 1
+ 1674 | 314:51   419:DBO   607:1/O   714:External RAM data terminal. Data bus 0   715:External RAM data
+ 1726 | 314:52   416:VDD   714:+5V power supply   800:ower supply
+ 1774 | 314:53   419:GND   714:Ground terminal (OV)   715:Ground terminal (0   800:ıd terminal (OV)
+ 1826 | 314:54   414:T1   416:TH1   712:IC test terminal, no   712:IC test terminal, normally connected to VDD
+ 1874 | 314:55   414:VIN   711:VCXO input   799:› input
+ 1925 | 314:56   416:VOUT   617:•   714:VCXO output   800:› output
+ 1977 | 314:57   413:T12   415:TI2   709:IC test terminal, normally connected to GND (or unconnected)   712:IC test terminal, nor   1480:onnected)
+ 2027 | 314:58   413:ТІЗ   709:IC test terminal, normally connected to GND (or unconnected)   711:IC test terminal, nor   1480:onnected)
+ 2078 | 314:59   416:TLDB   709:IC test terminal, normally connected to GND (or unconnected)   710:IC test terminal, nor   800:t terminal, normally connected to GND (or unconnected)   1480:onnected)
+ 2128 | 311:60   413:TCK   709:IC test terminal, normally connected to GND (or unconnected)   710:IC test terminal, nor   1480:onnected)
+ 2175 | 314:61   413:TRP   712:Output terminal for IC test   712:Output terminal for   800:t terminal for IC test
+ 2224 | 314:62   413:TDO   712:Output terminal for   712:Output terminal for IC test   800:t terminal for IC test
+ 2275 | 311:63   416:PDO   711:Output terminal for phase comparator (tri-state)   712:Output terminal for   800:t terminal for phase comparator (tri-state)
+ 2325 | 311:64   413:TI4   414:T4   709:IC test terminal, normally connected to GND (or unconnected)   709:IC test terminal, nor   1480:›nnected)
+ 2375 | 311:65   415:PDDIS   709:Input terminal to control PDO output. Output ON at "L"   711:Input terminal to co   800:erminal to control PDO output. Output ON at "L"
+ 2427 | 311:66   413:MUTO   709:Muting output. Muting available at "H". Setting becomes "H" when "MUTI=I   711:Muting output. Muting available at "H". Setting becomes "H" when "MUTI=H" or AC-3 is asynchronous.   711:Muting output. Mutil   800:y output. Muting avallable at "H". Setting becomes "H" when "MUTI=I   1480:ies "H" when "MUTI=H" or AC-3 is asynchronous.   1480:es "H" when "MUTI=H" or AC-3 is asynchronous.
+ 2478 | 311:67   413:TI5   709:IC test terminal, normally connected to GND (or unconnected)   709:IC test terminal, nor   1480:nnected)
+ 2526 | 311:68   413:VLDY   711:Output terminal for IC test   711:Output terminal for   800:t terminal for IC test
+ 2575 | 311:69   416:DASYO   617:•   711:Output terminal for IC test   711:Output terminal for   799:t terminal for IC test
+ 2627 | 311:70   416:DAOUT   712:Digital out output (s   712:Digital out output (serial data stream output)   800:out output (serial data stream output)
+ 2677 | 309:71   413:DAIN   711:Digital external input, through to DAOUT when DASEL is "H".   712:Digital external inpu   800:external input, through to DAOUT when DASEL is "H".   1480:EL isồạH".
+ 2727 | 311:72   413:DASEL   711:Digital out select   800:out select
+ 2778 | 309:73   413:T18   706:IC test terminal, normally connected to GND (or unconnected)   709:IC test terminal, nor   1480:nnected)
+ 2828 | 309:74   413:C2F1   709:Terminal used to indicate error condition after C2 correction, whether comp   709:Terminal used to indicate error condition after C2 correction, whether completely corrected or not.   711:Terminal used to in‹   1480:rection, whether completely corrected or not.
+ 2879 | 309:75   413:C2F0   706:Terminal used to indicate error condition after C2 correction, number of err   711:Terminal used to in   800:nal used to indicate error condition after C2 correction, number of err   1480:rection, number of errors at C2.
+ 2928 | 309:76   411:C1F1   612:•   706:Terminal used to indicate error condition after C1 correction, whether any e   709:Terminal used to indicate error condition after C1 correction, whether any error exists at C1 or not.   711:Terminal used to in   800:nal used to indicate error condition after C1 correction, whether any e   1480:rection, whether any error exists at C1 or not.
+ 2976 | 309:77   413:C1F0   709:Terminal used to in   709:Terminal used to indicate error condition after C1 correction, number of err   1480:rection, number of errors at C1.
+ 3026 | 309:78   411:MUTI   709:Muting input. Muting available at "H   711:Muting input. Muting   800:input. Muting available at "H"
+ 3075 | 309:79   411:VDD   709:+5V power supply   800:ower supply
+ 3124 | 309:80   413:GND   709:Ground terminal (OV)   800:d terminal (OV)
+ 3284 | 2328:34

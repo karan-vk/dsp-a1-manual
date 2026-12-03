@@ -1,0 +1,63 @@
+# OCR of PDF page 2 (2480x3509 px @300dpi). Format: y | x:text  x:text ...  (rot-0 text, row-clustered). Sideways text listed at the end.
+  254 | 2420:DSP-A1
+  360 | 1316:DSP/AV A   1316:DSP/AV AMPLIFIER   1480:P/AV AMPLIFIER
+  552 | 1154:DSP   1220:OSP-A1   1477:SP-A1
+  764 | 1381:SERVICE   1384:SERVICE MANUAL
+  924 | 558:11445451   558:114475481   884:YAMAHA NATURAL SOUND AV AMPLIFIER DSP-A1   886:YAMAHА N   887:YAMAHA NATURAL SOUND AV AMPLIFIER DSP-AI   1475:CINEMA DSP. 7ch   1476:CINEMA DSP. 7c   1476:CINEMADSP io BET? dts   1608:SENTAL   1679:dts
+  940 | 400:YAMAHА
+  966 | 400:PEARTE FPEITACL
+  980 | 1865:INPUT SELECTOR   2114:VOLUME
+  994 | 552:IDTAPE I   552:MOTAPE I
+ 1072 | 1140:DOBCY   1193:MÖVIE THEATER 1   1211:MOVIE   1342:THEATER 1   1480:: 1   1557:TYDBS * #LO   1563:VCR1 PMOTAPE L   1565:VCR 1- MO/TAPE I
+ 1094 | 561:TUNEA   897:STANDEYIDI   1536:DONEE POE SNON   1540:OVDYCR3#   1562:УCR24 RTUNEH   1563:YCR2-4 • TUNER   1610:•CD
+ 1116 | 1229:DGTL Spectaale   1235:DGTL   1235:DGTL Spectacle   1342:Spectacle   1480::le   1560:SLEEP   1562:YAUX→   1611:TAPE 7 HON   1612:•PHONO   1752:TAPE21   1753:YAPE 2 MON
+ 1130 | 563:VCR 1   1753:1 XT, DL C   1753:1IXT. OL CODER   1753:1 XT. DECO
+ 1173 | 568:LD
+ 1217 | 560:TYD69
+ 1235 | 1229:SET MENU   1354:NEXT-   1435:PROGRAM D   1448:I PROGRAM D   1462:PROGRAM   1480:OGRAW D   1573:EFFECT INPUT MODE   1575:EFFECT   1627:INPUT HODE
+ 1262 | 563:VCЛ3
+ 1282 | 1086:PHONES   1164:EXTENSION   1164:EXTEN   1178:BASS   1272:BASS   1368:TAEBLE   1470:BALANCE   1601:L BOUAGICO HENTAN L   1604:REC OUT   1611:NONAAGE CO HANTAM L-   1749:S VID O   1801:• VIDEO AUX -   1803:WDCO   1859:L AUDIO R
+ 1305 | 549:DYDCRJ   1551:A I CHOВА   1567:IVODEY   1569:ГHOБА.
+ 1318 | 1573:VEM2   1573:YEM2
+ 1345 | 558:Y+AUХ   1148:ONOFFE   1154:ON OFFD   1162:ONAOFFD   1559:pУВYСИS   1567:VIOE O AUX
+ 1381 | 552:ЛEXT. DEÇ
+ 1399 | 548:TAPE 7 HCN
+ 1441 | 557:PHONO
+ 1482 | 557:EFFECT
+ 1515 | 547:CERYAOL
+ 1582 | 1300:IMPORTANT NOTICE   1480:'ANT NOTICE
+ 1626 | 557:D/C
+ 1654 | 826:This manual has been provided for the use of authorized YAMAHA Retailers and their service personnel.   827:This manual has been provided for the use of authorized YAMAHA Retailers and   828:This manual h   1480:d YAMAHA Retailers and their service personnel.
+ 1670 | 552:WASTER
+ 1687 | 453:PEHEFON   459:OER OI   468:TSTEI   822:It has been assumed that basic service procedures inherent to the industry, and mor   826:It has been assumed that basic service procedures inherent to the industry, and more specifically YAMAHA Products, are   827:It has been ass   1480:ent to the industry, and more specifically YAMAHA Products, are
+ 1721 | 824:already known and understood by the users, and have therefore not been restated.   827:already knowr   1480:herefore not been restated.
+ 1780 | 827:WARNING:   828:WARNING: Failure to follow appropriate service and safety procedures whe   1047:Failure to follow appropriate service and safety procedures whe   1049:Failure to follow appropriate service and safety procedures when servicing this product may result in   1487:and safety procedures when servicing this product may result in
+ 1813 | 414:VÇA   449:• STANDBY   450:STANDBY   1049:personal injury, destruction of expensive components, and failure of the product to perform as   1049:personal injury, destruction of expensive components, and t   1480:ensive components, and failure of the product to perform as
+ 1844 | 1049:specified. For these reasons, we advise all YAMAHA product o   1049:specified. For these reasons, we advise all YAMAHA product owners that any service required should   1480:se all YAMAHA product owners that any service required should
+ 1879 | 1049:be performed by an authorized YAMAHA Retailer or the appo   1049:be performed by an authorized YAMAHA Retailer or the appointed service representative.   1480:1AHA Retailer or the appointed service representative.
+ 1935 | 824:IMPORTAN   824:IMPORTANT: The presentation or sale of this manual to any individual or f   824:IMPORTANT: The presentation or sale of this manual to any individual or firm does not constitute authorization,   1480:nual to any individual or firm does not constitute authorization,
+ 1969 | 1049:certification or recognition of any applicable technical cap   1049:certification or recognition of any applicable technical capabilities, or establish a principle-agent   1494:applicable technical capabilities, or establish a principle-agent
+ 2000 | 1049:relationship of any form.
+ 2049 | 824:The data provided is believed to be accurate and applicable to the unit(s) indicated on the cover. The research,   824:The data provided is believed to be accurate and applicable to the unit(s) in   825:The data prov   1480:plicable to the unit(s) indicated on the cover. The research,
+ 2084 | 824:engineering, and service departments of YAMAHА are continually striving to improve YAMAHА products.   824:engineering, and service departments of YAMAHA are continually strivin   827:engineering,   1480:\ are continually striving to improve YAMAHA products.
+ 2116 | 827:Modifications are, therefore, inevitable and specifications are subject to change v   827:Modifications are, therefore, inevitable and specifications are subject to change without notice or obligațion to retrofit.   828:Modifications   1480:ons are subject to change without notice or obligation to retrofit.
+ 2150 | 824:Should any discrepancy appear to exist, please contact the distributor's Service Di   827:Should any dis   1480:he distributor's Service Division.
+ 2209 | 824:WARNING:   1049:Static discharges can destroy expensive components. Discharg   1049:Static discharges can destroy expensive components. Discharge any static electricity your body may   1480:ive components. Discharge any static electricity your body may
+ 2241 | 1049:have accumulated by grounding yourself to the ground buss   1049:have accumulated by grounding yourself to the ground buss in the unit (heavy gauge black wires   1480:urself to the ground buss in the unit (heavy gauge black wires
+ 2272 | 1049:connect to this buss).
+ 2314 | 821:IMPORTANT:   821:IMPORTANT: Turn the unit OFF during disassembly and part replacement. Recheck all work before you apply power   824:IMPORTAN   824:IMPORTANT: Turn the unit OFF during disassembly and part replacement. Re   1044:Turn the unit OFF during disassembly and part replacement. Recheck all work before you apply power   1480:y and part replacement. Recheck all work before you apply power
+ 2346 | 1046:to the unit.
+ 2474 | 275:• CONTENTS
+ 2589 | 266:TO SERVICE PERSONNEL A   267:TO SERVICE PERSONNEL   680:VEL   1156:•. 1   1159:…1   1191:1   1345:IC DATA   2184:23~3zřŚ   2186:23~37
+ 2641 | 267:REAR PANELS   269:REAR PANELS ...   1119:..1~2   1149:1~2   1334:• BLOCK DIAGRAM..   1346:BLOCK DIAGRAM.   1480:DIAGRAM.   2130:• •   2184:38~41
+ 2689 | 267:SPECIFICATIONS....   269:SPECIFICATIONS   1119:..3~5   1130:.3~5   1146:3~5   1347:PRINTED CIRCUIT BOARD..   1347:PRINTED CIRCUIT BOAR   1480:D CIRCUIT BOARD   1480:ED CIRCUIT BOARD ..   2184:42~64
+ 2741 | 262:INTERNAL VIEW .   264:INTERNAL VIEW .....   266:INTERNAL VIEW   1118:-. 6   1161:… б   1185:6   1350:PIN CONNECTION DIAGRAM ..   1350:PIN CONNECTION DIAGF   1480:NNECTION DIAGRAM   2229:. 65   2249:65
+ 2789 | 269:DISASSEMBLY PROCEDURES   680:DURES   1120:..6~7   1146:6~7   1347:SCHEMATIC DIAGRAM ...   1347:SCHEMATIC DIAGRAM   1480:ATIC DIAGRAM   2187:66~73
+ 2842 | 267:ADJUSTMENTS   267:ADJUSTMENTS..   1120:..... .   1124:… ••   1157:•. 8   1164:.. 8   1182:8   1350:PARTS LIST..   1350:PARTS LISTI   1480:LIST..   2163:..7¿¿98   2184:78~98
+ 2891 | 262:SELF DIAGNOSIS FUNCTION.   267:SELF DIAGNOSIS FUNCTION   680:CTION   1107:.9~21   1125:9~21   1350:REMOTE CONTROL TRANSMITTER   1350:REMOTE CONTROL TRA   1480:E CONTROL TRANSMITTER.   1480:E CONTROL TRANSMITTER   2142:.99~103   2163:99~103
+ 2941 | 267:DISPLAY DATA   1088:.21~22   1101:21~22
+ 3180 | 1852:YAMAHA
+ 3218 | 277:100611
+ 3250 | 1881:YAMAHA CORPORATION
+ 3285 | 1881:P.O.Box1, Hamamatsu,Japan   1881:P.O.Box1,Hamamatsu,Japan
+ 3330 | 1729:ЗK-   1731:3K-626 P @ Printed in Japan '98.2

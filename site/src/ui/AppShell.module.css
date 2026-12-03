@@ -1,0 +1,300 @@
+.shell { display: flex; min-height: 100dvh; }
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  flex: none;
+  width: var(--sidebar-w);
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border-right: var(--hairline) solid var(--line);
+  background: var(--bg);
+  z-index: var(--z-nav);
+}
+/* brand + filter stay put; the groups scroll; settings stay at the foot */
+.sidebarHead { flex: none; padding: var(--sp-5) var(--sp-4) var(--sp-3); }
+.filterRow { flex: none; position: relative; margin: 0 var(--sp-4) var(--sp-2); }
+.filterIcon { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--text-4); pointer-events: none; }
+.filter {
+  width: 100%;
+  height: 36px;
+  padding: 0 10px 0 32px;
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-ui);
+}
+.filter::placeholder { color: var(--text-4); }
+@media (pointer: coarse) { .filter { height: var(--hit); } }
+.navScroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding: var(--sp-2) var(--sp-4) var(--sp-4);
+  scrollbar-width: thin;
+  /* a clear edge above the reading-level box, so a half-scrolled item never looks as if it sits under the box */
+  border-bottom: var(--hairline) solid var(--line);
+  scroll-padding-block: var(--sp-4);
+}
+.groupBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  width: 100%;
+  min-height: 28px;
+  padding: 0 var(--sp-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--text-4);
+  cursor: pointer;
+  text-align: left;
+}
+.groupBtn:hover:not(:disabled) .groupLabel,
+.groupBtn:hover:not(:disabled) .groupChev { color: var(--text-2); }
+.groupBtn:disabled { cursor: default; }
+.groupBtn:disabled .groupChev { visibility: hidden; }
+.groupCount { font-family: var(--font-mono); font-size: 11px; color: var(--text-4); }
+.groupChev { margin-left: auto; flex: none; color: var(--text-4); transition: transform var(--dur-fast) var(--ease); }
+.groupChevClosed { transform: rotate(-90deg); }
+.groupItems { display: flex; flex-direction: column; gap: 2px; }
+.filterSearch {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: 40px;
+  padding: var(--sp-2);
+  border: var(--hairline) dashed var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--text-2);
+  text-align: left;
+  font-size: var(--fs-small);
+}
+.filterSearch:hover { color: var(--accent); border-color: var(--accent-line); }
+.filterSearch svg { flex: none; }
+.sidebarDrawer {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: min(300px, 86vw);
+  transform: translateX(-100%);
+  transition: transform var(--dur-slow) var(--ease), visibility 0s linear var(--dur-slow);
+  visibility: hidden;
+  box-shadow: none;
+}
+.sidebarDrawer { z-index: calc(var(--z-nav) + 2); }
+.sidebarDrawer.open {
+  transform: none;
+  visibility: visible;
+  transition: transform var(--dur-slow) var(--ease);
+  box-shadow: var(--shadow-pop);
+}
+.scrim { position: fixed; inset: 0; background: var(--scrim); z-index: calc(var(--z-nav) + 1); }
+
+.brandRow { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-2); }
+.brand { display: flex; flex-direction: column; gap: 2px; padding: 0 var(--sp-2); }
+.model { font-size: 22px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; }
+.sub,
+.groupLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+.groupLabel { color: var(--text-4); }
+.group { display: flex; flex-direction: column; gap: 2px; }
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 38px;
+  padding: 0 var(--sp-2);
+  border-radius: var(--radius-sm);
+  color: var(--text-2);
+}
+.item svg { flex: none; color: var(--text-4); }
+.item:hover { color: var(--text); background: var(--surface); }
+.active { background: var(--surface-2); color: var(--accent-text); font-weight: 500; }
+.active svg { color: var(--accent-text); }
+.itemLabel { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.badge { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-4); }
+/* Nested child item. The compound selector outranks .item, whose padding shorthand used to cancel the indent. */
+.item.indent { padding-left: 34px; min-height: 34px; font-size: var(--fs-small); }
+@media (pointer: coarse) { .item, .item.indent { min-height: var(--hit); } }
+
+.settings {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: var(--sp-3) var(--sp-4) var(--sp-4);
+  padding: var(--sp-3);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-md);
+}
+@media (max-height: 760px) and (min-width: 900px) {
+  .sidebarHead { padding-top: var(--sp-4); }
+  .settings { padding: var(--sp-2); margin-bottom: var(--sp-3); }
+}
+:global(:root[data-bench]) .item { min-height: var(--hit); }
+/* topbar: drop the "Original pages" label first when space runs out */
+@media (max-width: 1279px) {
+  .originalBtn > span:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .originalBtn { padding-inline: 12px; }
+}
+.settingsLabel { font-size: var(--fs-label); color: var(--text-3); }
+
+.main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  min-height: var(--topbar-h);
+  padding: var(--sp-4) var(--sp-6);
+  border-bottom: var(--hairline) solid var(--line);
+  background: var(--bg);
+}
+@media (max-width: 899px) {
+  .topbar { gap: var(--sp-2); padding: var(--sp-2) var(--sp-3); min-height: 60px; }
+}
+/* Only the search box may shrink; icon buttons keep their full hit area. */
+.topbar > * { flex-shrink: 0; }
+.topbar > .search { flex-shrink: 1; }
+@media (max-width: 599px) {
+  .topbar { gap: 4px; padding: var(--sp-2) var(--sp-2); }
+  .brandSmall { padding: 0; font-size: 15px; }
+}
+/* Small phones: the Bench tab in the tab bar already goes home, so the brand text gives way to the controls. */
+@media (max-width: 379px) {
+  .brandSmall { display: none; }
+}
+/* Bench mode makes every control 56 px, so the brand gives way sooner. */
+@media (max-width: 459px) {
+  :global(html[data-bench]) .brandSmall { display: none; }
+}
+.brandSmall { flex: none; white-space: nowrap; font-weight: 600; font-size: 17px; letter-spacing: -0.01em; padding: 0 var(--sp-1); }
+.search {
+  flex: 1 1 320px;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--hit);
+  padding: 0 14px;
+  border: var(--hairline) solid var(--control-line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text-3);
+  text-align: left;
+}
+.search:hover { border-color: var(--text-3); color: var(--text-2); }
+.search svg { flex: none; }
+.searchText { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kbd { display: inline-flex; gap: 3px; flex: none; }
+@media (max-width: 899px) {
+  .search { flex: 1 1 auto; }
+}
+/* Phones: no room for a readable label ("S…"), so search is an icon button; the tab bar also has Find part. */
+@media (max-width: 599px) {
+  .topbar > .search { flex: none; width: var(--hit); padding: 0; justify-content: center; margin-left: auto; }
+  .searchText { display: none; }
+}
+
+.market { display: flex; align-items: center; gap: var(--sp-2); flex: none; }
+.marketLabel { font-size: var(--fs-label); color: var(--text-3); white-space: nowrap; }
+.marketBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  min-height: var(--hit);
+  padding: 0 14px;
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  white-space: nowrap;
+}
+.marketBtn:hover { border-color: var(--text-4); }
+@media (max-width: 899px) { .marketBtn { padding: 0 10px; } }
+.marketMenu { display: flex; flex-direction: column; gap: var(--sp-2); }
+.marketMenu ul { list-style: none; display: flex; flex-direction: column; }
+.marketHelp { font-size: var(--fs-small); color: var(--text-3); padding: var(--sp-1) var(--sp-2); }
+.marketOpt {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  width: 100%;
+  min-height: 40px;
+  padding: 0 var(--sp-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--text);
+  text-align: left;
+}
+.marketOpt:hover { background: var(--surface-2); }
+.marketSel { color: var(--accent-text); }
+.code { width: 20px; color: var(--accent-text); }
+.optName { flex: 1; }
+
+.content { flex: 1; display: flex; flex-direction: column; align-items: stretch; min-width: 0; }
+.content:focus { outline: none; }
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--sp-3) var(--sp-6);
+  padding: var(--sp-5) var(--sp-6) var(--sp-6);
+  border-top: var(--hairline) solid var(--line);
+  color: var(--text-3);
+  font-size: var(--fs-small);
+}
+.footer p { max-width: 80ch; }
+.footer strong { color: var(--text-2); }
+.footLinks { display: flex; flex-wrap: wrap; gap: 0 var(--sp-4); }
+.footLinks a { color: var(--text-2); min-height: 32px; display: inline-flex; align-items: center; }
+.footLinks a:hover { color: var(--accent-text); }
+@media (max-width: 720px) { .footer { padding: var(--sp-5) var(--sp-4); } }
+
+/* bottom tab bar (< 600 px) */
+.tabbar {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: var(--z-nav);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: calc(60px + env(safe-area-inset-bottom, 0px));
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  background: var(--surface);
+  border-top: var(--hairline) solid var(--line);
+}
+.tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  font-size: 11px;
+  color: var(--nav-text);
+}
+.tab:hover { color: var(--accent); }
+.tabActive { color: var(--accent); font-weight: 600; }
+@media (max-width: 599px) {
+  .main { padding-bottom: calc(60px + env(safe-area-inset-bottom, 0px)); }
+}
+@media print { .tabbar { display: none; } }

@@ -1,0 +1,412 @@
+{
+  "group": "A-zeners",
+  "items": [
+    {
+      "specId": "s0033",
+      "type": "DIODE.ZENR",
+      "desc": "UDZ 6.8BTE-17 6.8V",
+      "partNos": [
+        "VU172200"
+      ],
+      "plain": "6.8 volt zener diode, small surface-mount SOD-323 (UMD2) package, 200 mW. Two-terminal; cathode bar marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Diodes Incorporated",
+          "mpn": "UDZ6V8B-7",
+          "series": "UDZ",
+          "specs": "6.79 V nominal, ±2.06%, 200 mW, SOD-323, Active (DigiKey page)",
+          "why": "Same 6.8 V class and SMD package size; ROHM legacy rank 6.65–6.93 V at 5 mA sits inside the Diodes ±2% band. 200 mW, same as UDZ.",
+          "fitNotes": "SMD SOD-323 (UMD2 class), 200 mW: same footprint class as the ROHM UDZ, but the board pad rating (200 mW) is the limit; check the cathode bar against the PCB silkscreen/pad orientation before fitting.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com.au/en/products/detail/diodes-incorporated/UDZ6V8B-7/7725217",
+              "linkVerified": true,
+              "price": "0.49",
+              "currency": "AUD",
+              "qty": 1,
+              "stock": "1,019 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Legacy ROHM UDZ 6.8B (VZ 6.65–6.93 V at 5 mA, 200 mW class) has no ROHM-listed replacement in the source file. Discontinuation of the ROHM UDZ 6.8 was not verified; the Diodes part is a same-class alternative, not a ROHM cross. The leaded Vishay BZX55B6V8 (DO-35) is listed for s0198 but is not a SOD-323 fit here. Verify the pinout drawing for the specific board footprint."
+    },
+    {
+      "specId": "s0034",
+      "type": "DIODE.ZENR",
+      "desc": "UDZ 4.7BTE-17 4.7V",
+      "partNos": [
+        "VU171800"
+      ],
+      "plain": "4.7 volt zener diode, SOD-323 (UMD2) surface-mount, 200 mW. Two-terminal; cathode bar marks polarity. Two positions.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Diodes Incorporated",
+          "mpn": "UDZ4V7B-7",
+          "series": "UDZ",
+          "specs": "4.7 V nominal, ±2%, 200 mW, SOD-323, Active (DigiKey page); 100 Ω max zener impedance per listing",
+          "why": "Same nominal voltage and SMD package class; ROHM legacy rank 4.550–4.750 V at 5 mA is within ±2% of 4.7 V.",
+          "fitNotes": "SMD SOD-323 (UMD2 class), 200 mW: same footprint class as the ROHM UDZ, but the board pad rating (200 mW) is the limit; check the cathode bar against the PCB silkscreen/pad orientation before fitting.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/diodes-incorporated/UDZ4V7B-7/4567812",
+              "linkVerified": true,
+              "price": "0.25",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "2 in stock (page figure; low, check before ordering)",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Two positions on the board. Low stock figure seen on the DigiKey page (2 units at snapshot); other DigiKey regional pages showed larger stock, so check availability. Discontinuation of the ROHM UDZ 4.7 not verified. Zener impedance 100 Ω max on the Diodes listing vs legacy ROHM value not checked; confirm test current/Zzt against the datasheet if the stage is sensitive."
+    },
+    {
+      "specId": "s0035",
+      "type": "DIODE.ZENR",
+      "desc": "UDZ 5.1BTE-17 5.1V",
+      "partNos": [
+        "VU171900"
+      ],
+      "plain": "5.1 volt zener diode, SOD-323 (UMD2) surface-mount, 200 mW. Two-terminal; cathode bar marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Diodes Incorporated",
+          "mpn": "UDZ5V1B-7",
+          "series": "UDZ",
+          "specs": "5.1 V nominal, ±2%, 200 mW, SOD-323, Active (DigiKey page)",
+          "why": "Same 5.1 V nominal and SMD package class; ROHM legacy rank 4.980–5.200 V at 5 mA is within the ±2% band.",
+          "fitNotes": "SMD SOD-323 (UMD2 class), 200 mW: same footprint class as the ROHM UDZ, but the board pad rating (200 mW) is the limit; check the cathode bar against the PCB silkscreen/pad orientation before fitting.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/diodes-incorporated/UDZ5V1B-7/2181123",
+              "linkVerified": true,
+              "price": "0.40",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "74,735 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Discontinuation of the ROHM UDZ 5.1 not verified. A search result showed a RS listing for a different ROHM UDZ (5.6 V) as unavailable, which is not this part. Confirm cathode orientation against the board footprint."
+    },
+    {
+      "specId": "s0098",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ27B 27V",
+      "partNos": [
+        "VG442900"
+      ],
+      "plain": "27 volt zener diode, DO-34 glass axial, 500 mW class. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B27-TAP",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "27 V nominal, ±2%, 500 mW, DO-204AH (DO-35) axial, Active (DigiKey page); impedance ~80 Ω per listing",
+          "why": "Same 27 V nominal, 500 mW rating; legacy rank 24.97–26.26 V at 5 mA is within the ±2% band of 27 V.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B27-TAP/4826043",
+              "linkVerified": true,
+              "price": "0.80",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "25,357 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "ROHM MTZJ27B is legacy; no ROHM-listed replacement in the source. A RS listing for the BZX55B27-TR packaging was marked unavailable and discontinued at RS; the TAP variant on DigiKey shows active. Pinout: cathode = band end. Confirm the -TAP (tape/box, bulk-ammo style) suits the hand-insertion process; the -TR variant is tape/reel."
+    },
+    {
+      "specId": "s0099",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ30D 30V",
+      "partNos": [
+        "VG443500"
+      ],
+      "plain": "30 volt zener diode, DO-34 glass axial, 500 mW class. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B30-TR",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "30 V nominal, ±2%, 500 mW, DO-204AH (DO-35) axial, Active (DigiKey page)",
+          "why": "Same 30 V nominal, 500 mW rating; legacy rank 29.02–30.51 V at 5 mA sits inside the ±2% band.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.co.uk/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B30-TR/4828157",
+              "linkVerified": true,
+              "price": "0.40",
+              "currency": "GBP",
+              "qty": 1,
+              "stock": "28,930 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Legacy ROHM MTZJ30D: 'D' rank suffix is not decoded in the source; I matched on 30 V nominal and the source rank range. A RS listing for the BZX55B30-TR packaging was shown as currently unavailable; DigiKey UK page shows active. The DigiKey link is the UK storefront (price in GBP), the US storefront was not fetched."
+    },
+    {
+      "specId": "s0101",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ15B 15V",
+      "partNos": [
+        "VG440800"
+      ],
+      "plain": "15 volt zener diode, DO-34 glass axial, 500 mW class. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B15-TAP",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "15 V nominal, ±2%, 500 mW, DO-204AH (DO-35) axial, Active (DigiKey page); impedance 30 Ω, AEC-Q101 qualified",
+          "why": "Same 15 V nominal and 500 mW; legacy rank 13.89–14.62 V at 5 mA is within the ±2% band of 15 V.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B15-TAP/8564508",
+              "linkVerified": true,
+              "price": "0.54",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "35,105 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Legacy ROHM MTZJ15B status unverified. Note the Vishay part is AEC-Q101 (automotive-grade), which is a stricter spec than the legacy part needs; not a problem for fit or rating."
+    },
+    {
+      "specId": "s0104",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ2.0B 2.0V",
+      "partNos": [
+        "VG435100"
+      ],
+      "plain": "2.0 volt zener diode, DO-34 glass axial, 500 mW class. Six positions. Two-terminal; cathode band marks polarity. Very low voltage zener, so bias drift and leakage matter more than for 5 V parts.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Central Semiconductor",
+          "mpn": "1N4679 BK TIN/LEAD (1N4679)",
+          "series": "1N4679 (1N4678-series low-voltage)",
+          "specs": "2 V nominal, ±5%, 500 mW, DO-204AH (DO-35) axial, Active on the DigiKey page; 8-week lead, 'Available To Order'",
+          "why": "Only 2 V DO-35 500 mW part found at a distributor; same voltage class and power. Legacy ROHM rank is 2.02–2.20 V at 5 mA, which overlaps the 1N4679 ±5% band (1.90–2.10 V) only at the lower end.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part. Only ~a ±5% tolerance vs legacy rank; check bias margin in the VIDEO and MAIN circuits before relying on it.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com.mx/en/products/detail/central-semiconductor-corp/1N4679-BK-TIN-LEAD/25956394",
+              "linkVerified": true,
+              "price": "1.06968",
+              "currency": "USD",
+              "qty": 2500,
+              "stock": "stock not shown (available to order)",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Six positions (MAIN D336-D340, VIDEO D6). The 1N4679 is a single-source candidate found in one search; the DigiKey storefront shown is Mexico (price in USD), the US page was not fetched. Only the 2 V DO-35 part was found; a 2.0 V 500 mW equivalent with a tighter band was not located. Verify with the original test current and bias circuit before ordering six; the Vishay BZX55 series has no 2 V member found in search."
+    },
+    {
+      "specId": "s0197",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ5.1B 5.1V",
+      "partNos": [
+        "VG437400"
+      ],
+      "plain": "5.1 volt zener diode, DO-34 glass axial, 500 mW class. Two positions. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B5V1-TAP",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "5.1 V nominal, ±2% per the TR listing (tolerance not printed on the TAP page), 500 mW, DO-204AH (DO-35) axial, Active",
+          "why": "Same 5.1 V nominal, 500 mW; legacy rank 4.94–5.20 V at 5 mA is within ±2%.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B5V1-TAP/4810510",
+              "linkVerified": true,
+              "price": "0.80",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "43,470 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Two positions (DSP D901, TONE CONTROL D302). The TAP page does not print tolerance; the -TR listing (digikey.ca 4832840) and Octopart show ±2%. Price/stock taken from the TAP page. Legacy ROHM MTZJ5.1B status unverified."
+    },
+    {
+      "specId": "s0198",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ6.8B 6.8V",
+      "partNos": [
+        "VG438300"
+      ],
+      "plain": "6.8 volt zener diode, DO-34 glass axial, 500 mW class. One position. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B6V8-TR",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "6.8 V nominal, ±2%, 500 mW, DO-204AH (DO-35) axial, Active (DigiKey page)",
+          "why": "Same 6.8 V nominal, 500 mW; legacy rank 6.49–6.83 V at 5 mA is within ±2%.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.de/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B6V8-TR/4828175",
+              "linkVerified": true,
+              "price": "0.48",
+              "currency": "EUR",
+              "qty": 1,
+              "stock": "10,626 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Price/stock from the DigiKey Germany storefront (EUR). Legacy ROHM MTZJ6.8B status unverified. Diodes UDZ6V8B-7 (s0033 option) is the SMD alternative if the board is SOD-323-based; this leaded part is for the DO-34 footprint only."
+    },
+    {
+      "specId": "s0270",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ11B 11V",
+      "partNos": [
+        "VG439900"
+      ],
+      "plain": "11 volt zener diode, DO-34 glass axial, 500 mW class. One position. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B11-TAP",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "11 V nominal, ±2%, 500 mW, DO-204AH (DO-35) axial, Active (DigiKey page); impedance 20 Ω per listing",
+          "why": "Same 11 V nominal, 500 mW; legacy rank 10.50–11.05 V at 5 mA is within ±2%.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.ca/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B11-TAP/4826034",
+              "linkVerified": true,
+              "price": "0.80",
+              "currency": "CAD",
+              "qty": 1,
+              "stock": "37,474 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Price/stock from DigiKey Canada (CAD). A RS UK listing for an 11 V DO-35 (8128597) could not be fetched (HTTP 403), so it is not cited. Legacy ROHM MTZJ11B status unverified."
+    },
+    {
+      "specId": "s0273",
+      "type": "DIODE.ZENR",
+      "desc": "MTZJ12C 12V",
+      "partNos": [
+        "VG440300"
+      ],
+      "plain": "12 volt zener diode, DO-34 glass axial, 500 mW class. One position. Two-terminal; cathode band marks polarity.",
+      "safety": false,
+      "safetyNote": null,
+      "options": [
+        {
+          "rank": 1,
+          "maker": "Vishay",
+          "mpn": "BZX55B12-TAP",
+          "series": "BZX55B (BZX55 series, DO-35)",
+          "specs": "12 V nominal, ±2%, 500 mW, DO-204AH (DO-35) axial, Active (DigiKey page); impedance 20 Ω per listing",
+          "why": "Same 12 V nominal, 500 mW; legacy rank 11.74–12.35 V at 5 mA is within the ±2% band.",
+          "fitNotes": "Leaded DO-35 (DO-204AH) axial, 500 mW, ~1.9 mm body dia x ~4 mm; the legacy part is DO-34 axial (~1.6 mm dia), so check hole spacing/lead pitch (both axial, 10 mm pitch typical; confirm against the board). Cathode = band end, same as the ROHM part.",
+          "links": [
+            {
+              "distributor": "DigiKey",
+              "url": "https://www.digikey.com.br/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B12-TAP/4826035",
+              "linkVerified": true,
+              "price": "0.54",
+              "currency": "USD",
+              "qty": 1,
+              "stock": "23,045 in stock",
+              "accessed": "2026-12-03"
+            }
+          ],
+          "confidence": "high"
+        }
+      ],
+      "noModernEquivalent": false,
+      "notes": "Legacy ROHM MTZJ12C suffix C may imply a different tolerance class; the Vishay B (±2%) part is tighter than the legacy band, so it satisfies the rank range. Price/stock from DigiKey Brazil page (USD shown). Legacy ROHM MTZJ12C status unverified."
+    }
+  ]
+}

@@ -1,0 +1,5424 @@
+{
+  "_doc": "Ordered theory chapters. Each chapter exposes beginner and technician text assembled from individually sourced claims. Render claims when a source chip is needed per paragraph. src is the primary source and sources lists supporting scans. Figures also expose pdfPage and bbox directly for the crop viewer. keyParts use the parts-list board family and ref, with pcbBoard for the numbered physical board. whatGoesWrong uses the app’s existing symptom IDs and optional DIAG links. The protection chapter adds message records with exact strings and interpretations. The board map adds numbered PCB entries.",
+  "_task": "SYNTH-howitworks",
+  "_pages": [
+    3,
+    6,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    29,
+    31,
+    32,
+    35,
+    36,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    63
+  ],
+  "chapters": [
+    {
+      "id": "big-picture",
+      "title": "From input to speakers",
+      "beginner": "Think of the DSP-A1 as a switchboard, a sound studio and seven power amplifiers in one case. You choose a source. The switchboard sends it down the listening path, the sound studio can unpack or reshape it, and the power amplifiers give the speakers the energy to play. A small computer coordinates your choices.\n\nOn this Yamaha, MAIN means the ordinary left and right speakers. FRONT means an extra pair for front effects. The subwoofer jacks send a small audio signal to a powered subwoofer or separate amplifier.",
+      "technician": "Analog selection and digital input selection converge at the processing and analog changeover stages. Selected stereo analog can feed the main L/R bypass or enter the AK5391 A/D converter. Processed audio leaves the CDSP via the AK4324s, reaches the analog master volume and routing, and goes to the line outputs and seven speaker amplifiers.\n\nPowered paths are MAIN L/R, CENTER, FRONT effect L/R and REAR L/R. SW L, SW M and SW R are split and mono line-level outputs. MAIN and CENTER coupler links expose the preamp-to-power-amp boundary.",
+      "claims": [
+        {
+          "beginner": "Think of the DSP-A1 as a switchboard, a sound studio and seven power amplifiers in one case. You choose a source. The switchboard sends it down the listening path, the sound studio can unpack or reshape it, and the power amplifiers give the speakers the energy to play. A small computer coordinates your choices.",
+          "technician": "Analog selection and digital input selection converge at the processing and analog changeover stages. Selected stereo analog can feed the main L/R bypass or enter the AK5391 A/D converter. Processed audio leaves the CDSP via the AK4324s, reaches the analog master volume and routing, and goes to the line outputs and seven speaker amplifiers.",
+          "src": {
+            "pdfPage": 40,
+            "manualPage": "38-39",
+            "bbox": [
+              655,
+              450,
+              4050,
+              2640
+            ]
+          },
+          "kind": "derived",
+          "basis": "Signal order on the two block-diagram sheets and the DIAG MAIN BYPASS route.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 41,
+              "manualPage": "40-41",
+              "bbox": [
+                715,
+                440,
+                2570,
+                1905
+              ]
+            },
+            {
+              "pdfPage": 14,
+              "manualPage": 12,
+              "bbox": [
+                262,
+                738,
+                2090,
+                1040
+              ]
+            },
+            {
+              "pdfPage": 40,
+              "manualPage": "38-39",
+              "bbox": [
+                2700,
+                445,
+                625,
+                535
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "On this Yamaha, MAIN means the ordinary left and right speakers. FRONT means an extra pair for front effects. The subwoofer jacks send a small audio signal to a powered subwoofer or separate amplifier.",
+          "technician": "Powered paths are MAIN L/R, CENTER, FRONT effect L/R and REAR L/R. SW L, SW M and SW R are split and mono line-level outputs. MAIN and CENTER coupler links expose the preamp-to-power-amp boundary.",
+          "src": {
+            "pdfPage": 41,
+            "manualPage": "40-41",
+            "bbox": [
+              715,
+              440,
+              2570,
+              1905
+            ]
+          },
+          "kind": "derived",
+          "basis": "Speaker and subwoofer destinations on the output sheet.",
+          "confidence": "high"
+        }
+      ],
+      "figures": [
+        {
+          "label": "Audio and control block diagram",
+          "pdfPage": 40,
+          "manualPage": "38-39",
+          "bbox": [
+            655,
+            450,
+            4050,
+            2640
+          ],
+          "src": {
+            "pdfPage": 40,
+            "manualPage": "38-39",
+            "bbox": [
+              655,
+              450,
+              4050,
+              2640
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Outputs and power amplifiers",
+          "pdfPage": 41,
+          "manualPage": "40-41",
+          "bbox": [
+            715,
+            440,
+            2570,
+            1905
+          ],
+          "src": {
+            "pdfPage": 41,
+            "manualPage": "40-41",
+            "bbox": [
+              715,
+              440,
+              2570,
+              1905
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "FUNCTION",
+          "ref": "IC1",
+          "role": "Main control microcomputer",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              1090,
+              3320,
+              620,
+              720
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC2",
+          "role": "Sound-field processor",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              2890,
+              2750,
+              1560,
+              2250
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "FUNCTION",
+          "ref": "VR101",
+          "role": "Master volume",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              3430,
+              1440,
+              200,
+              2960
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "Speakers are quiet but a PRE OUT has sound",
+          "symptomId": "other",
+          "href": "/troubleshoot?symptom=other",
+          "beginner": "The source reached the line output. The next stretch to check is the link and the speaker amplifier.",
+          "technician": "Split the fault at the affected PRE OUT. On MAIN/CENTER, confirm the correct OUT-to-IN coupler link before tracing the corresponding amplifier and relay.",
+          "src": {
+            "pdfPage": 41,
+            "manualPage": "40-41",
+            "bbox": [
+              715,
+              440,
+              2570,
+              1905
+            ]
+          },
+          "kind": "derived",
+          "basis": "Separate OUT and IN jacks and relay positions on the output sheet.",
+          "confidence": "medium",
+          "diagMenu": 7,
+          "diagHref": "/diag/7"
+        }
+      ],
+      "src": {
+        "pdfPage": 40,
+        "manualPage": "38-39",
+        "bbox": [
+          655,
+          450,
+          4050,
+          2640
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "power",
+      "title": "Mains, standby and supply rails",
+      "beginner": "The amplifier has a small always-ready supply and a much bigger switched supply. Think of the small one as a doorbell circuit. It keeps the power button and remote awake. When you ask for sound, an electrically operated switch connects the main transformer.\n\nA supply rail is a shared power line. The speaker amplifiers need larger supplies to move the speaker cones. Audio circuits use smaller positive and negative supplies so signals can swing in either direction. The digital circuits use their own low-voltage feeds. Keeping these jobs on separate feeds helps keep power-amplifier demands and digital switching away from small audio signals.\n\nThe display has two special needs. Its heater warms a wire inside the glass, and a separate negative supply lets the drivers turn the tiny glowing areas on and off.\n\nStandby leaves part of the mains circuit energized. Unplug the amplifier before opening it. Large power-supply capacitors can hold charge after unplugging.",
+      "technician": "VIDEO (6) T101 and D101 make the standby supply. +MB enters FUNCTION and feeds IC2. The R-model standby inset adds a regulator between +SUB and +MB. Its parts rows specify R/T. FUNCTION IC1 sends PRY to VIDEO (6) Q101/Q102, which energize RY101 to switch the main transformer primary. The secondary windings feed separate rectifier and regulator circuits.\n\nMAIN (3) D101/C111–C112 make ±B1 and D102/C113–C114 make ±B2. The E-73 drawing annotates the nodes about +47.7/−47.6 V and +27.2/−27.3 V, respectively. VIDEO (3) IC201/202 make the ±15 V analog rails, IC203/204 the ±5 V pair, IC205 +5D2 and IC206 +5D1. Both digital feeds reach DSP (1) via CB8. +5D1 also has a direct feed from VIDEO (3) W204. These names are nominal supplies. The printed circuit annotations are reference readings.\n\nMAIN (3) Q103 supplies VP, drawn near −32 V. FL1/FL2 are the separate AC filament feed. DSP (3) has a 5 V-class logic supply as well. VP and the filament feed serve different functions.\n\nThe standby primary is connected upstream of RY101. Verify stored charge has been safely discharged before handling or cold checks.",
+      "claims": [
+        {
+          "beginner": "The amplifier has a small always-ready supply and a much bigger switched supply. Think of the small one as a doorbell circuit. It keeps the power button and remote awake. When you ask for sound, an electrically operated switch connects the main transformer.",
+          "technician": "VIDEO (6) T101 and D101 make the standby supply. +MB enters FUNCTION and feeds IC2. The R-model standby inset adds a regulator between +SUB and +MB. Its parts rows specify R/T. FUNCTION IC1 sends PRY to VIDEO (6) Q101/Q102, which energize RY101 to switch the main transformer primary. The secondary windings feed separate rectifier and regulator circuits.",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              5825,
+              2910,
+              1080,
+              1080
+            ]
+          },
+          "kind": "derived",
+          "basis": "Standby transformer, bridge and PRY-to-RY101 wiring; FUNCTION regulator around IC2.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 57,
+              "manualPage": "69",
+              "bbox": [
+                1085,
+                4370,
+                350,
+                330
+              ]
+            },
+            {
+              "pdfPage": 41,
+              "manualPage": "40-41",
+              "bbox": [
+                3260,
+                1045,
+                1210,
+                1010
+              ]
+            },
+            {
+              "pdfPage": 60,
+              "manualPage": "72",
+              "bbox": [
+                7115,
+                3685,
+                630,
+                425
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "A supply rail is a shared power line. The speaker amplifiers need larger supplies to move the speaker cones. Audio circuits use smaller positive and negative supplies so signals can swing in either direction. The digital circuits use their own low-voltage feeds. Keeping these jobs on separate feeds helps keep power-amplifier demands and digital switching away from small audio signals.",
+          "technician": "MAIN (3) D101/C111–C112 make ±B1 and D102/C113–C114 make ±B2. The E-73 drawing annotates the nodes about +47.7/−47.6 V and +27.2/−27.3 V, respectively. VIDEO (3) IC201/202 make the ±15 V analog rails, IC203/204 the ±5 V pair, IC205 +5D2 and IC206 +5D1. Both digital feeds reach DSP (1) via CB8. +5D1 also has a direct feed from VIDEO (3) W204. These names are nominal supplies. The printed circuit annotations are reference readings.",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              485,
+              3080,
+              990,
+              870
+            ]
+          },
+          "kind": "derived",
+          "basis": "Rectifiers, reservoir capacitors and rail names on MAIN (3), and the separate low-voltage branches on VIDEO (3).",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 60,
+              "manualPage": 72,
+              "bbox": [
+                4415,
+                1100,
+                1530,
+                1620
+              ]
+            },
+            {
+              "pdfPage": 56,
+              "manualPage": 68,
+              "bbox": [
+                6560,
+                730,
+                810,
+                485
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "The display has two special needs. Its heater warms a wire inside the glass, and a separate negative supply lets the drivers turn the tiny glowing areas on and off.",
+          "technician": "MAIN (3) Q103 supplies VP, drawn near −32 V. FL1/FL2 are the separate AC filament feed. DSP (3) has a 5 V-class logic supply as well. VP and the filament feed serve different functions.",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              740,
+              4585,
+              750,
+              465
+            ]
+          },
+          "kind": "derived",
+          "basis": "MAIN (3) VP regulator and transformer-fed FL pair; VFD filament and logic wiring on DSP (3).",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 58,
+              "manualPage": "70",
+              "bbox": [
+                500,
+                2010,
+                880,
+                590
+              ]
+            },
+            {
+              "pdfPage": 58,
+              "manualPage": "70",
+              "bbox": [
+                2570,
+                4040,
+                420,
+                260
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "Standby leaves part of the mains circuit energized. Unplug the amplifier before opening it. Large power-supply capacitors can hold charge after unplugging.",
+          "technician": "The standby primary is connected upstream of RY101. Verify stored charge has been safely discharged before handling or cold checks.",
+          "kind": "general",
+          "confidence": "high",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              5825,
+              2910,
+              1080,
+              1080
+            ]
+          },
+          "sources": [
+            {
+              "pdfPage": 61,
+              "manualPage": 73,
+              "bbox": [
+                485,
+                3080,
+                990,
+                870
+              ]
+            },
+            {
+              "pdfPage": 3,
+              "manualPage": 1
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "Power supply overview",
+          "pdfPage": 41,
+          "manualPage": "40-41",
+          "bbox": [
+            3260,
+            1045,
+            1210,
+            1010
+          ],
+          "src": {
+            "pdfPage": 41,
+            "manualPage": "40-41",
+            "bbox": [
+              3260,
+              1045,
+              1210,
+              1010
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Standby transformer and mains relay",
+          "pdfPage": 60,
+          "manualPage": 72,
+          "bbox": [
+            5825,
+            2910,
+            1080,
+            1080
+          ],
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              5825,
+              2910,
+              1080,
+              1080
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Low-voltage supply and rail labels",
+          "pdfPage": 60,
+          "manualPage": 72,
+          "bbox": [
+            4415,
+            1100,
+            1530,
+            1620
+          ],
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              4415,
+              1100,
+              1530,
+              1620
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Power amplifier supplies",
+          "pdfPage": 61,
+          "manualPage": 73,
+          "bbox": [
+            485,
+            3080,
+            990,
+            870
+          ],
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              485,
+              3080,
+              990,
+              870
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Display supply",
+          "pdfPage": 61,
+          "manualPage": 73,
+          "bbox": [
+            740,
+            4585,
+            750,
+            465
+          ],
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              740,
+              4585,
+              750,
+              465
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "VIDEO",
+          "ref": "T101",
+          "role": "Standby transformer",
+          "pcbBoard": "VIDEO (6)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              5825,
+              2910,
+              1080,
+              1080
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "VIDEO",
+          "ref": "RY101",
+          "role": "Mains relay",
+          "pcbBoard": "VIDEO (6)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              5825,
+              2910,
+              1080,
+              1080
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "MAIN",
+          "ref": "D101",
+          "role": "±B1 bridge rectifier",
+          "pcbBoard": "MAIN (3)",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              485,
+              3080,
+              990,
+              870
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "MAIN",
+          "ref": "D102",
+          "role": "±B2 bridge rectifier",
+          "pcbBoard": "MAIN (3)",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              485,
+              3080,
+              990,
+              870
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "MAIN",
+          "ref": "Q103",
+          "role": "Negative display rail regulator",
+          "pcbBoard": "MAIN (3)",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              740,
+              4585,
+              750,
+              465
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "VIDEO",
+          "ref": "IC201",
+          "role": "+15 V regulator",
+          "pcbBoard": "VIDEO (3)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              4415,
+              1100,
+              1530,
+              1620
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "VIDEO",
+          "ref": "IC202",
+          "role": "−15 V regulator",
+          "pcbBoard": "VIDEO (3)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              4415,
+              1100,
+              1530,
+              1620
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "VIDEO",
+          "ref": "IC203",
+          "role": "+5 V regulator",
+          "pcbBoard": "VIDEO (3)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              4415,
+              1100,
+              1530,
+              1620
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "VIDEO",
+          "ref": "IC204",
+          "role": "−5 V regulator",
+          "pcbBoard": "VIDEO (3)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              4415,
+              1100,
+              1530,
+              1620
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "VIDEO",
+          "ref": "IC205",
+          "role": "+5D2 regulator",
+          "pcbBoard": "VIDEO (3)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              4415,
+              1100,
+              1530,
+              1620
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "VIDEO",
+          "ref": "IC206",
+          "role": "+5D1 regulator",
+          "pcbBoard": "VIDEO (3)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              4415,
+              1100,
+              1530,
+              1620
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "No sign of life",
+          "symptomId": "other",
+          "href": "/troubleshoot?symptom=other",
+          "beginner": "The power button and remote both depend on the small standby supply.",
+          "technician": "A dead unit can lose +MB, +5BU, reset or clock before PRY ever asserts. Separate a wake-up fault from a missing switched secondary.",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              5825,
+              2910,
+              1080,
+              1080
+            ]
+          },
+          "kind": "derived",
+          "basis": "Standby and PRY topology plus FUNCTION CPU supply on pdfPage 57.",
+          "confidence": "medium"
+        },
+        {
+          "label": "PS PRT appears",
+          "symptomId": "shuts-off",
+          "href": "/troubleshoot?symptom=shuts-off",
+          "beginner": "The computer received a power-supply warning. The display may go dark if its own supply drops out.",
+          "technician": "Use DIAG history and PRV to separate a missing monitored rail or transformer feed from a sensing fault. The code gives a combined reading.",
+          "src": {
+            "pdfPage": 11,
+            "manualPage": 9,
+            "bbox": [
+              334,
+              2100,
+              1940,
+              520
+            ]
+          },
+          "kind": "derived",
+          "basis": "PS PRT cause and timing; DIAG 9 scale.",
+          "confidence": "medium",
+          "diagMenu": 9,
+          "diagHref": "/diag/9"
+        }
+      ],
+      "src": {
+        "pdfPage": 60,
+        "manualPage": 72,
+        "bbox": [
+          5825,
+          2910,
+          1080,
+          1080
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "microcomputers",
+      "title": "Two microcomputers and shared control lines",
+      "beginner": "Two small computers share the work. One listens to the controls and looks after the whole amplifier. The second manages the digital sound chips. They talk over a separate link, much like a front desk passing instructions to an audio booth.\n\nSeveral chips listen to the same two command wires. One wire beats time, one carries the message, and a third wire tells selected chips when to listen. Each line of display text has its own driver chip. Losing the commands to one driver can leave that row dark. A chip that holds a shared wire at one voltage can disrupt other functions too.",
+      "technician": "FUNCTION IC1 HD64F3337YF16 handles keys, remote, relays, protection and control peripherals. DSP (1) IC1 HD6473257P10 supervises DIR, decoders and CDSP. Inter-CPU #6 carries CLK, MTS (main to sub), STM (sub to main), /MRQ, /SRQ and /SBR (sub reset).\n\nFUNCTION IC1 outputs SCK on pin 74 and SDT on pin 75. Enables CET, CEL1, CEL2 and CES select groups of peripherals. On DSP (3), CEL1 via R925 becomes CELA at IC902 for the upper row and icons. CEL2 via R926 becomes CELB at IC901 for the lower row. The drivers share SCK, SDT, /FLR and the scan clock from IC901. A chip or interconnect loading a shared net can resemble a controller fault.",
+      "claims": [
+        {
+          "beginner": "Two small computers share the work. One listens to the controls and looks after the whole amplifier. The second manages the digital sound chips. They talk over a separate link, much like a front desk passing instructions to an audio booth.",
+          "technician": "FUNCTION IC1 HD64F3337YF16 handles keys, remote, relays, protection and control peripherals. DSP (1) IC1 HD6473257P10 supervises DIR, decoders and CDSP. Inter-CPU #6 carries CLK, MTS (main to sub), STM (sub to main), /MRQ, /SRQ and /SBR (sub reset).",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              1090,
+              3320,
+              620,
+              720
+            ]
+          },
+          "kind": "derived",
+          "basis": "Main and sub-CPU pin tables, schematic bus headers and #6 interconnect.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 25,
+              "manualPage": 23
+            },
+            {
+              "pdfPage": 27,
+              "manualPage": 25
+            },
+            {
+              "pdfPage": 56,
+              "manualPage": 68,
+              "bbox": [
+                6560,
+                730,
+                810,
+                485
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "Several chips listen to the same two command wires. One wire beats time, one carries the message, and a third wire tells selected chips when to listen. Each line of display text has its own driver chip. Losing the commands to one driver can leave that row dark. A chip that holds a shared wire at one voltage can disrupt other functions too.",
+          "technician": "FUNCTION IC1 outputs SCK on pin 74 and SDT on pin 75. Enables CET, CEL1, CEL2 and CES select groups of peripherals. On DSP (3), CEL1 via R925 becomes CELA at IC902 for the upper row and icons. CEL2 via R926 becomes CELB at IC901 for the lower row. The drivers share SCK, SDT, /FLR and the scan clock from IC901. A chip or interconnect loading a shared net can resemble a controller fault.",
+          "src": {
+            "pdfPage": 58,
+            "manualPage": "70",
+            "bbox": [
+              4170,
+              2670,
+              1380,
+              480
+            ]
+          },
+          "kind": "derived",
+          "basis": "FUNCTION control outputs and DSP (3) LC75710NE pin and chip-enable routing.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 26,
+              "manualPage": 24
+            },
+            {
+              "pdfPage": 58,
+              "manualPage": "70",
+              "bbox": [
+                2180,
+                2960,
+                890,
+                790
+              ]
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "Controller relationships",
+          "pdfPage": 40,
+          "manualPage": "38-39",
+          "bbox": [
+            2700,
+            445,
+            625,
+            535
+          ],
+          "src": {
+            "pdfPage": 40,
+            "manualPage": "38-39",
+            "bbox": [
+              2700,
+              445,
+              625,
+              535
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Inter-CPU connector and supply feeds",
+          "pdfPage": 56,
+          "manualPage": 68,
+          "bbox": [
+            6560,
+            730,
+            810,
+            485
+          ],
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              6560,
+              730,
+              810,
+              485
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Display serial interface",
+          "pdfPage": 58,
+          "manualPage": "70",
+          "bbox": [
+            4170,
+            2670,
+            1380,
+            480
+          ],
+          "src": {
+            "pdfPage": 58,
+            "manualPage": "70",
+            "bbox": [
+              4170,
+              2670,
+              1380,
+              480
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "FUNCTION",
+          "ref": "IC1",
+          "role": "Main CPU",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              1090,
+              3320,
+              620,
+              720
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC1",
+          "role": "Digital-audio sub CPU",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              3060,
+              2115,
+              1270,
+              510
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "CB901",
+          "role": "Display and front-controls connection",
+          "pcbBoard": "DSP (3)",
+          "src": {
+            "pdfPage": 58,
+            "manualPage": "70",
+            "bbox": [
+              4170,
+              2670,
+              1380,
+              480
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC902",
+          "role": "Upper display driver",
+          "pcbBoard": "DSP (3)",
+          "src": {
+            "pdfPage": 58,
+            "manualPage": "70",
+            "bbox": [
+              2920,
+              690,
+              790,
+              760
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC901",
+          "role": "Lower display driver and shared scan oscillator",
+          "pcbBoard": "DSP (3)",
+          "src": {
+            "pdfPage": 58,
+            "manualPage": "70",
+            "bbox": [
+              2180,
+              2960,
+              890,
+              790
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "One line of the front display is blank",
+          "symptomId": "other",
+          "href": "/troubleshoot?symptom=other",
+          "beginner": "A whole row has one driver and one command-enable path. One missing dot is a different pattern.",
+          "technician": "Compare the two CE feeds, shared serial activity, reset and scan oscillator before assigning the fault to a driver or tube.",
+          "src": {
+            "pdfPage": 58,
+            "manualPage": "70",
+            "bbox": [
+              4170,
+              2670,
+              1380,
+              480
+            ]
+          },
+          "kind": "derived",
+          "basis": "Separate row enables and common nets on DSP (3).",
+          "confidence": "medium",
+          "diagMenu": 6,
+          "diagHref": "/diag/6"
+        },
+        {
+          "label": "Digital functions disappear together",
+          "symptomId": "no-digital",
+          "href": "/troubleshoot?symptom=no-digital",
+          "beginner": "The sound chips need their small computer and the instructions it receives from the main one.",
+          "technician": "Correlate M:/S: firmware suffixes in menu 11 and link/status bits in menu 10 with reset and supply at the sub CPU.",
+          "src": {
+            "pdfPage": 23,
+            "manualPage": 21,
+            "bbox": [
+              226,
+              770,
+              1870,
+              705
+            ]
+          },
+          "kind": "derived",
+          "basis": "CPU-version compatibility rule and STATUS link fields on pdfPage 22.",
+          "confidence": "medium",
+          "diagMenu": 10,
+          "diagHref": "/diag/10"
+        }
+      ],
+      "src": {
+        "pdfPage": 57,
+        "manualPage": "69",
+        "bbox": [
+          1090,
+          3320,
+          620,
+          720
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "analog-inputs",
+      "title": "Analog inputs and source selection",
+      "beginner": "Analog audio is a changing voltage that follows the sound. The source selector is like a patch panel operated from the front knob. The PHONO jack has a special first stage for a turntable cartridge. CD, tuner and tape use stronger line-level signals. Video sources also have separate left and right audio jacks.\n\nThe amplifier can send stereo straight toward the main volume control or turn it into numbers for surround and sound effects. It can also send a recording feed while you listen through a separately selected path.",
+      "technician": "DSP (5) IC401 is the MM phono equalizer/amplifier. IC403/405 select analog sources including stereo audio from VIDEO (4) and front VIDEO AUX. IC404 handles TAPE 2 MONITOR and separately participates in record-out routing. IC402 buffers the selected L/R feed. TONE CON (5) interconnects the video-audio jack paths.\n\nL/R reaches the FUNCTION bypass and DSP (1) A/D path. The six-channel EXT. DECODER IN has separate buffers IC406–IC408 and enters FUNCTION at the analog changeover downstream of decoding. TAPE 1 and VCR 1 record selectors are branches of the signal path.",
+      "claims": [
+        {
+          "beginner": "Analog audio is a changing voltage that follows the sound. The source selector is like a patch panel operated from the front knob. The PHONO jack has a special first stage for a turntable cartridge. CD, tuner and tape use stronger line-level signals. Video sources also have separate left and right audio jacks.",
+          "technician": "DSP (5) IC401 is the MM phono equalizer/amplifier. IC403/405 select analog sources including stereo audio from VIDEO (4) and front VIDEO AUX. IC404 handles TAPE 2 MONITOR and separately participates in record-out routing. IC402 buffers the selected L/R feed. TONE CON (5) interconnects the video-audio jack paths.",
+          "src": {
+            "pdfPage": 40,
+            "manualPage": "38-39",
+            "bbox": [
+              685,
+              1575,
+              1070,
+              1515
+            ]
+          },
+          "kind": "derived",
+          "basis": "DSP (5) input and REC OUT selectors and the TONE CON (6)/VIDEO (4) socket routing.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 54,
+              "manualPage": "66",
+              "bbox": [
+                1700,
+                620,
+                850,
+                850
+              ]
+            },
+            {
+              "pdfPage": 54,
+              "manualPage": "66",
+              "bbox": [
+                2398,
+                1570,
+                295,
+                810
+              ]
+            },
+            {
+              "pdfPage": 60,
+              "manualPage": 72,
+              "bbox": [
+                4770,
+                2900,
+                2200,
+                2910
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "The amplifier can send stereo straight toward the main volume control or turn it into numbers for surround and sound effects. It can also send a recording feed while you listen through a separately selected path.",
+          "technician": "L/R reaches the FUNCTION bypass and DSP (1) A/D path. The six-channel EXT. DECODER IN has separate buffers IC406–IC408 and enters FUNCTION at the analog changeover downstream of decoding. TAPE 1 and VCR 1 record selectors are branches of the signal path.",
+          "src": {
+            "pdfPage": 54,
+            "manualPage": "66",
+            "bbox": [
+              2900,
+              1790,
+              690,
+              680
+            ]
+          },
+          "kind": "derived",
+          "basis": "Analog MAIN bypass and processed routes on pdfPages 14, 40 and 57.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 14,
+              "manualPage": 12,
+              "bbox": [
+                262,
+                738,
+                2090,
+                1040
+              ]
+            },
+            {
+              "pdfPage": 54,
+              "manualPage": "66",
+              "bbox": [
+                3180,
+                2520,
+                640,
+                1620
+              ]
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "Analog and external-decoder input flow",
+          "pdfPage": 40,
+          "manualPage": "38-39",
+          "bbox": [
+            685,
+            1575,
+            1070,
+            1515
+          ],
+          "src": {
+            "pdfPage": 40,
+            "manualPage": "38-39",
+            "bbox": [
+              685,
+              1575,
+              1070,
+              1515
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Source selector on DSP (5)",
+          "pdfPage": 54,
+          "manualPage": "66",
+          "bbox": [
+            2398,
+            1570,
+            295,
+            810
+          ],
+          "src": {
+            "pdfPage": 54,
+            "manualPage": "66",
+            "bbox": [
+              2398,
+              1570,
+              295,
+              810
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "DSP",
+          "ref": "IC401",
+          "role": "Phono equalizer",
+          "pcbBoard": "DSP (5)",
+          "src": {
+            "pdfPage": 54,
+            "manualPage": "66",
+            "bbox": [
+              1700,
+              620,
+              850,
+              850
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC403",
+          "role": "Analog input switch",
+          "pcbBoard": "DSP (5)",
+          "src": {
+            "pdfPage": 54,
+            "manualPage": "66",
+            "bbox": [
+              2398,
+              1570,
+              295,
+              810
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC405",
+          "role": "Analog input switch",
+          "pcbBoard": "DSP (5)",
+          "src": {
+            "pdfPage": 54,
+            "manualPage": "66",
+            "bbox": [
+              2398,
+              1570,
+              295,
+              810
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC404",
+          "role": "Tape monitor and record switching",
+          "pcbBoard": "DSP (5)",
+          "src": {
+            "pdfPage": 54,
+            "manualPage": "66",
+            "bbox": [
+              2700,
+              1885,
+              190,
+              520
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC402",
+          "role": "Selected audio buffer",
+          "pcbBoard": "DSP (5)",
+          "src": {
+            "pdfPage": 54,
+            "manualPage": "66",
+            "bbox": [
+              2900,
+              1790,
+              690,
+              680
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "Only one analog source is quiet or distorted",
+          "symptomId": "other",
+          "href": "/troubleshoot?symptom=other",
+          "beginner": "Try another input of the same type. PHONO needs a turntable signal and tape playback uses the PLAY jacks.",
+          "technician": "Separate source-specific input or routing faults from the common IC402 output and FUNCTION changeover. Check TAPE 2 MONITOR before diagnosing the selected source.",
+          "src": {
+            "pdfPage": 40,
+            "manualPage": "38-39",
+            "bbox": [
+              685,
+              1575,
+              1070,
+              1515
+            ]
+          },
+          "kind": "derived",
+          "basis": "Shared buffer and separate tape monitor route.",
+          "confidence": "medium",
+          "diagMenu": 1,
+          "diagHref": "/diag/1"
+        }
+      ],
+      "src": {
+        "pdfPage": 40,
+        "manualPage": "38-39",
+        "bbox": [
+          685,
+          1575,
+          1070,
+          1515
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "digital-inputs",
+      "title": "Optical, coaxial and LaserDisc RF inputs",
+      "beginner": "Coaxial cable carries electrical pulses. Optical cable carries flashes of light. Both carry the rhythm and the audio data together. The digital receiver follows that rhythm so the rest of the machine knows when to read each bit.\n\nThe LaserDisc AC-3 RF jack carries Dolby Digital wrapped inside a higher-frequency signal. An extra chip unwraps it before the regular digital receiver can read it. A LaserDisc RF problem can therefore leave your other digital sources working.",
+      "technician": "The selected coaxial/optical S/PDIF path enters DSP (1) IC8 YM3436DK (DIR) at DDIN pin 37. The PLL recovers timing. DOUT pin 3 carries serial data, with clock outputs including MCA, MCC and WC. The DIR can also provide crystal-derived timing for analog conversion.\n\nThe RF front end feeds IC6 PM4007A at CPIN pin 82. The circuit uses its VCXO and IC7 memory and forwards DAOUT pin 70 to the selector ahead of the DIR. MUTO pin 66 reaches the sub CPU and appears in DIAG STATUS (1), byte 2, bit 7.",
+      "claims": [
+        {
+          "beginner": "Coaxial cable carries electrical pulses. Optical cable carries flashes of light. Both carry the rhythm and the audio data together. The digital receiver follows that rhythm so the rest of the machine knows when to read each bit.",
+          "technician": "The selected coaxial/optical S/PDIF path enters DSP (1) IC8 YM3436DK (DIR) at DDIN pin 37. The PLL recovers timing. DOUT pin 3 carries serial data, with clock outputs including MCA, MCC and WC. The DIR can also provide crystal-derived timing for analog conversion.",
+          "src": {
+            "pdfPage": 40,
+            "manualPage": "38-39",
+            "bbox": [
+              675,
+              480,
+              1990,
+              1100
+            ]
+          },
+          "kind": "derived",
+          "basis": "Input selection and receiver clock recovery on the diagram and the YM3436DK pin table.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 56,
+              "manualPage": 68,
+              "bbox": [
+                2100,
+                2530,
+                720,
+                740
+              ]
+            },
+            {
+              "pdfPage": 38,
+              "manualPage": 36
+            }
+          ]
+        },
+        {
+          "beginner": "The LaserDisc AC-3 RF jack carries Dolby Digital wrapped inside a higher-frequency signal. An extra chip unwraps it before the regular digital receiver can read it. A LaserDisc RF problem can therefore leave your other digital sources working.",
+          "technician": "The RF front end feeds IC6 PM4007A at CPIN pin 82. The circuit uses its VCXO and IC7 memory and forwards DAOUT pin 70 to the selector ahead of the DIR. MUTO pin 66 reaches the sub CPU and appears in DIAG STATUS (1), byte 2, bit 7.",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              760,
+              405,
+              3600,
+              1530
+            ]
+          },
+          "kind": "derived",
+          "basis": "RF amplifier, PM4007A, IC7 RAM and digital-source selector shown on DSP (1).",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 35,
+              "manualPage": 33
+            },
+            {
+              "pdfPage": 36,
+              "manualPage": 34
+            },
+            {
+              "pdfPage": 22,
+              "manualPage": 20,
+              "bbox": [
+                270,
+                650,
+                1350,
+                1170
+              ]
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "Digital inputs and block routing",
+          "pdfPage": 40,
+          "manualPage": "38-39",
+          "bbox": [
+            675,
+            480,
+            1990,
+            1100
+          ],
+          "src": {
+            "pdfPage": 40,
+            "manualPage": "38-39",
+            "bbox": [
+              675,
+              480,
+              1990,
+              1100
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "RF input, demodulator and RAM",
+          "pdfPage": 56,
+          "manualPage": 68,
+          "bbox": [
+            760,
+            405,
+            3600,
+            1530
+          ],
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              760,
+              405,
+              3600,
+              1530
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Digital interface receiver",
+          "pdfPage": 56,
+          "manualPage": 68,
+          "bbox": [
+            2100,
+            2530,
+            720,
+            740
+          ],
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              2100,
+              2530,
+              720,
+              740
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "DSP",
+          "ref": "IC8",
+          "role": "Digital interface receiver",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              2100,
+              2530,
+              720,
+              740
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC6",
+          "role": "LaserDisc RF demodulator",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              760,
+              405,
+              3600,
+              1530
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC7",
+          "role": "Demodulator work RAM",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              760,
+              405,
+              3600,
+              1530
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "All digital sources are silent",
+          "symptomId": "no-digital",
+          "href": "/troubleshoot?symptom=no-digital",
+          "beginner": "A shared receiver or timing problem can affect every coaxial and optical input.",
+          "technician": "Confirm the selected source reaches DDIN, then correlate DOUT and clocks with STATUS (1) byte 2 bit 0 (DIR2 unlock/error).",
+          "src": {
+            "pdfPage": 22,
+            "manualPage": 20,
+            "bbox": [
+              270,
+              650,
+              1350,
+              1170
+            ]
+          },
+          "kind": "derived",
+          "basis": "DIR unlock/error bit and signal flow.",
+          "confidence": "medium",
+          "diagMenu": 10,
+          "diagHref": "/diag/10"
+        },
+        {
+          "label": "Only LaserDisc AC-3 RF is silent",
+          "symptomId": "no-ac3",
+          "href": "/troubleshoot?symptom=no-ac3",
+          "beginner": "The special RF input adds a stage the other digital jacks skip.",
+          "technician": "Check RF selection and compare the demodulator MUTO status and output against a working PCM input path.",
+          "src": {
+            "pdfPage": 22,
+            "manualPage": 20,
+            "bbox": [
+              270,
+              650,
+              1350,
+              1170
+            ]
+          },
+          "kind": "derived",
+          "basis": "RF mute bit and the separate upstream RF path.",
+          "confidence": "medium",
+          "diagMenu": 10,
+          "diagHref": "/diag/10"
+        }
+      ],
+      "src": {
+        "pdfPage": 40,
+        "manualPage": "38-39",
+        "bbox": [
+          675,
+          480,
+          1990,
+          1100
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "decoders",
+      "title": "Dolby Digital, Pro Logic and DTS decoding",
+      "beginner": "A decoder is like an unpacker. Dolby Digital and DTS can carry several channels in one stream. Pro Logic instead steers sounds from a two-channel mix toward the center and surround speakers. The amplifier uses different chips for the two digital formats.\n\nA player can send plain stereo even when a disc has a surround soundtrack. That can make stereo work while the surround decoder never starts.",
+      "technician": "DSP (1) IC5 YSS249, called AC3PLav in DIAG, handles AC-3, Pro Logic and PCM pass-through. DSP (2) IC301 DSP56009 handles DTS using IC302 program ROM and IC303 work SRAM. The decoder paths feed the YSS214 through digital data selection; format handling and sound-field processing are separate stages.\n\nCheck the incoming stream type and data flag. Menu 3 can decode AC-3 with digital-data flag clear in cases where normal operation will not. STATUS (8) distinguishes DTS board presence and decode activity.",
+      "claims": [
+        {
+          "beginner": "A decoder is like an unpacker. Dolby Digital and DTS can carry several channels in one stream. Pro Logic instead steers sounds from a two-channel mix toward the center and surround speakers. The amplifier uses different chips for the two digital formats.",
+          "technician": "DSP (1) IC5 YSS249, called AC3PLav in DIAG, handles AC-3, Pro Logic and PCM pass-through. DSP (2) IC301 DSP56009 handles DTS using IC302 program ROM and IC303 work SRAM. The decoder paths feed the YSS214 through digital data selection; format handling and sound-field processing are separate stages.",
+          "src": {
+            "pdfPage": 32,
+            "manualPage": 30
+          },
+          "kind": "derived",
+          "basis": "YSS249 internal diagram and DIAG AC3/DTS and PRO LOGIC routes, with the DTS daughterboard schematic.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 40,
+              "manualPage": "38-39",
+              "bbox": [
+                1980,
+                475,
+                690,
+                540
+              ]
+            },
+            {
+              "pdfPage": 55,
+              "manualPage": "67",
+              "bbox": [
+                380,
+                440,
+                1910,
+                2060
+              ]
+            },
+            {
+              "pdfPage": 17,
+              "manualPage": 15,
+              "bbox": [
+                222,
+                418,
+                2060,
+                2420
+              ]
+            },
+            {
+              "pdfPage": 18,
+              "manualPage": 16,
+              "bbox": [
+                268,
+                408,
+                2060,
+                2490
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "A player can send plain stereo even when a disc has a surround soundtrack. That can make stereo work while the surround decoder never starts.",
+          "technician": "Check the incoming stream type and data flag. Menu 3 can decode AC-3 with digital-data flag clear in cases where normal operation will not. STATUS (8) distinguishes DTS board presence and decode activity.",
+          "src": {
+            "pdfPage": 17,
+            "manualPage": 15,
+            "bbox": [
+              222,
+              418,
+              2060,
+              2420
+            ]
+          },
+          "kind": "derived",
+          "basis": "Input selection text, status display and IEC958 data-flag exception in menu 3.",
+          "confidence": "high"
+        }
+      ],
+      "figures": [
+        {
+          "label": "Dolby and DTS paths",
+          "pdfPage": 40,
+          "manualPage": "38-39",
+          "bbox": [
+            1980,
+            475,
+            690,
+            540
+          ],
+          "src": {
+            "pdfPage": 40,
+            "manualPage": "38-39",
+            "bbox": [
+              1980,
+              475,
+              690,
+              540
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "DTS decoder, oscillator and local memory",
+          "pdfPage": 55,
+          "manualPage": 67,
+          "bbox": [
+            365,
+            375,
+            4435,
+            2160
+          ],
+          "src": {
+            "pdfPage": 55,
+            "manualPage": 67,
+            "bbox": [
+              365,
+              375,
+              4435,
+              2160
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "DSP",
+          "ref": "IC5",
+          "role": "Dolby Digital and Pro Logic decoder",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              1250,
+              3600,
+              1290,
+              1240
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC301",
+          "role": "DTS decoder",
+          "pcbBoard": "DSP (2)",
+          "src": {
+            "pdfPage": 55,
+            "manualPage": "67",
+            "bbox": [
+              380,
+              440,
+              1910,
+              2060
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC302",
+          "role": "DTS program ROM",
+          "pcbBoard": "DSP (2)",
+          "src": {
+            "pdfPage": 55,
+            "manualPage": "67",
+            "bbox": [
+              2900,
+              420,
+              700,
+              930
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC303",
+          "role": "DTS working RAM",
+          "pcbBoard": "DSP (2)",
+          "src": {
+            "pdfPage": 55,
+            "manualPage": "67",
+            "bbox": [
+              2900,
+              1600,
+              880,
+              880
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "Stereo works but Dolby Digital does not decode",
+          "symptomId": "no-ac3",
+          "href": "/troubleshoot?symptom=no-ac3",
+          "beginner": "Check the stream the source is actually sending before suspecting a decoder.",
+          "technician": "Compare AC-3 status with a known Dolby Digital bitstream, then split between receiver status, selection and decoder.",
+          "src": {
+            "pdfPage": 17,
+            "manualPage": 15,
+            "bbox": [
+              222,
+              418,
+              2060,
+              2420
+            ]
+          },
+          "kind": "derived",
+          "basis": "Forced decode and status in DIAG 3.",
+          "confidence": "medium",
+          "diagMenu": 3,
+          "diagHref": "/diag/3"
+        },
+        {
+          "label": "DTS alone fails with a known DTS source",
+          "symptomId": "other",
+          "href": "/troubleshoot?symptom=other",
+          "beginner": "DTS has its own decoder board. Its presence and its decoding activity are separate clues.",
+          "technician": "Check STATUS (8) for board presence and activity, then the DSP (2) power, reset and clock if the board appears inactive.",
+          "src": {
+            "pdfPage": 22,
+            "manualPage": 20,
+            "bbox": [
+              268,
+              2280,
+              2030,
+              900
+            ]
+          },
+          "kind": "derived",
+          "basis": "DTS status fields and PCB connections on pdfPage 55.",
+          "confidence": "medium",
+          "diagMenu": 10,
+          "diagHref": "/diag/10"
+        },
+        {
+          "label": "A two-channel source plays but Pro Logic steering is missing",
+          "symptomId": "no-pro-logic",
+          "href": "/troubleshoot?symptom=no-pro-logic",
+          "beginner": "A working stereo path still leaves the surround steering path to check.",
+          "technician": "Use menu 4 and its expected output routing to compare CENTER LARGE with EFFECT OFF.",
+          "src": {
+            "pdfPage": 18,
+            "manualPage": 16,
+            "bbox": [
+              268,
+              408,
+              2060,
+              2490
+            ]
+          },
+          "kind": "derived",
+          "basis": "Pro Logic route and EFFECT OFF comparison.",
+          "confidence": "medium",
+          "diagMenu": 4,
+          "diagHref": "/diag/4"
+        }
+      ],
+      "src": {
+        "pdfPage": 32,
+        "manualPage": 30
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "sound-field",
+      "title": "Sound-field processing and delay memory",
+      "beginner": "Imagine clapping in a hall. You hear the clap, quick reflections from nearby walls and then a fading tail. Yamaha programs recreate some of those arrivals with copies of the sound at different levels and delays. Fast memory gives the processor a place to keep the copies until it needs them.\n\nA comparison can tell you whether the sound disappears only when the processor uses its delay memory.",
+      "technician": "DSP (1) IC2 YSS214 takes serial digital audio on SI lines and sends four stereo streams SO0–SO3 to the DACs. External SRAM IC3, IC4 and IC37 on the CA/CD buses provides delay storage. The program table lists parameters such as initial delay, room size, liveness and, where used, reverberation settings. The processor also generates the DIAG channel test noise.\n\nCompare AC3→CDSP→SRAM with AC3PLav→CDSP using a known analog or PCM source. CDSP DIRECT also skips the decoder and can emit undecoded noise from compressed input. Check both sides of YSS214 because DIAG does not identify a failed CDSP by itself.",
+      "claims": [
+        {
+          "beginner": "Imagine clapping in a hall. You hear the clap, quick reflections from nearby walls and then a fading tail. Yamaha programs recreate some of those arrivals with copies of the sound at different levels and delays. Fast memory gives the processor a place to keep the copies until it needs them.",
+          "technician": "DSP (1) IC2 YSS214 takes serial digital audio on SI lines and sends four stereo streams SO0–SO3 to the DACs. External SRAM IC3, IC4 and IC37 on the CA/CD buses provides delay storage. The program table lists parameters such as initial delay, room size, liveness and, where used, reverberation settings. The processor also generates the DIAG channel test noise.",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              2890,
+              2750,
+              1560,
+              2250
+            ]
+          },
+          "kind": "derived",
+          "basis": "YSS214 pins and RAM buses, and the Yamaha DSP parameter table.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 29,
+              "manualPage": 27
+            },
+            {
+              "pdfPage": 31,
+              "manualPage": 29
+            },
+            {
+              "pdfPage": 6,
+              "manualPage": 4,
+              "bbox": [
+                266,
+                416,
+                1353,
+                2712
+              ]
+            },
+            {
+              "pdfPage": 20,
+              "manualPage": 18,
+              "bbox": [
+                262,
+                1950,
+                2040,
+                1100
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "A comparison can tell you whether the sound disappears only when the processor uses its delay memory.",
+          "technician": "Compare AC3→CDSP→SRAM with AC3PLav→CDSP using a known analog or PCM source. CDSP DIRECT also skips the decoder and can emit undecoded noise from compressed input. Check both sides of YSS214 because DIAG does not identify a failed CDSP by itself.",
+          "src": {
+            "pdfPage": 15,
+            "manualPage": 13,
+            "bbox": [
+              220,
+              425,
+              2100,
+              280
+            ]
+          },
+          "kind": "derived",
+          "basis": "DIAG 2 flow comparisons and the DIAG trouble-cause table.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 16,
+              "manualPage": 14,
+              "bbox": [
+                262,
+                408,
+                2090,
+                1270
+              ]
+            },
+            {
+              "pdfPage": 13,
+              "manualPage": 11,
+              "bbox": [
+                210,
+                1702,
+                2075,
+                140
+              ]
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "CDSP and external SRAM",
+          "pdfPage": 56,
+          "manualPage": 68,
+          "bbox": [
+            2890,
+            2750,
+            1560,
+            2250
+          ],
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              2890,
+              2750,
+              1560,
+              2250
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "DSP program parameters (sideways in scan)",
+          "pdfPage": 6,
+          "manualPage": 4,
+          "bbox": [
+            266,
+            416,
+            1353,
+            2712
+          ],
+          "src": {
+            "pdfPage": 6,
+            "manualPage": 4,
+            "bbox": [
+              266,
+              416,
+              1353,
+              2712
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "DSP",
+          "ref": "IC2",
+          "role": "Yamaha sound-field processor",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              2890,
+              2750,
+              1560,
+              2250
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC3",
+          "role": "CDSP delay memory",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              2900,
+              4110,
+              1390,
+              870
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC4",
+          "role": "CDSP delay memory",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              2900,
+              4110,
+              1390,
+              870
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC37",
+          "role": "CDSP delay memory",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              2900,
+              4110,
+              1390,
+              870
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "Main sound works but sound-field effects are missing",
+          "symptomId": "no-effect",
+          "href": "/troubleshoot?symptom=no-effect",
+          "beginner": "A straight-through source can play while the sound effects path is quiet.",
+          "technician": "Compare the delay-memory and no-delay-memory routes. If both fail, use test noise and compare CDSP input/output activity before assigning the fault to memory.",
+          "src": {
+            "pdfPage": 15,
+            "manualPage": 13,
+            "bbox": [
+              220,
+              425,
+              2100,
+              280
+            ]
+          },
+          "kind": "derived",
+          "basis": "Menu 2 comparisons and the test-noise origin.",
+          "confidence": "medium",
+          "diagMenu": 2,
+          "diagHref": "/diag/2"
+        }
+      ],
+      "src": {
+        "pdfPage": 56,
+        "manualPage": 68,
+        "bbox": [
+          2890,
+          2750,
+          1560,
+          2250
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "converters",
+      "title": "From voltage to numbers and back",
+      "beginner": "The analog-to-digital converter is like taking a rapid series of snapshots of the changing audio voltage. The sound processor can work with those numbers. The main stereo bypass can keep the voltage in analog form throughout.\n\nA digital-to-analog converter turns the stream of numbers back into a changing voltage. Each chip handles two channels. After conversion, small audio circuits smooth and prepare the outputs for the analog volume and routing.",
+      "technician": "AK5391 IC9 digitizes selected analog L/R. MAIN BYPASS leaves main L/R analog while other outputs can exercise the A/D, processing and D/A path. DSP 0dB also routes main L/R through conversion.\n\nAK4324 IC10 takes SO0 for MAIN L/R, IC11 SO1 for C/LFE, IC12 SO2 for FRONT L/R and IC13 SO3 for REAR L/R. They share MCLK, BCK, WCK, and DMT (SMUTE). Differential outputs feed analog filter/buffer stages, then #7 via CB10 to FUNCTION.",
+      "claims": [
+        {
+          "beginner": "The analog-to-digital converter is like taking a rapid series of snapshots of the changing audio voltage. The sound processor can work with those numbers. The main stereo bypass can keep the voltage in analog form throughout.",
+          "technician": "AK5391 IC9 digitizes selected analog L/R. MAIN BYPASS leaves main L/R analog while other outputs can exercise the A/D, processing and D/A path. DSP 0dB also routes main L/R through conversion.",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              4490,
+              1680,
+              2240,
+              990
+            ]
+          },
+          "kind": "derived",
+          "basis": "Separate A/D path on DSP (1) and analog routing in DIAG MAIN BYPASS.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 14,
+              "manualPage": 12,
+              "bbox": [
+                262,
+                738,
+                2090,
+                1040
+              ]
+            },
+            {
+              "pdfPage": 14,
+              "manualPage": 12,
+              "bbox": [
+                255,
+                1832,
+                2100,
+                940
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "A digital-to-analog converter turns the stream of numbers back into a changing voltage. Each chip handles two channels. After conversion, small audio circuits smooth and prepare the outputs for the analog volume and routing.",
+          "technician": "AK4324 IC10 takes SO0 for MAIN L/R, IC11 SO1 for C/LFE, IC12 SO2 for FRONT L/R and IC13 SO3 for REAR L/R. They share MCLK, BCK, WCK, and DMT (SMUTE). Differential outputs feed analog filter/buffer stages, then #7 via CB10 to FUNCTION.",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              4460,
+              2700,
+              2260,
+              2320
+            ]
+          },
+          "kind": "derived",
+          "basis": "Four AK4324 symbols, serial stream labels, paired outputs and signal conditioning on DSP (1).",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 40,
+              "manualPage": "38-39",
+              "bbox": [
+                2090,
+                1200,
+                580,
+                1285
+              ]
+            },
+            {
+              "pdfPage": 56,
+              "manualPage": 68,
+              "bbox": [
+                6615,
+                1850,
+                690,
+                515
+              ]
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "A/D converter and input buffers",
+          "pdfPage": 56,
+          "manualPage": 68,
+          "bbox": [
+            4490,
+            1680,
+            2240,
+            990
+          ],
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              4490,
+              1680,
+              2240,
+              990
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "DACs and output filters",
+          "pdfPage": 56,
+          "manualPage": 68,
+          "bbox": [
+            4460,
+            2700,
+            2260,
+            2320
+          ],
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              4460,
+              2700,
+              2260,
+              2320
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "DSP",
+          "ref": "IC9",
+          "role": "AK5391 analog-to-digital converter",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              4490,
+              1680,
+              2240,
+              990
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC10",
+          "role": "AK4324 for MAIN L/R",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              4460,
+              2700,
+              2260,
+              2320
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC11",
+          "role": "AK4324 for CENTER/LFE",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              4460,
+              2700,
+              2260,
+              2320
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC12",
+          "role": "AK4324 for FRONT L/R",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              4460,
+              2700,
+              2260,
+              2320
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC13",
+          "role": "AK4324 for REAR L/R",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              4460,
+              2700,
+              2260,
+              2320
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "One processed pair is silent or distorted",
+          "symptomId": "no-effect",
+          "href": "/troubleshoot?symptom=no-effect",
+          "beginner": "Two outputs share each converter. If the built-in test also loses that pair, follow the path from the noise generator to those outputs.",
+          "technician": "Use menu 7 to bypass the selected source and decoder. Compare SO data, common clocks and mute, and both analog outputs at DSP #7. A shared converter or an adjacent stage can affect a pair.",
+          "src": {
+            "pdfPage": 20,
+            "manualPage": 18,
+            "bbox": [
+              262,
+              1950,
+              2040,
+              1100
+            ]
+          },
+          "kind": "derived",
+          "basis": "Test noise starts in the CDSP and traverses the DAC and analog output path.",
+          "confidence": "medium",
+          "diagMenu": 7,
+          "diagHref": "/diag/7"
+        }
+      ],
+      "src": {
+        "pdfPage": 56,
+        "manualPage": 68,
+        "bbox": [
+          4490,
+          1680,
+          2240,
+          990
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "volume-tone",
+      "title": "Volume, tone and analog routing",
+      "beginner": "The big knob moves several volume controls together, like one handle pulling several faders. The remote turns the same knob with a motor. Behind that, the amplifier can fine-tune individual speaker levels.\n\nSpeaker setup is like changing the route on a map. If a speaker is SMALL, some low bass can go by a different route. The bass and treble knobs change the tone on main left, main right and center. Balance changes the two main channels relative to each other.",
+      "technician": "FUNCTION VR101 is an eight-gang motorized analog potentiometer. TONE CON (4) IC302 drives its motor. FUNCTION IC3 LC78211 switches DSP/bypass/external decoder feeds where wired. IC6–IC9 LC7535 provide electronic trims for center, subwoofer and effect routes.\n\nFUNCTION IC4 and IC5 are LC78213 analog switch ICs for filter and bass-routing choices. The TONE CONTROL assembly carries the separate analog tone stages, VR801 BASS and VR802 TREBLE for L/R/C, VR803 BALANCE for L/R, and SW801 BASS EXTENSION. DIAG 5 forces speaker-size and bass-routing choices.",
+      "claims": [
+        {
+          "beginner": "The big knob moves several volume controls together, like one handle pulling several faders. The remote turns the same knob with a motor. Behind that, the amplifier can fine-tune individual speaker levels.",
+          "technician": "FUNCTION VR101 is an eight-gang motorized analog potentiometer. TONE CON (4) IC302 drives its motor. FUNCTION IC3 LC78211 switches DSP/bypass/external decoder feeds where wired. IC6–IC9 LC7535 provide electronic trims for center, subwoofer and effect routes.",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              3430,
+              1440,
+              200,
+              2960
+            ]
+          },
+          "kind": "derived",
+          "basis": "FUNCTION master volume, changeover and channel trims; TONE CON motor driver.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 57,
+              "manualPage": "69",
+              "bbox": [
+                2600,
+                1310,
+                640,
+                1170
+              ]
+            },
+            {
+              "pdfPage": 57,
+              "manualPage": "69",
+              "bbox": [
+                4600,
+                2010,
+                490,
+                790
+              ]
+            },
+            {
+              "pdfPage": 59,
+              "manualPage": 71,
+              "bbox": [
+                4910,
+                2150,
+                1020,
+                1650
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "Speaker setup is like changing the route on a map. If a speaker is SMALL, some low bass can go by a different route. The bass and treble knobs change the tone on main left, main right and center. Balance changes the two main channels relative to each other.",
+          "technician": "FUNCTION IC4 and IC5 are LC78213 analog switch ICs for filter and bass-routing choices. The TONE CONTROL assembly carries the separate analog tone stages, VR801 BASS and VR802 TREBLE for L/R/C, VR803 BALANCE for L/R, and SW801 BASS EXTENSION. DIAG 5 forces speaker-size and bass-routing choices.",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              5280,
+              3910,
+              1800,
+              560
+            ]
+          },
+          "kind": "derived",
+          "basis": "LC78213 switch diagrams on FUNCTION and discrete tone controls on TONE CON.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 59,
+              "manualPage": 71,
+              "bbox": [
+                2150,
+                470,
+                1170,
+                1180
+              ]
+            },
+            {
+              "pdfPage": 19,
+              "manualPage": 17,
+              "bbox": [
+                215,
+                408,
+                2100,
+                2290
+              ]
+            },
+            {
+              "pdfPage": 7,
+              "manualPage": "5",
+              "bbox": [
+                212,
+                365,
+                1690,
+                1275
+              ]
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "Master volume and post-volume routing",
+          "pdfPage": 40,
+          "manualPage": "38-39",
+          "bbox": [
+            2530,
+            1170,
+            2160,
+            1600
+          ],
+          "src": {
+            "pdfPage": 40,
+            "manualPage": "38-39",
+            "bbox": [
+              2530,
+              1170,
+              2160,
+              1600
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Tone controls on TONE CON (2)",
+          "pdfPage": 59,
+          "manualPage": 71,
+          "bbox": [
+            2150,
+            470,
+            1170,
+            1180
+          ],
+          "src": {
+            "pdfPage": 59,
+            "manualPage": 71,
+            "bbox": [
+              2150,
+              470,
+              1170,
+              1180
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "LC78213 control and supplies",
+          "pdfPage": 57,
+          "manualPage": "69",
+          "bbox": [
+            5280,
+            3910,
+            1800,
+            560
+          ],
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              5280,
+              3910,
+              1800,
+              560
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "FUNCTION",
+          "ref": "VR101",
+          "role": "Eight-gang master volume",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              3430,
+              1440,
+              200,
+              2960
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "FUNCTION",
+          "ref": "IC3",
+          "role": "Analog source changeover",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              2600,
+              1310,
+              640,
+              1170
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "FUNCTION",
+          "ref": "IC4",
+          "role": "LC78213 analog routing switch",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              5280,
+              3910,
+              1800,
+              560
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "FUNCTION",
+          "ref": "IC5",
+          "role": "LC78213 analog routing switch",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              5280,
+              3910,
+              1800,
+              560
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "TONE CONTROL",
+          "ref": "IC302",
+          "role": "Volume motor driver",
+          "pcbBoard": "TONE CON (4)",
+          "src": {
+            "pdfPage": 59,
+            "manualPage": 71,
+            "bbox": [
+              4910,
+              2150,
+              1020,
+              1650
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "TONE CONTROL",
+          "ref": "VR801",
+          "role": "Bass control",
+          "pcbBoard": "TONE CON (2)",
+          "src": {
+            "pdfPage": 59,
+            "manualPage": 71,
+            "bbox": [
+              2150,
+              470,
+              1170,
+              1180
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "TONE CONTROL",
+          "ref": "VR802",
+          "role": "Treble control",
+          "pcbBoard": "TONE CON (2)",
+          "src": {
+            "pdfPage": 59,
+            "manualPage": 71,
+            "bbox": [
+              2150,
+              470,
+              1170,
+              1180
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "TONE CONTROL",
+          "ref": "VR803",
+          "role": "Main L/R balance",
+          "pcbBoard": "TONE CON (2)",
+          "src": {
+            "pdfPage": 59,
+            "manualPage": 71,
+            "bbox": [
+              2150,
+              470,
+              1170,
+              1180
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "Bass or center audio changes with speaker setup",
+          "symptomId": "other",
+          "href": "/troubleshoot?symptom=other",
+          "beginner": "A setup change can send sound to a different speaker or to the subwoofer output.",
+          "technician": "Review SPEAKER SET, then compare with the forced DIAG 5 paths. Signal at DSP #7 with loss later points downstream toward FUNCTION routing, volume, tone or output stages.",
+          "src": {
+            "pdfPage": 19,
+            "manualPage": 17,
+            "bbox": [
+              215,
+              408,
+              2100,
+              2290
+            ]
+          },
+          "kind": "derived",
+          "basis": "Forced analog routing and speaker setup combinations.",
+          "confidence": "medium",
+          "diagMenu": 5,
+          "diagHref": "/diag/5"
+        }
+      ],
+      "src": {
+        "pdfPage": 57,
+        "manualPage": "69",
+        "bbox": [
+          3430,
+          1440,
+          200,
+          2960
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "power-amplifiers",
+      "title": "The seven power amplifiers",
+      "beginner": "Think of each power amplifier as an engine controlled by the same small audio signal that came from the volume section. It makes a stronger copy that can move a loudspeaker. The five main, center and rear engines share one board. The two front-effect engines sit on another.\n\nA small amount of current keeps each channel ready even when it is quiet. Too little can spoil quiet sounds. Too much can make the output parts run hot.",
+      "technician": "MAIN (1) carries MAIN L/R, CENTER and REAR L/R on ±B1. VIDEO (5) carries FRONT effect L/R on ±B2 via the MAIN path. MAIN and CENTER have accessible OUT-to-IN couplers. FRONT/REAR PRE OUT and the subwoofer jacks operate at line level.\n\nThe discrete class-AB output stages use channel-specific bias networks and emitter resistors. Idle-current adjustment uses the specified millivolt drop at the channel test points and the manual’s conditions. The PCB and schematic callouts identify the trim and test point for each power stage.",
+      "claims": [
+        {
+          "beginner": "Think of each power amplifier as an engine controlled by the same small audio signal that came from the volume section. It makes a stronger copy that can move a loudspeaker. The five main, center and rear engines share one board. The two front-effect engines sit on another.",
+          "technician": "MAIN (1) carries MAIN L/R, CENTER and REAR L/R on ±B1. VIDEO (5) carries FRONT effect L/R on ±B2 via the MAIN path. MAIN and CENTER have accessible OUT-to-IN couplers. FRONT/REAR PRE OUT and the subwoofer jacks operate at line level.",
+          "src": {
+            "pdfPage": 41,
+            "manualPage": "40-41",
+            "bbox": [
+              2220,
+              460,
+              1070,
+              1870
+            ]
+          },
+          "kind": "derived",
+          "basis": "Seven power-stage blocks, coupler jacks and schematic board outlines.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 61,
+              "manualPage": 73,
+              "bbox": [
+                3490,
+                460,
+                3110,
+                4560
+              ]
+            },
+            {
+              "pdfPage": 60,
+              "manualPage": 72,
+              "bbox": [
+                2470,
+                1040,
+                1740,
+                1860
+              ]
+            },
+            {
+              "pdfPage": 61,
+              "manualPage": 73,
+              "bbox": [
+                485,
+                3080,
+                990,
+                870
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "A small amount of current keeps each channel ready even when it is quiet. Too little can spoil quiet sounds. Too much can make the output parts run hot.",
+          "technician": "The discrete class-AB output stages use channel-specific bias networks and emitter resistors. Idle-current adjustment uses the specified millivolt drop at the channel test points and the manual’s conditions. The PCB and schematic callouts identify the trim and test point for each power stage.",
+          "src": {
+            "pdfPage": 10,
+            "manualPage": 8,
+            "bbox": [
+              270,
+              420,
+              1820,
+              1280
+            ]
+          },
+          "kind": "derived",
+          "basis": "Adjustment text and test points, with discrete output stages on the amplifier schematics.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 61,
+              "manualPage": 73,
+              "bbox": [
+                3490,
+                460,
+                3110,
+                4560
+              ]
+            },
+            {
+              "pdfPage": 60,
+              "manualPage": 72,
+              "bbox": [
+                2470,
+                1040,
+                1740,
+                1860
+              ]
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "Seven power stages and relay groups",
+          "pdfPage": 41,
+          "manualPage": "40-41",
+          "bbox": [
+            2220,
+            460,
+            1070,
+            1870
+          ],
+          "src": {
+            "pdfPage": 41,
+            "manualPage": "40-41",
+            "bbox": [
+              2220,
+              460,
+              1070,
+              1870
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Main, center and rear output stages",
+          "pdfPage": 61,
+          "manualPage": 73,
+          "bbox": [
+            3490,
+            460,
+            3110,
+            4560
+          ],
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              3490,
+              460,
+              3110,
+              4560
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Front effect amplifier pair",
+          "pdfPage": 60,
+          "manualPage": 72,
+          "bbox": [
+            2470,
+            1040,
+            1740,
+            1860
+          ],
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              2470,
+              1040,
+              1740,
+              1860
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "MAIN",
+          "ref": "VR301",
+          "role": "REAR L idling-current adjustment",
+          "pcbBoard": "MAIN (1)",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": "73",
+            "bbox": [
+              3560,
+              3165,
+              2425,
+              825
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "VIDEO",
+          "ref": "Q310A",
+          "role": "Front effect output device",
+          "pcbBoard": "VIDEO (5)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              2470,
+              1040,
+              1740,
+              1860
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "VIDEO",
+          "ref": "Q314A",
+          "role": "Front effect output device",
+          "pcbBoard": "VIDEO (5)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              2470,
+              1040,
+              1740,
+              1860
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "Good PRE OUT but the matching speaker is silent",
+          "symptomId": "other",
+          "href": "/troubleshoot?symptom=other",
+          "beginner": "The signal made it through the volume and processing circuits. Check the speaker path from there.",
+          "technician": "Verify the MAIN or CENTER coupler first where applicable. Compare the affected power-stage input/output and inspect the corresponding relay channel and terminal path.",
+          "src": {
+            "pdfPage": 41,
+            "manualPage": "40-41",
+            "bbox": [
+              2220,
+              460,
+              1070,
+              1870
+            ]
+          },
+          "kind": "derived",
+          "basis": "The block drawing locates each boundary from PRE OUT to speaker.",
+          "confidence": "medium",
+          "diagMenu": 7,
+          "diagHref": "/diag/7"
+        }
+      ],
+      "src": {
+        "pdfPage": 41,
+        "manualPage": "40-41",
+        "bbox": [
+          2220,
+          460,
+          1070,
+          1870
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "protection",
+      "title": "Speaker relays and protection messages",
+      "beginner": "A speaker relay is an electrically operated switch between the amplifier and the speaker. The computer can disconnect the speakers when it sees a dangerous condition. The click from the switch can be one clue. The amplifier also has a separate mute circuit.\n\nThe computer keeps a note of the last protection trip. The note shown when you enter DIAG can be from an earlier incident. Write down the message while it is visible.",
+      "technician": "FUNCTION IC1 commands SRY (pin 68) and /FMT (pin 66). On MAIN (1), RY301 serves MAIN L/R, RY302 CENTER, RY303 FRONT L/R and RY304 REAR L/R. The power relay RY101 is on VIDEO (6).\n\nDIAG initially shows model/checksum and either DIAGNOSTIC MODE or stored protection history. PS PRT and DC PRT report the abnormal CPU A/D reading. TMP PRT also has a percentage in the example. For these readings, 100% represents 5 V at the CPU input.",
+      "claims": [
+        {
+          "beginner": "A speaker relay is an electrically operated switch between the amplifier and the speaker. The computer can disconnect the speakers when it sees a dangerous condition. The click from the switch can be one clue. The amplifier also has a separate mute circuit.",
+          "technician": "FUNCTION IC1 commands SRY (pin 68) and /FMT (pin 66). On MAIN (1), RY301 serves MAIN L/R, RY302 CENTER, RY303 FRONT L/R and RY304 REAR L/R. The power relay RY101 is on VIDEO (6).",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              1050,
+              900,
+              1010,
+              830
+            ]
+          },
+          "kind": "derived",
+          "basis": "MAIN relay control and p41 channel-to-relay diagram.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 41,
+              "manualPage": "40-41",
+              "bbox": [
+                715,
+                440,
+                2570,
+                1905
+              ]
+            },
+            {
+              "pdfPage": 57,
+              "manualPage": "69",
+              "bbox": [
+                1090,
+                3320,
+                620,
+                720
+              ]
+            },
+            {
+              "pdfPage": 60,
+              "manualPage": 72,
+              "bbox": [
+                5825,
+                2910,
+                1080,
+                1080
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "The computer keeps a note of the last protection trip. The note shown when you enter DIAG can be from an earlier incident. Write down the message while it is visible.",
+          "technician": "DIAG initially shows model/checksum and either DIAGNOSTIC MODE or stored protection history. PS PRT and DC PRT report the abnormal CPU A/D reading. TMP PRT also has a percentage in the example. For these readings, 100% represents 5 V at the CPU input.",
+          "src": {
+            "pdfPage": 11,
+            "manualPage": 9,
+            "bbox": [
+              205,
+              815,
+              2010,
+              690
+            ]
+          },
+          "kind": "derived",
+          "basis": "DIAG opening, protection history box, and AD DATA CHK scale.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 11,
+              "manualPage": 9,
+              "bbox": [
+                226,
+                2798,
+                920,
+                412
+              ]
+            },
+            {
+              "pdfPage": 21,
+              "manualPage": 19,
+              "bbox": [
+                215,
+                1400,
+                2040,
+                1680
+              ]
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "Speaker relay drivers",
+          "pdfPage": 61,
+          "manualPage": 73,
+          "bbox": [
+            1050,
+            900,
+            1010,
+            830
+          ],
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              1050,
+              900,
+              1010,
+              830
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Protection message examples",
+          "pdfPage": 11,
+          "manualPage": 9,
+          "bbox": [
+            325,
+            1860,
+            1950,
+            1125
+          ],
+          "src": {
+            "pdfPage": 11,
+            "manualPage": 9,
+            "bbox": [
+              325,
+              1860,
+              1950,
+              1125
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "MAIN",
+          "ref": "RY301",
+          "role": "MAIN L/R speaker relay",
+          "pcbBoard": "MAIN (1)",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              1050,
+              900,
+              1010,
+              830
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "MAIN",
+          "ref": "RY302",
+          "role": "CENTER speaker relay",
+          "pcbBoard": "MAIN (1)",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              1050,
+              900,
+              1010,
+              830
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "MAIN",
+          "ref": "RY303",
+          "role": "FRONT L/R speaker relay",
+          "pcbBoard": "MAIN (1)",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              1050,
+              900,
+              1010,
+              830
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "MAIN",
+          "ref": "RY304",
+          "role": "REAR L/R speaker relay",
+          "pcbBoard": "MAIN (1)",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              1050,
+              900,
+              1010,
+              830
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "FUNCTION",
+          "ref": "IC1",
+          "role": "Protection monitoring and relay commands",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              1090,
+              3320,
+              620,
+              720
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "MAIN",
+          "ref": "Q356",
+          "role": "Common overcurrent alarm stage",
+          "pcbBoard": "MAIN (1)",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": "73",
+            "bbox": [
+              5370,
+              1480,
+              420,
+              180
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "The amplifier shuts itself off",
+          "symptomId": "shuts-off",
+          "href": "/troubleshoot?symptom=shuts-off",
+          "beginner": "Read the stored message to find out which warning the computer received.",
+          "technician": "Record history before any reset. Menu 9 shows current detector readings and typically cannot identify the specific rail or channel by itself.",
+          "src": {
+            "pdfPage": 11,
+            "manualPage": 9,
+            "bbox": [
+              205,
+              815,
+              2010,
+              690
+            ]
+          },
+          "kind": "derived",
+          "basis": "Opening history behavior and AD DATA CHK.",
+          "confidence": "medium",
+          "diagMenu": 9,
+          "diagHref": "/diag/9"
+        },
+        {
+          "label": "Headphones work but the speakers are quiet",
+          "symptomId": "other",
+          "href": "/troubleshoot?symptom=other",
+          "beginner": "The headphone path branches before the speaker relays. A fault after that split can silence the speakers alone.",
+          "technician": "Follow SRY and /FMT, then compare the line outputs, amplifier outputs and relay path for the affected channels.",
+          "src": {
+            "pdfPage": 41,
+            "manualPage": "40-41",
+            "bbox": [
+              715,
+              440,
+              2570,
+              1905
+            ]
+          },
+          "kind": "derived",
+          "basis": "Separate headphone path on pdfPage 40 and speaker relay groups on pdfPage 41.",
+          "confidence": "medium"
+        }
+      ],
+      "src": {
+        "pdfPage": 61,
+        "manualPage": 73,
+        "bbox": [
+          1050,
+          900,
+          1010,
+          830
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium",
+      "messages": [
+        {
+          "label": "I PROTECTION",
+          "href": "/protection#i-protection",
+          "text": "There is an abnormal current flow to the power amplifier. (The power turns OFF instantly, display is provided only to show the history.)",
+          "beginner": "The amplifier detected too much current in a power stage and switched off immediately. The message appears in the stored history.",
+          "technician": "PRI, FUNCTION IC1 pin 65, is a shared digital alarm from channel current sensing. The MAIN (1) Q356 stage combines the detector feeds. No percentage is displayed.",
+          "src": {
+            "pdfPage": 11,
+            "manualPage": 9,
+            "bbox": [
+              334,
+              1870,
+              1940,
+              250
+            ]
+          },
+          "kind": "derived",
+          "basis": "Protection-message meaning, main CPU pin table and DIAG 9 reference bands.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 57,
+              "manualPage": "69",
+              "bbox": [
+                1090,
+                3320,
+                620,
+                720
+              ]
+            },
+            {
+              "pdfPage": 21,
+              "manualPage": 19,
+              "bbox": [
+                215,
+                1400,
+                2040,
+                1680
+              ]
+            },
+            {
+              "pdfPage": 61,
+              "manualPage": "73",
+              "bbox": [
+                5370,
+                1480,
+                420,
+                180
+              ]
+            }
+          ]
+        },
+        {
+          "label": "PS PRT",
+          "href": "/protection#ps-prt",
+          "text": "There is an abnormality in the power supply section (voltage). (The power turns OFF after 2 seconds. Display may not be provided, if there is an abnormality with the power supply for the display.)",
+          "beginner": "A monitored voltage was outside the expected range. The amplifier switches off after 2 seconds. A fault in the display supply can leave the display dark.",
+          "technician": "PRV, FUNCTION IC1 pin 30, is a combined analog monitor. DIAG 9 normal range is 3–20%. The code alone cannot identify the affected rail.",
+          "src": {
+            "pdfPage": 11,
+            "manualPage": 9,
+            "bbox": [
+              334,
+              2100,
+              1940,
+              520
+            ]
+          },
+          "kind": "derived",
+          "basis": "Protection-message meaning, main CPU pin table and DIAG 9 reference bands.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 57,
+              "manualPage": "69",
+              "bbox": [
+                1090,
+                3320,
+                620,
+                720
+              ]
+            },
+            {
+              "pdfPage": 21,
+              "manualPage": 19,
+              "bbox": [
+                215,
+                1400,
+                2040,
+                1680
+              ]
+            },
+            {
+              "pdfPage": 60,
+              "manualPage": "72",
+              "bbox": [
+                4860,
+                2360,
+                1140,
+                380
+              ]
+            }
+          ]
+        },
+        {
+          "label": "DC PRT",
+          "href": "/protection#dc-prt",
+          "text": "The DC output of the power amplifier is detected in each channel. (The power turns OFF after about 3 seconds)",
+          "beginner": "The common DC detector that watches all the power-amplifier outputs gave an abnormal reading. The amplifier switches off after about 3 seconds. Usually one output has a steady (DC) voltage on it, but the reading does not say which channel, and a fault in the detector itself can give the same message.",
+          "technician": "PRD, FUNCTION IC1 pin 31, is the DC detector reading. DIAG 9 normal range is 1–13%. The percentage describes the detector input and cannot identify the affected channel.",
+          "src": {
+            "pdfPage": 11,
+            "manualPage": 9,
+            "bbox": [
+              334,
+              2323,
+              1940,
+              410
+            ]
+          },
+          "kind": "derived",
+          "basis": "Protection-message meaning, main CPU pin table and DIAG 9 reference bands.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 57,
+              "manualPage": "69",
+              "bbox": [
+                1090,
+                3320,
+                620,
+                720
+              ]
+            },
+            {
+              "pdfPage": 21,
+              "manualPage": 19,
+              "bbox": [
+                215,
+                1400,
+                2040,
+                1680
+              ]
+            },
+            {
+              "pdfPage": 61,
+              "manualPage": "73",
+              "bbox": [
+                5990,
+                560,
+                350,
+                4500
+              ]
+            }
+          ]
+        },
+        {
+          "label": "TMP PRT",
+          "href": "/protection#tmp-prt",
+          "text": "The temperature of the heat sink (J, U, C: D101 of the main P.C.B. (3)) in the diode bridge or of the heat sink (R, T, A, B, G) in the power amplifier is detected. When the temperature rises and an abnormality is detected, the power supply will turn OFF.",
+          "beginner": "The temperature circuit reported an overheating condition. A disconnected or faulty sensor circuit can also give an abnormal reading.",
+          "technician": "THM, FUNCTION IC1 pin 34, reads the temperature circuit. DIAG 9 lists 6–40% normal and shutdown below 5%. Above 40% suggests a temperature detection fault. The manual locates sensing at the rectifier heat sink for J/U/C and at the power-amplifier heat sink for R/T/A/B/G.",
+          "src": {
+            "pdfPage": 11,
+            "manualPage": 9,
+            "bbox": [
+              334,
+              2543,
+              1940,
+              430
+            ]
+          },
+          "kind": "derived",
+          "basis": "Protection-message meaning, main CPU pin table and DIAG 9 reference bands.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 57,
+              "manualPage": "69",
+              "bbox": [
+                1090,
+                3320,
+                620,
+                720
+              ]
+            },
+            {
+              "pdfPage": 21,
+              "manualPage": 19,
+              "bbox": [
+                215,
+                1400,
+                2040,
+                1680
+              ]
+            },
+            {
+              "pdfPage": 60,
+              "manualPage": "72",
+              "bbox": [
+                7210,
+                4310,
+                640,
+                290
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "front-display",
+      "title": "The fluorescent front display",
+      "beginner": "The fluorescent display is a glass tube with tiny patches that glow. A warm wire supplies electrons. A grid controls one group of patches, and each anode is a patch that lights when selected. Think of the drivers as scanning a row of windows quickly enough for the whole line to look steady.\n\nA dead character position, the same missing dot in many letters and a dead whole line tell different stories. The display test makes those patterns easier to spot.",
+      "technician": "V901 32-BT-04G has 15 upper characters, 16 lower characters and an upper-bank indicator grid 16GA. Each character is 5×7. IC902 scans bank A and IC901 scans bank B. Their oscillator is shared. The logic feed, VP and FL1/FL2 all participate in tube operation.\n\nA repeated missing dot suggests a common anode path in that bank. A single absent position suggests its grid path. A dark bank suggests its enable, driver or associated wiring. Both banks dark calls for shared supplies, filament, reset, serial lines and scan clock checks.",
+      "claims": [
+        {
+          "beginner": "The fluorescent display is a glass tube with tiny patches that glow. A warm wire supplies electrons. A grid controls one group of patches, and each anode is a patch that lights when selected. Think of the drivers as scanning a row of windows quickly enough for the whole line to look steady.",
+          "technician": "V901 32-BT-04G has 15 upper characters, 16 lower characters and an upper-bank indicator grid 16GA. Each character is 5×7. IC902 scans bank A and IC901 scans bank B. Their oscillator is shared. The logic feed, VP and FL1/FL2 all participate in tube operation.",
+          "src": {
+            "pdfPage": 58,
+            "manualPage": "70",
+            "bbox": [
+              1880,
+              2040,
+              2260,
+              300
+            ]
+          },
+          "kind": "derived",
+          "basis": "VFD grid, pin and anode maps, and DSP (3) driver/filament circuit.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 23,
+              "manualPage": 21,
+              "bbox": [
+                195,
+                1570,
+                1930,
+                1655
+              ]
+            },
+            {
+              "pdfPage": 24,
+              "manualPage": 22,
+              "bbox": [
+                185,
+                400,
+                2150,
+                2750
+              ]
+            },
+            {
+              "pdfPage": 58,
+              "manualPage": "70",
+              "bbox": [
+                4170,
+                2670,
+                1380,
+                480
+              ]
+            },
+            {
+              "pdfPage": 58,
+              "manualPage": "70",
+              "bbox": [
+                500,
+                2010,
+                880,
+                590
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "A dead character position, the same missing dot in many letters and a dead whole line tell different stories. The display test makes those patterns easier to spot.",
+          "technician": "A repeated missing dot suggests a common anode path in that bank. A single absent position suggests its grid path. A dark bank suggests its enable, driver or associated wiring. Both banks dark calls for shared supplies, filament, reset, serial lines and scan clock checks.",
+          "src": {
+            "pdfPage": 24,
+            "manualPage": 22,
+            "bbox": [
+              185,
+              400,
+              2150,
+              2750
+            ]
+          },
+          "kind": "derived",
+          "basis": "Grid/anode mappings and the DISPLAY CHK procedure.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 20,
+              "manualPage": 18,
+              "bbox": [
+                262,
+                395,
+                2040,
+                1445
+              ]
+            },
+            {
+              "pdfPage": 58,
+              "manualPage": "70",
+              "bbox": [
+                4170,
+                2670,
+                1380,
+                480
+              ]
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "V901 electrode connections",
+          "pdfPage": 58,
+          "manualPage": "70",
+          "bbox": [
+            1880,
+            2040,
+            2260,
+            300
+          ],
+          "src": {
+            "pdfPage": 58,
+            "manualPage": "70",
+            "bbox": [
+              1880,
+              2040,
+              2260,
+              300
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "FL display grid and segment drawing",
+          "pdfPage": 23,
+          "manualPage": 21,
+          "bbox": [
+            195,
+            1570,
+            1930,
+            1655
+          ],
+          "src": {
+            "pdfPage": 23,
+            "manualPage": 21,
+            "bbox": [
+              195,
+              1570,
+              1930,
+              1655
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Display test patterns",
+          "pdfPage": 20,
+          "manualPage": 18,
+          "bbox": [
+            1000,
+            800,
+            1300,
+            660
+          ],
+          "src": {
+            "pdfPage": 20,
+            "manualPage": 18,
+            "bbox": [
+              1000,
+              800,
+              1300,
+              660
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "DSP",
+          "ref": "V901",
+          "role": "Vacuum fluorescent display tube",
+          "pcbBoard": "DSP (3)",
+          "src": {
+            "pdfPage": 58,
+            "manualPage": "70",
+            "bbox": [
+              1880,
+              2040,
+              2260,
+              300
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC902",
+          "role": "Upper text and indicator driver",
+          "pcbBoard": "DSP (3)",
+          "src": {
+            "pdfPage": 58,
+            "manualPage": "70",
+            "bbox": [
+              2920,
+              690,
+              790,
+              760
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC901",
+          "role": "Lower text driver and common oscillator",
+          "pcbBoard": "DSP (3)",
+          "src": {
+            "pdfPage": 58,
+            "manualPage": "70",
+            "bbox": [
+              2180,
+              2960,
+              890,
+              790
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "D902",
+          "role": "Filament bias zener",
+          "pcbBoard": "DSP (3)",
+          "src": {
+            "pdfPage": 58,
+            "manualPage": "70",
+            "bbox": [
+              500,
+              2010,
+              880,
+              590
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "Dark display, missing dots or missing characters",
+          "symptomId": "other",
+          "href": "/troubleshoot?symptom=other",
+          "beginner": "The shape of the missing area can point to the affected wire or chip.",
+          "technician": "Compare the symptom against DIAG 6 and the grid/anode map. If the display is completely dark, check shared logic and display supplies before interpreting segment faults.",
+          "src": {
+            "pdfPage": 20,
+            "manualPage": 18,
+            "bbox": [
+              262,
+              395,
+              2040,
+              1445
+            ]
+          },
+          "kind": "derived",
+          "basis": "Display test pattern and DSP (3) wiring.",
+          "confidence": "medium",
+          "diagMenu": 6,
+          "diagHref": "/diag/6"
+        }
+      ],
+      "src": {
+        "pdfPage": 58,
+        "manualPage": "70",
+        "bbox": [
+          1880,
+          2040,
+          2260,
+          300
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "video",
+      "title": "Video switching and on-screen display",
+      "beginner": "The amplifier can act as a video switchboard for the TV. Composite video carries the picture on one signal. S-video uses separate brightness and color signals. The source selector and the recorder feed each have their own routing.\n\nThe on-screen display chip adds letters to the picture, like a subtitle layer. The main computer sends the words to show while the video circuitry supplies the timing.",
+      "technician": "VIDEO (2) carries composite selection around IC402. VIDEO (1) carries S-video selection around IC4/IC5 and the OSD circuitry. The signal/sync detector and record/monitor switches determine the path to the monitor and VCR outputs. VIDEO (4) carries the separate stereo audio jacks.\n\nVIDEO (1) IC12 M35013-076SP is addressed by clock, data and CES. Its CVIN and CVIDEO pins carry the composite overlay path, and sync and switching logic support the monitor outputs. The DIAG menu is one example of the OSD.",
+      "claims": [
+        {
+          "beginner": "The amplifier can act as a video switchboard for the TV. Composite video carries the picture on one signal. S-video uses separate brightness and color signals. The source selector and the recorder feed each have their own routing.",
+          "technician": "VIDEO (2) carries composite selection around IC402. VIDEO (1) carries S-video selection around IC4/IC5 and the OSD circuitry. The signal/sync detector and record/monitor switches determine the path to the monitor and VCR outputs. VIDEO (4) carries the separate stereo audio jacks.",
+          "src": {
+            "pdfPage": 41,
+            "manualPage": "40-41",
+            "bbox": [
+              695,
+              2330,
+              3690,
+              970
+            ]
+          },
+          "kind": "derived",
+          "basis": "Separate video switch paths, recording and monitor branches on the block diagram and VIDEO schematic.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 60,
+              "manualPage": 72,
+              "bbox": [
+                660,
+                920,
+                3780,
+                4840
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "The on-screen display chip adds letters to the picture, like a subtitle layer. The main computer sends the words to show while the video circuitry supplies the timing.",
+          "technician": "VIDEO (1) IC12 M35013-076SP is addressed by clock, data and CES. Its CVIN and CVIDEO pins carry the composite overlay path, and sync and switching logic support the monitor outputs. The DIAG menu is one example of the OSD.",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              2680,
+              3900,
+              1780,
+              1850
+            ]
+          },
+          "kind": "derived",
+          "basis": "M35013-076SP internal diagram and pin table; DIAG opening and monitor menu.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 39,
+              "manualPage": 37
+            },
+            {
+              "pdfPage": 11,
+              "manualPage": 9,
+              "bbox": [
+                205,
+                815,
+                2010,
+                690
+              ]
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "S-video and composite monitor routing",
+          "pdfPage": 41,
+          "manualPage": "40-41",
+          "bbox": [
+            695,
+            2330,
+            3690,
+            970
+          ],
+          "src": {
+            "pdfPage": 41,
+            "manualPage": "40-41",
+            "bbox": [
+              695,
+              2330,
+              3690,
+              970
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "On-screen overlay and sync circuits",
+          "pdfPage": 60,
+          "manualPage": 72,
+          "bbox": [
+            2680,
+            3900,
+            1780,
+            1850
+          ],
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              2680,
+              3900,
+              1780,
+              1850
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "VIDEO",
+          "ref": "IC402",
+          "role": "Composite input selector",
+          "pcbBoard": "VIDEO (2)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              660,
+              1110,
+              1470,
+              1860
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "VIDEO",
+          "ref": "IC4",
+          "role": "S-video input selector section",
+          "pcbBoard": "VIDEO (1)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              705,
+              3260,
+              2040,
+              1390
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "VIDEO",
+          "ref": "IC12",
+          "role": "Monitor overlay generator",
+          "pcbBoard": "VIDEO (1)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              2680,
+              3900,
+              1780,
+              1850
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "Video passes but the on-screen text is missing",
+          "symptomId": "other",
+          "href": "/troubleshoot?symptom=other",
+          "beginner": "The video switch can still work if the circuit that adds text has a problem.",
+          "technician": "Compare background video and OSD at MONITOR OUT. Use the DIAG menu overlay to isolate the IC12 sync, reset, clocks, control and overlay signal path.",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              2680,
+              3900,
+              1780,
+              1850
+            ]
+          },
+          "kind": "derived",
+          "basis": "Separate overlay and selector circuits, IC12 pin table and DIAG monitor screen.",
+          "confidence": "medium",
+          "diagMenu": 6,
+          "diagHref": "/diag/6"
+        }
+      ],
+      "src": {
+        "pdfPage": 41,
+        "manualPage": "40-41",
+        "bbox": [
+          695,
+          2330,
+          3690,
+          970
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "memory",
+      "title": "Backup capacitor and settings",
+      "beginner": "The memory capacitor works like a small rechargeable store for the controller. With the mains unplugged, it can keep settings alive for a while. The charge gradually runs down.\n\nSET MENU holds choices such as speaker size and where bass goes. DIAG is the service test menu. Its PRESET option decides whether your settings are kept when you leave the tests.",
+      "technician": "FUNCTION C21 is 47,000 µF (0.047 F), 5.5 V. It supports +5BU, the CPU backup branch fed through D9 from IC2. The diode isolates the backup branch as the supply falls. +5M is the separate branch via D10.\n\nWith PRESET set to INHIBIT, DIAG exits without RAM initialization. RESERVED schedules backup RAM initialization at the next power-on after leaving DIAG, clearing user values and protection history. SET MENU MEMORY GUARD is a user setting.",
+      "claims": [
+        {
+          "beginner": "The memory capacitor works like a small rechargeable store for the controller. With the mains unplugged, it can keep settings alive for a while. The charge gradually runs down.",
+          "technician": "FUNCTION C21 is 47,000 µF (0.047 F), 5.5 V. It supports +5BU, the CPU backup branch fed through D9 from IC2. The diode isolates the backup branch as the supply falls. +5M is the separate branch via D10.",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              1085,
+              4370,
+              350,
+              330
+            ]
+          },
+          "kind": "derived",
+          "basis": "FUNCTION IC2/D9 +5BU circuit and C21 value on the sheet and in the parts list.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 63,
+              "manualPage": 75,
+              "bbox": [
+                252,
+                2282,
+                826,
+                35
+              ]
+            },
+            {
+              "pdfPage": 11,
+              "manualPage": 9,
+              "bbox": [
+                226,
+                2798,
+                920,
+                412
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "SET MENU holds choices such as speaker size and where bass goes. DIAG is the service test menu. Its PRESET option decides whether your settings are kept when you leave the tests.",
+          "technician": "With PRESET set to INHIBIT, DIAG exits without RAM initialization. RESERVED schedules backup RAM initialization at the next power-on after leaving DIAG, clearing user values and protection history. SET MENU MEMORY GUARD is a user setting.",
+          "src": {
+            "pdfPage": 21,
+            "manualPage": 19,
+            "bbox": [
+              226,
+              398,
+              1870,
+              790
+            ]
+          },
+          "kind": "derived",
+          "basis": "DIAG PRESET menu, protection history and SET MENU settings table.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 7,
+              "manualPage": "5",
+              "bbox": [
+                212,
+                365,
+                1690,
+                1275
+              ]
+            },
+            {
+              "pdfPage": 11,
+              "manualPage": 9,
+              "bbox": [
+                226,
+                2798,
+                920,
+                412
+              ]
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "Backup rail and C21",
+          "pdfPage": 57,
+          "manualPage": "69",
+          "bbox": [
+            1085,
+            4370,
+            350,
+            330
+          ],
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              1085,
+              4370,
+              350,
+              330
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "DIAG PRESET options",
+          "pdfPage": 21,
+          "manualPage": 19,
+          "bbox": [
+            226,
+            398,
+            1870,
+            790
+          ],
+          "src": {
+            "pdfPage": 21,
+            "manualPage": 19,
+            "bbox": [
+              226,
+              398,
+              1870,
+              790
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "FUNCTION",
+          "ref": "C21",
+          "role": "Memory hold-up capacitor",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              1085,
+              4370,
+              350,
+              330
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "FUNCTION",
+          "ref": "D9",
+          "role": "Backup branch isolation diode",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              1085,
+              4370,
+              350,
+              330
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "FUNCTION",
+          "ref": "IC2",
+          "role": "Standby 5 V regulator",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              1085,
+              4370,
+              350,
+              330
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "Settings disappear after a short unplug",
+          "symptomId": "other",
+          "href": "/troubleshoot?symptom=other",
+          "beginner": "The backup circuit may be losing its stored charge too quickly. A scheduled memory reset can also erase the settings.",
+          "technician": "Confirm PRESET was INHIBIT. Consider charge, leakage and isolation on the +5BU branch before identifying C21 as the cause.",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              1085,
+              4370,
+              350,
+              330
+            ]
+          },
+          "kind": "derived",
+          "basis": "Backup topology plus the documented initialization conditions in menu 8.",
+          "confidence": "medium",
+          "diagMenu": 8,
+          "diagHref": "/diag/8"
+        }
+      ],
+      "src": {
+        "pdfPage": 57,
+        "manualPage": "69",
+        "bbox": [
+          1085,
+          4370,
+          350,
+          330
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "cooling",
+      "title": "Heat sinks, fan and temperature sensing",
+      "beginner": "The metal fins spread heat out so air can carry it away. The fan moves air when the controller calls for cooling. A separate temperature reading tells the controller when the heat is too high.\n\nA temperature warning can mean the amplifier is too hot, or that the temperature circuit is reporting a bad reading.",
+      "technician": "FUNCTION IC1 pin 37 outputs FAN. MAIN (3) Q101 and Q102 drive the fan at CB108 from the +B2 side. IC1 pin 34 reads THM. The PDF 11 text describes different heat-sink sensing locations by market.\n\nDIAG 9 gives THM 6–40% as normal, below 5% as shutdown and above 40% as a possible detection fault. The published circuit gives no fan speed schedule. A stationary fan at a single operating point does not establish a motor fault.",
+      "claims": [
+        {
+          "beginner": "The metal fins spread heat out so air can carry it away. The fan moves air when the controller calls for cooling. A separate temperature reading tells the controller when the heat is too high.",
+          "technician": "FUNCTION IC1 pin 37 outputs FAN. MAIN (3) Q101 and Q102 drive the fan at CB108 from the +B2 side. IC1 pin 34 reads THM. The PDF 11 text describes different heat-sink sensing locations by market.",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              770,
+              3960,
+              750,
+              635
+            ]
+          },
+          "kind": "derived",
+          "basis": "MAIN (3) fan control, FUNCTION FAN and THM pins, and chassis view.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 57,
+              "manualPage": "69",
+              "bbox": [
+                1090,
+                3320,
+                620,
+                720
+              ]
+            },
+            {
+              "pdfPage": 8,
+              "manualPage": 6
+            },
+            {
+              "pdfPage": 11,
+              "manualPage": 9,
+              "bbox": [
+                334,
+                2543,
+                1940,
+                430
+              ]
+            }
+          ]
+        },
+        {
+          "beginner": "A temperature warning can mean the amplifier is too hot, or that the temperature circuit is reporting a bad reading.",
+          "technician": "DIAG 9 gives THM 6–40% as normal, below 5% as shutdown and above 40% as a possible detection fault. The published circuit gives no fan speed schedule. A stationary fan at a single operating point does not establish a motor fault.",
+          "src": {
+            "pdfPage": 21,
+            "manualPage": 19,
+            "bbox": [
+              215,
+              1400,
+              2040,
+              1680
+            ]
+          },
+          "kind": "derived",
+          "basis": "THM reference band and separate high-reading sensor warning in DIAG 9.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 61,
+              "manualPage": 73,
+              "bbox": [
+                770,
+                3960,
+                750,
+                635
+              ]
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "Fan control and motor connector",
+          "pdfPage": 61,
+          "manualPage": 73,
+          "bbox": [
+            770,
+            3960,
+            750,
+            635
+          ],
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              770,
+              3960,
+              750,
+              635
+            ]
+          },
+          "kind": "manual"
+        },
+        {
+          "label": "Internal view and fan location",
+          "pdfPage": 8,
+          "manualPage": 6,
+          "bbox": [
+            395,
+            390,
+            1580,
+            1160
+          ],
+          "src": {
+            "pdfPage": 8,
+            "manualPage": 6,
+            "bbox": [
+              395,
+              390,
+              1580,
+              1160
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "MAIN",
+          "ref": "Q101",
+          "role": "Fan power-control transistor",
+          "pcbBoard": "MAIN (3)",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              770,
+              3960,
+              750,
+              635
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "MAIN",
+          "ref": "Q102",
+          "role": "Fan driver transistor",
+          "pcbBoard": "MAIN (3)",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              770,
+              3960,
+              750,
+              635
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "MAIN",
+          "ref": "CB108",
+          "role": "Fan unit connector",
+          "pcbBoard": "MAIN (3)",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              770,
+              3960,
+              750,
+              635
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "VIDEO",
+          "ref": "TH601",
+          "role": "Temperature-sensing element on VIDEO (9)",
+          "pcbBoard": "VIDEO (9)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": "72",
+            "bbox": [
+              7210,
+              4310,
+              640,
+              290
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "Shutdown after warming up",
+          "symptomId": "shuts-off",
+          "href": "/troubleshoot?symptom=shuts-off",
+          "beginner": "Compare the temperature warning with the unit’s airflow and how warm it has become.",
+          "technician": "Record TMP PRT, then compare THM with the thermal condition. Check the separate airflow, motor/drive and sensor paths as indicated.",
+          "src": {
+            "pdfPage": 21,
+            "manualPage": 19,
+            "bbox": [
+              215,
+              1400,
+              2040,
+              1680
+            ]
+          },
+          "kind": "derived",
+          "basis": "Thermal trip and sensor fault windows plus separate fan wiring.",
+          "confidence": "medium",
+          "diagMenu": 9,
+          "diagHref": "/diag/9"
+        }
+      ],
+      "src": {
+        "pdfPage": 61,
+        "manualPage": 73,
+        "bbox": [
+          770,
+          3960,
+          750,
+          635
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium"
+    },
+    {
+      "id": "board-map",
+      "title": "Where the circuits live",
+      "beginner": "The board names work like addresses. Some share an assembly name even when their jobs differ. For example, the VIDEO group includes the front-effect speaker amps. Use the number in parentheses to find the individual board.",
+      "technician": "Parts-list families are FUNCTION, DSP, MAIN, VIDEO and TONE CONTROL. PCB and schematic names distinguish sub-boards within those assemblies. Pair every designator with its family and, where given, its numbered PCB before locating or ordering a part.",
+      "claims": [
+        {
+          "beginner": "The board names work like addresses. Some share an assembly name even when their jobs differ. For example, the VIDEO group includes the front-effect speaker amps. Use the number in parentheses to find the individual board.",
+          "technician": "Parts-list families are FUNCTION, DSP, MAIN, VIDEO and TONE CONTROL. PCB and schematic names distinguish sub-boards within those assemblies. Pair every designator with its family and, where given, its numbered PCB before locating or ordering a part.",
+          "src": {
+            "pdfPage": 8,
+            "manualPage": 6,
+            "bbox": [
+              395,
+              390,
+              1580,
+              1160
+            ]
+          },
+          "kind": "derived",
+          "basis": "Internal-view key cross-referenced to PCB artwork and schematic board labels.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 42,
+              "manualPage": 40
+            },
+            {
+              "pdfPage": 47,
+              "manualPage": 45
+            },
+            {
+              "pdfPage": 60,
+              "manualPage": 72
+            },
+            {
+              "pdfPage": 61,
+              "manualPage": 73
+            }
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "label": "Internal chassis and board locations",
+          "pdfPage": 8,
+          "manualPage": 6,
+          "bbox": [
+            395,
+            390,
+            1580,
+            1160
+          ],
+          "src": {
+            "pdfPage": 8,
+            "manualPage": 6,
+            "bbox": [
+              395,
+              390,
+              1580,
+              1160
+            ]
+          },
+          "kind": "manual"
+        }
+      ],
+      "keyParts": [
+        {
+          "board": "FUNCTION",
+          "ref": "IC1",
+          "role": "Main CPU",
+          "src": {
+            "pdfPage": 57,
+            "manualPage": "69",
+            "bbox": [
+              1090,
+              3320,
+              620,
+              720
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "DSP",
+          "ref": "IC1",
+          "role": "Sub CPU with the same designator on a different board",
+          "pcbBoard": "DSP (1)",
+          "src": {
+            "pdfPage": 56,
+            "manualPage": 68,
+            "bbox": [
+              3060,
+              2115,
+              1270,
+              510
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "MAIN",
+          "ref": "Q101",
+          "role": "Fan drive",
+          "pcbBoard": "MAIN (3)",
+          "src": {
+            "pdfPage": 61,
+            "manualPage": 73,
+            "bbox": [
+              770,
+              3960,
+              750,
+              635
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        },
+        {
+          "board": "VIDEO",
+          "ref": "Q101",
+          "role": "Mains relay drive",
+          "pcbBoard": "VIDEO (6)",
+          "src": {
+            "pdfPage": 60,
+            "manualPage": 72,
+            "bbox": [
+              5825,
+              2910,
+              1080,
+              1080
+            ]
+          },
+          "kind": "derived",
+          "basis": "Component label and surrounding circuit or parts-list row.",
+          "confidence": "high"
+        }
+      ],
+      "whatGoesWrong": [
+        {
+          "label": "A symptom starts after a board was moved",
+          "symptomId": "other",
+          "href": "/troubleshoot?symptom=other",
+          "beginner": "Trace the plugs between the boards involved. Similar board names can lead you to the wrong socket or part.",
+          "technician": "Use the numbered PCB layout, connector labels and schematic mate references. Disconnect the mains and account for stored charge before handling internal plugs.",
+          "src": {
+            "pdfPage": 8,
+            "manualPage": 6,
+            "bbox": [
+              395,
+              390,
+              1580,
+              1160
+            ]
+          },
+          "kind": "derived",
+          "basis": "Chassis key and schematic connection conventions.",
+          "confidence": "medium"
+        }
+      ],
+      "src": {
+        "pdfPage": 8,
+        "manualPage": 6,
+        "bbox": [
+          395,
+          390,
+          1580,
+          1160
+        ]
+      },
+      "kind": "derived",
+      "basis": "See the locally sourced claims below.",
+      "confidence": "medium",
+      "boards": [
+        {
+          "board": "FUNCTION",
+          "role": "Main CPU, backup supply, analog changeover, master volume, bass routing and channel trims.",
+          "schematicPdfPage": 57,
+          "src": {
+            "pdfPage": 45,
+            "manualPage": "48-49",
+            "bbox": [
+              975,
+              962,
+              3235,
+              1505
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 57,
+              "manualPage": 69
+            }
+          ]
+        },
+        {
+          "board": "DSP (1)",
+          "role": "Digital sockets and selection, RF demodulator, DIR, sub CPU, Dolby decoder, CDSP, ADC and DACs.",
+          "schematicPdfPage": 56,
+          "src": {
+            "pdfPage": 44,
+            "manualPage": "46-47",
+            "bbox": [
+              948,
+              660,
+              1634,
+              2270
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 56,
+              "manualPage": 68
+            }
+          ]
+        },
+        {
+          "board": "DSP (2)",
+          "role": "DTS daughterboard with local program and work memory.",
+          "schematicPdfPage": 55,
+          "src": {
+            "pdfPage": 43,
+            "manualPage": "44-45",
+            "bbox": [
+              3826,
+              610,
+              692,
+              828
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 55,
+              "manualPage": 67
+            }
+          ]
+        },
+        {
+          "board": "DSP (3)",
+          "role": "Front tube, display drivers, infrared receiver and power and tape-monitor switches.",
+          "schematicPdfPage": 58,
+          "src": {
+            "pdfPage": 42,
+            "manualPage": "42-43",
+            "bbox": [
+              1368,
+              730,
+              2730,
+              548
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 58,
+              "manualPage": 70
+            }
+          ]
+        },
+        {
+          "board": "DSP (4)",
+          "role": "Front-panel key ladder.",
+          "schematicPdfPage": 58,
+          "src": {
+            "pdfPage": 42,
+            "manualPage": "42-43",
+            "bbox": [
+              915,
+              2428,
+              1578,
+              232
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 58,
+              "manualPage": 70
+            }
+          ]
+        },
+        {
+          "board": "DSP (5)",
+          "role": "Analog inputs, phono preamp, record selectors and external-decoder buffers.",
+          "schematicPdfPage": 54,
+          "src": {
+            "pdfPage": 43,
+            "manualPage": "44-45",
+            "bbox": [
+              498,
+              692,
+              1228,
+              1648
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 54,
+              "manualPage": 66
+            }
+          ]
+        },
+        {
+          "board": "DSP (6)",
+          "role": "Canadian-model transformer tap switch.",
+          "schematicPdfPage": 58,
+          "src": {
+            "pdfPage": 42,
+            "manualPage": "42-43",
+            "bbox": [
+              3388,
+              2640,
+              515,
+              295
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 58,
+              "manualPage": 70
+            }
+          ]
+        },
+        {
+          "board": "MAIN (1)",
+          "role": "Five power amps, signal muting, coupler and pre-out jacks, and all four speaker relays.",
+          "schematicPdfPage": 61,
+          "src": {
+            "pdfPage": 48,
+            "manualPage": "54-55",
+            "bbox": [
+              1010,
+              690,
+              3430,
+              2215
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 61,
+              "manualPage": 73
+            }
+          ]
+        },
+        {
+          "board": "MAIN (2)",
+          "role": "Speaker terminals and center-speaker A/B switch.",
+          "schematicPdfPage": 61,
+          "src": {
+            "pdfPage": 50,
+            "manualPage": "58-59",
+            "bbox": [
+              905,
+              765,
+              1450,
+              935
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 61,
+              "manualPage": 73
+            }
+          ]
+        },
+        {
+          "board": "MAIN (3)",
+          "role": "Power-amplifier rectifiers and reservoir capacitors, fan drive and negative display rail.",
+          "schematicPdfPage": 61,
+          "src": {
+            "pdfPage": 49,
+            "manualPage": "56-57",
+            "bbox": [
+              740,
+              885,
+              1150,
+              1430
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 61,
+              "manualPage": 73
+            }
+          ]
+        },
+        {
+          "board": "MAIN (4)",
+          "role": "Small connector bridge for MAIN (1).",
+          "schematicPdfPage": 61,
+          "src": {
+            "pdfPage": 49,
+            "manualPage": "56-57",
+            "bbox": [
+              470,
+              2825,
+              1950,
+              295
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 61,
+              "manualPage": 73
+            }
+          ]
+        },
+        {
+          "board": "VIDEO (1)",
+          "role": "S-video selection, video detection and monitor OSD.",
+          "schematicPdfPage": 60,
+          "src": {
+            "pdfPage": 50,
+            "manualPage": "58-59",
+            "bbox": [
+              2825,
+              515,
+              1590,
+              1440
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 60,
+              "manualPage": 72
+            }
+          ]
+        },
+        {
+          "board": "VIDEO (2)",
+          "role": "Composite video input and record routing.",
+          "schematicPdfPage": 60,
+          "src": {
+            "pdfPage": 50,
+            "manualPage": "58-59",
+            "bbox": [
+              745,
+              2390,
+              1455,
+              490
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 60,
+              "manualPage": 72
+            }
+          ]
+        },
+        {
+          "board": "VIDEO (3)",
+          "role": "Regulated low-voltage supplies and their sensing.",
+          "schematicPdfPage": 60,
+          "src": {
+            "pdfPage": 51,
+            "manualPage": "60-61",
+            "bbox": [
+              745,
+              672,
+              990,
+              2045
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 60,
+              "manualPage": 72
+            }
+          ]
+        },
+        {
+          "board": "VIDEO (4)",
+          "role": "Rear stereo analog audio jacks for the video sources.",
+          "schematicPdfPage": 60,
+          "src": {
+            "pdfPage": 51,
+            "manualPage": "60-61",
+            "bbox": [
+              2355,
+              575,
+              585,
+              1345
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 60,
+              "manualPage": 72
+            }
+          ]
+        },
+        {
+          "board": "VIDEO (5)",
+          "role": "Two front-effect power amplifiers.",
+          "schematicPdfPage": 60,
+          "src": {
+            "pdfPage": 51,
+            "manualPage": "60-61",
+            "bbox": [
+              3683,
+              575,
+              845,
+              1310
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 60,
+              "manualPage": 72
+            }
+          ]
+        },
+        {
+          "board": "VIDEO (6)",
+          "role": "Mains input, standby transformer and power relay.",
+          "schematicPdfPage": 60,
+          "src": {
+            "pdfPage": 52,
+            "manualPage": "62-63",
+            "bbox": [
+              1000,
+              878,
+              1212,
+              625
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 60,
+              "manualPage": 72,
+              "bbox": [
+                5825,
+                2910,
+                1080,
+                1080
+              ]
+            }
+          ]
+        },
+        {
+          "board": "VIDEO (7)",
+          "role": "AC outlet connection board on the J/U/C/R/T drawing.",
+          "schematicPdfPage": 60,
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              563,
+              812,
+              698,
+              520
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 60,
+              "manualPage": 72,
+              "bbox": [
+                5880,
+                4280,
+                680,
+                325
+              ]
+            }
+          ]
+        },
+        {
+          "board": "VIDEO (8)",
+          "role": "Standby regulator between +SUB and +MB. The inset says R MODEL and the parts table includes R/T.",
+          "schematicPdfPage": 60,
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              1608,
+              855,
+              614,
+              357
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 60,
+              "manualPage": "72",
+              "bbox": [
+                7115,
+                3685,
+                630,
+                425
+              ]
+            }
+          ]
+        },
+        {
+          "board": "VIDEO (9)",
+          "role": "Temperature sensor routed to FUNCTION.",
+          "schematicPdfPage": 60,
+          "src": {
+            "pdfPage": 53,
+            "manualPage": "64",
+            "bbox": [
+              1278,
+              2035,
+              158,
+              306
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 60,
+              "manualPage": "72",
+              "bbox": [
+                7210,
+                4310,
+                640,
+                290
+              ]
+            }
+          ]
+        },
+        {
+          "board": "TONE CON (1)",
+          "role": "Tone amplifier, buffer, muting and headphone amplifier.",
+          "schematicPdfPage": 59,
+          "src": {
+            "pdfPage": 47,
+            "manualPage": "52-53",
+            "bbox": [
+              432,
+              653,
+              2480,
+              880
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 59,
+              "manualPage": 71
+            }
+          ]
+        },
+        {
+          "board": "TONE CON (2)",
+          "role": "Bass extension, bass, treble and balance controls.",
+          "schematicPdfPage": 59,
+          "src": {
+            "pdfPage": 47,
+            "manualPage": "52-53",
+            "bbox": [
+              415,
+              2095,
+              2215,
+              690
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 59,
+              "manualPage": 71
+            }
+          ]
+        },
+        {
+          "board": "TONE CON (3)",
+          "role": "REC OUT selector.",
+          "schematicPdfPage": 59,
+          "src": {
+            "pdfPage": 47,
+            "manualPage": "52-53",
+            "bbox": [
+              825,
+              2188,
+              495,
+              285
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 59,
+              "manualPage": 71
+            }
+          ]
+        },
+        {
+          "board": "TONE CON (4)",
+          "role": "Input encoder and motor driver.",
+          "schematicPdfPage": 59,
+          "src": {
+            "pdfPage": 47,
+            "manualPage": "52-53",
+            "bbox": [
+              2850,
+              2165,
+              665,
+              830
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 59,
+              "manualPage": 71
+            }
+          ]
+        },
+        {
+          "board": "TONE CON (5)",
+          "role": "Connector bridge for video-source audio.",
+          "schematicPdfPage": 59,
+          "src": {
+            "pdfPage": 47,
+            "manualPage": "52-53",
+            "bbox": [
+              3595,
+              2168,
+              750,
+              590
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 59,
+              "manualPage": 71
+            }
+          ]
+        },
+        {
+          "board": "TONE CON (6)",
+          "role": "Front VIDEO AUX audio and video sockets.",
+          "schematicPdfPage": 59,
+          "src": {
+            "pdfPage": 47,
+            "manualPage": "52-53",
+            "bbox": [
+              3085,
+              855,
+              670,
+              560
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 59,
+              "manualPage": 71
+            }
+          ]
+        },
+        {
+          "board": "TONE CON (7)",
+          "role": "Front headphone socket.",
+          "schematicPdfPage": 59,
+          "src": {
+            "pdfPage": 47,
+            "manualPage": "52-53",
+            "bbox": [
+              3985,
+              1135,
+              345,
+              510
+            ]
+          },
+          "kind": "derived",
+          "basis": "Board outline/title and the circuit functions shown on the corresponding sheet.",
+          "confidence": "high",
+          "sources": [
+            {
+              "pdfPage": 59,
+              "manualPage": 71
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

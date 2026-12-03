@@ -1,0 +1,55 @@
+name: Wrong value or data correction
+description: A value, part number, pin, voltage, coordinate or explanation on the site does not match the service manual.
+title: "[Data] "
+labels: [data, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for checking the site against the manual. Corrections are the most valuable contribution here,
+        because people measure live circuits and order parts from this data.
+        Every fact on the site has a source chip showing the manual page. Please include it.
+  - type: input
+    id: url
+    attributes:
+      label: Site page
+      description: The URL where you saw the problem.
+      placeholder: https://dsp-ai.karan.qzz.io/parts?q=R445
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Manual page
+      description: The page number shown on the source chip (pdf page), or the printed page (e.g. E-43).
+      placeholder: "pdf p.10"
+    validations:
+      required: true
+  - type: textarea
+    id: site-says
+    attributes:
+      label: What the site says
+    validations:
+      required: true
+  - type: textarea
+    id: scan-shows
+    attributes:
+      label: What the manual scan (or your unit) shows
+      description: A crop of the scan or a photo of your board helps a lot. Drag images in here.
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Could this cause harm?
+      options:
+        - "Yes: it could lead to injury, damage or a wrong repair (safety values, fuses, bias, rails, mains)"
+        - "It's a wrong fact someone would rely on"
+        - "Cosmetic (typo, coordinate drift, wording)"
+    validations:
+      required: true
+  - type: input
+    id: variant
+    attributes:
+      label: Market version of your unit (if relevant)
+      description: "U (USA), C (Canada), R, T, A, B, G… printed on the rear panel or the box."

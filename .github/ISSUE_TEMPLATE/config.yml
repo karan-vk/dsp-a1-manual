@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/karan-vk/dsp-a1-manual/discussions
     about: Ask about your own unit, share a repair or measurements. Issues are for problems with the site or its data.
   - name: Safety warning
-    url: https://dsp-ai.karan.qzz.io/safety
+    url: https://dsp-a1.karan.qzz.io/safety
     about: Mains voltage and charged capacitors inside this amplifier can kill. Read this before opening the case.

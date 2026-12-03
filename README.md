@@ -1,12 +1,12 @@
 # DSP-A1 Service Manual, rebuilt
 
-[![Live site](https://img.shields.io/badge/live-dsp--ai.karan.qzz.io-1f6feb)](https://dsp-ai.karan.qzz.io)
+[![Live site](https://img.shields.io/badge/live-dsp--a1.karan.qzz.io-1f6feb)](https://dsp-a1.karan.qzz.io)
 [![Build and deploy](https://github.com/karan-vk/dsp-a1-manual/actions/workflows/deploy.yml/badge.svg)](https://github.com/karan-vk/dsp-a1-manual/actions/workflows/deploy.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE)
 [![Text: CC BY 4.0](https://img.shields.io/badge/text-CC%20BY%204.0-lightgrey)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 
-**Live site: https://dsp-ai.karan.qzz.io**
+**Live site: https://dsp-a1.karan.qzz.io**
 
 This is an unofficial, interactive rebuild of the factory service manual for the Yamaha DSP-A1 (1997) AV amplifier.
 It is written for two kinds of reader:

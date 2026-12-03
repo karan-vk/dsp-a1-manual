@@ -14,7 +14,7 @@ body:
     attributes:
       label: Site page
       description: The URL where you saw the problem.
-      placeholder: https://dsp-ai.karan.qzz.io/parts?q=R445
+      placeholder: https://dsp-a1.karan.qzz.io/parts?q=R445
     validations:
       required: true
   - type: input

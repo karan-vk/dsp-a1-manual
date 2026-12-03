@@ -116,7 +116,7 @@ export function HeroUnit() {
   const [optIn, setOptIn] = useState(false);
   const [reason, setReason] = useState<string | null>(null);
   const [view, setView] = useState<View>('front');
-  const [finish, setFinish] = useState<Finish>('black');
+  const [finish, setFinish] = useState<Finish>('gold');
   const [active, setActive] = useState<string | null>(null);
   const canvasHost = useRef<HTMLDivElement>(null);
   const stageRef = useRef<HTMLDivElement>(null);
@@ -384,7 +384,7 @@ export function HeroUnit() {
 
       <figcaption className={s.caption}>
         <span>Illustration, not to scale.</span>
-        <span className="mono">{width} × {MM.H} × {MM.D} mm · {FINISHES.find((f) => f.id === finish)!.label}</span>
+        <span className="mono">{width} × {MM.H} × {MM.D} mm · {FINISHES.find((f) => f.id === finish)!.label}{finish !== 'black' && ', wood side panels'}</span>
         {!is3d && <span>Front panel after the manual's cover drawing.</span>}
       </figcaption>
     </figure>

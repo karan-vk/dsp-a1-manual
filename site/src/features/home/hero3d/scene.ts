@@ -44,7 +44,7 @@ import {
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { FRONT, HOTSPOTS, MM, PANEL_TOP, PARTS, REAR, Z_FRONT, Z_REAR, type Finish, type Projected, type View } from './model.ts';
 import {
-  LOOKS, drawDoor, drawFL, drawKnurl, drawLabel, drawLid, drawPanel, drawRadialAniso, drawRear, drawShadow, drawStudio, rng,
+  LOOKS, drawDoor, drawFL, drawWood, drawKnurl, drawLabel, drawLid, drawPanel, drawRadialAniso, drawRear, drawShadow, drawStudio, rng,
   type FLState,
 } from './textures.ts';
 
@@ -139,6 +139,8 @@ export async function createHero(o: HeroOptions): Promise<HeroApi> {
   const panelMat = track(new MeshPhysicalMaterial({ metalness: 1, roughness: 1, anisotropy: 0.7, envMapIntensity: 1.1 }));
   const doorMat = track(new MeshPhysicalMaterial({ metalness: 1, roughness: 1, anisotropy: 0.7, envMapIntensity: 1.1 }));
   const edgeMat = track(new MeshPhysicalMaterial({ metalness: 1, roughness: 0.4 }));
+  const woodMap = tex(drawWood());
+  const woodMat = track(new MeshPhysicalMaterial({ map: woodMap, metalness: 0, roughness: 0.42, clearcoat: 0.7, clearcoatRoughness: 0.22, envMapIntensity: 0.8 }));
   const knobSideMat = track(new MeshPhysicalMaterial({ metalness: 1, roughness: 0.34, normalMap: knurl, normalScale: new Vector2(0.9, 0.9) }));
   const knobCapMat = track(new MeshPhysicalMaterial({ metalness: 1, roughness: 0.26, anisotropy: 1, anisotropyMap: radial }));
   const plastic = track(new MeshStandardMaterial({ color: 0x0d0e0f, roughness: 0.5, metalness: 0 }));
@@ -229,7 +231,7 @@ export async function createHero(o: HeroOptions): Promise<HeroApi> {
   const cheeks = new Group();
   unit.add(cheeks);
   for (const sx of [-1, 1]) {
-    const c = mesh(box(MM.CHEEK, MM.PANEL_H, MM.BODY_D, 3), edgeMat, sx * (MM.W / 2 + MM.CHEEK / 2), MM.FOOT + MM.PANEL_H / 2, Z_FRONT - MM.BODY_D / 2, cheeks);
+    const c = mesh(box(MM.CHEEK, MM.PANEL_H, MM.BODY_D, 3), woodMat, sx * (MM.W / 2 + MM.CHEEK / 2), MM.FOOT + MM.PANEL_H / 2, Z_FRONT - MM.BODY_D / 2, cheeks);
     c.userData.cheek = true;
   }
 

@@ -432,6 +432,57 @@ export function drawLid() {
   return col.c;
 }
 
+/**
+ * Lacquered wood for the side panels of the Titanium and Gold models (owners describe them as wood; the manual
+ * shows a separate Side Panel on each side, pdf p.5). Grain runs front to back: texture u follows the depth.
+ */
+export function drawWood(W = 1024, H = 512) {
+  const col = canvas(W, H);
+  const c = col.ctx;
+  const r = rng(53);
+  const base = c.createLinearGradient(0, 0, 0, H);
+  base.addColorStop(0, '#5a2f17');
+  base.addColorStop(0.5, '#6b3a1d');
+  base.addColorStop(1, '#552c15');
+  c.fillStyle = base;
+  c.fillRect(0, 0, W, H);
+  // growth rings: long, gently wandering bands of darker and lighter wood
+  for (let i = 0; i < 70; i++) {
+    const y0 = r() * H;
+    const amp = 2 + r() * 10;
+    const freq = (0.5 + r() * 2.2) * (Math.PI * 2) / W;
+    const phase = r() * Math.PI * 2;
+    const dark = r() < 0.6;
+    c.strokeStyle = dark ? `rgba(38,16,6,${0.1 + r() * 0.25})` : `rgba(150,86,44,${0.06 + r() * 0.16})`;
+    c.lineWidth = 0.8 + r() * (dark ? 3.5 : 6);
+    c.beginPath();
+    for (let x = 0; x <= W; x += 8) {
+      const y = y0 + Math.sin(x * freq + phase) * amp + Math.sin(x * freq * 3.1 + phase * 2) * amp * 0.25;
+      if (x === 0) c.moveTo(x, y);
+      else c.lineTo(x, y);
+    }
+    c.stroke();
+  }
+  // pores: short dark dashes along the grain
+  for (let i = 0; i < 2600; i++) {
+    const x = r() * W;
+    const y = r() * H;
+    c.fillStyle = `rgba(30,12,4,${0.15 + r() * 0.3})`;
+    c.fillRect(x, y, 3 + r() * 14, 0.8 + r() * 0.8);
+  }
+  // soft lengthwise sheen variation
+  for (let i = 0; i < 6; i++) {
+    const y = r() * H;
+    const g = c.createLinearGradient(0, y - 40, 0, y + 40);
+    g.addColorStop(0, 'rgba(255,200,150,0)');
+    g.addColorStop(0.5, `rgba(255,190,130,${0.04 + r() * 0.05})`);
+    g.addColorStop(1, 'rgba(255,200,150,0)');
+    c.fillStyle = g;
+    c.fillRect(0, y - 40, W, 80);
+  }
+  return col.c;
+}
+
 /** The rear panel print, after the R/T drawing (pdf p.3). No maker name. */
 export function drawRear(k = 4.7) {
   const W = Math.round(MM.W * k);

@@ -327,9 +327,82 @@ Integrator pass after astra-A and astra-B. astra-C findings are applied separate
 
 3D hero on the home page (`features/home/hero3d/`).
 
-- **Loading.** `HeroUnit` paints a static SVG poster (drawn from `model.ts`, one frame after the H1, so LCP stays the H1). After idle it probes WebGL in a Worker on an OffscreenCanvas, then lazy-imports `scene.ts` (plain `three`, about 148 KB gzip). The poster stays for reduced motion, saveData, 2 cores or 2 GB or less, no WebGL, or a software renderer (SwiftShader, llvmpipe and similar). `?hero3d=force` overrides the software-renderer check for testing. For the first three reasons the poster offers "Show the 3D model".
-- **Model.** Procedural only, no model files. Front layout in panel mm comes from the manual front-panel drawing; boards from the top-view drawing (positions approximate); rear jacks from the R/T rear drawing. There is no maker logo or wordmark anywhere; the model is labelled "DSP-A1" only.
+- **Loading.** `HeroUnit` paints a static SVG poster (drawn from `model.ts`, one frame after the H1, so LCP stays the H1). Since 3D phase 1 it runs on the shared kit (`lib/three3d`, see below): `useLazy3D` probes WebGL in a Worker after idle, then lazy-imports the shared unit chunk (`lib/three3d/unit`, three plus the model, about 168 KB gzip). The poster stays for reduced motion, saveData, 2 cores or 2 GB or less, no WebGL, or a software renderer (SwiftShader, llvmpipe and similar). `?hero3d=force` overrides the software-renderer check for testing. For the first three reasons the poster offers "Show the 3D model".
+- **Model.** The shared DSP-A1 unit (`lib/three3d/unit/build.ts`), procedural only. Every measurement and its pdf page is in `lib/three3d/unit/measurements.ts`. There is no maker logo or wordmark anywhere; the model is labelled "DSP-A1" only.
 - **Rendering.** Renders on demand with a 30 fps idle sway that stops after 45 s without input. Stops when off screen or when the tab is hidden. DPR is capped at 2. `dispose()` frees geometry, materials, textures and the context, and every renderer gets a fresh `<canvas>`.
 - **Hotspots** are DOM elements (links, or a button for the door), positioned from the scene's projection callback and hidden with `visibility` when behind the model. Deep links: `/specs/front?control=`, `/specs/rear?market=RT&jack=`, `/boards/<page>`.
 - **Reused shared code (read only):** `ui/flfont.ts` (`glyph`) for the display dot matrix, `lib/safety-facts.ts` (`AC_OUTLETS`) for the rear outlet warning.
 - REQUEST: a shared token for the fluorescent display cyan. The poster gets it today by setting `data-theme="dark"` on the display group and using `--signal`.
+
+## three3d (phase 1)
+
+Shared 3D kit and the reusable DSP-A1 model (`lib/three3d/`, API and extension points in its `README.md`), used by the home hero, `/specs/rear` and `/specs/inside`.
+
+- **Kit.** Main chunk: gate, `useLazy3D` (poster first, idle, worker WebGL probe, fresh canvas, poster on any failure), `<Viewer3D>`, `<HotspotLayer>` (DOM links and buttons, chip labels that avoid each other in live and poster mode, hover card, first tap explains), `<OptIn3D>`. Lazy chunk: `createStage` (studio env, contact shadow, render on demand, IntersectionObserver and hidden-tab pause, DPR 2, theme exposure, sliced `warm()`), `createOrbit`, `createProjector`, `pickAt`, geometry and canvas texture helpers, `slicer()` for time-sliced builds. Force flags: `?3d=force`, or `?hero3d=`, `?rear3d=`, `?inside3d=force`.
+- **Unit.** `buildUnit` builds front (three face bands with real display and door openings, bevels, knurled knobs, keys), door with hinges, sub-panel controls, rear per market (RCA, S-video, optical, binding posts, switches, mains area), lid, wood side panels on Titanium and Gold, feet, boards as populated slabs, heat sinks with 29 fins, transformer, fan. Handles: assemblies, parts, setters, `highlight`, `markRear`, mm to world helpers, `addScrew`.
+- **Fidelity.** Measured from 300 dpi renders of pdf p.2 (3.375 px/mm), p.3 (4.575), p.4 (other markets, aligned on the IMPEDANCE SELECTOR box), p.7, p.8 (1.943 x 1.918). Checked with near-orthographic renders overlaid on the scans (`.shots/phase1/compare-*`). Not in the manual and therefore estimated: all heights inside the case, foot depth, fan orientation, jack insert colours, parts on the boards (seeded, illustrative except the MAIN (1) headers and square parts).
+- **/specs/rear.** 3D panel above the 2D drawing, same `jack` URL field both ways, market from the page's switcher. Non-R/T markets reuse the R/T left part (stated on the page). Unswitched outlet outlined red (R/T, U, C), the C model's IMPEDANCE SELECTOR (SW701, W701/W702 never joined) outlined amber with its caution, the impedance warning when that selector is chosen.
+- **/specs/inside.** Lid off, boards at the callout leader ends, same `board` field both ways (hotspots, part clicks and hover highlight), mains and stored-charge warning with a `/safety` link.
+- **/specs/front.** No 3D: the 2D cover drawing already maps every control precisely and the home hero shows the 3D front with deep links into it.
+- **Perf** (4x CPU throttle, prod build): no long task before LCP in most runs; longest task during the 3D load 67 to 107 ms (before: 63 to 98 for the old hero). Unit chunk 639 KB / 168 KB gzip (old hero scene 589 / 150).
+
+## part 3D previews
+
+Component package previews (`lib/three3d/parts/PartPreview.tsx`) mounted across glossary and parts views, built on the shared 3D kit (`useLazy3D`, `Viewer3D`, `HotspotLayer`, `createStage`, `createOrbit`, `createProjector`).
+
+- **Single WebGL context.** `partSlot.ts` coordinates a single page-wide active preview slot: opening a preview releases and disposes any previous one back to its static SVG silhouette (`PartPoster.tsx`). List and secondary surfaces (`GlossaryPage` `TermCard`, `SemiPanel`, `BuyPanel` `ItemBlock`) stay on poster/toggle until clicked.
+- **Mount points.** `GlossaryPage.tsx` `TermCard` ("Show 3D part" toggle next to "Show the printed entry", unmounts previous open card), `PartDetail.tsx` after `TypeExplain`, `SemiPanel.tsx` next to the manual pin-chart crop, `BuyPanel.tsx` `ItemBlock` (compact), and `InspectorParts.tsx` (one preview per distinct package).
+- **Lead-order safety verification.** Every semiconductor in `semisDb.ts` was verified against pdf p.53 (`data/manual/semiconductors.json` + scan crops) and `data/research/semiconductors.json` (table in `work/verify/part3d-lead-orders.md`). Every preview states which face you are looking at (`viewNote`), staggered inline lead anchors fix the PQ05RF1 4-lead label overlap, `DTA143ES` was moved from SOT-23 to leaded SPT with a caution, and disagreements (`ic-02` NJM79M*, `ic-03` NJM78M*, `tr-01` ROHM SPT / 2SD1915F, `tr-02` DTA143ES / 2SC2412K / DTA144EK) display both manual and datasheet readings with a "Check before fitting" caution.
+- **Speed and chunks** (4x CPU throttle, prod build): zero three.js in `/glossary` and `/parts` initial loads (`resolve` 48.0 KB / 14.9 KB gzip, `PartPreview` 28.5 KB / 6.9 KB gzip, lazy `viewer` 62.1 KB / 21.4 KB gzip). Cold `/glossary` LCP 240 ms (longest task 0 ms); cold `/parts` LCP 212 ms (longest task 0 ms).
+
+## remote 3D
+
+Interactive 3D RAV160 remote control (`features/remote/RemoteViewer3D.tsx`, `RemotePoster.tsx`, `remote3d/`) mounted on `/remote` (Keys tab and Parts tab), built on `lib/three3d/`.
+
+- **Loading and fallback.** Static SVG poster (`RemotePoster.tsx`, zero three.js) paints first and stays for reduced motion, saveData, low-end devices, no WebGL, software WebGL, or lost context, with `<OptIn3D>` ("Show the 3D model") and a 2D face toggle so the existing 2D `RemoteFace` keeps working unchanged. Lazy chunk (`remote3d/scene.ts`) loads after idle via `useLazy3D({ flag: 'remote3d' })`, building textures and assemblies in time-sliced steps with `slicer()`.
+- **Two-way sync.** Lid (SW 4), SW 1 (SET MENU / PARAMETER), SW 2 (Bank A / B / C), SW 3 (Macro OFF / QUICK / SLOW), selected key, and key lamps (`lampsFor`, Z1 to Z19 lit and conditional) stay synced both ways between 3D and the page URL/UI. Pressing a key in 3D or 2D animates key travel, pulses TRANSMIT LED D3, and flashes top IR emitter D1 when the action table says the key transmits. SW 1 to SW 3 are clickable and vertically draggable in 3D.
+- **Views and links.** Front, Side (SW 2, LIGHT 62, SW 3), Battery cover (slides Ref 1 off, toggles 2 x LR6 AA cells), IR close-up, and "Take it apart" (PDF p.89 exploded view with balloon hotspots 1 to 7 linked to Parts tab rows via `?ref=`). Trouble tab steps ("Show me") jump directly to the matching 3D view and cue (battery bay, LIGHT key, IR emitter flash, covered keys under closed lid, SW 2 bank slider).
+- **Cost reduction.** Merged static meshes per material with `Batcher`, instanced 56 repeated keys across 7 `InstancedMesh` groups (with per-instance `aEmissive` highlight/backlight), merged key cap legends into 1 dynamic `BufferGeometry`, and instanced all 19 lamps, 11 lid slits, and 3 SW 2 bank pips: dropped from 79,186 triangles / 297 meshes to 28,022 triangles / 59 draw calls (28,526 triangles / 61 draw calls exploded) with no visible loss.
+- **Perf and chunks** (4x CPU throttle, prod build): lazy `scene` chunk 60.1 KB (20.6 KB gzip), `three` stays strictly out of first paint. Cold `/remote` LCP 360 ms, first-paint longest task 0 ms (idle WebGL init peak 75 ms); cold `/remote?tab=parts` LCP 216 ms.
+- **REQUEST:** Export `slicer` from `lib/three3d/three.ts` (currently only exported from `lib/three3d/stage.ts`), and consider supporting `InstancedMesh` `instanceId` lookup in `pickAt`.
+
+
+
+
+## three3d polish
+
+Follow-up to phase 1 on the home hero, `/specs/rear`, `/specs/inside` and the kit.
+
+- **Hero.** Front keeps the door closed (only "Open the door" or the door hotspot opens it) at the old 3/4 pose (yaw -0.36, pitch 0.17: slightly above, wood side panel showing). The door pose is now 3/4 too (yaw -0.3, pitch 0.15). The phase 1 "after" front frame was taken in the door view; fresh loads were already closed. The poster draws the 19 mm wood side panels for Titanium and Gold (the default), so it matches the caption and the model, with the hotspot positions offset to suit.
+- **Legends.** Darker silk-screen ink (gold `#1a150b`), printed pixels rough and non-metal in the ORM map with a sharper threshold, 0.12 mm ink spread on the legends, max anisotropy (up to 16) on the face maps, and a -0.6 mip bias on the face colour map (`onBeforeCompile`), so INPUT SELECTOR, VOLUME, TAPE 2 MON and the CINEMA DSP / DOLBY DIGITAL boxes read at hero size. No emissive: dark ink cannot glow on gold. Compare: `.shots/polish/compare-legends-before-after.png`.
+- **Speed.**
+  - Frames are held until warm-up ends: an early frame from the orbit compiled every shader in one 64 ms task.
+  - The studio PMREM is built in three tasks.
+  - Canvas fonts are warmed first (`warmFonts`), and the display's input arrows and the PROGRAM key triangles are drawn as paths: the first `◂` cost 60 ms of font fallback search at 4x.
+  - The ORM loop uses lookup tables. The front colour, ORM and door textures are drawn in separate tasks, also when the finish changes.
+  - The rear print is drawn in steps (`drawRearSliced`).
+  - Batches merge in place, in slices (`Batcher.buildSliced`), and compute bounding spheres as they build.
+  - `warm()` compiles one material per task and draws 6 meshes per task.
+  - The hero builds the boards lazily (`inside: 'lazy'`, `ensureInside()`) on the first "Look inside".
+- **Phone labels.** `HotspotLayer` `chips: 'auto'`: under 440 px, only the hovered, focused or selected chip shows and the rest are dots (still labelled for screen readers; first tap explains). A phone-only hint says so on `/specs/inside` and in the hero's inside view.
+- **Fan.** The exploded view (pdf p.79) shows the fan (18, MMS-06D24DU, 60 mm) upright with its axis front to back, screwed (148) to the upright SUPPORT FAN plate (65) with cushion 94 on its flange, and the U/C cover plate (95) in front. The internal view (p.8) shows the support's flange as a 60 mm strip just in front of the transformer, where the callout 8 leader ends. The model now follows that (`FAN` in measurements.ts); the old flat fan sat over the area the p.8 drawing shows as a separate plate. Compare: `.shots/polish/compare-fan.png`.
+- **Perf** (4x CPU throttle, prod build, median of 3, cold loads; longest task during the 3D load before / after):
+  - `/`: 70 / 0 ms
+  - `/specs/rear`: 70 / 0 ms
+  - `/specs/inside`: 79 / 0 ms
+  - Hero interactions (door, first Look inside, rear, finish changes, the display program cycle): no long task in 3 runs.
+  - The one remaining long task before LCP (50 to 64 ms in about 1 run in 3) is the app shell's first style, layout and paint, with no script in it. It also shows on `/specs/front`, which has no 3D.
+- `slicer` is now also exported from `lib/three3d/three.ts` (request from the remote 3D notes).
+
+## disassembly 3D
+
+Guided 3D walkthrough and exploded view on `/disassembly` (`features/disassembly/Walkthrough3D.tsx`, `Exploded3D.tsx`, `Posters3D.tsx`, `scene3d.ts`), built on the shared unit through two new kit files that work only through `UnitHandles`: `lib/three3d/unit/rig-data.ts` (no three: parts, screws, steps, balloons, every source in its header) and `lib/three3d/unit/rig.ts` (the rig).
+
+- **Walkthrough** (`#walkthrough`, before the procedures). Step 0 is the unplug and discharge warning, seen from the rear with the cord marked. Then 1a, 2a, 3a, 3b, 4a, 5a, 6a follow the manual. Each step rings its screws in amber, backs them out, then moves the part off (Titanium and Gold: the side panels come off with the long ① screws, then the cover lifts). Back, Next, Replay, a stepper, "Show all N screws" (every screw for the step, x-ray), Finish (Black, Titanium, Gold), and "Show in 3D" on each procedure. Screw chips use the parts list sizes. The step card links back to its procedure.
+- **Exploded view** (`#exploded`, before reassembly). Laid out like pdf p.79, with a slider from assembled to exploded and numbered balloons as DOM hotspots. A balloon (or a click on a part) shows the mechanical parts list rows: part number, finish and market, "your unit", a link to `/parts?tab=mechanical&q=<part no>`, Add to BOM and the source chip. While assembled, balloons on parts hidden inside the case are left out. The section renders only near the viewport.
+- **Rig.** It splits the kit's front into Front Panel (a shell, not the kit's solid block), knobs and sub chassis. It replaces the cheeks, the lid side screws and the feet with its own: the feet are round because the parts list says "LEG D60/H21". It adds the vented bottom cover, the frames 55 and 54 and the sub chassis plate. Screws are instanced per kind. Render on demand.
+- **Fidelity.** Compare images: `.shots/disassembly/compare-r1-*`, `compare-r2-*`, `compare-r3-*` (p.8 Fig. 1 and the Black inset, p.9 Figs. 2 and 3, p.79). Estimated: screw positions the figures do not draw, the frame and sub chassis shapes, the bottom vent layout, and the sub chassis swing (our reading of the Fig. 4 arrow). ⑧ is matched to 138 by guess. ⑨ and ⑩ have no parts list match.
+- **Cost.** Walkthrough: 135k triangles / 69 draw calls on step 0, and 190k to 254k / 134 to 165 on the other steps. Exploded: 211k / 164.
+- **Perf** (4x CPU throttle, prod build): lazy `scene3d` chunk 17.6 KB (7.7 KB gzip) on top of the shared unit chunk. Cold LCP 228 to 248 ms. No long task while either view builds. The one long task before LCP (53 to 59 ms in about half the runs) also shows with both sections removed (53 to 103 ms), so it is the app shell.
+- REQUEST (parts): `/parts?tab=mechanical&q=` is linked from the exploded view, but MechanicalTab does not read `q` yet.
+- REQUEST (kit): the unit's feet are square, but 91 is "LEG D60/H21" (round, 60 mm). The rig draws round ones; the hero and specs could do the same.

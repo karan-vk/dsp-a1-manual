@@ -2,6 +2,7 @@ import { useState, type KeyboardEvent, type MouseEvent, type ReactNode } from 'r
 import { Link } from 'react-router';
 import { Check, ExternalLink, Flag, ShoppingBag } from 'lucide-react';
 import { issueUrl } from '../../lib/links.github.ts';
+import { PartPreview } from '../../lib/three3d/parts/PartPreview.tsx';
 import type { ModernItem, ModernLink, ModernOption } from '../../lib/types.ts';
 import { cx, useMediaQuery } from '../../lib/utils.ts';
 import { Badge, Callout, Drawer } from '../../ui/index.ts';
@@ -83,6 +84,12 @@ function ItemBlock({ item, heading }: { item: ModernItem; heading: boolean }) {
   const search = searchLinks(item, best?.search);
   const cautions = [...new Set(search.map((x) => cautionFor(item, x)).filter((c): c is string => Boolean(c)))];
   const aliCaution = search.find((x) => /aliexpress/i.test(x.site));
+  const partInput = {
+    type: item.type,
+    desc: item.desc || item.plain,
+    partNo: item.partNos[0],
+    ref: item.refs?.[0]?.split(':').pop(),
+  };
   return (
     <div className={s.item}>
       <div className={s.itemHead}>
@@ -93,6 +100,8 @@ function ItemBlock({ item, heading }: { item: ModernItem; heading: boolean }) {
           {item.extra && <span className={s.muted}>from the refurbishment plan</span>}
         </div>
       </div>
+
+      <PartPreview input={partInput} trigger="click" compact height="150px" title="Package preview" />
 
       {item.safety && (
         <Callout tone="warn" title="Safety-critical part">

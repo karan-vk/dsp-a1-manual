@@ -1,21 +1,24 @@
 import { useState } from 'react';
 import { Link } from 'react-router';
 import { Plus, Check } from 'lucide-react';
-import { Badge, Button, Callout, Correction, DataTable, Figure, Section, SourceChip, type Column, type CorrectionData, type EvidenceItem } from '../../ui/index.ts';
+import { Badge, Button, Callout, Correction, DataTable, Figure, Section, Segmented, SourceChip, type Column, type CorrectionData, type EvidenceItem } from '../../ui/index.ts';
 import { addToBom, useBom } from '../../lib/bom.ts';
 import { links } from '../../lib/links.ts';
 import { useData } from '../../lib/data.ts';
 import { cx } from '../../lib/utils.ts';
 import { Derived } from './bits.tsx';
 import type { PartRow } from './model.ts';
+import { RemoteViewer3D } from './RemoteViewer3D.tsx';
 import { useRemote } from './useRemote.tsx';
 import s from './PartsTab.module.css';
 
 export function PartsTab() {
-  const { data } = useRemote();
+  const { data, ref, update } = useRemote();
   const parts = data.parts ?? [];
   const ev = data.explodedView;
-  const [sel, setSel] = useState<string | null>(null);
+  const sel = ref;
+  const setSel = (next: string | null) => update({ ref: next });
+  const [viewKind, setViewKind] = useState<'3d' | 'scan'>('3d');
   const items = useBom((st) => st.items);
   const inBom = (p: PartRow) => items.some((i) => i.key === `remote:${p.partNo}`);
   const mech = parts.filter((p) => !p.isAssembly);
@@ -69,23 +72,45 @@ export function PartsTab() {
       <Section
         title="Exploded view"
         description={ev?.description ?? 'Match the numbered circles to the parts table.'}
-        actions={<SourceChip of={ev} what="exploded view" />}
+        actions={
+          <div className={s.asmActions}>
+            <Segmented<'3d' | 'scan'>
+              label="Exploded view display"
+              size="sm"
+              value={viewKind}
+              onChange={setViewKind}
+              options={[
+                { value: '3d', label: '3D exploded' },
+                { value: 'scan', label: 'Manual scan' },
+              ]}
+            />
+            <SourceChip of={ev} what="exploded view" />
+          </div>
+        }
       >
         {ev?.bbox ? (
           <div className={s.exploded}>
-            <Figure
-              page={ev.src && typeof ev.src === 'object' && !Array.isArray(ev.src) ? ev.src.pdfPage : 89}
-              bbox={ev.bbox}
-              alt="Exploded drawing of the remote: front lid, hinge brackets and pins, body and battery cover, with numbered circles"
-              maxHeight={620}
-              hotspots={(ev.balloons ?? []).map((b, i) => ({
-                id: `${b.ref}-${i}`,
-                at: b.at,
-                label: `Part ${b.ref}`,
-                tone: sel === b.ref ? ('accent' as const) : ('signal' as const),
-                onClick: () => setSel(b.ref),
-              }))}
-            />
+            {viewKind === '3d' ? (
+              <RemoteViewer3D
+                context="parts"
+                selectedRef={sel}
+                onPickPartRef={(r) => setSel(r)}
+              />
+            ) : (
+              <Figure
+                page={ev.src && typeof ev.src === 'object' && !Array.isArray(ev.src) ? ev.src.pdfPage : 89}
+                bbox={ev.bbox}
+                alt="Exploded drawing of the remote: front lid, hinge brackets and pins, body and battery cover, with numbered circles"
+                maxHeight={620}
+                hotspots={(ev.balloons ?? []).map((b, i) => ({
+                  id: `${b.ref}-${i}`,
+                  at: b.at,
+                  label: `Part ${b.ref}`,
+                  tone: sel === b.ref ? ('accent' as const) : ('signal' as const),
+                  onClick: () => setSel(b.ref),
+                }))}
+              />
+            )}
             <div className={s.legend}>
               <h3 className="label">Circled numbers</h3>
               <ul>

@@ -71,3 +71,5 @@ a.link:hover { border-color: var(--text-3); color: var(--accent); }
 .nowrap { white-space: nowrap; }
 .screwCount, .mark { white-space: nowrap; flex: none; }
 .holds { min-width: 0; }
+
+.show3d { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-3); }

@@ -7,6 +7,8 @@ import { links, slug } from '../../lib/links.ts';
 import { useReducedMotion, cx, useDebounced } from '../../lib/utils.ts';
 import { Badge, Button, EmptyState, Explain, Figure, Page, PageHeader, Skeleton, SourceChip } from '../../ui/index.ts';
 import type { Bbox } from '../../lib/types.ts';
+import { PartPreview } from '../../lib/three3d/parts/PartPreview.tsx';
+import { resolvePartPackage } from '../../lib/three3d/parts/resolve.ts';
 import type { GlossaryTerm } from '../how-it-works/types.ts';
 import { byAlpha, CATEGORIES, indexTerms, LETTERS, letterOf, searchTerms, type CatKey } from './search.ts';
 import s from './Glossary.module.css';
@@ -38,18 +40,22 @@ function padBox(b: Bbox): Bbox {
   return [Math.max(0, b[0] - pad), Math.max(0, b[1] - pad), b[2] + pad * 2, b[3] + pad * 2];
 }
 
-const TermCard = memo(function TermCard({ t, q, nameOf, current, onCopy, copied }: {
+const TermCard = memo(function TermCard({ t, q, nameOf, current, onCopy, copied, show3d, onToggle3d }: {
   t: GlossaryTerm;
   q: string;
   nameOf: (id: string) => string | undefined;
   current: boolean;
   onCopy: (id: string) => void;
   copied: boolean;
+  show3d: boolean;
+  onToggle3d: (id: string) => void;
 }) {
   const [showPage, setShowPage] = useState(false);
   const technician = t.technician ? `${t.short} ${t.technician}` : undefined;
   const src = t.src && typeof t.src === 'object' && !Array.isArray(t.src) ? t.src : undefined;
   const related = (t.related ?? []).filter((r) => nameOf(r));
+  const partInput = useMemo(() => ({ type: t.term, desc: t.text }), [t.term, t.text]);
+  const has3d = useMemo(() => Boolean(resolvePartPackage(partInput)), [partInput]);
   return (
     <article id={t.id} className={cx(s.card, current && s.current)} aria-labelledby={`${t.id}-t`}>
       <header className={s.cardHead}>
@@ -83,12 +89,19 @@ const TermCard = memo(function TermCard({ t, q, nameOf, current, onCopy, copied 
             ))}
           </ul>
         )}
-        {src && (
+        {(src || has3d) && (
           <span className={s.srcRow}>
-            <SourceChip src={src} kind="manual" what={t.term} />
-            <button type="button" className={s.showPage} aria-expanded={showPage} onClick={() => setShowPage(!showPage)} data-print="hide">
-              {showPage ? 'Hide the page crop' : 'Show the printed entry'}
-            </button>
+            {src && <SourceChip src={src} kind="manual" what={t.term} />}
+            {src && (
+              <button type="button" className={s.showPage} aria-expanded={showPage} onClick={() => setShowPage(!showPage)} data-print="hide">
+                {showPage ? 'Hide the page crop' : 'Show the printed entry'}
+              </button>
+            )}
+            {has3d && (
+              <button type="button" className={s.showPage} aria-expanded={show3d} onClick={() => onToggle3d(t.id)} data-print="hide">
+                {show3d ? 'Hide 3D part' : 'Show 3D part'}
+              </button>
+            )}
           </span>
         )}
       </div>
@@ -100,6 +113,9 @@ const TermCard = memo(function TermCard({ t, q, nameOf, current, onCopy, copied 
           caption={t.text ?? t.term}
           maxHeight={src.bbox && src.bbox[3] > 300 ? 360 : 140}
         />
+      )}
+      {show3d && has3d && (
+        <PartPreview input={partInput} trigger="auto" compact title={`3D example: ${t.term}`} />
       )}
     </article>
   );
@@ -114,7 +130,11 @@ export function Component() {
   const q = useDebounced(qRaw, 60);
   const cat = (CATEGORIES.some((c) => c.key === params.get('cat')) ? params.get('cat') : 'all') as CatKey;
   const [copied, setCopied] = useState<string | null>(null);
+  const [open3dId, setOpen3dId] = useState<string | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const toggle3d = useCallback((id: string) => {
+    setOpen3dId((cur) => (cur === id ? null : id));
+  }, []);
 
   const terms = useMemo(() => [...(data?.terms ?? [])].sort(byAlpha), [data]);
   const names = useMemo(() => new Map(terms.map((t) => [t.id, t.term])), [terms]);
@@ -281,7 +301,7 @@ export function Component() {
           ) : ranked ? (
             <div className={s.list}>
               {results.slice(0, limit).map((t) => (
-                <TermCard key={t.id} t={t} q={q} nameOf={nameOf} current={t.id === currentId} onCopy={copy} copied={copied === t.id} />
+                <TermCard key={t.id} t={t} q={q} nameOf={nameOf} current={t.id === currentId} onCopy={copy} copied={copied === t.id} show3d={open3dId === t.id} onToggle3d={toggle3d} />
               ))}
             </div>
           ) : (
@@ -293,7 +313,7 @@ export function Component() {
                 </h2>
                 <div className={s.list}>
                   {g.items.map((t) => (
-                    <TermCard key={t.id} t={t} q="" nameOf={nameOf} current={t.id === currentId} onCopy={copy} copied={copied === t.id} />
+                    <TermCard key={t.id} t={t} q="" nameOf={nameOf} current={t.id === currentId} onCopy={copy} copied={copied === t.id} show3d={open3dId === t.id} onToggle3d={toggle3d} />
                   ))}
                 </div>
               </section>

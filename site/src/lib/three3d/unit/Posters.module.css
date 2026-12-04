@@ -1,0 +1,23 @@
+/* Static posters of the unit. Tokens only. */
+.box {
+  position: absolute;
+  inset: 5% 4% 7%;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+.frame { position: relative; }
+.svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
+.panel { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 0.6; }
+.front { fill: var(--surface); stroke: var(--line-strong); stroke-width: 0.5; }
+.box2 { fill: none; stroke: var(--line-strong); stroke-width: 0.35; }
+.jack { fill: var(--surface); stroke: var(--control-line); stroke-width: 0.5; }
+.post { fill: var(--surface); stroke: var(--control-line); stroke-width: 0.7; }
+.cord { fill: var(--surface); stroke: var(--line-strong); stroke-width: 0.8; }
+.part { fill: var(--surface); stroke: var(--control-line); stroke-width: 0.6; }
+.pcb { fill: var(--surface); stroke: var(--line-strong); stroke-width: 0.5; }
+.pcbEdge { fill: var(--line-strong); stroke: var(--line-strong); stroke-width: 0.5; }
+.sink { fill: var(--surface); stroke: var(--line-strong); stroke-width: 0.5; }
+.fin { stroke: var(--line-strong); stroke-width: 0.4; }
+.text { fill: var(--text-4); font-family: var(--font-mono); letter-spacing: 0.1em; }

@@ -1,0 +1,124 @@
+/* Shared 3D view chrome: stage, poster layer, canvas, hotspots, info card. Tokens only. */
+
+.stage {
+  position: relative;
+  height: var(--stage-h, 440px);
+  overflow: hidden;
+  background: var(--surface);
+  border: var(--hairline) solid var(--line);
+  border-radius: var(--radius-xl);
+  isolation: isolate;
+}
+.stageLive { cursor: grab; }
+.stageLive:active { cursor: grabbing; }
+
+.poster {
+  position: absolute;
+  inset: 0;
+  transition: opacity var(--dur-slow) var(--ease), visibility 0s linear 0s;
+}
+.posterGone { opacity: 0; visibility: hidden; transition: opacity var(--dur-slow) var(--ease), visibility 0s linear var(--dur-slow); }
+
+.canvasHost { position: absolute; inset: 0; opacity: 0; transition: opacity 420ms var(--ease); }
+.canvasOn { opacity: 1; }
+.canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; }
+
+.badge {
+  position: absolute;
+  right: var(--sp-3);
+  bottom: var(--sp-2);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--text-4);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ---------- hotspots ---------- */
+.layer { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+.spot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--hit);
+  height: var(--hit);
+  margin: calc(var(--hit) / -2) 0 0 calc(var(--hit) / -2);
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+  pointer-events: auto;
+}
+.spot[data-shown='0'] { visibility: hidden; }
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent-fill);
+  border: 2px solid var(--accent-ink);
+  transition: transform var(--dur-fast) var(--ease);
+}
+.spot:hover .dot, .spotActive .dot { transform: scale(1.3); }
+.spotSelected .dot { box-shadow: 0 0 0 3px var(--surface), 0 0 0 5px var(--accent); }
+.spotDanger .dot { background: var(--danger); }
+.spotChip { z-index: 1; }
+.spotChip .dot { width: 10px; height: 10px; }
+.spotSmall .dot { width: 9px; height: 9px; border-width: 1.5px; }
+.chip {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(9px, -50%);
+  white-space: nowrap;
+  padding: 2px 6px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.3;
+  color: var(--text);
+  background: var(--surface);
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-sm);
+}
+.spotChip:hover .chip, .spotChip.spotActive .chip { border-color: var(--signal); color: var(--signal); }
+.spotChip.spotSelected .chip { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.spotDanger .chip { border-color: var(--danger); }
+/* compact (phones): only the active and selected chips show; the rest are dots (labelled for screen readers) */
+.layerCompact .spotChip:not(.spotActive):not(.spotSelected) .chip { display: none; }
+.layerCompact .spotChip .dot { width: 12px; height: 12px; }
+
+/* ---------- info card ---------- */
+.card {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: max-content;
+  max-width: min(270px, calc(100% - 12px));
+  padding: 10px 12px;
+  background: var(--surface);
+  border: var(--hairline) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-pop);
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--dur-fast) var(--ease);
+}
+.cardOn { opacity: 1; visibility: visible; }
+.cardTitle { font-family: var(--font-mono); font-size: var(--fs-small); color: var(--accent); }
+.cardText { font-size: var(--fs-small); line-height: 1.45; color: var(--text-2); }
+.cardHint { display: inline-flex; align-items: center; gap: 4px; font-size: var(--fs-label); color: var(--text-4); }
+
+@media print {
+  .canvasHost, .layer, .card { display: none; }
+  .poster { visibility: visible; opacity: 1; }
+}

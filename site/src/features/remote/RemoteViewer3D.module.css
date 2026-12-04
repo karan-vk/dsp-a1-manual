@@ -1,0 +1,99 @@
+.wrap {
+  margin: 0;
+  display: grid;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+
+.partsWrap {
+  width: 100%;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  align-items: center;
+  justify-content: space-between;
+}
+
+.toolbarRight {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1);
+  align-items: center;
+}
+
+.stage {
+  --stage-h: 560px;
+  background: radial-gradient(ellipse at 50% 44%, var(--surface-3) 0%, var(--surface) 74%);
+}
+
+.stageParts {
+  --stage-h: 480px;
+}
+
+@media (max-width: 979px) {
+  .stage {
+    --stage-h: 460px;
+  }
+  .stageParts {
+    --stage-h: 390px;
+  }
+}
+
+.posterHost {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* Keep 60+ front-face key hotspots accessible, non-overlapping and focusable without burying the sculpted keys */
+.denseKeys button:not(:has([data-chip])) {
+  width: 20px;
+  height: 20px;
+  margin: -10px 0 0 -10px;
+}
+
+.denseKeys button:not(:has([data-chip])):not([aria-pressed='true']):not(:hover):not(:focus-visible) > span:first-child {
+  opacity: 0.24;
+  transform: scale(0.72);
+}
+
+.denseKeys button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.denseKeys button:focus-visible > span:first-child,
+.denseKeys button:hover > span:first-child {
+  opacity: 1;
+}
+
+.caption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--fs-small);
+  color: var(--text-3);
+  line-height: 1.4;
+}
+
+.captionSources {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  align-items: center;
+}
+
+/* ---- split-view pane container twin ---- */
+@container pane (max-width: 747px) {
+  .stage {
+    --stage-h: 440px;
+  }
+  .stageParts {
+    --stage-h: 360px;
+  }
+}

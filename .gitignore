@@ -36,3 +36,6 @@ work/tools/ocr
 # agent scratch builds
 site/.build-*/
 site/.shots/
+
+# dev-only 3D preview pages (not part of the build)
+site/dev-3d/

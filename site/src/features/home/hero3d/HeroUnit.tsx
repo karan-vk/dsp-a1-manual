@@ -1,88 +1,24 @@
 /*
- * The home-page DSP-A1: a static SVG poster first, then (when the device can afford it) an interactive
- * three.js model loaded after first paint, in its own chunk. Hotspots are real links and buttons laid
- * over the canvas, so they work with a keyboard and a screen reader.
+ * The home-page DSP-A1: a static SVG poster first, then (when the device can afford it) the shared 3D unit
+ * (lib/three3d/unit) loaded after first paint, in its own chunk. Hotspots are real links and buttons laid over
+ * the canvas, so they work with a keyboard and a screen reader.
  */
-import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent as RPointerEvent } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
-import { ArrowRight, TriangleAlert } from 'lucide-react';
+import { TriangleAlert } from 'lucide-react';
 import { loadData } from '../../../lib/data.ts';
 import { links } from '../../../lib/links.ts';
 import { AC_OUTLETS } from '../../../lib/safety-facts.ts';
-import { cx } from '../../../lib/utils.ts';
+import { CANVAS_CLASS, HotspotLayer, OptIn3D, Viewer3D, useLazy3D, type HotspotItem, type HotspotLayerHandle, type Projected } from '../../../lib/three3d/index.ts';
+import { INSIDE } from '../../../lib/three3d/unit/measurements.ts';
 import { Button, Segmented, SourceChip } from '../../../ui/index.ts';
-import { FALLBACK_PROGRAMS, FINISHES, HOTSPOTS, MM, flLine, type Finish, type Hotspot, type Projected, type View } from './model.ts';
-import { Poster } from './Poster.tsx';
-import type { HeroApi } from './scene.ts';
+import { FALLBACK_PROGRAMS, FINISHES, HOTSPOTS, MM, flLine, type Finish, type Hotspot, type View } from './model.ts';
+import { Poster, posterBox } from './Poster.tsx';
 import s from './Hero3D.module.css';
-
-type Mode = 'poster' | 'loading' | '3d';
 
 interface DspPrograms {
   programs?: { group?: string; name?: string }[];
 }
-
-/** Why the poster stays, or null when 3D may load. Checked before any 3D code is fetched. */
-function posterReason(): string | null {
-  if (typeof window === 'undefined') return 'no window';
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return 'reduced-motion';
-  const nav = navigator as Navigator & { connection?: { saveData?: boolean }; deviceMemory?: number };
-  if (nav.connection?.saveData) return 'save-data';
-  if ((nav.hardwareConcurrency && nav.hardwareConcurrency <= 2) || (nav.deviceMemory && nav.deviceMemory <= 2)) return 'low-end';
-  return null;
-}
-
-const SOFTWARE = /swiftshader|llvmpipe|software/i;
-const forced = () => /[?&]hero3d=force\b/.test(location.search);
-
-/** Main-thread probe: WebGL 2 present and not a software rasteriser. Fallback only. */
-function webglReasonSync(): string | null {
-  try {
-    const c = document.createElement('canvas');
-    const gl = c.getContext('webgl2');
-    if (!gl) return 'no-webgl';
-    const info = gl.getExtension('WEBGL_debug_renderer_info');
-    const name = info ? String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL)) : '';
-    gl.getExtension('WEBGL_lose_context')?.loseContext();
-    return SOFTWARE.test(name) && !forced() ? 'software-webgl' : null;
-  } catch {
-    return 'no-webgl';
-  }
-}
-
-/** The same check in a worker on an OffscreenCanvas: the first WebGL context can take hundreds of ms. */
-const PROBE = `try{const c=new OffscreenCanvas(1,1);const gl=c.getContext('webgl2');let n='';if(gl){const i=gl.getExtension('WEBGL_debug_renderer_info');n=i?String(gl.getParameter(i.UNMASKED_RENDERER_WEBGL)):'';const l=gl.getExtension('WEBGL_lose_context');if(l)l.loseContext();}postMessage({ok:!!gl,name:n});}catch(e){postMessage({ok:null,name:''});}`;
-
-function webglReason(): Promise<string | null> {
-  if (typeof Worker === 'undefined' || typeof OffscreenCanvas === 'undefined') return Promise.resolve(webglReasonSync());
-  return new Promise((resolve) => {
-    let url = '';
-    let w: Worker | null = null;
-    const done = (r: string | null) => {
-      w?.terminate();
-      if (url) URL.revokeObjectURL(url);
-      resolve(r);
-    };
-    try {
-      url = URL.createObjectURL(new Blob([PROBE], { type: 'text/javascript' }));
-      w = new Worker(url);
-      w.onmessage = (e: MessageEvent<{ ok: boolean | null; name: string }>) => {
-        // ok === null: no WebGL in workers here, so ask on the main thread
-        if (e.data.ok === null) return done(webglReasonSync());
-        if (!e.data.ok) return done('no-webgl');
-        done(SOFTWARE.test(e.data.name) && !forced() ? 'software-webgl' : null);
-      };
-      w.onerror = () => done(webglReasonSync());
-    } catch {
-      done(webglReasonSync());
-    }
-  });
-}
-
-const idle = (cb: () => void) => {
-  const ric = (window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number }).requestIdleCallback;
-  return ric ? ric(cb, { timeout: 2500 }) : window.setTimeout(cb, 600);
-};
 
 async function loadPrograms(): Promise<[string, string][]> {
   try {
@@ -99,7 +35,20 @@ async function loadPrograms(): Promise<[string, string][]> {
   }
 }
 
-const HOTSPOTS_BY_ID = new Map(HOTSPOTS.map((h) => [h.id, h]));
+/** Inside hotspot id to the unit's part id. */
+const PART_OF: Record<string, string> = {
+  'b-transformer': 'xfmr', 'b-heatsink-l': 'hs-l', 'b-heatsink-r': 'hs-r',
+  ...Object.fromEntries(INSIDE.map((p) => [`b-${p.id}`, p.id])),
+};
+const SPOT_OF = Object.fromEntries(Object.entries(PART_OF).map(([k, v]) => [v, k]));
+
+/** Inside anchors sit on top of the part as measured (pdf p.8), so they follow the model. */
+function insideAnchor(h: Hotspot): [number, number, number] {
+  const p = INSIDE.find((q) => q.id === PART_OF[h.id]);
+  if (!p) return h.inside!;
+  if (h.id === 'b-main1') return h.inside!; // the open area right of VIDEO (5)
+  return [(p.x0 + p.x1) / 2, (p.z0 + p.z1) / 2, p.y1 + 2];
+}
 
 const VIEWS: { value: View; label: string }[] = [
   { value: 'front', label: 'Front' },
@@ -108,245 +57,124 @@ const VIEWS: { value: View; label: string }[] = [
   { value: 'rear', label: 'Rear' },
 ];
 
+type HeroView = import('../../../lib/three3d/unit/index.ts').UnitView;
+
 export function HeroUnit() {
   const navigate = useNavigate();
-  const [mode, setMode] = useState<Mode>('poster');
-  // the headline paints first; the drawing follows one frame later so it never delays LCP
-  const [painted, setPainted] = useState(false);
-  const [optIn, setOptIn] = useState(false);
-  const [reason, setReason] = useState<string | null>(null);
   const [view, setView] = useState<View>('front');
   const [finish, setFinish] = useState<Finish>('gold');
   const [active, setActive] = useState<string | null>(null);
-  const canvasHost = useRef<HTMLDivElement>(null);
-  const stageRef = useRef<HTMLDivElement>(null);
-  const cardRef = useRef<HTMLDivElement>(null);
-  const apiRef = useRef<HeroApi | null>(null);
-  const spotEls = useRef(new Map<string, HTMLElement>());
-  const positions = useRef(new Map<string, Projected>());
-  const activeRef = useRef<string | null>(null);
+  const layer = useRef<HotspotLayerHandle>(null);
   const viewRef = useRef(view);
   viewRef.current = view;
-  activeRef.current = active;
+  const finishRef = useRef(finish);
+  finishRef.current = finish;
 
-  const placeCard = useCallback(() => {
-    const card = cardRef.current;
-    const stage = stageRef.current;
-    const id = activeRef.current;
-    if (!card || !stage || !id) return;
-    const el = spotEls.current.get(id);
-    let x: number;
-    let y: number;
-    const p = positions.current.get(id);
-    if (p) {
-      x = p.x;
-      y = p.y;
-    } else if (el) {
-      const r = el.getBoundingClientRect();
-      const sr = stage.getBoundingClientRect();
-      x = r.left + r.width / 2 - sr.left;
-      y = r.top + r.height / 2 - sr.top;
-    } else return;
-    const w = card.offsetWidth;
-    const h = card.offsetHeight;
-    const W = stage.clientWidth;
-    const below = y - h - 22 < 4;
-    const left = Math.max(6, Math.min(W - w - 6, x - w / 2));
-    const top = below ? y + 22 : y - h - 22;
-    card.style.transform = `translate(${Math.round(left)}px, ${Math.round(top)}px)`;
-  }, []);
+  const onProject = useCallback((list: Projected[]) => layer.current?.update(list), []);
 
-  /** Called by the scene after every rendered frame. Writes positions straight to the DOM. */
-  const onProject = useCallback((list: Projected[]) => {
-    const W = stageRef.current?.clientWidth ?? 0;
-    // the dots of shown chips are obstacles for every label
-    const placed: [number, number, number, number][] = list
-      .filter((p) => p.shown && HOTSPOTS_BY_ID.get(p.id)?.inside)
-      .map((p) => [p.x - 7, p.y - 7, p.x + 7, p.y + 7]);
-    for (const p of list) {
-      positions.current.set(p.id, p);
-      const el = spotEls.current.get(p.id);
-      if (!el) continue;
-      el.style.transform = `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px)`;
-      const shown = p.shown ? '1' : '0';
-      if (el.dataset.shown !== shown) el.dataset.shown = shown;
-      // chips inside the case: put each label where it does not cover one already placed
-      const label = p.shown ? el.querySelector<HTMLElement>('[data-chip]') : null;
-      if (label) {
-        const w = label.offsetWidth;
-        const h = label.offsetHeight + 2;
-        const tries: [number, number][] = [[9, -h / 2], [-9 - w, -h / 2], [9, -h * 1.5], [9, h / 2], [-9 - w, -h * 1.5], [-9 - w, h / 2], [9, -h * 2.5], [9, h * 1.5]];
-        const free = (dx: number, dy: number) => {
-          const x = p.x + dx;
-          const y = p.y + dy;
-          if (x < 2 || x + w > W - 2) return false;
-          return placed.every(([a, b, c, d]) => x + w < a || x > c || y + h < b || y > d);
-        };
-        const [dx, dy] = tries.find(([a, b]) => free(a, b)) ?? tries[0]!;
-        placed.push([p.x + dx, p.y + dy, p.x + dx + w, p.y + dy + h]);
-        label.style.transform = `translate(${dx}px, ${dy}px)`;
-      }
-    }
-    placeCard();
-  }, [placeCard]);
-
-  // decide, then load the 3D chunk after first paint and idle time
-  useEffect(() => {
-    const why = posterReason();
-    if (why && !optIn) {
-      setReason(why);
-      return;
-    }
-    let cancelled = false;
-    let api: HeroApi | null = null;
-    let canvas: HTMLCanvasElement | null = null;
-    const start = async () => {
-      const glWhy = await webglReason();
-      if (cancelled) return;
-      if (glWhy) {
-        setReason(glWhy);
-        return;
-      }
-      setMode('loading');
-      try {
-        const [{ createHero }, programs] = await Promise.all([import('./scene.ts'), loadPrograms()]);
-        if (cancelled || !canvasHost.current) return;
-        // a fresh canvas each time: a disposed renderer leaves its canvas with a lost context
-        canvas = document.createElement('canvas');
-        canvas.className = s.canvas ?? "";
-        canvasHost.current.replaceChildren(canvas);
-        api = await createHero({
-          canvas,
-          reducedMotion: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
-          programs,
-          finish,
-          view: viewRef.current,
-          onProject,
-          onPick: (id) => {
-            const h = HOTSPOTS.find((x) => x.id === id);
-            if (h?.to) navigate(h.to);
-          },
-          onHover: (id) => setActive(id),
-          onLost: () => {
-            apiRef.current?.dispose();
-            apiRef.current = null;
-            canvasHost.current?.replaceChildren();
-            setReason('context-lost');
-            setMode('poster');
-          },
-        });
-        if (cancelled) {
-          api.dispose();
-          return;
-        }
-        apiRef.current = api;
-        setMode('3d');
-      } catch (err) {
-        console.warn('3D model unavailable, keeping the drawing.', err);
-        if (!cancelled) {
-          setReason('error');
-          setMode('poster');
-        }
-      }
-    };
-    const handle = idle(() => {
-      if (!cancelled) void start();
+  const mount = useCallback(async (canvas: HTMLCanvasElement, ctx: { reducedMotion: boolean; onLost: () => void }) => {
+    const [{ createUnitView, POSES }, programs] = await Promise.all([import('../../../lib/three3d/unit/index.ts'), loadPrograms()]);
+    const v0 = viewRef.current;
+    const v = await createUnitView({
+      canvas,
+      reducedMotion: ctx.reducedMotion,
+      onLost: ctx.onLost,
+      finish: finishRef.current,
+      market: 'RT',
+      // the boards are built the first time someone looks inside
+      inside: 'lazy',
+      pose: POSES[v0],
+      door: v0 === 'door' ? 1 : 0,
+      lid: v0 === 'inside' ? 1 : 0,
+      onProject,
+      onPickPart: (id) => {
+        const h = HOTSPOTS.find((x) => x.id === SPOT_OF[id]);
+        if (h?.to) navigate(h.to);
+      },
+      onHoverPart: (id) => setActive(id ? SPOT_OF[id] ?? null : null),
     });
-    return () => {
-      cancelled = true;
-      const cic = (window as Window & { cancelIdleCallback?: (h: number) => void }).cancelIdleCallback;
-      if (cic) cic(handle);
-      else clearTimeout(handle);
-      api?.dispose();
-      canvas?.remove();
-      apiRef.current = null;
-    };
-    // finish and view are passed once at creation; later changes go through the API
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [optIn, onProject, navigate]);
+    const st = v.unit.state;
+    v.setAnchors(HOTSPOTS.map((h) => {
+      const when = () => {
+        if (!h.views.includes(viewRef.current)) return false;
+        if (h.inside) return st.lid > 0.85;
+        if (h.views.length === 1 && h.views[0] === 'door') return st.door > 0.8;
+        if (h.id === 'door') return st.door < 0.1;
+        return true;
+      };
+      if (h.front) return { id: h.id, front: h.front, when };
+      if (h.inside) return { id: h.id, inside: insideAnchor(h), when };
+      return { id: h.id, rear: [h.rear![0], h.rear![1], 4], when };
+    }));
+    // slowly cycle the sound program on the display (never with reduced motion)
+    let i = 0;
+    const timer = ctx.reducedMotion || programs.length < 2 ? 0 : window.setInterval(() => {
+      if (!v.stage.running()) return;
+      i = (i + 1) % programs.length;
+      const [a, b] = programs[i]!;
+      v.unit.setDisplay({ line1: a, line2: b, decoder: /DGTL|DOLBY|DTS/.test(a + b) ? 'DIGITAL' : i % 3 === 0 ? 'PRO LOGIC' : 'DSP' });
+    }, 3600);
+    return {
+      view: v,
+      dispose() {
+        clearInterval(timer);
+        v.dispose();
+      },
+    } satisfies { view: HeroView; dispose(): void };
+  }, [onProject, navigate]);
+
+  const lazy = useLazy3D({ flag: 'hero3d', mount, canvasClassName: CANVAS_CLASS });
+  const api = lazy.api?.view ?? null;
+  const is3d = lazy.mode === '3d';
 
   useEffect(() => {
-    let t = 0;
-    const raf = requestAnimationFrame(() => {
-      t = window.setTimeout(() => setPainted(true), 0);
-    });
-    return () => {
-      cancelAnimationFrame(raf);
-      clearTimeout(t);
-    };
-  }, []);
-
-  useEffect(() => apiRef.current?.setView(view), [view, mode]);
-  useEffect(() => apiRef.current?.setFinish(finish), [finish, mode]);
+    if (!api) return;
+    void import('../../../lib/three3d/unit/index.ts').then(({ POSES }) => api.setPose(POSES[view]));
+    api.setDoor(view === 'door' ? 1 : 0);
+    api.setLid(view === 'inside' ? 1 : 0);
+  }, [api, view]);
+  useEffect(() => api?.unit.setFinish(finish), [api, finish]);
   useEffect(() => {
-    apiRef.current?.setActive(active);
-    requestAnimationFrame(placeCard);
-  }, [active, placeCard]);
+    const part = active ? PART_OF[active] : undefined;
+    api?.unit.highlight(part ? [part] : null);
+  }, [api, active]);
 
-  const is3d = mode === '3d';
   const posterView: View = view === 'door' ? 'door' : 'front';
-  const spots = useMemo(() => HOTSPOTS.filter((h) => (is3d ? true : Boolean(h.front))), [is3d]);
-  const activeSpot = spots.find((h) => h.id === active) ?? null;
+  const cheeks = finish !== 'black';
+  const items = useMemo<HotspotItem[]>(() => {
+    const box = posterBox(cheeks);
+    return HOTSPOTS
+      .filter((h) => (is3d ? true : Boolean(h.front) && h.views.includes(posterView)))
+      .map((h) => ({
+        id: h.id, label: h.label, short: h.short, what: h.what, to: h.to, danger: h.danger, chip: Boolean(h.inside),
+        poster: h.front ? { left: ((box.x0 + h.front[0]) / box.w) * 100, top: (h.front[1] / MM.H) * 100 } : undefined,
+      }));
+  }, [is3d, posterView, cheeks]);
 
   const choose = (v: View) => {
     setActive(null);
     setView(v);
   };
-
-  const act = (h: Hotspot) => {
-    if (h.action === 'door') choose('door');
-  };
-
-  const onStageKey = (e: KeyboardEvent) => {
-    if (!is3d || e.target !== e.currentTarget) return;
-    const step = 0.12;
-    const map: Record<string, [number, number]> = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, step], ArrowDown: [0, -step] };
-    const d = map[e.key];
-    if (!d) return;
-    e.preventDefault();
-    apiRef.current?.nudge(d[0], d[1]);
+  const onSelect = (item: HotspotItem) => {
+    if (HOTSPOTS.find((h) => h.id === item.id)?.action === 'door') choose('door');
   };
 
   const width = FINISHES.find((f) => f.id === finish)!.width;
 
   return (
     <figure className={s.hero} aria-label="The DSP-A1, front panel. Select a control to read what it does.">
-      <div
-        ref={stageRef}
-        className={cx(s.stage, is3d && s.stageLive, view === 'inside' && is3d && s.stageInside)}
-        tabIndex={is3d ? 0 : undefined}
-        role={is3d ? 'group' : undefined}
-        aria-roledescription={is3d ? '3D model' : undefined}
-        aria-label={is3d ? 'DSP-A1 model. Arrow keys turn it.' : undefined}
-        onKeyDown={onStageKey}
-      >
-        <div className={cx(s.poster, is3d && s.posterGone)} aria-hidden={is3d || undefined}>
-          {painted && <div className={s.posterFrame}>
-            <Poster doorOpen={posterView === 'door'} line1="MOVIE THEATER 1" line2="DGTL Spectacle" />
-            {!is3d && spots.filter((h) => h.views.includes(posterView)).map((h) => (
-              <Spot key={h.id} h={h} active={active === h.id} poster
-                style={{ left: `${(h.front![0] / MM.W) * 100}%`, top: `${(h.front![1] / MM.H) * 100}%` }}
-                refFn={(el) => (el ? spotEls.current.set(h.id, el) : spotEls.current.delete(h.id))}
-                onActivate={setActive} onAction={act} />
-            ))}
-          </div>}
-        </div>
-        <div ref={canvasHost} className={cx(s.canvasHost, is3d && s.canvasOn)} />
-        {is3d && spots.map((h) => (
-          <Spot key={h.id} h={h} active={active === h.id} chip={Boolean(h.inside)}
-            refFn={(el) => (el ? spotEls.current.set(h.id, el) : spotEls.current.delete(h.id))}
-            onActivate={setActive} onAction={act} />
-        ))}
-        <div ref={cardRef} className={cx(s.card, activeSpot && s.cardOn)} aria-hidden="true">
-          {activeSpot && <>
-            <strong className={s.cardTitle}>{activeSpot.label}</strong>
-            <span className={s.cardText}>{activeSpot.what}</span>
-            {activeSpot.to && <span className={s.cardHint}>Select to open <ArrowRight size={12} aria-hidden="true" /></span>}
-          </>}
-        </div>
-        {mode === 'loading' && <span className={s.loading} aria-hidden="true">Loading 3D view</span>}
-        {is3d && view !== 'inside' && <span className={s.dragHint} aria-hidden="true">Drag to turn</span>}
-      </div>
+      <Viewer3D state={lazy} className={s.stage} label="DSP-A1 model. Arrow keys turn it."
+        onNudge={(y, p) => api?.nudge(y, p)} dragHint={view === 'inside' ? false : 'Drag to turn'}
+        poster={(
+          <div className={s.poster}>
+            <div className={cheeks ? `${s.posterFrame} ${s.posterWide}` : s.posterFrame}>
+              <Poster doorOpen={posterView === 'door'} line1="MOVIE THEATER 1" line2="DGTL Spectacle" cheeks={cheeks} />
+              {!is3d && <HotspotLayer items={items} mode="poster" active={active} onActive={setActive} onSelect={onSelect} />}
+            </div>
+          </div>
+        )}>
+        {is3d && <HotspotLayer items={items} mode="live" handle={layer} active={active} onActive={setActive} onSelect={onSelect} />}
+      </Viewer3D>
 
       <div className={s.toolbar} data-print="hide">
         {is3d ? (
@@ -362,9 +190,7 @@ export function HeroUnit() {
           <Segmented<Finish> options={FINISHES.map((f) => ({ value: f.id, label: f.label }))} value={finish} onChange={setFinish}
             label="Finish" size="sm" />
         )}
-        {!is3d && (reason === 'reduced-motion' || reason === 'save-data' || reason === 'low-end') && (
-          <Button size="sm" variant="ghost" onClick={() => setOptIn(true)}>Show the 3D model</Button>
-        )}
+        <OptIn3D state={lazy} />
       </div>
 
       {is3d && view === 'rear' && (
@@ -377,7 +203,7 @@ export function HeroUnit() {
         <p className={s.hint}>
           <TriangleAlert size={16} aria-hidden="true" className={s.hintIcon} />
           <span>
-            <strong>Mains voltage and stored charge inside.</strong> Select a board to open its page. <Link to={links.safety()}>Read the safety page</Link> before the cover comes off.
+            <strong>Mains voltage and stored charge inside.</strong> Select a board to open its page.<span className={s.phoneHint}> On a phone, tap a dot to see its name first.</span> <Link to={links.safety()}>Read the safety page</Link> before the cover comes off.
           </span>
         </p>
       )}
@@ -389,53 +215,4 @@ export function HeroUnit() {
       </figcaption>
     </figure>
   );
-}
-
-interface SpotProps {
-  h: Hotspot;
-  active: boolean;
-  poster?: boolean;
-  chip?: boolean;
-  style?: CSSProperties;
-  refFn: (el: HTMLElement | null) => void;
-  onActivate: (id: string | null) => void;
-  onAction: (h: Hotspot) => void;
-}
-
-/** One hotspot: a link when it opens a page, a button when it acts on the model. */
-function Spot({ h, active, poster, chip, style, refFn, onActivate, onAction }: SpotProps) {
-  // touch: the first tap explains, the second opens. Remember the state at pointer-down, because
-  // focus and compatibility mouse events arrive before the click.
-  const tap = useRef({ touch: false, wasActive: false });
-  const cls = cx(s.spot, poster && s.spotPoster, chip && s.spotChip, h.danger && s.spotDanger, active && s.spotActive);
-  const body = <>
-    <span className={s.spotDot} aria-hidden="true" />
-    {chip && <span className={s.spotLabel} data-chip aria-hidden="true">{h.short ?? h.label}</span>}
-    <span className="visually-hidden">{h.label}. {h.what}</span>
-  </>;
-  const common = {
-    ref: refFn,
-    className: cls,
-    style,
-    'data-shown': poster ? '1' : '0',
-    onPointerEnter: (e: RPointerEvent) => e.pointerType === 'mouse' && onActivate(h.id),
-    onPointerLeave: (e: RPointerEvent) => e.pointerType === 'mouse' && onActivate(null),
-    onFocus: () => onActivate(h.id),
-    onBlur: () => onActivate(null),
-    onPointerDown: (e: RPointerEvent) => {
-      tap.current = { touch: e.pointerType !== 'mouse', wasActive: active };
-    },
-  };
-  if (h.to) {
-    return (
-      <Link {...common} to={h.to} onClick={(e) => {
-        if (tap.current.touch && !tap.current.wasActive) {
-          e.preventDefault();
-          onActivate(h.id);
-        }
-        tap.current = { touch: false, wasActive: false };
-      }}>{body}</Link>
-    );
-  }
-  return <button type="button" {...common} onClick={() => onAction(h)}>{body}</button>;
 }

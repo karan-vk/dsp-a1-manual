@@ -1,13 +1,24 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router';
-import { Callout, Explain, Section, SourceChip, Steps, type StepDef } from '../../ui/index.ts';
+import { Eye } from 'lucide-react';
+import { Button, Callout, Explain, Section, SourceChip, Steps, type StepDef } from '../../ui/index.ts';
 import { links } from '../../lib/links.ts';
 import { cx } from '../../lib/utils.ts';
 import { Derived, KeyLink, Part } from './bits.tsx';
 import { MatrixHelper } from './MatrixHelper.tsx';
 import type { FailureMode, RemoteData } from './model.ts';
-import { useRemote } from './useRemote.tsx';
+import { useRemote, type RemotePulseKind, type UrlPatch } from './useRemote.tsx';
 import s from './TroubleTab.module.css';
+
+/** Inline "Show me" button that opens the 3D remote in the matching view and state. */
+function ShowMe({ label, patch }: { label: string; patch: UrlPatch & { pulse?: RemotePulseKind } }) {
+  const { showIn3D } = useRemote();
+  return (
+    <Button size="sm" variant="secondary" icon={<Eye size={14} />} onClick={() => showIn3D(patch)}>
+      {label}
+    </Button>
+  );
+}
 
 interface SymptomDef {
   id: string;
@@ -36,11 +47,16 @@ export const SYMPTOMS: SymptomDef[] = [
         title: 'Fit two fresh AA alkaline cells',
         aside: <SourceChip src={d.model?.batteries?.src} what="batteries" />,
         body: (
-          <Two
-            b="Put in two new AA alkaline cells, matching the + and − marks. Make sure the battery cover pushes both cells firmly onto their contacts, and look for white or green crust from a leaked cell."
-            t="2 × LR6 (1.5 V). Check polarity, contact spring tension and corrosion. The cover must hold the cells on their contacts."
-            src={{ kind: 'general', basis: 'Standard first check for any battery-powered handset; cell type from the schematic, PDF p.85.', confidence: 'high' }}
-          />
+          <>
+            <Two
+              b="Put in two new AA alkaline cells, matching the + and − marks. Make sure the battery cover pushes both cells firmly onto their contacts, and look for white or green crust from a leaked cell."
+              t="2 × LR6 (1.5 V). Check polarity, contact spring tension and corrosion. The cover must hold the cells on their contacts."
+              src={{ kind: 'general', basis: 'Standard first check for any battery-powered handset; cell type from the schematic, PDF p.85.', confidence: 'high' }}
+            />
+            <div className={s.links}>
+              <ShowMe label="Show me the battery bay" patch={{ view: 'battery', pulse: 'battery' }} />
+            </div>
+          </>
         ),
       },
       {
@@ -48,10 +64,15 @@ export const SYMPTOMS: SymptomDef[] = [
         title: 'Press the LIGHT key on the side',
         aside: <Derived page={85} basis="The key lamps are driven by the same controller (IC1) that scans the keys, through IC3/IC4 and Q2 (schematic p.85)." />,
         body: (
-          <Two
-            b="If the key lamps come on, the batteries, the chip and its clock are alive; the fault is further along (the invisible infrared lamp, or the amplifier). If nothing lights, the remote itself is not starting up."
-            t="LIGHT (K62) is scanned like any key and lights Z1–Z19 (lid open) or Z1–Z16 (closed) through IC3/IC4. Lamps lit ⇒ IC1 is running (VDD, reset and clock good) and the fault is the IR path (Q1/D1)."
-          />
+          <>
+            <Two
+              b="If the key lamps come on, the batteries, the chip and its clock are alive; the fault is further along (the invisible infrared lamp, or the amplifier). If nothing lights, the remote itself is not starting up."
+              t="LIGHT (K62) is scanned like any key and lights Z1–Z19 (lid open) or Z1–Z16 (closed) through IC3/IC4. Lamps lit ⇒ IC1 is running (VDD, reset and clock good) and the fault is the IR path (Q1/D1)."
+            />
+            <div className={s.links}>
+              <ShowMe label="Show me LIGHT key (62)" patch={{ view: 'side', key: 62, pulse: 'light' }} />
+            </div>
+          </>
         ),
       },
       {
@@ -69,9 +90,14 @@ export const SYMPTOMS: SymptomDef[] = [
         title: 'Look at the infrared lamp with a phone camera',
         aside: <SourceChip kind="general" basis="Many phone cameras show near-infrared light as a faint purple flash; some filter it out." confidence="medium" what="camera test" />,
         body: (
-          <p className={s.p}>
-            Point the camera at the remote’s front end and press a key. A flash on screen means the lamp <Part r="D1" /> is firing. Some cameras filter infrared, so no flash is not proof, and a flash does not prove the command is correct.
-          </p>
+          <>
+            <p className={s.p}>
+              Point the camera at the remote’s front end and press a key. A flash on screen means the lamp <Part r="D1" /> is firing. Some cameras filter infrared, so no flash is not proof, and a flash does not prove the command is correct.
+            </p>
+            <div className={s.links}>
+              <ShowMe label="Show me the IR emitter flash" patch={{ view: 'ir', cover: 'closed', sw3: 'OFF', key: 23, pulse: 'ir' }} />
+            </div>
+          </>
         ),
       },
       {
@@ -109,11 +135,17 @@ export const SYMPTOMS: SymptomDef[] = [
         title: 'Rule out the lid, the bank and the macro slider first',
         aside: <SourceChip of={d.keyActions} what="key action table" />,
         body: (
-          <Two
-            b="Many “dead” keys are not dead. Keys under the lid do nothing while it is closed. With the lid open, keys in banks B and C may send only what you have taught them; an untaught key sends nothing. Set the bank slider (SW 2) to A and try again."
-            t="Actions G/GS (learned only) transmit nothing with an empty slot: TV POWER, VCR POWER, and keys 28–58 in banks B/C where printed GS. Lid closed ⇒ keys 24–60 and 64 produce nothing (a dash in the table)."
-            src={{ kind: 'derived', src: { pdfPage: 87 }, basis: 'Action legend and rows on PDF p.87.', confidence: 'high' }}
-          />
+          <>
+            <Two
+              b="Many “dead” keys are not dead. Keys under the lid do nothing while it is closed. With the lid open, keys in banks B and C may send only what you have taught them; an untaught key sends nothing. Set the bank slider (SW 2) to A and try again."
+              t="Actions G/GS (learned only) transmit nothing with an empty slot: TV POWER, VCR POWER, and keys 28–58 in banks B/C where printed GS. Lid closed ⇒ keys 24–60 and 64 produce nothing (a dash in the table)."
+              src={{ kind: 'derived', src: { pdfPage: 87 }, basis: 'Action legend and rows on PDF p.87.', confidence: 'high' }}
+            />
+            <div className={s.links}>
+              <ShowMe label="Show me keys under the lid" patch={{ view: 'front', cover: 'closed', key: 28, pulse: 'lid' }} />
+              <ShowMe label="Show me bank slider SW 2" patch={{ view: 'side', cover: 'open', sw2: 'A', pulse: 'bank' }} />
+            </div>
+          </>
         ),
       },
       {
@@ -327,9 +359,14 @@ export const SYMPTOMS: SymptomDef[] = [
         id: 'camera',
         title: 'Look at the lamp with a phone camera',
         body: (
-          <p className={s.p}>
-            Compare its brightness with a known-good remote. No flash at all points at the infrared lamp <Part r="D1" /> or its driver; a dim flash points at the supply.
-          </p>
+          <>
+            <p className={s.p}>
+              Compare its brightness with a known-good remote. No flash at all points at the infrared lamp <Part r="D1" /> or its driver; a dim flash points at the supply.
+            </p>
+            <div className={s.links}>
+              <ShowMe label="Show me the IR emitter flash" patch={{ view: 'ir', cover: 'closed', sw3: 'OFF', key: 23, pulse: 'ir' }} />
+            </div>
+          </>
         ),
       },
       {
@@ -357,9 +394,14 @@ export const SYMPTOMS: SymptomDef[] = [
         title: 'Try the LIGHT key with the lid open and closed',
         aside: <SourceChip of={d.allKeyLighting} what="all-key lighting" />,
         body: (
-          <p className={s.p}>
-            Lid open lights Z1–Z19; lid closed lights Z1–Z16 (Z17–Z19 sit under the lid). Some ring lamps only light after the matching key has learned a command, so a dark lamp may be correct.
-          </p>
+          <>
+            <p className={s.p}>
+              Lid open lights Z1–Z19; lid closed lights Z1–Z16 (Z17–Z19 sit under the lid). Some ring lamps only light after the matching key has learned a command, so a dark lamp may be correct.
+            </p>
+            <div className={s.links}>
+              <ShowMe label="Show me key lamps (LIGHT)" patch={{ view: 'front', cover: 'open', key: 62, pulse: 'light' }} />
+            </div>
+          </>
         ),
       },
       {

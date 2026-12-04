@@ -1,6 +1,8 @@
 /*
  * Static front view of the DSP-A1, drawn in panel millimetres after the manual's front-panel drawing.
  * It is the first paint (no script beyond React) and the permanent fallback when 3D is not used.
+ * Titanium and Gold add the 19 mm wood side panels (pdf p.5), as the 3D model does; the door is closed
+ * unless asked, as on the real unit.
  */
 import { FRONT, MM } from './model.ts';
 import s from './Hero3D.module.css';
@@ -8,14 +10,25 @@ import s from './Hero3D.module.css';
 const H = MM.PANEL_H;
 const VB_H = MM.H;
 
-export function Poster({ doorOpen, line1, line2 }: { doorOpen: boolean; line1: string; line2: string }) {
+/** Poster width in mm and the panel's left edge inside it. */
+export const posterBox = (cheeks: boolean) => ({ w: MM.W + (cheeks ? 2 * MM.CHEEK : 0), x0: cheeks ? MM.CHEEK : 0 });
+
+export function Poster({ doorOpen, line1, line2, cheeks = false }: { doorOpen: boolean; line1: string; line2: string; cheeks?: boolean }) {
+  const box = posterBox(cheeks);
   const d = FRONT.display;
   const dr = FRONT.door;
   const v = FRONT.volume;
   const sel = FRONT.selector;
   const ticks = Array.from({ length: 37 }, (_, i) => (-135 + (270 * i) / 36) * (Math.PI / 180));
   return (
-    <svg className={s.posterSvg} viewBox={`0 0 ${MM.W} ${VB_H}`} aria-hidden="true" focusable="false">
+    <svg className={s.posterSvg} viewBox={`${-box.x0} 0 ${box.w} ${VB_H}`} aria-hidden="true" focusable="false">
+      {/* wood side panels (Titanium and Gold) */}
+      {cheeks && [-MM.CHEEK, MM.W].map((x) => (
+        <g key={x}>
+          <rect className={s.pCheek} x={x + 0.3} y={0.3} width={MM.CHEEK - 0.6} height={H - 0.1} rx={2.4} />
+          {[0.28, 0.52, 0.74].map((f) => <line key={f} className={s.pHair} x1={x + MM.CHEEK * f} x2={x + MM.CHEEK * f + 0.8} y1={4} y2={H - 4} />)}
+        </g>
+      ))}
       {/* feet */}
       <rect className={s.pFoot} x={20} y={H} width={81} height={VB_H - H - 0.5} rx={2} />
       <rect className={s.pFoot} x={334} y={H} width={81} height={VB_H - H - 0.5} rx={2} />

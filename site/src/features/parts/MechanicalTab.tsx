@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { useSearchParams } from 'react-router';
 import { Check, Search, ShoppingCart } from 'lucide-react';
 import { addToBom, useBom } from '../../lib/bom.ts';
 import { appliesToMarket } from '../../lib/markets.ts';
@@ -18,7 +19,10 @@ export function MechanicalTab({ cat }: { cat: Catalogue }) {
   const mech = cat.mechanical;
   const mine = useMarket();
   const narrow = useMediaQuery('(max-width: 720px)');
-  const [q, setQ] = useState('');
+  const [params] = useSearchParams();
+  const qParam = params.get('q') ?? '';
+  const [q, setQ] = useState(qParam);
+  useEffect(() => setQ(qParam), [qParam]);
   const dq = useDebounced(q, 150);
   const [sel, setSel] = useState<MechRow | null>(null);
 

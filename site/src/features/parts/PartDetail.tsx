@@ -11,6 +11,8 @@ import { boxAround, padBox } from '../../lib/provenance.ts';
 import { normRef, refKey, useDesignator } from '../../lib/refs.ts';
 import { factsForRef, resistorClass } from '../../lib/safety-facts.ts';
 import type { Bbox } from '../../lib/types.ts';
+import { PartPreview } from '../../lib/three3d/parts/PartPreview.tsx';
+import type { PartInput } from '../../lib/three3d/parts/types.ts';
 import { Badge, Button, Callout, Explain, Figure, MarketTag, SourceChip } from '../../ui/index.ts';
 import {
   bomDesc, bomKeyFor, checkReasons, describe, friendlyType, hazardFor, norm, orderForm, valueNotes, type Catalogue, type CatRow,
@@ -22,6 +24,21 @@ import type { ChartFile, SemiResearchFile } from './semis.ts';
 import s from './PartDetail.module.css';
 
 export const marketNames = (codes: readonly string[]) => codes.map((c) => MARKETS.find((m) => m.code === c)?.short ?? c).join(', ');
+
+/** Convert a parts-list CatRow into the PartInput expected by resolvePartPackage() / <PartPreview />. */
+export function rowToPartInput(row: CatRow): PartInput {
+  const value = row.value ?? row.decoded?.value ?? row.derived?.value;
+  const rating = row.rating ?? row.decoded?.rating ?? row.derived?.rating;
+  return {
+    type: row.type ?? undefined,
+    desc: row.desc ?? row.descPrinted ?? undefined,
+    partNo: row.partNo,
+    value: value ?? undefined,
+    rating: rating ?? undefined,
+    model: row.model ?? row.xref?.deviceType ?? undefined,
+    ref: row.ref ?? undefined,
+  };
+}
 
 /** Plain explanation of the type code, with the manual's own wording one tap away. */
 export function TypeExplain({ row, cat }: { row: CatRow; cat: Catalogue }) {
@@ -215,6 +232,7 @@ export function PartDetail({ row, cat, onSelect, compactHead }: PartDetailProps)
       <RowFlags row={row} cat={cat} />
 
       {!row.isAssembly && <TypeExplain row={row} cat={cat} />}
+      {!row.isAssembly && <PartPreview input={rowToPartInput(row)} trigger="auto" />}
 
       <dl className={s.dl}>
         <dt>Yamaha part no.</dt>

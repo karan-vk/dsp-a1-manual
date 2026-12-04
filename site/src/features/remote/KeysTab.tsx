@@ -5,6 +5,7 @@ import { useMediaQuery } from '../../lib/utils.ts';
 import { Derived, ActionTag } from './bits.tsx';
 import { KeyPanel } from './KeyPanel.tsx';
 import { RemoteFace } from './RemoteFace.tsx';
+import { RemoteViewer3D } from './RemoteViewer3D.tsx';
 import { StateBar } from './StateBar.tsx';
 import {
   KEY_FLAGS,
@@ -20,7 +21,8 @@ import { useRemote } from './useRemote.tsx';
 import s from './KeysTab.module.css';
 
 export function KeysTab() {
-  const { data, model, state, key, update } = useRemote();
+  const { data, model, state, key, pulse, update } = useRemote();
+  const [faceMode, setFaceMode] = useState<'3d' | '2d'>('3d');
   const [labels, setLabels] = useState<'names' | 'numbers'>('names');
   const [q, setQ] = useState('');
   const deferred = useDeferredValue(q);
@@ -28,6 +30,11 @@ export function KeysTab() {
   const faceRef = useRef<HTMLDivElement>(null);
   const narrow = useMediaQuery('(max-width: 979px)');
   const info = key != null ? model.byNo.get(key) ?? null : null;
+
+  // Return to 3D mode when a "Show me" link from Troubleshoot triggers a pulse
+  useEffect(() => {
+    if (pulse.seq > 0) setFaceMode('3d');
+  }, [pulse.seq]);
 
   const lamps = useMemo(() => (info ? lampsFor(info, state, data) : { lit: [], conditional: [] }), [info, state, data]);
   const lit = useMemo(() => new Set(lamps.lit), [lamps]);
@@ -57,33 +64,62 @@ export function KeysTab() {
     <div className={s.root}>
       <StateBar />
       <div className={s.explorer}>
-        <div className={s.faceCol} ref={faceRef}>
-          <div className={s.faceTools} data-print="hide">
-            <Segmented<'names' | 'numbers'>
-              label="Key labels"
-              size="sm"
-              value={labels}
-              onChange={setLabels}
-              options={[
-                { value: 'names', label: 'Names' },
-                { value: 'numbers', label: 'Numbers' },
-              ]}
-            />
-            <button
-              type="button"
-              className={s.lightKey}
-              aria-pressed={key === 62}
-              onClick={() => select(62)}
-              title="Key 62, on the right-hand side of the case"
-            >
-              LIGHT <span className="mono">key 62 · side</span>
-            </button>
-          </div>
-          <RemoteFace model={model} state={state} selected={key} onSelect={select} lit={lit} conditional={cond} labels={labels} />
-          <p className={s.caption}>
-            Redrawn from the key positions on the manual’s drawing (page 86). Outlines are illustrative.{' '}
-            <SourceChip of={data.keyArrangement} what="key arrangement" />
-          </p>
+        <div className={s.faceCol} id="remote-stage" ref={faceRef}>
+          {faceMode === '3d' ? (
+            <>
+              <RemoteViewer3D context="explorer" onSwitchTo2D={() => setFaceMode('2d')} />
+              <div className={s.faceTools} data-print="hide">
+                <button
+                  type="button"
+                  className={s.lightKey}
+                  aria-pressed={key === 62}
+                  onClick={() => select(62)}
+                  title="Key 62, on the right-hand side of the case"
+                >
+                  LIGHT <span className="mono">key 62 · side</span>
+                </button>
+              </div>
+            </>
+          ) : (
+            <>
+              <div className={s.faceTools} data-print="hide">
+                <Segmented<'3d' | '2d'>
+                  label="Remote view"
+                  size="sm"
+                  value={faceMode}
+                  onChange={setFaceMode}
+                  options={[
+                    { value: '3d', label: '3D model' },
+                    { value: '2d', label: '2D face' },
+                  ]}
+                />
+                <Segmented<'names' | 'numbers'>
+                  label="Key labels"
+                  size="sm"
+                  value={labels}
+                  onChange={setLabels}
+                  options={[
+                    { value: 'names', label: 'Names' },
+                    { value: 'numbers', label: 'Numbers' },
+                  ]}
+                />
+                <button
+                  type="button"
+                  className={s.lightKey}
+                  aria-pressed={key === 62}
+                  onClick={() => select(62)}
+                  title="Key 62, on the right-hand side of the case"
+                >
+                  LIGHT <span className="mono">key 62 · side</span>
+                </button>
+              </div>
+              <RemoteFace model={model} state={state} selected={key} onSelect={select} lit={lit} conditional={cond} labels={labels} />
+              <p className={s.caption}>
+                Redrawn from the key positions on the manual’s drawing (page 86). Outlines are illustrative.{' '}
+                <SourceChip of={data.keyArrangement} what="key arrangement" />
+              </p>
+            </>
+          )}
           <Legend />
         </div>
 

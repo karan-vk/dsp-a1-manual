@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { padBox } from '../../lib/provenance.ts';
+import { PartPreview } from '../../lib/three3d/parts/PartPreview.tsx';
 import { Callout, EmptyState, Explain, Figure, SourceChip } from '../../ui/index.ts';
 import type { CatRow } from './model.ts';
 import { deviceType, findChartCell, findResearch, type ChartFile, type SemiResearchFile } from './semis.ts';
@@ -32,7 +33,16 @@ export function SemiPanel({ row, research, chart }: { row: CatRow; research?: Se
               <SourceChip kind={c.cell.discrepancy.kind ?? 'external'} url={c.cell.discrepancy.url} confidence={c.cell.discrepancy.confidence} />
             </Callout>
           )}
-          {c.cell.bbox && <Figure page={53} bbox={padBox(c.cell.bbox, 8)} alt={`Outline drawing of ${dt} from the manual's pin connection chart`} maxHeight={200} noSource />}
+          <div className={s.pinCompare}>
+            {c.cell.bbox && <Figure page={53} bbox={padBox(c.cell.bbox, 8)} alt={`Outline drawing of ${dt} from the manual's pin connection chart`} maxHeight={200} noSource />}
+            <PartPreview
+              input={{ type: row.type ?? undefined, model: dt, desc: row.desc ?? dt, partNo: row.partNo, ref: row.ref ?? undefined }}
+              trigger="click"
+              compact
+              height="180px"
+              title="3D pinout view"
+            />
+          </div>
           {c.cell.plain || c.cell.pinout ? (
             <Explain beginner={c.cell.plain ?? c.cell.pinout} technician={c.cell.pinout ?? c.cell.plain} text={c.cell.pinout} reading={false}
               source={c.cell.plainProvenance ? { kind: c.cell.plainProvenance.kind, confidence: c.cell.plainProvenance.confidence, basis: c.cell.plainProvenance.basis } : undefined} />

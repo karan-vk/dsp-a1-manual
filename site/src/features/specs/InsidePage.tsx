@@ -4,6 +4,7 @@ import { boxAround } from '../../lib/provenance.ts';
 import { Button, Callout, Card, DeepZoom, Explain, Section, SourceChip } from '../../ui/index.ts';
 import type { InsideData } from './data.ts';
 import { ScanMap } from './ScanMap.tsx';
+import { Inside3D } from './Inside3D.tsx';
 import { DataNotice, FactText, PinButton, SpecsPage, electricalSource, useField } from './Shared.tsx';
 import s from './Specs.module.css';
 
@@ -46,6 +47,7 @@ export function Component() {
       </Callout>
       {figure && mapItems.length && data ? <>
         {data.viewingAssumption && <p className={s.caption}>{data.viewingAssumption.text} <SourceChip of={data.viewingAssumption} /></p>}
+        <Inside3D data={data} names={Object.fromEntries(sheets.map((item) => [item.n, `${item.name}.`]))} />
         <div className={comparisonPage ? s.splitGrid : undefined}>
           <ScanMap source={figure} items={mapItems} active={selected ? String(selected.n) : undefined}
             onSelect={(id) => select(id.replace('-target', ''))} label="Top-down internal drawing" tall

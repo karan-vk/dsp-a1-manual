@@ -1,5 +1,5 @@
 .root { display: grid; gap: var(--sp-6); min-width: 0; }
-.explorer { display: grid; grid-template-columns: minmax(300px, 420px) minmax(0, 1fr); gap: var(--sp-6); align-items: start; }
+.explorer { display: grid; grid-template-columns: minmax(340px, 470px) minmax(0, 1fr); gap: var(--sp-6); align-items: start; }
 .faceCol { display: grid; gap: var(--sp-3); align-self: start; min-width: 0; }
 .panelCol { display: grid; gap: var(--sp-3); min-width: 0; scroll-margin-top: calc(var(--topbar-h) + var(--sp-3)); align-content: start; }
 @media (min-width: 980px) {

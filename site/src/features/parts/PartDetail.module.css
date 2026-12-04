@@ -207,6 +207,12 @@
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: var(--sp-3);
 }
+.pinCompare {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: var(--sp-3);
+  align-items: start;
+}
 .whereItem {
   display: flex;
   flex-direction: column;

@@ -1,0 +1,13 @@
+/* 3D views on the specs pages (rear panel, inside). The stage itself comes from lib/three3d. Tokens only. */
+.block { display: flex; flex-direction: column; gap: var(--sp-3); min-width: 0; margin-bottom: var(--sp-5); }
+.stageRear { --stage-h: 420px; }
+.stageInside { --stage-h: 480px; }
+@media (max-width: 599px) {
+  .stageRear { --stage-h: 280px; }
+  .stageInside { --stage-h: 340px; }
+}
+.bar { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-3); align-items: center; justify-content: space-between; }
+.note { margin: 0; font-size: var(--fs-label); color: var(--text-4); }
+/* phones show the board names only for the tapped dot (HotspotLayer compact chips) */
+.phoneHint { display: none; }
+@media (max-width: 599px) { .phoneHint { display: inline; } }

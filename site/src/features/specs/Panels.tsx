@@ -8,6 +8,8 @@ import type { SrcObject } from '../../lib/types.ts';
 import type { CoverFigure, OverviewData, PanelItem, RearData } from './data.ts';
 import { AnchorTarget, CheckMark, DataNotice, FactText, PinButton, SpecsPage, hasCheck, ownersManual, useField } from './Shared.tsx';
 import { ScanMap } from './ScanMap.tsx';
+import { Rear3D } from './Rear3D.tsx';
+import type { RearMarket } from '../../lib/three3d/unit/measurements.ts';
 import s from './Specs.module.css';
 import { AC_OUTLETS, SW701 } from '../../lib/safety-facts.ts';
 
@@ -78,6 +80,8 @@ export function RearPage() {
           <p>{panel.coverage} <SourceChip src={panel.src} /></p>
           {market !== 'RT' && <Button to="/specs/rear?market=RT">Open full R/T map</Button>}
         </div>
+        <h2 className={s.mapHeading}>{panel.models.join('/')} rear panel model</h2>
+        <Rear3D features={panel.features ?? []} market={market as RearMarket} data={data} />
         <h2 className={s.mapHeading}>{panel.models.join('/')} rear panel drawing</h2>
         <PanelExplorer key={market} source={panel.src} features={panel.features ?? []}
           field="jack" tall={market !== 'RT'} label={`${panel.models.join('/')} rear panel drawing`} stableQuery={`market=${market}`} />

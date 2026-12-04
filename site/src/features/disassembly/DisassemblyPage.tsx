@@ -3,13 +3,17 @@ import { Link, useLocation } from 'react-router';
 import { useData } from '../../lib/data.ts';
 import { links } from '../../lib/links.ts';
 import type { Src } from '../../lib/types.ts';
-import { Callout, EmptyState, Explain, Figure, Page, PageHeader, Section, Segmented, Skeleton, SourceChip } from '../../ui/index.ts';
+import { Button, Callout, EmptyState, Explain, Figure, Page, PageHeader, Section, Segmented, Skeleton, SourceChip } from '../../ui/index.ts';
+import { prefersReducedMotion } from '../../lib/three3d/index.ts';
+import type { Finish } from '../../lib/three3d/unit/measurements.ts';
 import {
   GuideSteps, NeedList, OnThisPage, ProcNav, RailCard, SafetyFirst, Split, SummaryStrip, TipList, VideoChip, fmtT, useHashScroll,
   type GuideStep, type StuckDef, type TipDef,
 } from '../safety/kit/Kit.tsx';
 import type { DisassemblyFile, DisFigure, DisProcedure, VideoFile } from '../safety/kit/types.ts';
 import s from './Disassembly.module.css';
+import { Exploded3D } from './Exploded3D.tsx';
+import { Walkthrough3D, stepForProc } from './Walkthrough3D.tsx';
 
 /** Plain titles in the owner's words. The printed title is kept beside it. */
 const PLAIN_TITLE: Record<number, string> = {
@@ -92,6 +96,14 @@ export function Component() {
   const [targetId, setTargetId] = useState('top');
   const [mode, setMode] = useState<'manual' | 'minimum'>('manual');
   const [showAll, setShowAll] = useState(true);
+  // 3D: the walkthrough step and the finish are shared by the procedure cards and both 3D views
+  const [step3d, setStep3d] = useState(0);
+  // the owner's unit has the wooden side panels (Titanium / Gold)
+  const [finish, setFinish] = useState<Finish>('gold');
+  const show3d = (n: number) => {
+    setStep3d(stepForProc(n));
+    document.getElementById('walkthrough')?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
+  };
 
   const d = dis.data;
   const procs = d?.procedures ?? [];
@@ -220,6 +232,10 @@ export function Component() {
               </li>
             ))}
           </ol>
+          <div className={s.show3d}>
+            <Button size="sm" variant="secondary" onClick={() => show3d(p.n)} aria-describedby={`show3d-${p.n}`}>Show in 3D</Button>
+            <span id={`show3d-${p.n}`} className={s.small}>Plays this procedure on the 3D model above.</span>
+          </div>
           {p.modelDifferences && <Callout tone="info" title="Your model matters.">{p.modelDifferences}</Callout>}
           <div className={s.figs}>
             {figFor(p.n).map((f) => (
@@ -388,6 +404,10 @@ export function Component() {
                 </div>
               </Section>
 
+              <Section id="walkthrough" title="Step by step in 3D" description="The same procedures on a model of the amplifier: each step rings its screws, backs them out and lifts the part off. Turn it with a drag or the arrow keys.">
+                <Walkthrough3D dis={d} step={step3d} setStep={setStep3d} finish={finish} setFinish={setFinish} />
+              </Section>
+
               <Section id="procedures" title="The procedures" description={d.introPlain}>
                 <GuideSteps id="disassembly" steps={procSteps} label="Disassembly procedures" openId={hashProc ? `p${hashProc}` : null} />
                 {d.coverage && (
@@ -419,6 +439,10 @@ export function Component() {
                 <p className={s.small}>
                   Screw sizes: see the exploded views, <Link to={links.original(EXPLODED_PDF)}>original page {EXPLODED_PDF}</Link> onward.
                 </p>
+              </Section>
+
+              <Section id="exploded" title="The chassis, exploded" description="The manual's exploded view as a model you can pull apart. The numbered balloons are the drawing's reference numbers: select one for its part number.">
+                <Exploded3D finish={finish} setFinish={setFinish} />
               </Section>
 
               <Section id="reassembly" title="Putting it back together">
@@ -469,8 +493,10 @@ export function Component() {
                 <OnThisPage
                   items={[
                     { id: 'target', label: 'Where do you need to get to?' },
+                    { id: 'walkthrough', label: 'Step by step in 3D' },
                     ...procs.map((p) => ({ id: `procedure-${p.n}`, label: `${p.n}. ${PLAIN_TITLE[p.n] ?? p.title}` })),
                     { id: 'screws', label: 'Every screw' },
+                    { id: 'exploded', label: 'The chassis, exploded' },
                     { id: 'reassembly', label: 'Putting it back together' },
                   ]}
                 />

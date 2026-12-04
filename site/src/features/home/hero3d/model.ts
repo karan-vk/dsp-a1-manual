@@ -1,6 +1,6 @@
 /*
- * Geometry and hotspot data for the home-page DSP-A1 model. Shared by the SVG poster (main chunk)
- * and the three.js scene (lazy chunk), so keep it free of three imports.
+ * Hotspot data and the SVG poster layout for the home-page DSP-A1 model (main chunk, no three imports).
+ * The 3D model itself is the shared unit in lib/three3d/unit (its measurements are in measurements.ts).
  *
  * Units are millimetres.
  * - Overall size 435 × 191 × 473 mm (W × H × D) for the Black finish; Titanium and Gold are 473 mm
@@ -9,7 +9,7 @@
  *   3.375 page px per mm. Panel coordinates: x from the left edge, y down from the top edge.
  * - Internal positions come from the INTERNAL VIEW drawing (pdf p.8): 1.943 page px per mm.
  *   Coordinates: x from the left side (seen from the front), z back from the front face.
- * - Rear positions come from the R/T rear-panel drawing (pdf p.3): 4.56 page px per mm.
+ * - Rear positions come from the R/T rear-panel drawing (pdf p.3): 4.575 page px per mm.
  *   Coordinates: u from the left edge of the drawing (seen from behind), v down from the top.
  */
 import { slug } from '../../../lib/links.ts';
@@ -28,17 +28,13 @@ export const MM = {
   /** Front panel thickness (top view: 26 mm). */
   PANEL_T: 26,
   /** How far the two big knobs stand proud of the panel. */
-  KNOB: 22,
+  KNOB: 22.5,
   /** Front face to the outside of the rear panel. */
-  BODY_D: 420,
+  BODY_D: 429,
   /** Extra side panel on Titanium and Gold (473 − 435) / 2. */
   CHEEK: 19,
 } as const;
 
-/** z of the front face of the panel (the model is centred on the overall depth). */
-export const Z_FRONT = MM.D / 2 - MM.KNOB;
-export const PANEL_TOP = MM.FOOT + MM.PANEL_H;
-export const Z_REAR = Z_FRONT - MM.BODY_D;
 
 export const FINISHES: { id: Finish; label: string; width: number }[] = [
   { id: 'black', label: 'Black', width: 435 },
@@ -203,95 +199,24 @@ export const HOTSPOTS: Hotspot[] = [
   { id: 'r-speakers', label: 'Speaker terminals', what: 'MAIN, CENTER A/B, FRONT and REAR speaker outputs. Switch off before touching the wires.',
     to: rear('spk-main'), views: ['rear'], rear: [229, 62] },
   { id: 'r-impedance', label: 'IMPEDANCE SELECTOR', what: 'Set it for your speakers before power on. A wrong setting can overload the amp.',
-    to: rear('impedance-selector'), views: ['rear'], rear: [396, 37] },
+    to: rear('impedance-selector'), views: ['rear'], rear: [391.9, 22.1] },
   { id: 'r-digital', label: 'Digital inputs', what: 'Coaxial and optical digital inputs, plus the AC-3 RF input for laserdisc.',
-    to: rear('coax-cd'), views: ['rear'], rear: [25, 96] },
+    to: rear('coax-cd'), views: ['rear'], rear: [24.5, 84] },
   { id: 'r-audio', label: 'Audio inputs', what: 'PHONO, CD, TUNER and tape RCA jacks, plus the six-channel external decoder input.',
     to: rear('cd'), views: ['rear'], rear: [75, 67] },
   { id: 'r-video', label: 'Video jacks', what: 'Audio, composite and S-video for LD, TV/DBS, VCRs and DVD, plus MONITOR OUT.',
-    to: rear('av-ld'), views: ['rear'], rear: [125, 67] },
+    to: rear('av-ld'), views: ['rear'], rear: [125, 60] },
   { id: 'r-coupler', label: 'Pre outs and main ins', what: 'Line-level couplers: PRE OUT / MAIN IN, centre, subwoofer, front and rear pre outs.',
     to: rear('pre-main'), views: ['rear'], rear: [261, 130] },
   { id: 'r-cord', label: 'Power cord', what: 'Mains lead entry. Unplug here before you open the amp.',
-    to: rear('power-cord'), danger: true, views: ['rear'], rear: [339, 18] },
+    to: rear('power-cord'), danger: true, views: ['rear'], rear: [339.5, 23.8] },
   { id: 'r-voltage', label: 'VOLTAGE SELECTOR', what: 'R and T models only: sets 110, 120, 220 or 240 V mains. Wrong setting can destroy the amp.',
-    to: rear('voltage-selector'), danger: true, views: ['rear'], rear: [337.6, 112] },
+    to: rear('voltage-selector'), danger: true, views: ['rear'], rear: [339.2, 116.7] },
   { id: 'r-switched', label: 'AC outlets, switched', what: 'Follow the power relay: live only while the amp is on.',
-    to: rear('outlets-switched'), views: ['rear'], rear: [380, 115] },
+    to: rear('outlets-switched'), views: ['rear'], rear: [379, 117.2] },
   { id: 'r-unswitched', label: 'AC outlet, unswitched', what: 'Always live while the amp is plugged in, even in standby. Unplug before you touch it.',
-    to: rear('outlet-unswitched'), danger: true, views: ['rear'], rear: [408.5, 115] },
+    to: rear('outlet-unswitched'), danger: true, views: ['rear'], rear: [409.4, 117.2] },
 ];
-
-/* ---------- inside: boards and big parts ---------- */
-
-export interface Part {
-  id: string;
-  /** Text printed on the slab. */
-  name: string;
-  kind: 'pcb' | 'transformer' | 'heatsink' | 'fan';
-  /** Hotspot that opens it. */
-  spot: string;
-  x0: number; x1: number;
-  z0: number; z1: number;
-  y0: number; y1: number;
-}
-
-/** Positions from the leader lines and outlines on the INTERNAL VIEW drawing (pdf p.8). */
-export const PARTS: Part[] = [
-  { id: 'main1', name: 'MAIN (1)', kind: 'pcb', spot: 'b-main1', x0: 122, x1: 360, z0: 90, z1: 370, y0: 4, y1: 9 },
-  { id: 'hs-l', name: '', kind: 'heatsink', spot: 'b-heatsink-l', x0: 122, x1: 178, z0: 87, z1: 364, y0: 11, y1: 104 },
-  { id: 'hs-r', name: '', kind: 'heatsink', spot: 'b-heatsink-r', x0: 306, x1: 360, z0: 87, z1: 364, y0: 11, y1: 104 },
-  { id: 'video5', name: 'VIDEO (5)', kind: 'pcb', spot: 'b-video5', x0: 180, x1: 236, z0: 150, z1: 276, y0: 38, y1: 43 },
-  { id: 'xfmr', name: 'TRANSFORMER', kind: 'transformer', spot: 'b-transformer', x0: 12, x1: 114, z0: 196, z1: 355, y0: 0, y1: 112 },
-  { id: 'fan', name: 'FAN', kind: 'fan', spot: 'b-fan', x0: 36, x1: 99, z0: 112, z1: 178, y0: 0, y1: 33 },
-  { id: 'video6', name: 'VIDEO (6)', kind: 'pcb', spot: 'b-video6', x0: 12, x1: 114, z0: 360, z1: 412, y0: 8, y1: 13 },
-  { id: 'main3', name: 'MAIN (3)', kind: 'pcb', spot: 'b-main3', x0: 14, x1: 20, z0: 40, z1: 192, y0: 4, y1: 112 },
-  { id: 'video3', name: 'VIDEO (3)', kind: 'pcb', spot: 'b-video3', x0: 121, x1: 361, z0: 74, z1: 80, y0: 4, y1: 52 },
-  { id: 'function', name: 'FUNCTION', kind: 'pcb', spot: 'b-function', x0: 364, x1: 369, z0: 30, z1: 250, y0: 4, y1: 102 },
-  { id: 'main2', name: 'MAIN (2)', kind: 'pcb', spot: 'b-main2', x0: 122, x1: 261, z0: 404, z1: 409, y0: 4, y1: 62 },
-  { id: 'video1', name: 'VIDEO (1)', kind: 'pcb', spot: 'b-video1', x0: 263, x1: 268, z0: 268, z1: 412, y0: 4, y1: 72 },
-  { id: 'dsp5', name: 'DSP (5)', kind: 'pcb', spot: 'b-dsp5', x0: 275, x1: 370, z0: 400, z1: 405, y0: 4, y1: 57 },
-  { id: 'dsp1', name: 'DSP (1)', kind: 'pcb', spot: 'b-dsp1', x0: 404, x1: 409, z0: 262, z1: 412, y0: 4, y1: 122 },
-  { id: 'dsp2', name: 'DSP (2)', kind: 'pcb', spot: 'b-dsp2', x0: 421, x1: 425, z0: 250, z1: 380, y0: 20, y1: 92 },
-];
-
-/* ---------- rear: R/T drawing ---------- */
-
-export const REAR = {
-  /** Section boxes printed on the panel, [u0, v0, u1, v1]. */
-  boxes: [
-    { label: 'DIGITAL SIGNAL', box: [7.5, 10, 50, 160] },
-    { label: 'AUDIO SIGNAL', box: [40.3, 10, 90.7, 116] },
-    { label: 'EXTERNAL DECODER INPUT', box: [40.3, 116, 90.7, 160] },
-    { label: 'VIDEO SIGNAL', box: [92.1, 10, 163, 150] },
-    { label: 'SPEAKERS', box: [168.5, 10, 315.7, 102.8] },
-    { label: 'COUPLER', box: [202.5, 104.2, 315.7, 149.2] },
-    { label: 'IMPEDANCE SELECTOR', box: [373, 10.1, 419.4, 64.6] },
-    { label: 'AC OUTLETS', box: [318.5, 90.5, 433, 149.2] },
-  ],
-  rca: [
-    // digital coaxial + AC-3 RF
-    ...[25.1, 38.7, 53.7, 67.4].map((v) => [25.3, v] as const),
-    // audio pairs
-    ...[25.1, 38.7, 53.7, 67.4, 81.0, 96.0, 109.6].flatMap((v) => [[68.9, v], [81.2, v]] as const),
-    // external decoder input
-    ...[123.3, 136.9, 151.9].flatMap((v) => [[68.9, v], [81.2, v]] as const),
-    // A/V audio pairs
-    ...[25.1, 38.7, 53.7, 67.4, 81.0, 96.0, 109.6, 123.8].flatMap((v) => [[98.9, v], [111.7, v]] as const),
-    // composite video
-    ...[25.1, 38.7, 53.7, 67.4, 81.0, 96.0, 109.6, 123.8, 139.6].map((v) => [139.0, v] as const),
-    // coupler
-    ...[218.9, 233.9, 248.9, 262.6, 277.6, 291.2, 303.5].flatMap((u) => [[u, 123.3], [u, 136.9]] as const),
-  ] as (readonly [number, number])[],
-  svideo: [25.1, 38.7, 53.7, 67.4, 81.0, 96.0, 109.6, 123.8, 139.6].map((v) => [150.7, v] as const),
-  optical: [82.4, 96.0, 109.6, 123.8, 138.3, 151.9].map((v) => [25.3, v] as const),
-  posts: [180.7, 206.6, 251.6, 277.6].flatMap((u) => [31.9, 53.7, 75.5, 91.9].map((v) => [u, v] as const)),
-  outlets: [{ u: 368.9, label: 'SWITCHED' }, { u: 390.8, label: 'SWITCHED' }, { u: 408.5, label: 'UNSWITCHED', live: true }],
-  outletV: 115.1,
-  voltage: [337.6, 112.4] as const,
-  cord: [338.9, 18.3] as const,
-  rating: [317.1, 66, 381.2, 85.1] as const,
-};
 
 /* ---------- display ---------- */
 
@@ -313,9 +238,4 @@ export function flLine(text: string): string {
   return t.length > 16 ? t.slice(0, 16) : t;
 }
 
-export interface Projected {
-  id: string;
-  x: number;
-  y: number;
-  shown: boolean;
-}
+export type { Projected } from '../../../lib/three3d/index.ts';
